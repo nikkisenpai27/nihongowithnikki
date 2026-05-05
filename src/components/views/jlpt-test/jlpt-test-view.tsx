@@ -13,7 +13,7 @@ import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 import type { JLPTLevel } from "@/lib/types";
 import { JLPT_TEST_CONFIG, LEVEL_ACCENT, LEVEL_ORDER, formatClock, paperLabel, sectionQuestionCount } from "@/lib/jlpt/config";
-import type { TestReport } from "@/lib/jlpt/types";
+import type { TestReport, AttemptSummary } from "@/lib/jlpt/types";
 import { useJlptHistory } from "@/lib/stores/jlpt-history-store";
 import { TestRunner } from "./test-runner";
 import { ReportCard } from "./report-card";

@@ -988,7 +988,7 @@ export const grammarN5_1: GrammarData[] = [
   }
 ];
 
-export const minnaN5LessonTitles: { lesson: number; title: string; topic: string }[] = [
+export const minnaN5LessonTitles: { title: string; topic: string }[] = [
   { title: "はじめまして", topic: "Greetings & self-introduction (は〜です copula)" },
   { title: "これ・それ・あれ", topic: "Demonstratives: これ/それ/あれ & この/その/あの" },
   { title: "ここ・そこ・あそこ", topic: "Place demonstratives & こちら/そちら/あちら" },

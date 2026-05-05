@@ -42,7 +42,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { useSettings, type ColorTheme, JP_FONT_OPTIONS } from "@/lib/stores/settings-store";
-import { useProgress } from "@/lib/stores/progress-store";
+import { useProgress, type ProgressState } from "@/lib/stores/progress-store";
 import { SectionHeader } from "../nikki/shared";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { cn } from "@/lib/utils";
@@ -438,7 +438,7 @@ function AccountSection({
   progress,
 }: {
   settings: ReturnType<typeof useSettings>;
-  progress: ReturnType<typeof useProgress>;
+  progress: ProgressState;
 }) {
   const [pfp, setPfp] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);

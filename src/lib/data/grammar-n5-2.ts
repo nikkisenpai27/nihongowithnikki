@@ -981,7 +981,7 @@ export const grammarN5_2: GrammarData[] = [
 // Minna no Nihongo Shokyuu 1 — Lesson titles for lessons 14-25
 // ───────────────────────────────────────────────────────────
 
-export const minnaN5LessonTitles2: { lesson: number; title: string; topic: string }[] = [
+export const minnaN5LessonTitles2: { title: string; topic: string }[] = [
   { title: "て形の作り方", topic: "Te-form conjugation (verb groups I, II, III)" },
   { title: "〜てください・〜ています", topic: "Requests and progressive / state actions" },
   { title: "〜てもいいですか・〜てはいけません", topic: "Asking permission and prohibition" },

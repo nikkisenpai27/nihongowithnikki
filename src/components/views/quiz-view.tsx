@@ -246,7 +246,7 @@ export function QuizView() {
   function nextQ() {
     if (current + 1 >= questions.length) {
       // finish
-      const score = answers.reduce(
+      const score = answers.reduce<number>(
         (acc, a, i) => acc + (a === questions[i].answerIndex ? 1 : 0),
         0
       );
@@ -265,7 +265,7 @@ export function QuizView() {
     }
   }
 
-  const score = answers.reduce(
+  const score = answers.reduce<number>(
     (acc, a, i) => acc + (a === questions[i]?.answerIndex ? 1 : 0),
     0
   );
@@ -281,7 +281,7 @@ export function QuizView() {
           description="Test your knowledge across kanji, vocabulary, and grammar. Nikki adapts questions to your chosen level and updates your mastery as you go."
           action={
             <Button size="sm" variant="outline" onClick={() => {
-              const data = { quizHistory: progress.quizHistory, totalQuizzes: progress.quizHistory.length, avgScore: progress.quizHistory.length > 0 ? Math.round(progress.quizHistory.reduce((a,q) => a + (q.score/q.total)*100, 0) / progress.quizHistory.length) : 0 };
+              const data = { quizHistory: quizHistory, totalQuizzes: quizHistory.length, avgScore: quizHistory.length > 0 ? Math.round(quizHistory.reduce((a,q) => a + (q.score/q.total)*100, 0) / quizHistory.length) : 0 };
               const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
               const url = URL.createObjectURL(blob);
               const a = document.createElement("a"); a.href = url;
@@ -467,7 +467,7 @@ export function QuizView() {
         description="Test your Japanese knowledge with adaptive quizzes. Choose your level, topic, and difficulty — then track your progress over time."
         action={
           <Button size="sm" variant="outline" onClick={() => {
-            const data = { quizHistory: progress.quizHistory, totalQuizzes: progress.quizHistory.length, avgScore: progress.quizHistory.length > 0 ? Math.round(progress.quizHistory.reduce((a,q) => a + (q.score/q.total)*100, 0) / progress.quizHistory.length) : 0 };
+            const data = { quizHistory: quizHistory, totalQuizzes: quizHistory.length, avgScore: quizHistory.length > 0 ? Math.round(quizHistory.reduce((a,q) => a + (q.score/q.total)*100, 0) / quizHistory.length) : 0 };
             const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a"); a.href = url;
