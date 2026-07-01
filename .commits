@@ -18,3 +18,4 @@
 2026-07-01T15:34:11Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
 2026-07-01T16:01:26Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for responsive layout
 2026-07-01T16:12:02Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for responsive layout
+2026-07-01T17:42:04Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
