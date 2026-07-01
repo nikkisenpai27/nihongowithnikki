@@ -15,3 +15,4 @@
 2026-07-01T15:08:57Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
 2026-07-01T15:19:04Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
 2026-07-01T15:26:47Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for responsive layout
+2026-07-01T15:34:11Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
