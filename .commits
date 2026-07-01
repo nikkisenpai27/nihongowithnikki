@@ -2,3 +2,4 @@
 2026-07-01T07:25:33Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card
 2026-07-01T07:29:44Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
 2026-07-01T08:05:46Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel
+2026-07-01T08:41:45Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches
