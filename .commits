@@ -21,3 +21,4 @@
 2026-07-01T17:42:04Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
 2026-07-01T18:22:34Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
 2026-07-01T18:35:36Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
+2026-07-01T19:04:45Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller across study views
