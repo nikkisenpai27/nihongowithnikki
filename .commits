@@ -56,3 +56,4 @@
 2026-07-02T15:52:12Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for responsive layout
 2026-07-02T16:23:05Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-radical-hints)
 2026-07-02T16:39:46Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
+2026-07-02T17:06:55Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
