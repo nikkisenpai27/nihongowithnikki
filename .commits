@@ -36,3 +36,4 @@
 2026-07-02T02:59:49Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-radical-hints)
 2026-07-02T03:22:41Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group
 2026-07-02T03:43:11Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card
+2026-07-02T04:12:47Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-radical-hints)
