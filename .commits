@@ -48,3 +48,4 @@
 2026-07-02T08:51:11Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-radical-hints)
 2026-07-02T09:25:52Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
 2026-07-02T09:38:51Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
+2026-07-02T10:08:40Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-radical-hints)
