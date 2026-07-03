@@ -78,3 +78,4 @@
 2026-07-03T06:41:02Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-radical-hints)
 2026-07-03T06:44:11Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group during review session
 2026-07-03T06:51:12Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
+2026-07-03T08:52:39Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-radical-hints)
