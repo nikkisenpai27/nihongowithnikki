@@ -86,3 +86,4 @@
 Add radical decomposition hints for N5 kanji.
 2026-07-03T10:19:50Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel with keyboard focus support
 2026-07-03T11:51:11Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
+2026-07-03T12:04:29Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
