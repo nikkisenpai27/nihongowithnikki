@@ -89,3 +89,4 @@ Add radical decomposition hints for N5 kanji.
 2026-07-03T12:04:29Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
 2026-07-03T12:21:08Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency with keyboard focus support
 2026-07-03T12:35:54Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group during review session
+2026-07-03T12:44:48Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
