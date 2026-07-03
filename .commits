@@ -102,3 +102,4 @@ Add radical decomposition hints for N5 kanji.
 2026-07-03T17:00:55Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
 2026-07-03T17:38:29Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
 2026-07-03T17:40:05Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency with keyboard focus support
+2026-07-03T17:40:49Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-stroke-svg-bounds)
