@@ -68,3 +68,4 @@
 2026-07-02T23:15:40Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
 2026-07-02T23:35:08Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-radical-hints)
 2026-07-03T01:14:06Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
+2026-07-03T01:48:55Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
