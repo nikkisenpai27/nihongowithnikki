@@ -75,3 +75,4 @@
 2026-07-03T05:47:19Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-radical-hints)
 2026-07-03T05:49:36Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
 2026-07-03T06:39:39Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
+2026-07-03T06:41:02Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-radical-hints)
