@@ -71,3 +71,4 @@
 2026-07-03T01:48:55Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
 2026-07-03T01:56:50Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-radical-hints)
 2026-07-03T02:53:46Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
+2026-07-03T04:43:37Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
