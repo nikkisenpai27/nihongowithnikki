@@ -72,3 +72,4 @@
 2026-07-03T01:56:50Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-radical-hints)
 2026-07-03T02:53:46Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
 2026-07-03T04:43:37Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
+2026-07-03T05:47:19Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-radical-hints)
