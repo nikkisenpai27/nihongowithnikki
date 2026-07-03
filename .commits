@@ -80,3 +80,4 @@
 2026-07-03T06:51:12Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
 2026-07-03T08:52:39Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-radical-hints)
 2026-07-03T09:27:14Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel during review session
+2026-07-03T09:50:08Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches during review session
