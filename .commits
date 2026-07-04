@@ -118,3 +118,4 @@ Add radical decomposition hints for N5 kanji.
 2026-07-04T02:31:09Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for static export
 2026-07-04T03:10:01Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group
 2026-07-04T03:33:54Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-stroke-svg-bounds)
+2026-07-04T03:39:04Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
