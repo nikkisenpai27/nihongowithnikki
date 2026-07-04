@@ -1,4 +1,3 @@
-2026-07-01T13:18:36Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches [N5-N1]
 2026-07-01T14:19:03Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
 2026-07-01T14:19:09Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
 2026-07-01T15:08:57Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
@@ -120,3 +119,4 @@ Add radical decomposition hints for N5 kanji.
 2026-07-04T11:46:54Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
 2026-07-04T11:59:21Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-stroke-svg-bounds)
 2026-07-04T15:20:55Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
+2026-07-04T17:14:58Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
