@@ -114,3 +114,4 @@ Add radical decomposition hints for N5 kanji.
 2026-07-03T23:41:43Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-stroke-svg-bounds)
 2026-07-03T23:46:13Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for static export
 2026-07-04T00:46:37Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for static export
+2026-07-04T01:13:56Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-stroke-svg-bounds)
