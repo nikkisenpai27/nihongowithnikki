@@ -1,0 +1,77 @@
+import type { Metadata, Viewport } from "next";
+import { Inter, Noto_Sans_JP, M_PLUS_Rounded_1c } from "next/font/google";
+import "./globals.css";
+import { assetUrl } from "@/lib/asset";
+import { Toaster } from "@/components/ui/toaster";
+import { Toaster as SonnerToaster } from "@/components/ui/sonner";
+import { ThemeProvider } from "@/components/nikki/theme-provider";
+
+// ── Font strategy ──────────────────────────────────────────────────────
+// Only 3 fonts are self-hosted at build time (down from 10). Japanese
+// Google Fonts are split into hundreds of unicode-range subsets — 10
+// families with multiple weights produced 45MB of font files and a huge
+// inlined CSS payload. Keeping just the 3 essentials (Inter for Latin,
+// Noto Sans JP as the default Japanese face, M PLUS Rounded for the
+// Nikki brand headings) cuts that to a fraction.
+//
+// The remaining decorative font options (Klee, Shippori Mincho, Zen Kaku
+// Gothic, Yuji, Hina, DotGothic) are loaded on-demand via a Google Fonts
+// <link> injected only when the user picks that font in Settings — see
+// FontLoader in theme-provider. The browser never downloads them unless
+// they are actually selected, so they add zero cost to the initial load.
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
+const notojp = Noto_Sans_JP({ variable: "--font-notojp", subsets: ["latin"], weight: ["400", "700"], display: "swap" });
+const rounded = M_PLUS_Rounded_1c({ variable: "--font-rounded", subsets: ["latin"], weight: ["400", "700"], display: "swap" });
+
+export const metadata: Metadata = {
+  title: "Nihongo with Nikki — Learn JLPT N5 to N1 with Nikki",
+  description:
+    "A warm, friendly Japanese learning platform for JLPT N5 to N1. Study 2,142 kanji, 10,000 vocabulary, 720 grammar points, reading, listening, and stories with Nikki, your personal tutor.",
+  keywords: [
+    "Japanese",
+    "JLPT",
+    "N5",
+    "N4",
+    "kanji",
+    "vocabulary",
+    "grammar",
+    "Nikki",
+    "learn Japanese",
+  ],
+  authors: [{ name: "Nikki" }],
+  icons: {
+    icon: assetUrl("/nikki-logo.png"),
+    apple: assetUrl("/nikki-logo.png"),
+  },
+  openGraph: {
+    title: "Nihongo with Nikki",
+    description: "Learn JLPT N5 to N1 Japanese with Nikki — your friendly tutor.",
+    type: "website",
+  },
+  manifest: "/manifest.webmanifest",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#ff8fab",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <head>
+      </head>
+      <body
+        className={`${inter.variable} ${notojp.variable} ${rounded.variable} antialiased`}
+      >
+        <ThemeProvider>{children}</ThemeProvider>
+        <Toaster />
+        <SonnerToaster position="top-center" richColors />
+      </body>
+    </html>
+  );
+}
