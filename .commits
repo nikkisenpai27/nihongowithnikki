@@ -1,4 +1,3 @@
-2026-07-02T09:25:52Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
 2026-07-02T09:38:51Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
 2026-07-02T10:08:40Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-radical-hints)
 2026-07-02T10:25:25Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
@@ -122,3 +121,4 @@ Normalize viewBox bounds in stroke-order SVG renderer.
 2026-07-05T21:05:01Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-kanji-memoize)
 2026-07-05T21:23:58Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
 2026-07-05T21:24:05Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
+2026-07-05T23:01:07Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-kanji-memoize)
