@@ -1,6 +1,3 @@
-2026-07-04T23:25:12Z | feat/jlpt-n5-kanji-foundations | Merge branch 'fix/n5-stroke-svg-bounds' into feat/jlpt-n5-kanji-foundations
-
-Normalize viewBox bounds in stroke-order SVG renderer.
 2026-07-04T23:51:02Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
 2026-07-05T01:31:27Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
 2026-07-05T02:15:26Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
@@ -122,3 +119,4 @@ Memoize kanji filter queries in kanji-view.
 2026-07-08T18:00:26Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
 2026-07-08T18:38:07Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
 2026-07-08T18:46:43Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-dakuten-grid)
+2026-07-08T19:12:35Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
