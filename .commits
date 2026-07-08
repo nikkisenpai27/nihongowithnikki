@@ -1,4 +1,3 @@
-2026-07-04T04:16:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel
 2026-07-04T05:38:15Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
 2026-07-04T06:09:50Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals
 2026-07-04T06:42:29Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency
@@ -122,3 +121,4 @@ Memoize kanji filter queries in kanji-view.
 2026-07-08T03:09:29Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
 2026-07-08T03:33:35Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
 2026-07-08T03:52:14Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks
+2026-07-08T04:11:54Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
