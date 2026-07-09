@@ -1,4 +1,3 @@
-2026-07-06T03:01:56Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
 2026-07-06T03:24:47Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
 2026-07-06T04:06:23Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group during review session
 2026-07-06T04:23:57Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
@@ -120,3 +119,4 @@ Memoize kanji filter queries in kanji-view.
 2026-07-09T13:39:52Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-dakuten-grid)
 2026-07-09T13:58:23Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana during review session
 2026-07-09T14:59:26Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
+2026-07-09T15:09:56Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-dakuten-grid)
