@@ -1,4 +1,3 @@
-2026-07-05T13:54:09Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
 2026-07-05T14:51:57Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches across study views
 2026-07-05T15:21:11Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
 2026-07-05T15:26:55Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
@@ -120,3 +119,4 @@ Memoize kanji filter queries in kanji-view.
 2026-07-09T03:20:39Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart across study views
 2026-07-09T04:09:27Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-dakuten-grid)
 2026-07-09T05:13:02Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
+2026-07-09T05:39:39Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
