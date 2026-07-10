@@ -1,4 +1,3 @@
-2026-07-07T08:19:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
 2026-07-07T08:23:22Z | feat/jlpt-n5-kanji-foundations | Merge branch 'perf/n5-kanji-memoize' into feat/jlpt-n5-kanji-foundations
 
 Memoize kanji filter queries in kanji-view.
@@ -122,3 +121,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-10T13:41:50Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-10T13:43:15Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
 2026-07-10T14:34:14Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
+2026-07-10T15:27:57Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
