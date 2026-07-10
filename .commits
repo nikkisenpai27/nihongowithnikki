@@ -1,4 +1,3 @@
-2026-07-07T01:55:49Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
 2026-07-07T03:03:52Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
 2026-07-07T06:55:25Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
 2026-07-07T08:01:12Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
@@ -122,3 +121,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-10T08:50:40Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
 2026-07-10T09:37:17Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for responsive layout
 2026-07-10T10:46:31Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
+2026-07-10T11:39:16Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
