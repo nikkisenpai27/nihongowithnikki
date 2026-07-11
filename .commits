@@ -1,4 +1,3 @@
-2026-07-08T12:31:54Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-08T12:40:43Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
 2026-07-08T12:42:33Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
 2026-07-08T13:28:17Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
@@ -120,3 +119,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-11T15:48:39Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
 2026-07-11T16:40:20Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart
 2026-07-11T16:54:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
+2026-07-11T18:32:10Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs [N5-N1]
