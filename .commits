@@ -1,4 +1,3 @@
-2026-07-08T10:11:22Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for responsive layout
 2026-07-08T11:31:40Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
 2026-07-08T12:08:45Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
 2026-07-08T12:18:36Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
@@ -120,3 +119,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-11T14:26:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
 2026-07-11T15:24:44Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
 2026-07-11T15:28:55Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
+2026-07-11T15:45:44Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
