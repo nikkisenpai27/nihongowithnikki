@@ -1,4 +1,3 @@
-2026-07-07T20:52:28Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel with keyboard focus support
 2026-07-07T22:55:49Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
 2026-07-07T23:18:48Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
 2026-07-08T01:38:17Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle
@@ -120,3 +119,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-11T06:34:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
 2026-07-11T06:42:10Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
 2026-07-11T07:31:58Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
+2026-07-11T07:39:32Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
