@@ -1,4 +1,3 @@
-2026-07-07T17:50:45Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
 2026-07-07T18:10:02Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches in client store
 2026-07-07T18:15:15Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
 2026-07-07T19:23:23Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
@@ -120,3 +119,4 @@ Add interactive dakuten and yoon grid sections.
 2026-07-10T23:18:18Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
 2026-07-10T23:35:10Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
 2026-07-10T23:36:29Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
+2026-07-11T00:01:50Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
