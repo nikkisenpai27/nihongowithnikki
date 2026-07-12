@@ -1,4 +1,3 @@
-2026-07-09T05:13:02Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
 2026-07-09T05:39:39Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
 2026-07-09T06:27:55Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-dakuten-grid)
 2026-07-09T09:09:37Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
@@ -122,3 +121,4 @@ Prevent overlapping speech synthesis instances.
 2026-07-12T03:47:51Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
 2026-07-12T04:03:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-12T05:19:55Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
+2026-07-12T05:27:03Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
