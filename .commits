@@ -1,4 +1,3 @@
-2026-07-10T13:41:50Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-10T13:43:15Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
 2026-07-10T14:34:14Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
 2026-07-10T15:27:57Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
@@ -122,3 +121,4 @@ Refine focus states and kana typography spacing.
 2026-07-13T16:50:19Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
 2026-07-13T17:31:17Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-13T17:58:51Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
+2026-07-13T18:06:48Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
