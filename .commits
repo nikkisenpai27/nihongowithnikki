@@ -1,4 +1,3 @@
-2026-07-11T06:34:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
 2026-07-11T06:42:10Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
 2026-07-11T07:31:58Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
 2026-07-11T07:39:32Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
@@ -122,3 +121,4 @@ Refine focus states and kana typography spacing.
 2026-07-14T07:14:26Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
 2026-07-14T08:50:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for static export
 2026-07-14T09:38:23Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
+2026-07-14T10:19:46Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
