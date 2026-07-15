@@ -1,4 +1,3 @@
-2026-07-12T03:47:51Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
 2026-07-12T04:03:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
 2026-07-12T05:19:55Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
 2026-07-12T05:27:03Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
@@ -120,3 +119,4 @@ Refine focus states and kana typography spacing.
 2026-07-15T19:08:28Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
 2026-07-15T19:46:06Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
 2026-07-15T20:08:09Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
+2026-07-15T20:28:23Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
