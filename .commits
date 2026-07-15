@@ -1,4 +1,3 @@
-2026-07-12T05:19:55Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
 2026-07-12T05:27:03Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
 2026-07-12T05:38:58Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
 2026-07-12T06:39:53Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports across study views
@@ -120,3 +119,4 @@ Refine focus states and kana typography spacing.
 2026-07-15T20:08:09Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
 2026-07-15T20:28:23Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
 2026-07-15T21:21:51Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
+2026-07-15T21:51:34Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
