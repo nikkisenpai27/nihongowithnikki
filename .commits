@@ -1,4 +1,3 @@
-2026-07-12T15:55:50Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports with keyboard focus support
 2026-07-12T16:10:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
 2026-07-12T16:34:43Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
 2026-07-12T17:31:39Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
@@ -120,3 +119,4 @@ Refine focus states and kana typography spacing.
 2026-07-16T10:06:30Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
 2026-07-16T11:24:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
 2026-07-16T12:19:56Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
+2026-07-16T12:27:06Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
