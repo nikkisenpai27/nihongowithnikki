@@ -1,4 +1,3 @@
-2026-07-12T10:22:49Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
 2026-07-12T10:50:54Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
 2026-07-12T13:01:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
 2026-07-12T15:19:26Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs with keyboard focus support
@@ -120,3 +119,4 @@ Refine focus states and kana typography spacing.
 2026-07-16T03:33:16Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
 2026-07-16T03:47:44Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
 2026-07-16T04:33:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
+2026-07-16T06:06:55Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
