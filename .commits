@@ -1,4 +1,3 @@
-2026-07-13T23:28:46Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks in client store
 2026-07-14T00:47:42Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
 2026-07-14T02:01:59Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
 2026-07-14T02:03:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle with keyboard focus support
@@ -120,3 +119,4 @@ Add verb te-form and potential conjugation tables.
 2026-07-17T12:25:25Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
 2026-07-17T13:29:31Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
 2026-07-17T13:39:36Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
+2026-07-17T14:46:43Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
