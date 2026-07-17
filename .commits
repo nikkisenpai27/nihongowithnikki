@@ -1,4 +1,3 @@
-2026-07-13T14:04:46Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
 2026-07-13T14:54:58Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
 2026-07-13T15:28:03Z | feat/kana-trainer-audio-sync | Merge branch 'style/kana-card-focus' into feat/kana-trainer-audio-sync
 
@@ -122,3 +121,4 @@ Add verb te-form and potential conjugation tables.
 2026-07-17T03:46:46Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
 2026-07-17T03:55:58Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards [N5-N1]
 2026-07-17T04:35:53Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
+2026-07-17T04:46:15Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
