@@ -1,4 +1,3 @@
-2026-07-15T03:32:10Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
 2026-07-15T05:33:50Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for responsive layout
 2026-07-15T05:49:17Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
 2026-07-15T06:27:30Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
@@ -120,3 +119,4 @@ Add verb te-form and potential conjugation tables.
 2026-07-18T13:54:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
 2026-07-18T15:53:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
 2026-07-18T15:55:58Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
+2026-07-18T16:10:47Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
