@@ -1,4 +1,3 @@
-2026-07-15T10:36:06Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
 2026-07-15T12:56:50Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
 2026-07-15T14:42:34Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
 2026-07-15T14:46:10Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
@@ -122,3 +121,4 @@ Fix ruby furigana baseline alignment inside examples.
 2026-07-18T19:38:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
 2026-07-18T20:23:45Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
 2026-07-18T20:31:48Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
+2026-07-18T21:58:17Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
