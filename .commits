@@ -1,4 +1,3 @@
-2026-07-14T07:14:26Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
 2026-07-14T08:50:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for static export
 2026-07-14T09:38:23Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
 2026-07-14T10:19:46Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
@@ -120,3 +119,4 @@ Add verb te-form and potential conjugation tables.
 2026-07-18T02:01:29Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
 2026-07-18T02:35:11Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
 2026-07-18T02:49:54Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
+2026-07-18T03:01:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
