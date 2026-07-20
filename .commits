@@ -1,4 +1,3 @@
-2026-07-16T23:57:30Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
 2026-07-17T00:17:15Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
 2026-07-17T00:45:31Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
 2026-07-17T01:11:51Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
@@ -124,3 +123,4 @@ Fix ruby furigana baseline alignment inside examples.
 2026-07-20T02:04:30Z | feat/jlpt-n4-grammar-patterns | Merge branch 'docs/n4-grammar-nuances' into feat/jlpt-n4-grammar-patterns
 
 Document common N4 particle contrast notes.
+2026-07-20T02:17:09Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
