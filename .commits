@@ -1,50 +1,3 @@
-2026-07-15T10:36:06Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
-2026-07-15T12:56:50Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
-2026-07-15T14:42:34Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
-2026-07-15T14:46:10Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-15T15:23:11Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
-2026-07-15T15:33:37Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
-2026-07-15T16:06:36Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-15T17:41:07Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
-2026-07-15T18:01:11Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
-2026-07-15T18:03:15Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-15T18:28:38Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
-2026-07-15T19:08:28Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
-2026-07-15T19:46:06Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-15T20:08:09Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
-2026-07-15T20:28:23Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
-2026-07-15T21:21:51Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-15T21:51:34Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
-2026-07-15T22:12:29Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
-2026-07-15T23:47:11Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-15T23:50:21Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
-2026-07-15T23:54:20Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
-2026-07-16T00:50:18Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-16T02:15:27Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
-2026-07-16T02:21:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
-2026-07-16T03:33:16Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-16T03:47:44Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
-2026-07-16T04:33:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
-2026-07-16T06:06:55Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-16T10:06:30Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
-2026-07-16T11:24:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
-2026-07-16T12:19:56Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-16T12:27:06Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
-2026-07-16T13:25:15Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
-2026-07-16T15:09:41Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-16T17:17:36Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
-2026-07-16T17:31:39Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
-2026-07-16T18:38:39Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-16T18:47:13Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
-2026-07-16T19:29:44Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
-2026-07-16T20:00:22Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-16T20:35:29Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
-2026-07-16T20:59:17Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
-2026-07-16T21:37:38Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
-2026-07-16T22:26:51Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
-2026-07-16T22:45:00Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
-2026-07-16T22:52:24Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-te-form-matrix)
-2026-07-16T23:33:59Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
 2026-07-16T23:57:30Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
 2026-07-17T00:17:15Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-te-form-matrix)
 2026-07-17T00:45:31Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
@@ -122,3 +75,52 @@ Fix ruby furigana baseline alignment inside examples.
 2026-07-18T19:38:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
 2026-07-18T20:23:45Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
 2026-07-18T20:31:48Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
+2026-07-18T21:58:17Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-18T22:27:21Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
+2026-07-18T22:55:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
+2026-07-18T23:05:07Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-18T23:23:03Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
+2026-07-19T00:24:14Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
+2026-07-19T01:16:32Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T01:26:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
+2026-07-19T03:41:57Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
+2026-07-19T03:51:12Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T04:35:52Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
+2026-07-19T04:48:47Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
+2026-07-19T04:49:25Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T05:05:10Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
+2026-07-19T05:44:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
+2026-07-19T06:55:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T08:30:16Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
+2026-07-19T08:41:52Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
+2026-07-19T08:42:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T08:48:44Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
+2026-07-19T09:28:28Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
+2026-07-19T09:39:52Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T09:57:10Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
+2026-07-19T10:58:20Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
+2026-07-19T12:02:18Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T12:23:15Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
+2026-07-19T13:21:39Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
+2026-07-19T14:01:22Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T14:14:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
+2026-07-19T14:17:42Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
+2026-07-19T14:19:16Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T15:53:09Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
+2026-07-19T16:25:26Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
+2026-07-19T16:31:14Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T17:02:31Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
+2026-07-19T18:02:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
+2026-07-19T18:30:39Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T18:46:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
+2026-07-19T19:46:08Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
+2026-07-19T20:11:49Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T20:54:27Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
+2026-07-19T22:42:13Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
+2026-07-19T23:46:06Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-20T00:37:43Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
+2026-07-20T01:07:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
+2026-07-20T01:46:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-20T02:04:30Z | feat/jlpt-n4-grammar-patterns | Merge branch 'docs/n4-grammar-nuances' into feat/jlpt-n4-grammar-patterns
+
+Document common N4 particle contrast notes.
