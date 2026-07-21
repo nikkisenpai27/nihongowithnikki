@@ -1,4 +1,3 @@
-2026-07-18T13:28:44Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
 2026-07-18T13:28:47Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
 2026-07-18T13:44:56Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
 2026-07-18T13:54:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
@@ -122,3 +121,4 @@ Document common N4 particle contrast notes.
 2026-07-21T16:46:33Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper
 2026-07-21T17:20:35Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation
 2026-07-21T17:59:13Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths [N5-N1]
+2026-07-21T19:05:04Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
