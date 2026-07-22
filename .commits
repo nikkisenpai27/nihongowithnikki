@@ -1,4 +1,3 @@
-2026-07-18T19:31:39Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for responsive layout
 2026-07-18T19:38:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
 2026-07-18T20:23:45Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
 2026-07-18T20:31:48Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
@@ -120,3 +119,4 @@ Document common N4 particle contrast notes.
 2026-07-22T03:41:30Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
 2026-07-22T03:48:22Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
 2026-07-22T03:52:45Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
+2026-07-22T05:33:37Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
