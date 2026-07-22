@@ -1,4 +1,3 @@
-2026-07-19T01:16:32Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
 2026-07-19T01:26:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
 2026-07-19T03:41:57Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
 2026-07-19T03:51:12Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
@@ -120,3 +119,4 @@ Document common N4 particle contrast notes.
 2026-07-22T08:45:36Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-grid-presets)
 2026-07-22T10:49:31Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
 2026-07-22T11:13:06Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
+2026-07-22T11:54:42Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-grid-presets)
