@@ -1,4 +1,3 @@
-2026-07-18T15:53:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
 2026-07-18T15:55:58Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
 2026-07-18T16:10:47Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
 2026-07-18T18:01:59Z | feat/jlpt-n4-grammar-patterns | Merge branch 'fix/grammar-furigana-align' into feat/jlpt-n4-grammar-patterns
@@ -122,3 +121,4 @@ Document common N4 particle contrast notes.
 2026-07-21T19:10:19Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
 2026-07-21T19:52:56Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode [N5-N1]
 2026-07-21T22:17:04Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
+2026-07-22T00:02:10Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
