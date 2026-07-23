@@ -1,4 +1,3 @@
-2026-07-20T04:21:53Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
 2026-07-20T04:47:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
 2026-07-20T05:10:24Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards across study views
 2026-07-20T05:21:29Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
@@ -118,3 +117,4 @@
 2026-07-23T05:27:17Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
 2026-07-23T05:57:41Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
 2026-07-23T07:34:01Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-grid-presets)
+2026-07-23T08:40:58Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
