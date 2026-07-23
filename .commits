@@ -1,4 +1,3 @@
-2026-07-20T01:46:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
 2026-07-20T02:04:30Z | feat/jlpt-n4-grammar-patterns | Merge branch 'docs/n4-grammar-nuances' into feat/jlpt-n4-grammar-patterns
 
 Document common N4 particle contrast notes.
@@ -120,3 +119,4 @@ Document common N4 particle contrast notes.
 2026-07-23T02:58:08Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-grid-presets)
 2026-07-23T03:19:28Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
 2026-07-23T03:20:44Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
+2026-07-23T03:57:27Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-grid-presets)
