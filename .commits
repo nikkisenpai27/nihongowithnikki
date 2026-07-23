@@ -1,4 +1,3 @@
-2026-07-20T08:32:16Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
 2026-07-20T08:58:00Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards in client store
 2026-07-20T09:27:01Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
 2026-07-20T10:56:53Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
@@ -120,3 +119,4 @@ Support crosshair and quadrant kanji guide grids.
 2026-07-23T10:22:02Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
 2026-07-23T10:36:20Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
 2026-07-23T11:33:45Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode [N5-N1]
+2026-07-23T11:40:46Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
