@@ -1,4 +1,3 @@
-2026-07-21T13:57:29Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths
 2026-07-21T14:00:44Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
 2026-07-21T15:54:11Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
 2026-07-21T16:10:49Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode
@@ -120,3 +119,4 @@ Support crosshair and quadrant kanji guide grids.
 2026-07-24T11:39:55Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
 2026-07-24T12:39:06Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
 2026-07-24T13:03:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-24T13:06:55Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
