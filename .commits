@@ -1,4 +1,3 @@
-2026-07-21T08:21:53Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
 2026-07-21T09:15:22Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
 2026-07-21T09:15:38Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table [N5-N1]
 2026-07-21T09:22:13Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
@@ -120,3 +119,4 @@ Support crosshair and quadrant kanji guide grids.
 2026-07-24T04:11:43Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
 2026-07-24T04:58:06Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
 2026-07-24T04:59:46Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
+2026-07-24T07:11:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
