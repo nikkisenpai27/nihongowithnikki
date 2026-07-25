@@ -1,4 +1,3 @@
-2026-07-22T18:47:54Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
 2026-07-22T18:59:05Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
 2026-07-22T19:47:18Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-grid-presets)
 2026-07-22T19:55:13Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
@@ -122,3 +121,4 @@ Fix devicePixelRatio scaling on high-DPI displays.
 2026-07-25T14:23:34Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
 2026-07-25T14:28:30Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
 2026-07-25T14:32:01Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-25T18:14:00Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
