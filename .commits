@@ -1,4 +1,3 @@
-2026-07-22T18:14:24Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
 2026-07-22T18:21:00Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-grid-presets)
 2026-07-22T18:24:03Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
 2026-07-22T18:28:46Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
@@ -122,3 +121,4 @@ Fix devicePixelRatio scaling on high-DPI displays.
 2026-07-25T11:05:28Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
 2026-07-25T11:27:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
 2026-07-25T11:37:16Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
+2026-07-25T11:51:40Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
