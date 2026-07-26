@@ -1,4 +1,3 @@
-2026-07-22T23:45:42Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-grid-presets)
 2026-07-22T23:46:57Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for static export
 2026-07-22T23:49:33Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
 2026-07-22T23:55:35Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-grid-presets)
@@ -122,3 +121,4 @@ Fix devicePixelRatio scaling on high-DPI displays.
 2026-07-26T04:56:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
 2026-07-26T07:34:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
 2026-07-26T07:42:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
+2026-07-26T07:46:31Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
