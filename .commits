@@ -1,4 +1,3 @@
-2026-07-24T04:58:06Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
 2026-07-24T04:59:46Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
 2026-07-24T07:11:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
 2026-07-24T08:00:07Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
@@ -122,3 +121,4 @@ Batch pointermove redraw frames with requestAnimationFrame.
 2026-07-27T19:55:13Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
 2026-07-27T20:33:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode across study views
 2026-07-27T20:49:28Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
+2026-07-27T21:08:37Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
