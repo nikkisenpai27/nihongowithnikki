@@ -1,4 +1,3 @@
-2026-07-23T16:14:28Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
 2026-07-23T16:37:26Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
 2026-07-23T18:39:07Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
 2026-07-23T18:42:06Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
@@ -120,3 +119,4 @@ Fix devicePixelRatio scaling on high-DPI displays.
 2026-07-27T06:03:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
 2026-07-27T07:16:49Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
 2026-07-27T07:43:17Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-27T09:32:56Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
