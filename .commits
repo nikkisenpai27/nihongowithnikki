@@ -1,4 +1,3 @@
-2026-07-24T15:33:33Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
 2026-07-24T15:33:45Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
 2026-07-24T16:11:50Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for static export
 2026-07-24T17:21:41Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for static export
@@ -122,3 +121,4 @@ Batch pointermove redraw frames with requestAnimationFrame.
 2026-07-28T10:17:27Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating
 2026-07-28T11:16:21Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
 2026-07-28T11:25:28Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
+2026-07-28T12:07:25Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper
