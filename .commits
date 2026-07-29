@@ -1,4 +1,3 @@
-2026-07-26T04:56:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
 2026-07-26T07:34:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
 2026-07-26T07:42:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
 2026-07-26T07:46:31Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
@@ -120,3 +119,4 @@ Batch pointermove redraw frames with requestAnimationFrame.
 2026-07-29T17:36:43Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
 2026-07-29T19:07:57Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-ease-factor)
 2026-07-29T21:09:19Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
+2026-07-29T22:37:25Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
