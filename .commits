@@ -1,4 +1,3 @@
-2026-07-25T07:32:03Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths for responsive layout
 2026-07-25T07:51:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
 2026-07-25T08:02:56Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
 2026-07-25T09:08:27Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
@@ -120,3 +119,4 @@ Batch pointermove redraw frames with requestAnimationFrame.
 2026-07-29T04:08:18Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
 2026-07-29T04:38:59Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper in client store
 2026-07-29T04:49:19Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
+2026-07-29T04:57:56Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
