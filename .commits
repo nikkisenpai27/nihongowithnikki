@@ -1,4 +1,3 @@
-2026-07-25T21:23:06Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
 2026-07-25T21:25:13Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
 2026-07-25T22:16:52Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
 2026-07-25T22:19:42Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
@@ -120,3 +119,4 @@ Batch pointermove redraw frames with requestAnimationFrame.
 2026-07-29T12:14:26Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
 2026-07-29T13:46:05Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
 2026-07-29T13:57:40Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-ease-factor)
+2026-07-29T14:00:16Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
