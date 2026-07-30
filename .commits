@@ -1,4 +1,3 @@
-2026-07-27T12:33:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
 2026-07-27T12:54:39Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
 2026-07-27T14:03:55Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
 2026-07-27T14:18:44Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
@@ -122,3 +121,4 @@ Implement SM-2 inspired ease factor adjustments.
 2026-07-30T20:23:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
 2026-07-30T20:25:57Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
 2026-07-30T20:32:05Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper [N5-N1]
+2026-07-30T22:20:37Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
