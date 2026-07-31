@@ -1,4 +1,3 @@
-2026-07-27T20:33:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode across study views
 2026-07-27T20:49:28Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
 2026-07-27T21:08:37Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
 2026-07-27T22:41:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths in client store
@@ -120,3 +119,4 @@ Implement SM-2 inspired ease factor adjustments.
 2026-07-31T05:21:30Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
 2026-07-31T05:41:53Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
 2026-07-31T05:58:36Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T07:09:04Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
