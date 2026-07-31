@@ -1,4 +1,3 @@
-2026-07-27T17:40:42Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
 2026-07-27T18:52:32Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
 2026-07-27T19:00:55Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
 2026-07-27T19:55:13Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
@@ -120,3 +119,4 @@ Implement SM-2 inspired ease factor adjustments.
 2026-07-31T03:15:57Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
 2026-07-31T03:53:04Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
 2026-07-31T04:29:10Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
+2026-07-31T05:00:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
