@@ -1,56 +1,3 @@
-2026-07-27T17:13:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-27T17:40:42Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-27T18:52:32Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
-2026-07-27T19:00:55Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
-2026-07-27T19:55:13Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
-2026-07-27T20:33:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode across study views
-2026-07-27T20:49:28Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
-2026-07-27T21:08:37Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
-2026-07-27T22:41:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths in client store
-2026-07-27T22:49:26Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
-2026-07-28T00:20:59Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
-2026-07-28T00:28:10Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode in client store
-2026-07-28T01:53:24Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
-2026-07-28T02:47:15Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
-2026-07-28T03:25:45Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths with keyboard focus support
-2026-07-28T03:26:14Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
-2026-07-28T04:16:07Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack with keyboard focus support
-2026-07-28T04:47:40Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode with keyboard focus support
-2026-07-28T04:52:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
-2026-07-28T05:01:00Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
-2026-07-28T05:53:39Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths during review session
-2026-07-28T07:25:53Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
-2026-07-28T07:26:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack during review session
-2026-07-28T07:40:20Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode during review session
-2026-07-28T10:17:27Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating
-2026-07-28T11:16:21Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
-2026-07-28T11:25:28Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
-2026-07-28T12:07:25Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper
-2026-07-28T14:02:32Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
-2026-07-28T15:28:08Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
-2026-07-28T15:54:02Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating [N5-N1]
-2026-07-28T17:11:01Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
-2026-07-28T17:24:26Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
-2026-07-28T17:37:56Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper [N5-N1]
-2026-07-28T18:20:23Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
-2026-07-28T18:49:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
-2026-07-28T20:00:18Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for responsive layout
-2026-07-28T20:32:34Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
-2026-07-28T21:17:22Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
-2026-07-28T22:33:05Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
-2026-07-28T22:52:03Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
-2026-07-28T23:42:39Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
-2026-07-28T23:59:24Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating across study views
-2026-07-29T00:02:20Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
-2026-07-29T00:37:36Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
-2026-07-29T00:42:01Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper across study views
-2026-07-29T00:50:08Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
-2026-07-29T01:36:41Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
-2026-07-29T03:09:48Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating in client store
-2026-07-29T03:33:57Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
-2026-07-29T04:08:18Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
-2026-07-29T04:38:59Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper in client store
-2026-07-29T04:49:19Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
 2026-07-29T04:57:56Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
 2026-07-29T05:10:50Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-ease-factor)
 2026-07-29T07:01:30Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
@@ -120,3 +67,58 @@ Implement SM-2 inspired ease factor adjustments.
 2026-07-31T02:31:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
 2026-07-31T03:15:57Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
 2026-07-31T03:53:04Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
+2026-07-31T04:29:10Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
+2026-07-31T05:00:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T05:21:30Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
+2026-07-31T05:41:53Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
+2026-07-31T05:58:36Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T07:09:04Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
+2026-07-31T07:11:02Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
+2026-07-31T07:40:09Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T08:32:58Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
+2026-07-31T08:44:23Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
+2026-07-31T08:51:23Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T09:04:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
+2026-07-31T09:38:37Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
+2026-07-31T10:21:05Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T11:33:22Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
+2026-07-31T12:10:29Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
+2026-07-31T12:25:36Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T13:13:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
+2026-07-31T14:37:28Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
+2026-07-31T15:13:14Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T15:24:25Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
+2026-07-31T16:57:18Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
+2026-07-31T17:02:13Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T17:05:57Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session with keyboard focus support
+2026-07-31T17:08:44Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
+2026-07-31T17:16:26Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T18:12:08Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
+2026-07-31T18:57:51Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
+2026-07-31T19:51:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T20:04:01Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
+2026-07-31T20:41:29Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
+2026-07-31T21:17:55Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T21:47:43Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
+2026-07-31T23:00:48Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
+2026-08-01T00:31:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T00:42:28Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
+2026-08-01T00:48:20Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
+2026-08-01T01:45:07Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T01:45:53Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for static export
+2026-08-01T02:32:00Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for static export
+2026-08-01T03:06:43Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T03:07:23Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
+2026-08-01T03:16:39Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
+2026-08-01T05:04:39Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T05:28:29Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
+2026-08-01T06:05:16Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
+2026-08-01T08:02:53Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T08:04:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
+2026-08-01T08:45:54Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
+2026-08-01T09:46:18Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T11:17:21Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
+2026-08-01T11:54:29Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
+2026-08-01T12:13:23Z | feat/vocab-srs-scheduler | Merge branch 'fix/vocab-filter-reset' into feat/vocab-srs-scheduler
+
+Preserve JLPT level filter when exiting review mode.
