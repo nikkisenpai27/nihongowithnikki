@@ -1,4 +1,3 @@
-2026-07-29T14:00:16Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
 2026-07-29T14:11:30Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
 2026-07-29T15:19:46Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-ease-factor)
 2026-07-29T16:12:48Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
@@ -122,3 +121,4 @@ Preserve JLPT level filter when exiting review mode.
 2026-08-01T19:37:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
 2026-08-01T20:12:36Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
 2026-08-01T20:17:50Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
+2026-08-01T20:22:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
