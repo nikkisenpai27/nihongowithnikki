@@ -1,4 +1,3 @@
-2026-07-29T00:02:20Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
 2026-07-29T00:37:36Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
 2026-07-29T00:42:01Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper across study views
 2026-07-29T00:50:08Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
@@ -120,3 +119,4 @@ Implement SM-2 inspired ease factor adjustments.
 2026-08-01T03:06:43Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
 2026-08-01T03:07:23Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
 2026-08-01T03:16:39Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
+2026-08-01T05:04:39Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
