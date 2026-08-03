@@ -1,4 +1,3 @@
-2026-07-30T22:58:38Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
 2026-07-30T23:30:57Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for responsive layout
 2026-07-31T00:30:54Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
 2026-07-31T01:51:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
@@ -122,3 +121,4 @@ Preserve JLPT level filter when exiting review mode.
 2026-08-03T01:23:54Z | feat/vocab-srs-scheduler | Merge branch 'test/srs-interval-bounds' into feat/vocab-srs-scheduler
 
 Verify interval clamping for lapsed review cards.
+2026-08-03T02:15:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
