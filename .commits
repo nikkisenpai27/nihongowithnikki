@@ -1,4 +1,3 @@
-2026-07-31T07:40:09Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
 2026-07-31T08:32:58Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
 2026-07-31T08:44:23Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
 2026-07-31T08:51:23Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
@@ -122,3 +121,4 @@ Verify interval clamping for lapsed review cards.
 2026-08-03T09:42:20Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
 2026-08-03T10:01:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
 2026-08-03T10:16:13Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper in client store
+2026-08-03T12:31:36Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
