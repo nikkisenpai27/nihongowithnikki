@@ -1,4 +1,3 @@
-2026-08-01T15:04:22Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for responsive layout
 2026-08-01T15:07:34Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
 2026-08-01T15:48:08Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
 2026-08-01T16:23:11Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
@@ -120,3 +119,4 @@ Verify interval clamping for lapsed review cards.
 2026-08-05T00:17:59Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
 2026-08-05T00:39:06Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
 2026-08-05T02:14:46Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
+2026-08-05T02:17:16Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
