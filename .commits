@@ -1,4 +1,3 @@
-2026-08-01T22:37:41Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
 2026-08-01T22:39:58Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
 2026-08-01T23:27:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
 2026-08-02T01:00:13Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
@@ -120,3 +119,4 @@ Verify interval clamping for lapsed review cards.
 2026-08-05T12:19:09Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
 2026-08-05T14:58:14Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
 2026-08-05T15:30:16Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
+2026-08-05T15:56:28Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
