@@ -1,4 +1,3 @@
-2026-08-02T23:33:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
 2026-08-02T23:58:33Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
 2026-08-03T01:23:54Z | feat/vocab-srs-scheduler | Merge branch 'test/srs-interval-bounds' into feat/vocab-srs-scheduler
 
@@ -122,3 +121,4 @@ Verify interval clamping for lapsed review cards.
 2026-08-07T04:27:03Z | fix/hydration-and-theme-flicker | Merge branch 'fix/theme-initial-class' into fix/hydration-and-theme-flicker
 
 Guard initial theme class application before mount.
+2026-08-07T04:55:27Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount [N5-N1]
