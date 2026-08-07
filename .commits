@@ -1,4 +1,3 @@
-2026-08-03T16:03:04Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
 2026-08-03T17:43:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper with keyboard focus support
 2026-08-03T18:41:03Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
 2026-08-03T18:59:07Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
@@ -120,3 +119,4 @@ Guard initial theme class application before mount.
 2026-08-07T15:33:49Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
 2026-08-07T15:52:55Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
 2026-08-07T17:04:47Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-07T17:06:54Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
