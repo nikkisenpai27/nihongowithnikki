@@ -1,4 +1,3 @@
-2026-08-04T13:34:25Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
 2026-08-04T13:46:38Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
 2026-08-04T15:28:32Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
 2026-08-04T18:38:00Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
@@ -120,3 +119,4 @@ Guard initial theme class application before mount.
 2026-08-08T07:29:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
 2026-08-08T07:40:59Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
 2026-08-08T07:54:21Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for static export
+2026-08-08T08:02:54Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
