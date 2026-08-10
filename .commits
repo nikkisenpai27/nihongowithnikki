@@ -1,4 +1,3 @@
-2026-08-07T03:35:49Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
 2026-08-07T04:27:03Z | fix/hydration-and-theme-flicker | Merge branch 'fix/theme-initial-class' into fix/hydration-and-theme-flicker
 
 Guard initial theme class application before mount.
@@ -122,3 +121,4 @@ Add safe hydration gate in settings-store.
 2026-08-10T03:52:10Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
 2026-08-10T04:04:37Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
 2026-08-10T04:18:26Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T04:27:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
