@@ -1,56 +1,3 @@
-2026-08-05T10:54:39Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-05T10:54:46Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
-2026-08-05T11:00:28Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables across study views
-2026-08-05T12:00:48Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-05T12:19:09Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
-2026-08-05T14:58:14Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
-2026-08-05T15:30:16Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-05T15:56:28Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
-2026-08-05T16:10:54Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
-2026-08-05T18:12:45Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-05T20:42:33Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
-2026-08-05T21:45:42Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
-2026-08-05T22:58:55Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-06T00:31:26Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
-2026-08-06T00:50:44Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
-2026-08-06T01:07:04Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-06T01:16:01Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard with keyboard focus support
-2026-08-06T04:16:41Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases with keyboard focus support
-2026-08-06T05:08:48Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-06T05:36:48Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render during review session
-2026-08-06T06:01:56Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables during review session
-2026-08-06T06:28:02Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-06T06:53:12Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard during review session
-2026-08-06T07:27:11Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases during review session
-2026-08-06T07:33:52Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-06T07:38:37Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for static export
-2026-08-06T07:54:13Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for static export
-2026-08-06T08:41:55Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-06T09:56:30Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
-2026-08-06T11:14:06Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for static export
-2026-08-06T12:11:31Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-06T13:56:19Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render
-2026-08-06T14:57:23Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables
-2026-08-06T16:46:17Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-06T17:06:43Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
-2026-08-06T17:23:36Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
-2026-08-06T17:28:39Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-06T18:12:50Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
-2026-08-06T18:23:37Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
-2026-08-06T18:45:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-initial-class)
-2026-08-06T21:08:33Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
-2026-08-06T22:29:29Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
-2026-08-07T02:16:37Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-initial-class)
-2026-08-07T03:35:49Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
-2026-08-07T04:27:03Z | fix/hydration-and-theme-flicker | Merge branch 'fix/theme-initial-class' into fix/hydration-and-theme-flicker
-
-Guard initial theme class application before mount.
-2026-08-07T04:55:27Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount [N5-N1]
-2026-08-07T05:04:29Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
-2026-08-07T06:26:07Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
-2026-08-07T07:17:55Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch [N5-N1]
-2026-08-07T08:13:32Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
-2026-08-07T08:23:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
 2026-08-07T08:23:47Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount for responsive layout
 2026-08-07T08:27:04Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
 2026-08-07T08:46:09Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
@@ -122,3 +69,56 @@ Add safe hydration gate in settings-store.
 2026-08-08T23:06:09Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
 2026-08-09T00:52:30Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
 2026-08-09T02:06:16Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
+2026-08-09T02:23:52Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T03:40:48Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-09T03:51:43Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
+2026-08-09T06:24:15Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T07:00:32Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
+2026-08-09T07:29:25Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
+2026-08-09T08:17:43Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T08:46:29Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
+2026-08-09T08:48:36Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables across study views
+2026-08-09T08:48:45Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T09:31:48Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
+2026-08-09T12:55:45Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
+2026-08-09T13:25:46Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T13:51:33Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
+2026-08-09T14:08:51Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
+2026-08-09T14:57:44Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T15:13:04Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
+2026-08-09T15:21:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
+2026-08-09T15:44:16Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T16:13:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
+2026-08-09T16:24:00Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
+2026-08-09T16:42:24Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T17:33:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard with keyboard focus support
+2026-08-09T17:39:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases with keyboard focus support
+2026-08-09T18:53:31Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T19:55:49Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render during review session
+2026-08-09T21:28:59Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables during review session
+2026-08-09T21:29:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T21:49:51Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard during review session
+2026-08-09T22:37:29Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases during review session
+2026-08-09T22:38:35Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T23:15:28Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for static export
+2026-08-10T00:03:29Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for static export
+2026-08-10T00:46:50Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T00:52:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
+2026-08-10T01:16:11Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for static export
+2026-08-10T01:32:37Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T01:33:45Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render
+2026-08-10T01:37:10Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables
+2026-08-10T01:56:08Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T03:52:10Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
+2026-08-10T04:04:37Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
+2026-08-10T04:18:26Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T04:27:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
+2026-08-10T05:13:58Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
+2026-08-10T05:20:10Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T05:40:41Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
+2026-08-10T06:19:23Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
+2026-08-10T06:39:06Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T06:55:44Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-10T07:43:39Z | fix/hydration-and-theme-flicker | Merge branch 'refactor/theme-tokens' into fix/hydration-and-theme-flicker
+
+Consolidate CSS custom properties in globals.css.
