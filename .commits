@@ -1,6 +1,3 @@
-2026-08-07T04:27:03Z | fix/hydration-and-theme-flicker | Merge branch 'fix/theme-initial-class' into fix/hydration-and-theme-flicker
-
-Guard initial theme class application before mount.
 2026-08-07T04:55:27Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount [N5-N1]
 2026-08-07T05:04:29Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
 2026-08-07T06:26:07Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
@@ -122,3 +119,4 @@ Add safe hydration gate in settings-store.
 2026-08-10T04:04:37Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
 2026-08-10T04:18:26Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
 2026-08-10T04:27:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
+2026-08-10T05:13:58Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
