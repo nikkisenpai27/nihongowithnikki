@@ -1,4 +1,3 @@
-2026-08-09T00:52:30Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
 2026-08-09T02:06:16Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
 2026-08-09T02:23:52Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
 2026-08-09T03:40:48Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
@@ -120,3 +119,4 @@ Consolidate CSS custom properties in globals.css.
 2026-08-12T06:22:34Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
 2026-08-12T06:25:01Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list across study views
 2026-08-12T07:08:01Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays across study views
+2026-08-12T08:47:02Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
