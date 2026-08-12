@@ -1,4 +1,3 @@
-2026-08-09T12:55:45Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
 2026-08-09T13:25:46Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
 2026-08-09T13:51:33Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
 2026-08-09T14:08:51Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
@@ -120,3 +119,4 @@ Consolidate CSS custom properties in globals.css.
 2026-08-12T13:54:52Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list with keyboard focus support
 2026-08-12T15:18:06Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays with keyboard focus support
 2026-08-12T16:05:55Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T16:29:20Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation during review session
