@@ -1,59 +1,3 @@
-2026-08-08T09:23:57Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
-2026-08-08T09:41:03Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
-2026-08-08T11:45:59Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
-2026-08-08T12:34:32Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
-2026-08-08T12:45:36Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
-2026-08-08T15:51:04Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
-2026-08-08T15:52:32Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
-2026-08-08T15:59:12Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
-2026-08-08T16:13:23Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
-2026-08-08T16:56:12Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
-2026-08-08T18:02:39Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
-2026-08-08T19:22:59Z | fix/hydration-and-theme-flicker | Merge branch 'fix/store-rehydrate-hook' into fix/hydration-and-theme-flicker
-
-Add safe hydration gate in settings-store.
-2026-08-08T20:15:13Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
-2026-08-08T20:38:57Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
-2026-08-08T20:43:14Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount for responsive layout
-2026-08-08T22:14:13Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
-2026-08-08T22:16:59Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
-2026-08-08T22:39:35Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch for responsive layout
-2026-08-08T22:46:59Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
-2026-08-08T23:06:09Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
-2026-08-09T00:52:30Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
-2026-08-09T02:06:16Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
-2026-08-09T02:23:52Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T03:40:48Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
-2026-08-09T03:51:43Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
-2026-08-09T06:24:15Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
-2026-08-09T07:00:32Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
-2026-08-09T07:29:25Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
-2026-08-09T08:17:43Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T08:46:29Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
-2026-08-09T08:48:36Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables across study views
-2026-08-09T08:48:45Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
-2026-08-09T09:31:48Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
-2026-08-09T12:55:45Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
-2026-08-09T13:25:46Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T13:51:33Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
-2026-08-09T14:08:51Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
-2026-08-09T14:57:44Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
-2026-08-09T15:13:04Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
-2026-08-09T15:21:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
-2026-08-09T15:44:16Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T16:13:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
-2026-08-09T16:24:00Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
-2026-08-09T16:42:24Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
-2026-08-09T17:33:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard with keyboard focus support
-2026-08-09T17:39:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases with keyboard focus support
-2026-08-09T18:53:31Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T19:55:49Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render during review session
-2026-08-09T21:28:59Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables during review session
-2026-08-09T21:29:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
-2026-08-09T21:49:51Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard during review session
-2026-08-09T22:37:29Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases during review session
-2026-08-09T22:38:35Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
-2026-08-09T23:15:28Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for static export
 2026-08-10T00:03:29Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for static export
 2026-08-10T00:46:50Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
 2026-08-10T00:52:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
@@ -122,3 +66,59 @@ Consolidate CSS custom properties in globals.css.
 2026-08-11T15:15:30Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation in client store
 2026-08-11T16:26:23Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height in client store
 2026-08-11T17:03:17Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover in client store
+2026-08-11T17:23:31Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list
+2026-08-11T18:26:28Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays
+2026-08-11T19:59:09Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-11T22:00:20Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation [N5-N1]
+2026-08-11T22:37:09Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height [N5-N1]
+2026-08-11T22:56:34Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-11T23:12:05Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list [N5-N1]
+2026-08-12T00:29:37Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
+2026-08-12T00:53:38Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T02:34:35Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
+2026-08-12T02:43:49Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
+2026-08-12T02:50:09Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T03:14:18Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
+2026-08-12T04:01:36Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
+2026-08-12T04:49:29Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T05:44:47Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation across study views
+2026-08-12T05:45:26Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height across study views
+2026-08-12T06:22:34Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T06:25:01Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list across study views
+2026-08-12T07:08:01Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays across study views
+2026-08-12T08:47:02Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T09:20:21Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation in client store
+2026-08-12T10:23:08Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height in client store
+2026-08-12T10:31:40Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T11:24:52Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list in client store
+2026-08-12T12:40:09Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays in client store
+2026-08-12T13:21:33Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T13:22:57Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation with keyboard focus support
+2026-08-12T13:23:22Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height with keyboard focus support
+2026-08-12T13:49:04Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T13:54:52Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list with keyboard focus support
+2026-08-12T15:18:06Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays with keyboard focus support
+2026-08-12T16:05:55Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T16:29:20Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation during review session
+2026-08-12T16:46:09Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height during review session
+2026-08-12T17:14:04Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T17:55:01Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list during review session
+2026-08-12T18:23:15Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays during review session
+2026-08-12T18:46:03Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T18:48:49Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for static export
+2026-08-12T19:08:15Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for static export
+2026-08-12T19:45:27Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-12T19:53:17Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for static export
+2026-08-12T20:19:12Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for static export
+2026-08-12T22:55:06Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-12T23:19:15Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation
+2026-08-12T23:51:20Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height
+2026-08-13T00:09:38Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-furigana-toggle)
+2026-08-13T01:37:14Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list
+2026-08-13T01:53:07Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays
+2026-08-13T02:27:46Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
+2026-08-13T02:34:36Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation [N5-N1]
+2026-08-13T02:36:41Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height [N5-N1]
+2026-08-13T02:38:26Z | feat/jlpt-n3-reading-passages | Merge branch 'feat/reading-furigana-toggle' into feat/jlpt-n3-reading-passages
+
+Add per-passage furigana and romaji toggle.
