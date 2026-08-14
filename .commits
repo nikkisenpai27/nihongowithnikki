@@ -1,4 +1,3 @@
-2026-08-12T00:29:37Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
 2026-08-12T00:53:38Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-furigana-toggle)
 2026-08-12T02:34:35Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
 2026-08-12T02:43:49Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
@@ -122,3 +121,4 @@ Wire inline comprehension check answers.
 2026-08-14T19:37:48Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
 2026-08-14T20:12:43Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage for responsive layout
 2026-08-14T20:15:44Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
+2026-08-14T20:49:33Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
