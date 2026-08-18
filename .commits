@@ -1,4 +1,3 @@
-2026-08-14T20:49:33Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
 2026-08-14T21:13:51Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover for responsive layout
 2026-08-14T21:42:21Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
 2026-08-14T21:51:48Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
@@ -120,3 +119,4 @@ Improve Japanese vertical rhythm and line spacing.
 2026-08-18T12:51:55Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
 2026-08-18T12:52:43Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-speed-control)
 2026-08-18T12:59:42Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
+2026-08-18T13:31:45Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
