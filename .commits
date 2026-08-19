@@ -1,4 +1,3 @@
-2026-08-16T05:03:13Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
 2026-08-16T05:44:40Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for static export
 2026-08-16T06:19:01Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for static export
 2026-08-16T06:20:25Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
@@ -122,3 +121,4 @@ Improve Japanese vertical rhythm and line spacing.
 2026-08-19T16:26:14Z | feat/listening-comprehension-player | Merge branch 'feat/audio-speed-control' into feat/listening-comprehension-player
 
 Add variable playback rate selector for dialogues.
+2026-08-19T16:39:45Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets [N5-N1]
