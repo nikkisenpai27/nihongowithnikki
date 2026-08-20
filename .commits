@@ -1,4 +1,3 @@
-2026-08-16T16:57:19Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
 2026-08-16T18:50:42Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover for responsive layout
 2026-08-16T19:20:18Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
 2026-08-16T20:07:15Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
@@ -120,3 +119,4 @@ Add variable playback rate selector for dialogues.
 2026-08-20T01:33:06Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
 2026-08-20T03:00:24Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
 2026-08-20T08:56:11Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-20T09:32:40Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
