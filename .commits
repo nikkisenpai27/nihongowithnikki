@@ -1,4 +1,3 @@
-2026-08-16T20:07:15Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
 2026-08-16T20:40:59Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage across study views
 2026-08-16T20:49:54Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation across study views
 2026-08-16T21:11:14Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height across study views
@@ -120,3 +119,4 @@ Add variable playback rate selector for dialogues.
 2026-08-20T09:32:40Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
 2026-08-20T09:55:00Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
 2026-08-20T10:08:30Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
+2026-08-20T10:19:39Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
