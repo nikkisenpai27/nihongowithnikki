@@ -1,4 +1,3 @@
-2026-08-17T20:02:06Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
 2026-08-17T20:16:12Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook
 2026-08-17T20:55:18Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
 2026-08-17T21:39:04Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut
@@ -120,3 +119,4 @@ Add variable playback rate selector for dialogues.
 2026-08-21T06:16:33Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
 2026-08-21T07:20:44Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for static export
 2026-08-21T07:22:59Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for static export
+2026-08-21T07:38:24Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
