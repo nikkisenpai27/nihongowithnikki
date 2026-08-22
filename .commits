@@ -1,4 +1,3 @@
-2026-08-19T15:45:40Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-speed-control)
 2026-08-19T15:57:30Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
 2026-08-19T16:04:46Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
 2026-08-19T16:12:40Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-speed-control)
@@ -122,3 +121,4 @@ Cancel active audio playback on route view switch.
 2026-08-22T21:54:40Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
 2026-08-22T22:07:33Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
 2026-08-22T22:16:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for static export
+2026-08-22T22:27:02Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for static export
