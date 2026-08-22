@@ -1,4 +1,3 @@
-2026-08-19T08:42:28Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-speed-control)
 2026-08-19T09:41:37Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount during review session
 2026-08-19T10:10:43Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
 2026-08-19T11:10:43Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-speed-control)
@@ -122,3 +121,4 @@ Cancel active audio playback on route view switch.
 2026-08-22T18:16:37Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
 2026-08-22T18:41:42Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
 2026-08-22T18:56:22Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount with keyboard focus support
+2026-08-22T19:23:47Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut with keyboard focus support
