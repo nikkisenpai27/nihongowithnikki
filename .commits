@@ -1,4 +1,3 @@
-2026-08-20T09:55:00Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
 2026-08-20T10:08:30Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
 2026-08-20T10:19:39Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
 2026-08-20T10:29:29Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
@@ -122,3 +121,4 @@ Cancel active audio playback on route view switch.
 2026-08-23T16:11:49Z | feat/listening-comprehension-player | Merge branch 'style/transcript-spoiler' into feat/listening-comprehension-player
 
 Style collapsible Japanese and English transcripts.
+2026-08-23T17:52:56Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
