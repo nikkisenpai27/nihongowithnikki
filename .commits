@@ -1,4 +1,3 @@
-2026-08-20T08:56:11Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
 2026-08-20T09:32:40Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
 2026-08-20T09:55:00Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
 2026-08-20T10:08:30Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
@@ -120,3 +119,4 @@ Cancel active audio playback on route view switch.
 2026-08-23T12:38:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
 2026-08-23T12:55:31Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
 2026-08-23T14:10:41Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-23T14:53:17Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
