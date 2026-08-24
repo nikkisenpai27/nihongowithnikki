@@ -1,4 +1,3 @@
-2026-08-21T16:18:37Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
 2026-08-21T16:42:13Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
 2026-08-21T18:18:43Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
 2026-08-21T18:43:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
@@ -122,3 +121,4 @@ Style collapsible Japanese and English transcripts.
 2026-08-24T23:09:28Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
 2026-08-24T23:18:11Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
 2026-08-24T23:42:21Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for responsive layout
+2026-08-24T23:42:53Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
