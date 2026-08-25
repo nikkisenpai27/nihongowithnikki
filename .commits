@@ -1,4 +1,3 @@
-2026-08-21T21:14:16Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
 2026-08-21T21:17:01Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
 2026-08-21T22:32:32Z | feat/listening-comprehension-player | Merge branch 'fix/audio-cleanup-unmount' into feat/listening-comprehension-player
 
@@ -122,3 +121,4 @@ Style collapsible Japanese and English transcripts.
 2026-08-25T03:53:33Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing across study views
 2026-08-25T03:57:31Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view across study views
 2026-08-25T05:13:12Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
+2026-08-25T05:44:54Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
