@@ -1,6 +1,3 @@
-2026-08-21T22:32:32Z | feat/listening-comprehension-player | Merge branch 'fix/audio-cleanup-unmount' into feat/listening-comprehension-player
-
-Cancel active audio playback on route view switch.
 2026-08-21T22:58:03Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
 2026-08-22T00:37:01Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
 2026-08-22T00:55:15Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets for responsive layout
@@ -122,3 +119,4 @@ Style collapsible Japanese and English transcripts.
 2026-08-25T05:13:12Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
 2026-08-25T05:44:54Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
 2026-08-25T06:05:24Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
+2026-08-25T08:33:53Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (nav-keyboard-shortcuts)
