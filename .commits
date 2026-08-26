@@ -1,4 +1,3 @@
-2026-08-22T13:27:12Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount in client store
 2026-08-22T14:22:45Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut in client store
 2026-08-22T14:37:30Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
 2026-08-22T14:56:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
@@ -120,3 +119,4 @@ Style collapsible Japanese and English transcripts.
 2026-08-25T23:19:22Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
 2026-08-25T23:43:39Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (nav-keyboard-shortcuts)
 2026-08-25T23:48:57Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
+2026-08-26T02:47:41Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
