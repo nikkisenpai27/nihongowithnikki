@@ -1,4 +1,3 @@
-2026-08-23T03:00:59Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
 2026-08-23T03:03:03Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
 2026-08-23T03:45:55Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
 2026-08-23T03:52:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
@@ -120,3 +119,4 @@ Style collapsible Japanese and English transcripts.
 2026-08-26T12:56:43Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules
 2026-08-26T13:38:05Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (nav-keyboard-shortcuts)
 2026-08-26T14:08:05Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
+2026-08-26T16:23:59Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
