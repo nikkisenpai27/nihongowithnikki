@@ -1,4 +1,3 @@
-2026-08-23T09:51:58Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
 2026-08-23T10:55:42Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
 2026-08-23T12:38:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
 2026-08-23T12:55:31Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
@@ -122,3 +121,4 @@ Add shortcut bindings for module switching.
 2026-08-26T19:59:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for responsive layout
 2026-08-26T21:11:44Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
 2026-08-26T21:12:44Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
+2026-08-26T22:02:55Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
