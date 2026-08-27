@@ -1,4 +1,3 @@
-2026-08-24T05:39:23Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets with keyboard focus support
 2026-08-24T06:04:39Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
 2026-08-24T06:07:24Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
 2026-08-24T06:21:36Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook with keyboard focus support
@@ -120,3 +119,4 @@ Add shortcut bindings for module switching.
 2026-08-27T14:44:28Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
 2026-08-27T14:54:25Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
 2026-08-27T15:44:42Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-27T15:51:25Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
