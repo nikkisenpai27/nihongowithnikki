@@ -1,4 +1,3 @@
-2026-08-25T23:00:33Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
 2026-08-25T23:19:22Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
 2026-08-25T23:43:39Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (nav-keyboard-shortcuts)
 2026-08-25T23:48:57Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
@@ -122,3 +121,4 @@ Prevent background scroll when mobile drawer opens.
 2026-08-29T10:32:43Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
 2026-08-29T10:55:38Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
 2026-08-29T11:45:14Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
+2026-08-29T12:14:52Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
