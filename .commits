@@ -1,4 +1,3 @@
-2026-08-26T17:08:17Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
 2026-08-26T17:10:48Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
 2026-08-26T18:08:58Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing [N5-N1]
 2026-08-26T18:57:53Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
@@ -120,3 +119,4 @@ Prevent background scroll when mobile drawer opens.
 2026-08-30T03:07:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
 2026-08-30T04:07:09Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
 2026-08-30T04:23:11Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
+2026-08-30T04:25:03Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
