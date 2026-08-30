@@ -1,4 +1,3 @@
-2026-08-27T09:48:48Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
 2026-08-27T10:18:36Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
 2026-08-27T11:53:44Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
 2026-08-27T14:34:50Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
@@ -122,3 +121,4 @@ Strongly type icon lookup keys in icon-map.ts.
 2026-08-30T20:50:43Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
 2026-08-30T21:10:02Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing with keyboard focus support
 2026-08-30T21:59:19Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view with keyboard focus support
+2026-08-30T23:48:38Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports with keyboard focus support
