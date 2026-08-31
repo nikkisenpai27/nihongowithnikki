@@ -1,4 +1,3 @@
-2026-08-28T07:21:58Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
 2026-08-28T07:28:04Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
 2026-08-28T07:39:32Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
 2026-08-28T08:17:03Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
@@ -122,3 +121,4 @@ Strongly type icon lookup keys in icon-map.ts.
 2026-08-31T17:12:38Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
 2026-08-31T17:13:57Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
 2026-08-31T17:29:40Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for responsive layout
+2026-08-31T17:34:04Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
