@@ -1,6 +1,3 @@
-2026-08-28T16:41:17Z | refactor/app-shell-navigation | Merge branch 'fix/sidebar-scroll-lock' into refactor/app-shell-navigation
-
-Prevent background scroll when mobile drawer opens.
 2026-08-28T16:50:53Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
 2026-08-28T17:32:47Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
 2026-08-28T18:08:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for responsive layout
@@ -122,3 +119,4 @@ Strongly type icon lookup keys in icon-map.ts.
 2026-08-31T23:25:47Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
 2026-09-01T00:00:17Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
 2026-09-01T00:12:15Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-compound-verbs)
+2026-09-01T00:47:15Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
