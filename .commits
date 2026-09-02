@@ -1,4 +1,3 @@
-2026-08-30T14:53:04Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
 2026-08-30T15:02:45Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
 2026-08-30T15:35:46Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing in client store
 2026-08-30T15:38:21Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
@@ -120,3 +119,4 @@ Add N2 compound verb usage examples.
 2026-09-02T18:45:45Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
 2026-09-02T18:58:59Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
 2026-09-02T19:30:41Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
+2026-09-02T19:43:06Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
