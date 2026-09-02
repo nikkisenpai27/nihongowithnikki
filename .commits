@@ -1,4 +1,3 @@
-2026-08-30T02:45:13Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
 2026-08-30T03:01:32Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
 2026-08-30T03:07:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
 2026-08-30T04:07:09Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
@@ -122,3 +121,4 @@ Strongly type icon lookup keys in icon-map.ts.
 2026-09-02T09:49:51Z | feat/jlpt-n2-vocab-expansion | Merge branch 'feat/n2-compound-verbs' into feat/jlpt-n2-vocab-expansion
 
 Add N2 compound verb usage examples.
+2026-09-02T10:03:51Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme [N5-N1]
