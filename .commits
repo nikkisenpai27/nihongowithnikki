@@ -1,4 +1,3 @@
-2026-08-31T17:34:04Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
 2026-08-31T19:10:48Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
 2026-08-31T19:57:51Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme across study views
 2026-08-31T20:23:04Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
@@ -120,3 +119,4 @@ Add N2 compound verb usage examples.
 2026-09-03T22:24:01Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
 2026-09-03T22:57:40Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
 2026-09-03T23:18:26Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
+2026-09-03T23:22:18Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
