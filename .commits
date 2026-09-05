@@ -1,4 +1,3 @@
-2026-09-02T12:37:43Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
 2026-09-02T12:46:20Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for responsive layout
 2026-09-02T13:23:04Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
 2026-09-02T13:48:46Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
@@ -120,3 +119,4 @@ Deduplicate overlapping N2 and N3 headwords.
 2026-09-05T20:20:36Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
 2026-09-05T20:50:00Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
 2026-09-05T21:24:56Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
+2026-09-05T22:01:06Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
