@@ -1,4 +1,3 @@
-2026-09-02T03:32:55Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-compound-verbs)
 2026-09-02T04:52:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
 2026-09-02T05:14:01Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
 2026-09-02T05:14:37Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-compound-verbs)
@@ -122,3 +121,4 @@ Deduplicate overlapping N2 and N3 headwords.
 2026-09-05T06:56:01Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
 2026-09-05T08:38:03Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
 2026-09-05T08:45:48Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
+2026-09-05T09:40:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
