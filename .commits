@@ -1,4 +1,3 @@
-2026-09-03T07:52:35Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations during review session
 2026-09-03T08:41:53Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count during review session
 2026-09-03T09:35:22Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
 2026-09-03T10:43:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
@@ -122,3 +121,4 @@ Optimize large N2 list rendering performance.
 2026-09-06T13:55:05Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
 2026-09-06T14:09:44Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for static export
 2026-09-06T15:33:24Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
+2026-09-06T15:56:37Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
