@@ -1,4 +1,3 @@
-2026-09-04T13:18:28Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
 2026-09-04T13:32:31Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations in client store
 2026-09-04T13:40:17Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count in client store
 2026-09-04T14:47:40Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
@@ -120,3 +119,4 @@ Optimize large N2 list rendering performance.
 2026-09-07T14:26:05Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-bookmarks)
 2026-09-07T15:16:29Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for responsive layout
 2026-09-07T15:40:20Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
+2026-09-07T17:27:07Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-bookmarks)
