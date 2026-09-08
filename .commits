@@ -1,4 +1,3 @@
-2026-09-05T00:15:33Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
 2026-09-05T02:33:21Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
 2026-09-05T03:07:09Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
 2026-09-05T04:25:02Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
@@ -120,3 +119,4 @@ Optimize large N2 list rendering performance.
 2026-09-07T23:11:45Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-bookmarks)
 2026-09-07T23:34:01Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards with keyboard focus support
 2026-09-07T23:59:24Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option with keyboard focus support
+2026-09-08T01:08:11Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-bookmarks)
