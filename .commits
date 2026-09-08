@@ -1,4 +1,3 @@
-2026-09-05T03:07:09Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
 2026-09-05T04:25:02Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
 2026-09-05T05:14:18Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
 2026-09-05T05:52:47Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
@@ -120,3 +119,4 @@ Optimize large N2 list rendering performance.
 2026-09-07T23:59:24Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option with keyboard focus support
 2026-09-08T01:08:11Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-bookmarks)
 2026-09-08T02:52:07Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter with keyboard focus support
+2026-09-08T06:08:20Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open with keyboard focus support
