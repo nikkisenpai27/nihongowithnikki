@@ -1,4 +1,3 @@
-2026-09-07T07:35:24Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store across study views
 2026-09-07T07:39:06Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
 2026-09-07T07:43:08Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option across study views
 2026-09-07T08:05:03Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence across study views
@@ -120,3 +119,4 @@ Persist last-read paragraph position per story.
 2026-09-10T22:09:42Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option
 2026-09-10T23:49:34Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
 2026-09-10T23:50:47Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter
+2026-09-10T23:57:58Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open
