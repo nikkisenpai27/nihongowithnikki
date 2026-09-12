@@ -1,4 +1,3 @@
-2026-09-09T08:17:25Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence [N5-N1]
 2026-09-09T08:23:37Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter [N5-N1]
 2026-09-09T09:48:45Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open [N5-N1]
 2026-09-09T10:26:19Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store for responsive layout
@@ -120,3 +119,4 @@ Scale furigana proportionally with reader font size.
 2026-09-12T21:39:27Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option [N5-N1]
 2026-09-12T21:58:57Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
 2026-09-12T22:09:45Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter [N5-N1]
+2026-09-12T22:15:30Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open [N5-N1]
