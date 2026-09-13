@@ -1,4 +1,3 @@
-2026-09-10T17:50:07Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
 2026-09-10T18:01:46Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for static export
 2026-09-10T18:29:37Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for static export
 2026-09-10T18:40:08Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
@@ -122,3 +121,4 @@ Fix chapter boundary navigation in story-reader.
 2026-09-13T19:22:36Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling
 2026-09-13T19:56:43Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports
 2026-09-13T21:33:31Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components
+2026-09-13T22:11:15Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports [N5-N1]
