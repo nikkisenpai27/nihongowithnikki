@@ -1,4 +1,3 @@
-2026-09-10T09:18:21Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
 2026-09-10T10:14:30Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter in client store
 2026-09-10T10:24:06Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open in client store
 2026-09-10T10:38:02Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
@@ -122,3 +121,4 @@ Fix chapter boundary navigation in story-reader.
 2026-09-13T10:58:15Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence with keyboard focus support
 2026-09-13T11:21:24Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter with keyboard focus support
 2026-09-13T11:40:37Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open with keyboard focus support
+2026-09-13T12:30:41Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store during review session
