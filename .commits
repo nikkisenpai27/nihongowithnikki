@@ -1,4 +1,3 @@
-2026-09-11T12:48:05Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for responsive layout
 2026-09-11T14:08:25Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
 2026-09-11T14:18:28Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
 2026-09-11T14:33:43Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
@@ -120,3 +119,4 @@ Fix chapter boundary navigation in story-reader.
 2026-09-14T21:12:39Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
 2026-09-14T21:27:32Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
 2026-09-14T21:35:22Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-kanji-chunks)
+2026-09-14T22:32:15Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports across study views
