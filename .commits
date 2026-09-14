@@ -1,4 +1,3 @@
-2026-09-10T21:10:05Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards
 2026-09-10T22:09:42Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option
 2026-09-10T23:49:34Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
 2026-09-10T23:50:47Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter
@@ -122,3 +121,4 @@ Fix chapter boundary navigation in story-reader.
 2026-09-13T23:24:32Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
 2026-09-13T23:39:23Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
 2026-09-14T01:01:17Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports for responsive layout
+2026-09-14T01:24:43Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
