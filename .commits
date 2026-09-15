@@ -1,4 +1,3 @@
-2026-09-12T00:58:05Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
 2026-09-12T01:07:58Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards with keyboard focus support
 2026-09-12T01:44:40Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option with keyboard focus support
 2026-09-12T02:50:54Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
@@ -120,3 +119,4 @@ Fix chapter boundary navigation in story-reader.
 2026-09-15T03:46:21Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-kanji-chunks)
 2026-09-15T03:48:10Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports with keyboard focus support
 2026-09-15T03:56:55Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components with keyboard focus support
+2026-09-15T05:01:52Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-kanji-chunks)
