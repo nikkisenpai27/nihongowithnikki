@@ -1,4 +1,3 @@
-2026-09-13T04:00:51Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
 2026-09-13T04:57:51Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store across study views
 2026-09-13T04:59:12Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
 2026-09-13T05:03:25Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option across study views
@@ -120,3 +119,4 @@ Dynamic import kanji level datasets on demand.
 2026-09-16T10:39:07Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
 2026-09-16T11:14:16Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
 2026-09-16T12:11:36Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports for responsive layout
+2026-09-16T12:14:45Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
