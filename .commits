@@ -1,4 +1,3 @@
-2026-09-12T23:08:51Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for responsive layout
 2026-09-12T23:12:38Z | feat/story-reader-immersive | Merge branch 'fix/story-prev-next-nav' into feat/story-reader-immersive
 
 Fix chapter boundary navigation in story-reader.
@@ -122,3 +121,4 @@ Fix chapter boundary navigation in story-reader.
 Dynamic import kanji level datasets on demand.
 2026-09-16T07:29:21Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports [N5-N1]
 2026-09-16T09:43:17Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
+2026-09-16T09:53:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
