@@ -1,4 +1,3 @@
-2026-09-13T05:03:25Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option across study views
 2026-09-13T05:25:47Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence across study views
 2026-09-13T05:26:48Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter across study views
 2026-09-13T05:56:25Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open across study views
@@ -120,3 +119,4 @@ Dynamic import kanji level datasets on demand.
 2026-09-16T12:14:45Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
 2026-09-16T12:37:17Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
 2026-09-16T14:22:00Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
+2026-09-16T14:31:06Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
