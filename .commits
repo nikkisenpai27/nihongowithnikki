@@ -1,4 +1,3 @@
-2026-09-14T01:43:48Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
 2026-09-14T02:04:30Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling for responsive layout
 2026-09-14T02:28:28Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
 2026-09-14T04:08:07Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
@@ -120,3 +119,4 @@ Dynamic import kanji level datasets on demand.
 2026-09-17T17:28:55Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for static export
 2026-09-17T18:47:46Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for static export
 2026-09-17T19:19:21Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
+2026-09-17T19:58:14Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions
