@@ -1,4 +1,3 @@
-2026-09-16T02:53:34Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
 2026-09-16T04:39:33Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
 2026-09-16T04:51:47Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-kanji-chunks)
 2026-09-16T06:59:46Z | perf/data-chunk-splitting | Merge branch 'perf/dynamic-kanji-chunks' into perf/data-chunk-splitting
@@ -122,3 +121,4 @@ Lazy load N1-N5 vocab shards per selected tab.
 2026-09-19T09:41:57Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components
 2026-09-19T10:51:38Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
 2026-09-19T11:22:45Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
+2026-09-19T13:37:22Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
