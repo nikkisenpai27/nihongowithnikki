@@ -1,4 +1,3 @@
-2026-09-16T15:15:33Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
 2026-09-16T16:01:05Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
 2026-09-16T16:03:03Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
 2026-09-16T16:44:49Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-19T21:56:11Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
 2026-09-19T22:34:49Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports across study views
 2026-09-19T22:53:05Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
+2026-09-19T23:45:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
