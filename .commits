@@ -1,4 +1,3 @@
-2026-09-16T09:53:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
 2026-09-16T10:11:10Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling [N5-N1]
 2026-09-16T10:39:07Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
 2026-09-16T11:14:16Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
@@ -120,3 +119,4 @@ Lazy load N1-N5 vocab shards per selected tab.
 2026-09-19T14:55:32Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
 2026-09-19T16:05:37Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
 2026-09-19T17:28:13Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
+2026-09-19T17:58:03Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
