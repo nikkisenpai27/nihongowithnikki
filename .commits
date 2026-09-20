@@ -1,4 +1,3 @@
-2026-09-16T23:07:35Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
 2026-09-17T00:06:19Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
 2026-09-17T02:21:45Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports across study views
 2026-09-17T02:25:47Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components across study views
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-20T04:10:46Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions in client store
 2026-09-20T04:22:06Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover in client store
 2026-09-20T04:46:20Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling in client store
+2026-09-20T05:23:37Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports in client store
