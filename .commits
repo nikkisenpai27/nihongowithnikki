@@ -1,4 +1,3 @@
-2026-09-17T15:09:45Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components during review session
 2026-09-17T15:39:52Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
 2026-09-17T16:02:47Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for static export
 2026-09-17T16:36:39Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for static export
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-20T17:07:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search [N5-N1]
 2026-09-20T19:03:04Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
 2026-09-20T19:31:38Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
+2026-09-20T19:42:09Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar [N5-N1]
