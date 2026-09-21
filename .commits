@@ -1,4 +1,3 @@
-2026-09-17T23:17:35Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
 2026-09-18T00:16:26Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
 2026-09-18T01:02:52Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
 2026-09-18T01:10:14Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-21T01:42:07Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
 2026-09-21T01:48:32Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
 2026-09-21T03:23:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar across study views
+2026-09-21T03:44:28Z | feat/global-search-command-palette | feat(search): remember last five searched study items
