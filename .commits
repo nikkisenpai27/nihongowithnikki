@@ -1,4 +1,3 @@
-2026-09-18T01:02:52Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
 2026-09-18T01:10:14Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
 2026-09-18T01:17:15Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
 2026-09-18T02:05:10Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-21T03:23:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar across study views
 2026-09-21T03:44:28Z | feat/global-search-command-palette | feat(search): remember last five searched study items
 2026-09-21T03:44:50Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
+2026-09-21T04:11:25Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
