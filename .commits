@@ -1,4 +1,3 @@
-2026-09-18T02:05:10Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
 2026-09-18T03:14:18Z | perf/data-chunk-splitting | Merge branch 'perf/dynamic-vocab-chunks' into perf/data-chunk-splitting
 
 Lazy load N1-N5 vocab shards per selected tab.
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-21T04:11:25Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
 2026-09-21T04:19:46Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
 2026-09-21T05:02:53Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
+2026-09-21T07:42:51Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-romaji-index)
