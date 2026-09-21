@@ -1,4 +1,3 @@
-2026-09-17T21:47:17Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports
 2026-09-17T22:58:53Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components
 2026-09-17T23:17:35Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
 2026-09-18T00:16:26Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
@@ -122,3 +121,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-21T01:27:53Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
 2026-09-21T01:33:06Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
 2026-09-21T01:42:07Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
+2026-09-21T01:48:32Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
