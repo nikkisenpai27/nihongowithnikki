@@ -1,4 +1,3 @@
-2026-09-19T05:02:53Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for static export
 2026-09-19T06:34:39Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for static export
 2026-09-19T07:34:18Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
 2026-09-19T08:06:03Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions
@@ -120,3 +119,4 @@ Match loader skeleton dimensions to prevent CLS.
 2026-09-22T14:03:22Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
 2026-09-22T14:44:35Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
 2026-09-22T15:04:31Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
+2026-09-22T16:35:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
