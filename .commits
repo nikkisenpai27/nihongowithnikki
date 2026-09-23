@@ -1,4 +1,3 @@
-2026-09-19T21:56:11Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
 2026-09-19T22:34:49Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports across study views
 2026-09-19T22:53:05Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
 2026-09-19T23:45:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
@@ -120,3 +119,4 @@ Index romaji readings for instant search queries.
 2026-09-23T05:30:51Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
 2026-09-23T06:37:30Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
 2026-09-23T07:09:53Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
+2026-09-23T08:09:46Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
