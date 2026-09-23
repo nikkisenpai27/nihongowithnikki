@@ -1,4 +1,3 @@
-2026-09-19T16:05:37Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
 2026-09-19T17:28:13Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
 2026-09-19T17:58:03Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
 2026-09-19T18:10:10Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
@@ -122,3 +121,4 @@ Index romaji readings for instant search queries.
 2026-09-23T01:28:09Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
 2026-09-23T02:06:01Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar [N5-N1]
 2026-09-23T02:29:56Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
+2026-09-23T04:33:54Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
