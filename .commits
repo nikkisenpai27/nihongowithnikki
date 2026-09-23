@@ -1,4 +1,3 @@
-2026-09-19T17:58:03Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
 2026-09-19T18:10:10Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
 2026-09-19T19:04:24Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
 2026-09-19T19:50:24Z | perf/data-chunk-splitting | Merge branch 'fix/loader-skeleton-height' into perf/data-chunk-splitting
@@ -122,3 +121,4 @@ Index romaji readings for instant search queries.
 2026-09-23T02:29:56Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
 2026-09-23T04:33:54Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
 2026-09-23T05:02:29Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search for responsive layout
+2026-09-23T05:22:51Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
