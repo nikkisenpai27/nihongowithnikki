@@ -1,4 +1,3 @@
-2026-09-19T23:45:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
 2026-09-20T01:54:15Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling across study views
 2026-09-20T02:23:53Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports across study views
 2026-09-20T02:26:52Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components across study views
@@ -120,3 +119,4 @@ Index romaji readings for instant search queries.
 2026-09-23T08:09:46Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
 2026-09-23T08:54:41Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
 2026-09-23T09:02:58Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-23T09:19:21Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
