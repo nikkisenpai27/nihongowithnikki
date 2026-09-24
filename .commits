@@ -1,4 +1,3 @@
-2026-09-21T07:42:51Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-romaji-index)
 2026-09-21T07:48:07Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
 2026-09-21T08:14:07Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
 2026-09-21T08:44:50Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
@@ -120,3 +119,4 @@ Index romaji readings for instant search queries.
 2026-09-24T13:45:17Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
 2026-09-24T15:38:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
 2026-09-24T15:54:32Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-24T16:32:22Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
