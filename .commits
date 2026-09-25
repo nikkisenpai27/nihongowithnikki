@@ -1,4 +1,3 @@
-2026-09-21T14:29:20Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query across study views
 2026-09-21T14:55:30Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
 2026-09-21T15:00:14Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
 2026-09-21T15:54:29Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
@@ -122,3 +121,4 @@ Ensure Escape key cleanly resets search input.
 2026-09-24T22:03:38Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
 2026-09-24T22:12:10Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
 2026-09-24T22:45:25Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
+2026-09-25T00:23:14Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
