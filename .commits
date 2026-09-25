@@ -1,4 +1,3 @@
-2026-09-22T09:35:46Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for static export
 2026-09-22T09:36:53Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-romaji-index)
 2026-09-22T09:43:22Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette
 2026-09-22T10:09:32Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing
@@ -122,3 +121,4 @@ Ensure Escape key cleanly resets search input.
 2026-09-25T21:53:03Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
 2026-09-25T22:03:52Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
 2026-09-25T23:04:58Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
+2026-09-25T23:46:25Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
