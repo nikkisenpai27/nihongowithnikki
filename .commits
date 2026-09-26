@@ -1,4 +1,3 @@
-2026-09-23T06:37:30Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
 2026-09-23T07:09:53Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
 2026-09-23T08:09:46Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
 2026-09-23T08:54:41Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
@@ -122,3 +121,4 @@ Ensure Escape key cleanly resets search input.
 2026-09-26T18:17:45Z | feat/global-search-command-palette | Merge branch 'perf/search-debounce' into feat/global-search-command-palette
 
 Debounce query filtering for large N1 datasets.
+2026-09-26T18:52:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
