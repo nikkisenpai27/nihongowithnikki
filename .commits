@@ -1,4 +1,3 @@
-2026-09-23T09:19:21Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
 2026-09-23T09:31:07Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
 2026-09-23T09:56:25Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
 2026-09-23T10:21:37Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
@@ -122,3 +121,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-26T20:30:03Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
 2026-09-26T20:47:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
 2026-09-26T20:54:04Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
+2026-09-26T21:17:04Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
