@@ -1,4 +1,3 @@
-2026-09-23T17:55:57Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
 2026-09-23T18:12:31Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
 2026-09-23T18:29:15Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
 2026-09-23T18:33:39Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
@@ -122,3 +121,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-26T22:40:56Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
 2026-09-26T23:10:28Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
 2026-09-26T23:17:06Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar in client store
+2026-09-26T23:41:47Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
