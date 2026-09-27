@@ -1,4 +1,3 @@
-2026-09-23T19:49:46Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
 2026-09-23T19:49:53Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
 2026-09-23T20:58:26Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
 2026-09-23T20:59:10Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
@@ -122,3 +121,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-27T04:11:42Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
 2026-09-27T05:04:12Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar with keyboard focus support
 2026-09-27T05:16:02Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
+2026-09-27T05:54:32Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
