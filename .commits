@@ -1,4 +1,3 @@
-2026-09-23T18:33:39Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
 2026-09-23T18:52:05Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
 2026-09-23T19:10:12Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
 2026-09-23T19:34:35Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
@@ -122,3 +121,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-26T23:41:47Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
 2026-09-27T00:55:07Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
 2026-09-27T02:34:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search with keyboard focus support
+2026-09-27T03:16:58Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
