@@ -1,4 +1,3 @@
-2026-09-24T06:08:42Z | feat/global-search-command-palette | feat(search): remember last five searched study items
 2026-09-24T06:37:54Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
 2026-09-24T09:03:05Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
 2026-09-24T10:58:09Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
@@ -122,3 +121,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-27T19:10:17Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
 2026-09-27T19:45:52Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
 2026-09-27T19:55:46Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for responsive layout
+2026-09-27T21:57:27Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
