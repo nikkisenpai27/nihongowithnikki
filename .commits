@@ -1,4 +1,3 @@
-2026-09-24T18:41:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
 2026-09-24T19:51:12Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search for responsive layout
 2026-09-24T20:16:50Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
 2026-09-24T20:17:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
@@ -120,3 +119,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-28T07:46:50Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
 2026-09-28T08:20:58Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
 2026-09-28T10:05:12Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
+2026-09-28T10:28:27Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
