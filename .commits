@@ -1,6 +1,3 @@
-2026-09-26T18:17:45Z | feat/global-search-command-palette | Merge branch 'perf/search-debounce' into feat/global-search-command-palette
-
-Debounce query filtering for large N1 datasets.
 2026-09-26T18:52:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
 2026-09-26T19:42:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar for responsive layout
 2026-09-26T20:30:03Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
@@ -122,3 +119,4 @@ Show top jukugo compounds in kanji-detail.
 2026-09-29T18:41:41Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
 2026-09-29T19:23:32Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
 2026-09-29T19:50:06Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer for responsive layout
+2026-09-29T19:50:49Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
