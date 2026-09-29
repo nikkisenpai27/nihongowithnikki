@@ -1,4 +1,3 @@
-2026-09-25T15:59:08Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
 2026-09-25T16:51:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
 2026-09-25T19:45:41Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
 2026-09-25T21:50:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
@@ -120,3 +119,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-29T01:17:40Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
 2026-09-29T02:56:26Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
 2026-09-29T02:59:06Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
+2026-09-29T03:29:52Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
