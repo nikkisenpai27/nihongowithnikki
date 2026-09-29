@@ -1,4 +1,3 @@
-2026-09-26T11:08:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
 2026-09-26T11:24:55Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
 2026-09-26T11:28:51Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
 2026-09-26T12:03:46Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
@@ -120,3 +119,4 @@ Debounce query filtering for large N1 datasets.
 2026-09-29T15:02:26Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
 2026-09-29T15:04:52Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
 2026-09-29T15:17:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
+2026-09-29T15:45:34Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
