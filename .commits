@@ -1,4 +1,3 @@
-2026-09-27T02:34:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search with keyboard focus support
 2026-09-27T03:16:58Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
 2026-09-27T04:11:42Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
 2026-09-27T05:04:12Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar with keyboard focus support
@@ -120,3 +119,4 @@ Show top jukugo compounds in kanji-detail.
 2026-09-30T04:22:16Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
 2026-09-30T05:49:43Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
 2026-09-30T06:24:30Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
+2026-09-30T07:08:35Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
