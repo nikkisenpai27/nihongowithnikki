@@ -1,4 +1,3 @@
-2026-09-29T00:11:52Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
 2026-09-29T00:16:58Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
 2026-09-29T00:30:17Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
 2026-09-29T00:51:24Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
@@ -122,3 +121,4 @@ Distinguish regular vs irregular N1 readings.
 2026-10-01T18:06:30Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
 2026-10-01T18:58:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
 2026-10-01T19:37:18Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T19:40:08Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
