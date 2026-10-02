@@ -1,52 +1,3 @@
-2026-09-28T13:46:50Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
-2026-09-28T14:36:29Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-28T14:43:49Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
-2026-09-28T15:15:19Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
-2026-09-28T16:52:54Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-28T19:12:27Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
-2026-09-28T21:09:45Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
-2026-09-28T21:16:17Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-28T21:37:16Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
-2026-09-28T21:40:12Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
-2026-09-28T21:41:01Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-28T22:07:40Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
-2026-09-28T23:47:18Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
-2026-09-29T00:11:52Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T00:16:58Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
-2026-09-29T00:30:17Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
-2026-09-29T00:51:24Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T01:01:00Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
-2026-09-29T01:17:40Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
-2026-09-29T02:56:26Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T02:59:06Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
-2026-09-29T03:29:52Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
-2026-09-29T04:10:23Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T04:11:24Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
-2026-09-29T04:19:33Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
-2026-09-29T04:51:31Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T05:08:58Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
-2026-09-29T06:03:34Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
-2026-09-29T06:17:19Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T06:19:12Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
-2026-09-29T06:20:23Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
-2026-09-29T06:48:33Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T07:40:52Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
-2026-09-29T09:41:45Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
-2026-09-29T10:28:17Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T10:39:26Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
-2026-09-29T11:00:44Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
-2026-09-29T11:11:22Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T12:08:45Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
-2026-09-29T13:06:07Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
-2026-09-29T13:15:49Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T13:36:25Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
-2026-09-29T14:13:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
-2026-09-29T15:02:26Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
-2026-09-29T15:04:52Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
-2026-09-29T15:17:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
-2026-09-29T15:45:34Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-compound-preview)
-2026-09-29T15:58:31Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
-2026-09-29T16:02:19Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
 2026-09-29T16:06:11Z | feat/jlpt-n1-kanji-mastery | Merge branch 'feat/n1-compound-preview' into feat/jlpt-n1-kanji-mastery
 
 Show top jukugo compounds in kanji-detail.
@@ -122,3 +73,54 @@ Distinguish regular vs irregular N1 readings.
 2026-10-01T10:07:06Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
 2026-10-01T10:32:35Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
 2026-10-01T10:56:22Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer across study views
+2026-10-01T12:56:24Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T13:39:07Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
+2026-10-01T13:52:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
+2026-10-01T13:53:23Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T14:01:47Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
+2026-10-01T14:54:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
+2026-10-01T14:59:54Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T16:17:05Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
+2026-10-01T17:14:33Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
+2026-10-01T17:51:15Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T18:06:30Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
+2026-10-01T18:58:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
+2026-10-01T19:37:18Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T19:40:08Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
+2026-10-01T21:13:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
+2026-10-01T21:20:36Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T21:33:59Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
+2026-10-01T22:03:22Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
+2026-10-01T22:21:51Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T22:32:22Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
+2026-10-02T00:14:21Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
+2026-10-02T01:22:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T02:51:04Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
+2026-10-02T04:55:23Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
+2026-10-02T05:52:16Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T05:56:56Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
+2026-10-02T06:04:07Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
+2026-10-02T07:34:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T07:50:22Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
+2026-10-02T09:10:52Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
+2026-10-02T09:11:40Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T09:18:23Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
+2026-10-02T09:59:13Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
+2026-10-02T11:25:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T11:32:29Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
+2026-10-02T11:52:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
+2026-10-02T12:26:20Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T12:43:00Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
+2026-10-02T13:04:47Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
+2026-10-02T14:32:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T15:26:27Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
+2026-10-02T16:10:54Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
+2026-10-02T16:40:12Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T16:46:27Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
+2026-10-02T16:59:04Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
+2026-10-02T18:04:03Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T18:08:31Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
+2026-10-02T18:39:59Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
+2026-10-02T19:14:49Z | feat/jlpt-n1-kanji-mastery | Merge branch 'docs/n1-mnemonic-notes' into feat/jlpt-n1-kanji-mastery
+
+Standardize concise kanji memory cues.
