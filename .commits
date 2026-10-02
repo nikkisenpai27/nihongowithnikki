@@ -1,4 +1,3 @@
-2026-09-29T11:00:44Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
 2026-09-29T11:11:22Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-compound-preview)
 2026-09-29T12:08:45Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
 2026-09-29T13:06:07Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
@@ -122,3 +121,4 @@ Distinguish regular vs irregular N1 readings.
 2026-10-02T11:25:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
 2026-10-02T11:32:29Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
 2026-10-02T11:52:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
+2026-10-02T12:26:20Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
