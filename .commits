@@ -1,4 +1,3 @@
-2026-09-30T14:07:45Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
 2026-09-30T14:24:38Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
 2026-09-30T14:48:33Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
 2026-09-30T17:32:46Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
@@ -122,3 +121,4 @@ Standardize concise kanji memory cues.
 2026-10-04T01:18:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
 2026-10-04T02:37:16Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing
 2026-10-04T02:53:19Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
+2026-10-04T04:20:18Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
