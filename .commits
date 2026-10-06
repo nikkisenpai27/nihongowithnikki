@@ -1,4 +1,3 @@
-2026-10-02T14:32:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
 2026-10-02T15:26:27Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
 2026-10-02T16:10:54Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
 2026-10-02T16:40:12Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
@@ -120,3 +119,4 @@ Standardize concise kanji memory cues.
 2026-10-06T00:03:37Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
 2026-10-06T00:52:03Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (touch-action-none)
 2026-10-06T01:01:49Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for static export
+2026-10-06T06:28:51Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for static export
