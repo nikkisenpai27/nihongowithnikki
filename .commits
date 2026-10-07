@@ -1,4 +1,3 @@
-2026-10-04T01:18:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
 2026-10-04T02:37:16Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing
 2026-10-04T02:53:19Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
 2026-10-04T04:20:18Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
@@ -120,3 +119,4 @@ Disable passive touch scroll while drawing strokes.
 2026-10-07T10:52:48Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
 2026-10-07T10:54:33Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
 2026-10-07T11:00:58Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers with keyboard focus support
+2026-10-07T11:16:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior with keyboard focus support
