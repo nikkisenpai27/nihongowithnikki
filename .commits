@@ -1,4 +1,3 @@
-2026-10-04T14:20:09Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
 2026-10-04T14:52:59Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
 2026-10-04T14:55:20Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
 2026-10-04T15:37:22Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar across study views
@@ -120,3 +119,4 @@ Disable passive touch scroll while drawing strokes.
 2026-10-08T01:51:27Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
 2026-10-08T02:04:13Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers
 2026-10-08T02:12:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior
+2026-10-08T02:37:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
