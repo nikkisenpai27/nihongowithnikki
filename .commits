@@ -1,4 +1,3 @@
-2026-10-06T07:07:34Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (touch-action-none)
 2026-10-06T07:31:00Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
 2026-10-06T07:48:48Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
 2026-10-06T09:00:21Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (touch-action-none)
@@ -122,3 +121,4 @@ Clamp popover max-width on narrow viewports.
 2026-10-09T11:23:12Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px during review session
 2026-10-09T12:01:33Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports during review session
 2026-10-09T12:14:04Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T12:58:56Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers during review session
