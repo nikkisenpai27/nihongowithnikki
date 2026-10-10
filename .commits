@@ -1,4 +1,3 @@
-2026-10-06T22:42:08Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
 2026-10-06T23:20:05Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
 2026-10-06T23:21:55Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
 2026-10-06T23:51:53Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
@@ -122,3 +121,4 @@ Clamp popover max-width on narrow viewports.
 2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
 
 Add safe-area bottom spacing on mobile views.
+2026-10-10T06:35:35Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
