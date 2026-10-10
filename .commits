@@ -1,4 +1,3 @@
-2026-10-07T05:19:05Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
 2026-10-07T05:32:48Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
 2026-10-07T05:53:57Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
 2026-10-07T06:43:01Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
@@ -122,3 +121,4 @@ Add safe-area bottom spacing on mobile views.
 2026-10-10T13:20:28Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
 2026-10-10T13:49:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
 2026-10-10T14:26:44Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing in client store
+2026-10-10T14:43:23Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
