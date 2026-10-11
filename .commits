@@ -1,4 +1,3 @@
-2026-10-08T16:05:53Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
 2026-10-08T17:00:56Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
 2026-10-08T17:15:48Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
 2026-10-08T17:23:39Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
@@ -120,3 +119,4 @@ Add safe-area bottom spacing on mobile views.
 2026-10-11T20:33:20Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
 2026-10-11T21:15:20Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
 2026-10-11T21:28:18Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
+2026-10-11T21:38:11Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
