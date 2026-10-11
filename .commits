@@ -1,6 +1,3 @@
-2026-10-08T10:44:29Z | fix/mobile-touch-writing-canvas | Merge branch 'fix/mobile-popover-width' into fix/mobile-touch-writing-canvas
-
-Clamp popover max-width on narrow viewports.
 2026-10-08T11:00:10Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
 2026-10-08T13:45:25Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
 2026-10-08T14:55:12Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing for responsive layout
@@ -122,3 +119,4 @@ Add safe-area bottom spacing on mobile views.
 2026-10-11T15:18:07Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
 2026-10-11T16:29:26Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
 2026-10-11T16:53:11Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-11T17:15:10Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (svg-card-templates)
