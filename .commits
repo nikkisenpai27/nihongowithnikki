@@ -1,4 +1,3 @@
-2026-10-09T02:44:35Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
 2026-10-09T02:50:05Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
 2026-10-09T03:13:02Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
 2026-10-09T03:24:27Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
@@ -120,3 +119,4 @@ Add safe-area bottom spacing on mobile views.
 2026-10-12T10:06:17Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
 2026-10-12T10:31:52Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
 2026-10-12T10:52:38Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
+2026-10-12T11:35:08Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
