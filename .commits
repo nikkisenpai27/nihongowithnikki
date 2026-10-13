@@ -1,4 +1,3 @@
-2026-10-10T14:26:44Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing in client store
 2026-10-10T14:43:23Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
 2026-10-10T15:23:08Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
 2026-10-10T15:28:30Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar in client store
@@ -120,3 +119,4 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-13T19:54:36Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
 2026-10-13T20:04:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
 2026-10-13T20:15:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-13T20:37:00Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
