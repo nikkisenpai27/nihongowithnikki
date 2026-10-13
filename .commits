@@ -1,4 +1,3 @@
-2026-10-10T06:19:26Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
 2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
 
 Add safe-area bottom spacing on mobile views.
@@ -122,3 +121,4 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-13T09:41:55Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
 2026-10-13T12:32:17Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
 2026-10-13T13:16:10Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-13T13:54:30Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
