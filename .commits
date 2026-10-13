@@ -1,4 +1,3 @@
-2026-10-10T04:54:47Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
 2026-10-10T05:21:14Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
 2026-10-10T06:19:26Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
 2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
@@ -122,3 +121,4 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-13T09:05:05Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
 2026-10-13T09:16:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
 2026-10-13T09:41:55Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-13T12:32:17Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
