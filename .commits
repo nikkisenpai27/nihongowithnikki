@@ -1,4 +1,3 @@
-2026-10-09T14:33:58Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
 2026-10-09T14:37:06Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for static export
 2026-10-09T16:53:55Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
 2026-10-09T18:44:39Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
@@ -120,3 +119,4 @@ Add safe-area bottom spacing on mobile views.
 2026-10-12T22:23:02Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
 2026-10-12T23:40:28Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
 2026-10-12T23:47:56Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
+2026-10-13T00:09:18Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (svg-card-templates)
