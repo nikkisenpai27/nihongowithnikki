@@ -1,4 +1,3 @@
-2026-10-10T15:23:08Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
 2026-10-10T15:28:30Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar in client store
 2026-10-10T17:10:07Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
 2026-10-10T17:19:46Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
@@ -120,3 +119,4 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-13T20:15:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
 2026-10-13T20:37:00Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
 2026-10-13T20:55:10Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
+2026-10-13T23:44:41Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
