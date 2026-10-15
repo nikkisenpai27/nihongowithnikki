@@ -1,4 +1,3 @@
-2026-10-11T21:57:25Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (svg-card-templates)
 2026-10-11T22:57:26Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
 2026-10-11T23:04:15Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
 2026-10-11T23:12:00Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
@@ -122,3 +121,4 @@ Embed Japanese font fallback stack in SVG export.
 2026-10-15T12:02:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
 2026-10-15T13:23:17Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
 2026-10-15T13:47:46Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-15T14:11:57Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
