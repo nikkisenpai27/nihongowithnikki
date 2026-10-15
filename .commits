@@ -1,4 +1,3 @@
-2026-10-11T10:58:24Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
 2026-10-11T11:12:25Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
 2026-10-11T11:15:15Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
 2026-10-11T11:30:18Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
@@ -120,3 +119,4 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-14T22:42:23Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
 2026-10-14T23:03:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
 2026-10-14T23:21:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-15T00:39:59Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
