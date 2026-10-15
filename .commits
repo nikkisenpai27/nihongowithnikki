@@ -1,59 +1,3 @@
-2026-10-10T02:18:57Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports [N5-N1]
-2026-10-10T02:35:01Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-10T02:50:31Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
-2026-10-10T04:54:47Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
-2026-10-10T05:21:14Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-10T06:19:26Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
-2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
-
-Add safe-area bottom spacing on mobile views.
-2026-10-10T06:35:35Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
-2026-10-10T07:01:16Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
-2026-10-10T07:23:36Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
-2026-10-10T07:31:10Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
-2026-10-10T07:36:09Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
-2026-10-10T09:20:08Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
-2026-10-10T12:15:14Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
-2026-10-10T12:18:14Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar across study views
-2026-10-10T13:20:28Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
-2026-10-10T13:49:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
-2026-10-10T14:26:44Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing in client store
-2026-10-10T14:43:23Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
-2026-10-10T15:23:08Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
-2026-10-10T15:28:30Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar in client store
-2026-10-10T17:10:07Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
-2026-10-10T17:19:46Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
-2026-10-10T18:28:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing with keyboard focus support
-2026-10-10T18:40:49Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
-2026-10-10T19:30:43Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
-2026-10-10T19:45:58Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar with keyboard focus support
-2026-10-10T20:28:12Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets
-2026-10-10T20:57:24Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
-2026-10-10T21:35:13Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
-2026-10-10T21:58:03Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back
-2026-10-10T22:48:41Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
-2026-10-10T23:06:03Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
-2026-10-10T23:18:19Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets [N5-N1]
-2026-10-11T01:27:34Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
-2026-10-11T02:28:45Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
-2026-10-11T02:41:41Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back [N5-N1]
-2026-10-11T03:06:58Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
-2026-10-11T04:11:06Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
-2026-10-11T04:43:17Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets for responsive layout
-2026-10-11T05:03:38Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
-2026-10-11T05:05:04Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
-2026-10-11T05:19:33Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
-2026-10-11T05:58:18Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
-2026-10-11T06:28:07Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
-2026-10-11T06:39:15Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets across study views
-2026-10-11T07:54:25Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
-2026-10-11T08:38:37Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
-2026-10-11T09:01:13Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back across study views
-2026-10-11T10:10:51Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
-2026-10-11T10:28:31Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
-2026-10-11T10:50:12Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets in client store
-2026-10-11T10:58:24Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
-2026-10-11T11:12:25Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
 2026-10-11T11:15:15Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
 2026-10-11T11:30:18Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (svg-card-templates)
 2026-10-11T11:46:09Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
@@ -122,3 +66,59 @@ Add minimalist and classic flashcard SVG themes.
 2026-10-13T07:31:51Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
 2026-10-13T08:31:30Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
 2026-10-13T08:43:40Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
+2026-10-13T09:05:05Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
+2026-10-13T09:16:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-13T09:41:55Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-13T12:32:17Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-13T13:16:10Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-13T13:54:30Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
+2026-10-13T14:39:10Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-13T14:50:17Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-13T15:38:16Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
+2026-10-13T16:13:22Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
+2026-10-13T16:17:14Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-13T17:02:09Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
+2026-10-13T17:25:48Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
+2026-10-13T17:37:12Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-13T19:54:36Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
+2026-10-13T20:04:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
+2026-10-13T20:15:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-13T20:37:00Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
+2026-10-13T20:55:10Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
+2026-10-13T23:44:41Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-13T23:54:47Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
+2026-10-14T00:17:41Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
+2026-10-14T00:26:45Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T00:54:55Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
+2026-10-14T01:33:15Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
+2026-10-14T02:17:31Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T03:15:52Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
+2026-10-14T03:46:50Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
+2026-10-14T04:14:19Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T04:33:54Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
+2026-10-14T06:49:34Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
+2026-10-14T07:03:05Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T07:44:36Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips during review session
+2026-10-14T09:48:45Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility during review session
+2026-10-14T10:34:09Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T10:43:50Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for static export
+2026-10-14T11:20:30Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for static export
+2026-10-14T13:50:48Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T15:01:30Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for static export
+2026-10-14T16:02:12Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for static export
+2026-10-14T17:09:35Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T18:05:03Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
+2026-10-14T18:39:25Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
+2026-10-14T19:48:00Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T20:00:38Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
+2026-10-14T20:06:57Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
+2026-10-14T20:58:07Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T21:16:57Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
+2026-10-14T22:03:55Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
+2026-10-14T22:42:23Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T23:03:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-14T23:21:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-15T00:39:59Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-15T01:24:34Z | feat/flashcard-export-and-print | Merge branch 'fix/export-font-fallback' into feat/flashcard-export-and-print
+
+Embed Japanese font fallback stack in SVG export.
