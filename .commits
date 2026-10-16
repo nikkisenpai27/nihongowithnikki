@@ -1,4 +1,3 @@
-2026-10-13T05:04:32Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
 2026-10-13T06:14:04Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets for responsive layout
 2026-10-13T06:28:33Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
 2026-10-13T07:15:18Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
@@ -120,3 +119,4 @@ Embed Japanese font fallback stack in SVG export.
 2026-10-16T18:02:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
 2026-10-16T18:44:28Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
 2026-10-16T20:31:46Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-16T20:39:29Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
