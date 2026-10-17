@@ -1,4 +1,3 @@
-2026-10-14T16:02:12Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for static export
 2026-10-14T17:09:35Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
 2026-10-14T18:05:03Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
 2026-10-14T18:39:25Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
@@ -122,3 +121,4 @@ Smooth CSS 3D preserve-3d flip transition.
 2026-10-17T19:59:09Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
 2026-10-17T20:07:49Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items for responsive layout
 2026-10-17T20:25:18Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for responsive layout
+2026-10-17T20:25:28Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for responsive layout
