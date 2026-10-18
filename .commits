@@ -1,4 +1,3 @@
-2026-10-14T23:03:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
 2026-10-14T23:21:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
 2026-10-15T00:39:59Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
 2026-10-15T01:24:34Z | feat/flashcard-export-and-print | Merge branch 'fix/export-font-fallback' into feat/flashcard-export-and-print
@@ -122,3 +121,4 @@ Smooth CSS 3D preserve-3d flip transition.
 2026-10-18T01:10:34Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-18T01:26:36Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-18T01:29:44Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items in client store
+2026-10-18T03:17:55Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
