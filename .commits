@@ -1,4 +1,3 @@
-2026-10-16T00:52:02Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
 2026-10-16T00:54:52Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
 2026-10-16T01:39:55Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
 2026-10-16T02:11:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
@@ -120,3 +119,4 @@ Smooth CSS 3D preserve-3d flip transition.
 2026-10-18T16:26:09Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
 2026-10-18T16:50:01Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state with keyboard focus support
 2026-10-18T17:27:21Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session with keyboard focus support
+2026-10-18T18:24:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
