@@ -1,4 +1,3 @@
-2026-10-15T22:45:02Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
 2026-10-16T00:13:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
 2026-10-16T00:52:02Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
 2026-10-16T00:54:52Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
@@ -120,3 +119,4 @@ Smooth CSS 3D preserve-3d flip transition.
 2026-10-18T15:43:35Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode with keyboard focus support
 2026-10-18T15:59:05Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits with keyboard focus support
 2026-10-18T16:26:09Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T16:50:01Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state with keyboard focus support
