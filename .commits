@@ -1,4 +1,3 @@
-2026-10-16T17:35:21Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
 2026-10-16T18:02:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
 2026-10-16T18:44:28Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
 2026-10-16T20:31:46Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
@@ -122,3 +121,4 @@ Allow instant retry of missed quiz questions.
 2026-10-19T12:43:23Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
 2026-10-19T13:01:27Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
 2026-10-19T13:05:05Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions [N5-N1]
+2026-10-19T14:39:03Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
