@@ -1,4 +1,3 @@
-2026-10-16T17:09:31Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
 2026-10-16T17:26:29Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
 2026-10-16T17:35:21Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
 2026-10-16T18:02:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
@@ -122,3 +121,4 @@ Smooth CSS 3D preserve-3d flip transition.
 Allow instant retry of missed quiz questions.
 2026-10-19T11:42:48Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items [N5-N1]
 2026-10-19T12:43:23Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
+2026-10-19T13:01:27Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
