@@ -1,60 +1,3 @@
-2026-10-14T23:03:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
-2026-10-14T23:21:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
-2026-10-15T00:39:59Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
-2026-10-15T01:24:34Z | feat/flashcard-export-and-print | Merge branch 'fix/export-font-fallback' into feat/flashcard-export-and-print
-
-Embed Japanese font fallback stack in SVG export.
-2026-10-15T03:25:25Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
-2026-10-15T04:05:13Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
-2026-10-15T04:55:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets for responsive layout
-2026-10-15T05:50:48Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
-2026-10-15T05:55:32Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
-2026-10-15T06:17:42Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
-2026-10-15T06:22:31Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
-2026-10-15T06:30:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
-2026-10-15T07:17:12Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets across study views
-2026-10-15T07:37:51Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
-2026-10-15T09:22:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
-2026-10-15T10:15:10Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back across study views
-2026-10-15T11:27:46Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-15T12:02:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
-2026-10-15T13:23:17Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
-2026-10-15T13:47:46Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-15T14:11:57Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
-2026-10-15T17:00:24Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
-2026-10-15T17:23:09Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-15T18:06:48Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
-2026-10-15T18:12:57Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
-2026-10-15T20:00:38Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-15T20:32:53Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
-2026-10-15T22:16:44Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
-2026-10-15T22:17:43Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-15T22:31:46Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
-2026-10-15T22:45:02Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
-2026-10-16T00:13:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-16T00:52:02Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
-2026-10-16T00:54:52Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
-2026-10-16T01:39:55Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-16T02:11:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
-2026-10-16T02:34:52Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
-2026-10-16T02:41:41Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-16T02:53:53Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
-2026-10-16T04:35:50Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
-2026-10-16T04:38:32Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-16T05:39:07Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
-2026-10-16T05:41:32Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
-2026-10-16T06:12:04Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-16T06:26:55Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips during review session
-2026-10-16T08:10:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility during review session
-2026-10-16T08:28:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-16T09:18:30Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for static export
-2026-10-16T09:29:31Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for static export
-2026-10-16T09:46:46Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-16T09:56:30Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for static export
-2026-10-16T10:39:21Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for static export
-2026-10-16T11:11:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-16T14:17:54Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
-2026-10-16T14:52:57Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
 2026-10-16T15:05:24Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
 2026-10-16T15:22:51Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
 2026-10-16T17:09:31Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
@@ -122,3 +65,60 @@ Smooth CSS 3D preserve-3d flip transition.
 2026-10-18T01:10:34Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-18T01:26:36Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-18T01:29:44Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items in client store
+2026-10-18T03:17:55Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
+2026-10-18T03:28:31Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session
+2026-10-18T03:33:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T03:45:51Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
+2026-10-18T04:07:41Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
+2026-10-18T04:35:59Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T05:41:52Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
+2026-10-18T06:03:28Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
+2026-10-18T06:11:02Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T06:16:06Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for responsive layout
+2026-10-18T07:01:04Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for responsive layout
+2026-10-18T07:19:33Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T07:51:28Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state for responsive layout
+2026-10-18T10:14:31Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session for responsive layout
+2026-10-18T10:38:55Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T10:55:52Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
+2026-10-18T11:16:10Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
+2026-10-18T11:16:35Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T11:42:54Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
+2026-10-18T11:53:52Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
+2026-10-18T12:24:51Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T13:06:37Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
+2026-10-18T14:15:03Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits in client store
+2026-10-18T14:21:57Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T14:42:59Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state in client store
+2026-10-18T14:44:18Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session in client store
+2026-10-18T14:59:47Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T15:43:35Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode with keyboard focus support
+2026-10-18T15:59:05Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits with keyboard focus support
+2026-10-18T16:26:09Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T16:50:01Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state with keyboard focus support
+2026-10-18T17:27:21Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session with keyboard focus support
+2026-10-18T18:24:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T19:26:05Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode during review session
+2026-10-18T19:37:24Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits during review session
+2026-10-18T19:49:25Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-18T19:52:12Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state during review session
+2026-10-18T20:18:01Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session during review session
+2026-10-18T21:12:25Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-18T22:15:54Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for static export
+2026-10-18T22:19:21Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for static export
+2026-10-18T23:19:22Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-19T02:29:25Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state for static export
+2026-10-19T03:01:02Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session for static export
+2026-10-19T04:23:02Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-19T04:39:17Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode
+2026-10-19T05:51:26Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits
+2026-10-19T07:05:29Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-19T07:08:09Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
+2026-10-19T07:26:25Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session
+2026-10-19T08:41:32Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
+2026-10-19T08:58:36Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
+2026-10-19T09:24:00Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
+2026-10-19T09:57:42Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
+2026-10-19T11:40:02Z | feat/quiz-adaptive-difficulty | Merge branch 'feat/quiz-mistake-retry' into feat/quiz-adaptive-difficulty
+
+Allow instant retry of missed quiz questions.
