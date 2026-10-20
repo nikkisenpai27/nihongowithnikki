@@ -1,4 +1,3 @@
-2026-10-17T06:14:54Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
 2026-10-17T08:18:34Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back in client store
 2026-10-17T09:06:28Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
 2026-10-17T10:01:34Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
@@ -120,3 +119,4 @@ Allow instant retry of missed quiz questions.
 2026-10-20T02:43:14Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-20T04:05:09Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-20T04:35:26Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T06:11:22Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
