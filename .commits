@@ -1,4 +1,3 @@
-2026-10-17T10:01:34Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
 2026-10-17T11:00:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets with keyboard focus support
 2026-10-17T11:25:05Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
 2026-10-17T11:36:22Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
@@ -120,3 +119,4 @@ Allow instant retry of missed quiz questions.
 2026-10-20T06:11:22Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
 2026-10-20T06:35:30Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits in client store
 2026-10-20T08:57:21Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T09:12:45Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state in client store
