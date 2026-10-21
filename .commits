@@ -1,4 +1,3 @@
-2026-10-18T01:06:16Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions across study views
 2026-10-18T01:10:34Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-18T01:26:36Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-18T01:29:44Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items in client store
@@ -120,3 +119,4 @@ Allow instant retry of missed quiz questions.
 2026-10-21T07:19:31Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
 2026-10-21T11:04:16Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
 2026-10-21T11:07:45Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
+2026-10-21T11:36:28Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
