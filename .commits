@@ -1,59 +1,3 @@
-2026-10-16T21:45:38Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
-2026-10-16T21:54:38Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
-2026-10-16T22:49:55Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
-2026-10-16T22:54:40Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
-2026-10-16T23:28:50Z | feat/flashcard-export-and-print | Merge branch 'style/flashcard-flip-3d' into feat/flashcard-export-and-print
-
-Smooth CSS 3D preserve-3d flip transition.
-2026-10-16T23:46:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
-2026-10-16T23:50:21Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
-2026-10-17T00:06:07Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
-2026-10-17T00:45:28Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
-2026-10-17T00:54:28Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets across study views
-2026-10-17T02:03:21Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
-2026-10-17T02:27:23Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
-2026-10-17T03:09:50Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back across study views
-2026-10-17T03:17:39Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
-2026-10-17T03:23:33Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
-2026-10-17T04:59:52Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets in client store
-2026-10-17T05:32:23Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
-2026-10-17T06:14:54Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
-2026-10-17T08:18:34Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back in client store
-2026-10-17T09:06:28Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
-2026-10-17T10:01:34Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
-2026-10-17T11:00:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets with keyboard focus support
-2026-10-17T11:25:05Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
-2026-10-17T11:36:22Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
-2026-10-17T12:00:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back with keyboard focus support
-2026-10-17T12:57:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
-2026-10-17T13:25:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
-2026-10-17T13:57:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets during review session
-2026-10-17T14:13:16Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
-2026-10-17T14:14:13Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
-2026-10-17T14:30:27Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back during review session
-2026-10-17T15:14:17Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items
-2026-10-17T15:30:31Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode
-2026-10-17T15:45:29Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits
-2026-10-17T16:03:37Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions
-2026-10-17T16:09:11Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
-2026-10-17T16:30:41Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session
-2026-10-17T16:36:49Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items [N5-N1]
-2026-10-17T17:30:34Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
-2026-10-17T17:50:31Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
-2026-10-17T19:09:08Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions [N5-N1]
-2026-10-17T19:15:58Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
-2026-10-17T19:59:09Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
-2026-10-17T20:07:49Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items for responsive layout
-2026-10-17T20:25:18Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for responsive layout
-2026-10-17T20:25:28Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for responsive layout
-2026-10-17T20:26:16Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions for responsive layout
-2026-10-17T20:52:59Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state for responsive layout
-2026-10-17T21:45:31Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session for responsive layout
-2026-10-17T22:12:42Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items across study views
-2026-10-17T22:30:21Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
-2026-10-17T23:36:19Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
-2026-10-18T01:06:16Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions across study views
-2026-10-18T01:10:34Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-18T01:26:36Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-18T01:29:44Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items in client store
 2026-10-18T03:17:55Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
@@ -122,3 +66,59 @@ Allow instant retry of missed quiz questions.
 2026-10-19T15:43:09Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items for responsive layout
 2026-10-19T15:46:50Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for responsive layout
 2026-10-19T16:06:34Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for responsive layout
+2026-10-19T16:53:39Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
+2026-10-19T17:32:25Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-19T17:41:55Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
+2026-10-19T18:33:25Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
+2026-10-19T18:34:53Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-19T20:24:36Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for responsive layout
+2026-10-19T21:01:35Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for responsive layout
+2026-10-19T22:06:04Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T00:29:54Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state for responsive layout
+2026-10-20T01:12:40Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session for responsive layout
+2026-10-20T02:12:02Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T02:18:36Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
+2026-10-20T02:31:13Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
+2026-10-20T02:35:47Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T02:43:14Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
+2026-10-20T04:05:09Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
+2026-10-20T04:35:26Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T06:11:22Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
+2026-10-20T06:35:30Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits in client store
+2026-10-20T08:57:21Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T09:12:45Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state in client store
+2026-10-20T09:37:59Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session in client store
+2026-10-20T09:59:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T10:20:51Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode with keyboard focus support
+2026-10-20T10:55:38Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits with keyboard focus support
+2026-10-20T11:01:27Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T13:43:39Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state with keyboard focus support
+2026-10-20T13:45:13Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session with keyboard focus support
+2026-10-20T14:41:00Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T15:54:16Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode during review session
+2026-10-20T16:27:54Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits during review session
+2026-10-20T17:14:47Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T17:57:29Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state during review session
+2026-10-20T18:16:14Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session during review session
+2026-10-20T18:27:07Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T18:44:43Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode for static export
+2026-10-20T20:00:48Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits for static export
+2026-10-20T20:01:00Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-20T20:38:46Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state for static export
+2026-10-20T21:16:09Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session for static export
+2026-10-20T22:17:32Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-20T22:18:06Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode
+2026-10-20T23:32:46Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits
+2026-10-20T23:55:50Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-21T01:20:49Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state
+2026-10-21T05:18:29Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session
+2026-10-21T05:20:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-21T05:49:18Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode [N5-N1]
+2026-10-21T06:33:23Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits [N5-N1]
+2026-10-21T07:19:31Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
+2026-10-21T11:04:16Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
+2026-10-21T11:07:45Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
+2026-10-21T11:36:28Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
+2026-10-21T12:11:06Z | feat/quiz-adaptive-difficulty | Merge branch 'feat/quiz-streak-combo' into feat/quiz-adaptive-difficulty
+
+Track answer streaks and XP bonus multipliers.
