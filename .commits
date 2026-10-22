@@ -1,4 +1,3 @@
-2026-10-18T14:21:57Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-mistake-retry)
 2026-10-18T14:42:59Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state in client store
 2026-10-18T14:44:18Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session in client store
 2026-10-18T14:59:47Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
@@ -122,3 +121,4 @@ Track answer streaks and XP bonus multipliers.
 2026-10-22T04:29:32Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state across study views
 2026-10-22T04:46:31Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-22T06:03:42Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-option-shuffle)
+2026-10-22T06:17:13Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
