@@ -1,4 +1,3 @@
-2026-10-18T11:53:52Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session across study views
 2026-10-18T12:24:51Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-mistake-retry)
 2026-10-18T13:06:37Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode in client store
 2026-10-18T14:15:03Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits in client store
@@ -122,3 +121,4 @@ Track answer streaks and XP bonus multipliers.
 2026-10-22T00:10:49Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-option-shuffle)
 2026-10-22T01:04:18Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
 2026-10-22T01:34:34Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
+2026-10-22T03:36:36Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-option-shuffle)
