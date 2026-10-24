@@ -1,4 +1,3 @@
-2026-10-20T09:59:52Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-streak-combo)
 2026-10-20T10:20:51Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode with keyboard focus support
 2026-10-20T10:55:38Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits with keyboard focus support
 2026-10-20T11:01:27Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-streak-combo)
@@ -122,3 +121,4 @@ Ensure deterministic distractor uniqueness.
 2026-10-23T22:47:54Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits during review session
 2026-10-23T23:31:16Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions during review session
 2026-10-24T01:30:09Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state during review session
+2026-10-24T03:24:20Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session during review session
