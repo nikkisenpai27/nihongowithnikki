@@ -1,6 +1,3 @@
-2026-10-21T12:11:06Z | feat/quiz-adaptive-difficulty | Merge branch 'feat/quiz-streak-combo' into feat/quiz-adaptive-difficulty
-
-Track answer streaks and XP bonus multipliers.
 2026-10-21T12:43:28Z | feat/quiz-adaptive-difficulty | refactor(quiz): separate question generator from UI state [N5-N1]
 2026-10-21T13:14:58Z | feat/quiz-adaptive-difficulty | fix(quiz): reset timer cleanly when restarting quiz session [N5-N1]
 2026-10-21T13:28:07Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items for responsive layout
@@ -122,3 +119,4 @@ Ensure deterministic distractor uniqueness.
 2026-10-24T20:13:04Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
 2026-10-24T20:13:36Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-24T20:15:48Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
+2026-10-24T20:36:19Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter across study views
