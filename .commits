@@ -1,4 +1,3 @@
-2026-10-22T00:10:49Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items (quiz-option-shuffle)
 2026-10-22T01:04:18Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
 2026-10-22T01:34:34Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
 2026-10-22T03:36:36Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions (quiz-option-shuffle)
@@ -120,3 +119,4 @@ Ensure deterministic distractor uniqueness.
 2026-10-25T07:22:52Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-25T07:35:22Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-cross-links)
 2026-10-25T07:45:13Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter across study views
+2026-10-25T09:49:35Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage across study views
