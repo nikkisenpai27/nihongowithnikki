@@ -1,4 +1,3 @@
-2026-10-23T04:24:38Z | feat/quiz-adaptive-difficulty | feat(quiz): build retry queue from missed JLPT quiz items across study views
 2026-10-23T04:27:49Z | feat/quiz-adaptive-difficulty | fix(quiz): prevent duplicate distractor choices in 4-option mode across study views
 2026-10-23T04:47:48Z | feat/quiz-adaptive-difficulty | feat(quiz): award combo streak XP bonus on consecutive hits across study views
 2026-10-23T04:59:22Z | feat/quiz-adaptive-difficulty | style(quiz): animate progress bar smoothly between questions across study views
@@ -120,3 +119,4 @@ Link related N1 and N2 grammar patterns.
 2026-10-26T13:04:17Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
 2026-10-26T13:37:53Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
 2026-10-26T13:48:08Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage [N5-N1]
+2026-10-26T14:35:04Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
