@@ -1,4 +1,3 @@
-2026-10-25T03:30:35Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
 2026-10-25T04:45:54Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
 2026-10-25T04:51:16Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-cross-links)
 2026-10-25T06:14:03Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
@@ -122,3 +121,4 @@ Normalize full-width tilde in grammar search.
 2026-10-28T08:27:48Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-28T09:28:24Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
 2026-10-28T10:10:50Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
+2026-10-28T10:22:59Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
