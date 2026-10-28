@@ -1,4 +1,3 @@
-2026-10-24T22:56:13Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently
 2026-10-24T22:59:37Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail
 2026-10-25T00:26:45Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-cross-links)
 2026-10-25T00:42:10Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter [N5-N1]
@@ -122,3 +121,4 @@ Link related N1 and N2 grammar patterns.
 
 Normalize full-width tilde in grammar search.
 2026-10-28T05:23:50Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently [N5-N1]
+2026-10-28T06:32:30Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail [N5-N1]
