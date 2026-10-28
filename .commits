@@ -1,4 +1,3 @@
-2026-10-24T20:13:04Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
 2026-10-24T20:13:36Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-24T20:15:48Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
 2026-10-24T20:36:19Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter across study views
@@ -120,3 +119,4 @@ Link related N1 and N2 grammar patterns.
 2026-10-27T23:43:26Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
 2026-10-28T01:28:58Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently [N5-N1]
 2026-10-28T01:38:43Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail [N5-N1]
+2026-10-28T03:13:22Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
