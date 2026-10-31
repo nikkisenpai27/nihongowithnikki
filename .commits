@@ -1,4 +1,3 @@
-2026-10-27T16:19:10Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
 2026-10-27T16:49:24Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for static export
 2026-10-27T17:41:38Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for static export
 2026-10-27T18:37:12Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
@@ -122,3 +121,4 @@ Apply consistent JLPT tier badge colors.
 2026-10-31T02:41:37Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for static export
 2026-10-31T04:46:27Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut
 2026-10-31T07:29:11Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-10-31T08:33:52Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
