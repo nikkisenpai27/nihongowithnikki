@@ -1,4 +1,3 @@
-2026-10-28T08:27:48Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-28T09:28:24Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
 2026-10-28T10:10:50Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
 2026-10-28T10:22:59Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
@@ -120,3 +119,4 @@ Apply consistent JLPT tier badge colors.
 2026-10-31T23:00:32Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
 2026-11-01T00:40:24Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
 2026-11-01T01:07:18Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
+2026-11-01T01:33:13Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
