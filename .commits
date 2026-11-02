@@ -1,4 +1,3 @@
-2026-10-30T13:12:49Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting in client store
 2026-10-30T13:53:29Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently in client store
 2026-10-30T14:34:04Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail in client store
 2026-10-30T15:12:05Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns with keyboard focus support
@@ -120,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-02T16:51:19Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
 2026-11-02T17:44:56Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
 2026-11-02T19:05:10Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
+2026-11-02T19:06:53Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
