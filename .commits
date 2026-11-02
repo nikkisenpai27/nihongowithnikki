@@ -1,6 +1,3 @@
-2026-10-29T20:44:29Z | feat/jlpt-n1-grammar-nuances | Merge branch 'style/grammar-badge-colors' into feat/jlpt-n1-grammar-nuances
-
-Apply consistent JLPT tier badge colors.
 2026-10-29T20:44:54Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
 2026-10-29T21:08:25Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting for responsive layout
 2026-10-29T21:29:33Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
@@ -122,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-02T07:11:53Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
 2026-11-02T07:55:00Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars [N5-N1]
 2026-11-02T08:27:34Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
+2026-11-02T09:08:38Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
