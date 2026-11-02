@@ -1,4 +1,3 @@
-2026-10-29T21:08:25Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting for responsive layout
 2026-10-29T21:29:33Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
 2026-10-29T23:39:24Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
 2026-10-30T00:11:19Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
@@ -120,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-02T08:27:34Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
 2026-11-02T09:08:38Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
 2026-11-02T09:59:31Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
+2026-11-02T10:15:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
