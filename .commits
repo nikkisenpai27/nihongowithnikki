@@ -1,4 +1,3 @@
-2026-10-31T13:47:57Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
 2026-10-31T13:52:58Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
 2026-10-31T14:09:16Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
 2026-10-31T14:21:20Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
@@ -120,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-03T21:34:19Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
 2026-11-03T21:52:41Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
 2026-11-03T23:15:02Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
+2026-11-03T23:45:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
