@@ -1,4 +1,3 @@
-2026-10-31T07:29:11Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
 2026-10-31T08:33:52Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
 2026-10-31T10:17:58Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars
 2026-10-31T10:22:44Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
@@ -120,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-03T14:34:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
 2026-11-03T16:20:44Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
 2026-11-03T16:27:54Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
+2026-11-03T18:21:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
