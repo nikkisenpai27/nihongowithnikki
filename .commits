@@ -1,4 +1,3 @@
-2026-10-31T14:09:16Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
 2026-10-31T14:21:20Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
 2026-10-31T15:16:34Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
 2026-10-31T15:24:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
@@ -120,3 +119,4 @@ Add configurable daily review target widget.
 2026-11-03T23:15:02Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
 2026-11-03T23:45:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
 2026-11-04T00:28:07Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-11-04T01:02:42Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
