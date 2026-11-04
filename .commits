@@ -1,4 +1,3 @@
-2026-10-31T20:00:54Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
 2026-10-31T20:02:22Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut in client store
 2026-10-31T20:20:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
 2026-10-31T20:26:46Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
@@ -122,3 +121,4 @@ Add configurable daily review target widget.
 2026-11-04T04:33:06Z | style/dashboard-progress-charts | Merge branch 'style/heatmap-palette' into style/dashboard-progress-charts
 
 Harmonize streak calendar colors across themes.
+2026-11-04T04:38:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
