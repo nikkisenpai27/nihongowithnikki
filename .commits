@@ -1,4 +1,3 @@
-2026-10-31T20:20:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
 2026-10-31T20:26:46Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
 2026-10-31T21:17:11Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars in client store
 2026-10-31T22:39:37Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
@@ -122,3 +121,4 @@ Add configurable daily review target widget.
 Harmonize streak calendar colors across themes.
 2026-11-04T04:38:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
 2026-11-04T04:38:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
+2026-11-04T05:15:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
