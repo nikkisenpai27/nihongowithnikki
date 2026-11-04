@@ -1,4 +1,3 @@
-2026-11-01T01:07:18Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
 2026-11-01T01:33:13Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
 2026-11-01T03:07:18Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
 2026-11-01T04:12:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
@@ -122,3 +121,4 @@ Harmonize streak calendar colors across themes.
 2026-11-04T07:04:48Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
 2026-11-04T07:14:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
 2026-11-04T07:40:27Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
+2026-11-04T08:28:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
