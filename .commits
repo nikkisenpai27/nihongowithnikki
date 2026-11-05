@@ -1,55 +1,3 @@
-2026-11-01T03:07:18Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T04:12:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
-2026-11-01T04:43:32Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
-2026-11-01T04:48:14Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T04:49:07Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
-2026-11-01T06:32:31Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
-2026-11-01T06:48:01Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T06:50:03Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
-2026-11-01T07:27:25Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
-2026-11-01T07:54:51Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T08:04:15Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
-2026-11-01T08:05:23Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
-2026-11-01T08:07:26Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T08:08:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
-2026-11-01T08:16:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
-2026-11-01T09:06:25Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T09:22:11Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
-2026-11-01T10:35:56Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
-2026-11-01T10:38:37Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T11:08:27Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
-2026-11-01T11:12:07Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
-2026-11-01T11:17:39Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T12:03:27Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
-2026-11-01T12:30:24Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
-2026-11-01T13:10:05Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T13:24:34Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
-2026-11-01T14:30:56Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
-2026-11-01T15:49:18Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T16:04:44Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
-2026-11-01T17:10:11Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
-2026-11-01T18:10:27Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T18:33:31Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
-2026-11-01T20:51:45Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
-2026-11-01T20:53:46Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T21:01:28Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
-2026-11-01T21:24:12Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
-2026-11-01T21:55:16Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-01T22:56:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
-2026-11-01T23:19:49Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
-2026-11-01T23:31:51Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-01T23:34:13Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
-2026-11-02T00:04:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
-2026-11-02T01:26:50Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
-2026-11-02T01:27:20Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
-2026-11-02T01:56:10Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
-2026-11-02T02:20:54Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (dashboard-daily-goal)
-2026-11-02T02:25:13Z | style/dashboard-progress-charts | Merge branch 'feat/dashboard-daily-goal' into style/dashboard-progress-charts
-
-Add configurable daily review target widget.
-2026-11-02T04:28:17Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut [N5-N1]
-2026-11-02T04:36:00Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
-2026-11-02T07:11:53Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
 2026-11-02T07:55:00Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars [N5-N1]
 2026-11-02T08:27:34Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
 2026-11-02T09:08:38Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
@@ -122,3 +70,55 @@ Harmonize streak calendar colors across themes.
 2026-11-04T07:40:27Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
 2026-11-04T08:28:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
 2026-11-04T09:04:37Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
+2026-11-04T11:14:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T11:43:38Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
+2026-11-04T13:20:51Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
+2026-11-04T13:27:01Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-04T15:39:12Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
+2026-11-04T18:31:51Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
+2026-11-04T18:41:04Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T18:57:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
+2026-11-04T19:06:58Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
+2026-11-04T19:43:11Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-04T19:47:32Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
+2026-11-04T23:02:42Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
+2026-11-04T23:02:47Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T23:17:19Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
+2026-11-05T01:29:04Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
+2026-11-05T01:50:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T02:55:59Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
+2026-11-05T02:58:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
+2026-11-05T03:53:24Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T04:09:55Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
+2026-11-05T05:33:00Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
+2026-11-05T05:46:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T06:33:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
+2026-11-05T07:13:58Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
+2026-11-05T07:33:34Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T07:55:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
+2026-11-05T08:24:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
+2026-11-05T08:50:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T09:02:39Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
+2026-11-05T09:24:16Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
+2026-11-05T09:39:20Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T11:53:40Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
+2026-11-05T12:06:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
+2026-11-05T12:30:02Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T13:57:14Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
+2026-11-05T15:03:11Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
+2026-11-05T15:21:48Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T15:28:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-11-05T18:09:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
+2026-11-05T18:15:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T19:11:20Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
+2026-11-05T19:37:46Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
+2026-11-05T20:46:19Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T21:13:46Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
+2026-11-05T21:52:03Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
+2026-11-05T22:08:59Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T22:41:23Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
+2026-11-05T22:52:53Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
+2026-11-05T23:11:30Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T23:15:37Z | style/dashboard-progress-charts | Merge branch 'fix/chart-resize-observer' into style/dashboard-progress-charts
+
+Prevent Recharts overflow on sidebar toggle.
