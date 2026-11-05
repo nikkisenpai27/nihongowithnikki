@@ -1,4 +1,3 @@
-2026-11-01T12:30:24Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
 2026-11-01T13:10:05Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
 2026-11-01T13:24:34Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
 2026-11-01T14:30:56Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
@@ -122,3 +121,4 @@ Harmonize streak calendar colors across themes.
 2026-11-05T05:33:00Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
 2026-11-05T05:46:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
 2026-11-05T06:33:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
+2026-11-05T07:13:58Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
