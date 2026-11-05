@@ -1,4 +1,3 @@
-2026-11-01T21:01:28Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
 2026-11-01T21:24:12Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
 2026-11-01T21:55:16Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (dashboard-daily-goal)
 2026-11-01T22:56:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
@@ -122,3 +121,4 @@ Harmonize streak calendar colors across themes.
 2026-11-05T11:53:40Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
 2026-11-05T12:06:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
 2026-11-05T12:30:02Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T13:57:14Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
