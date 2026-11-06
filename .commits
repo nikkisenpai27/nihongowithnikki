@@ -1,4 +1,3 @@
-2026-11-02T15:02:03Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
 2026-11-02T16:26:38Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
 2026-11-02T16:44:42Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
 2026-11-02T16:51:19Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
@@ -122,3 +121,4 @@ Prevent Recharts overflow on sidebar toggle.
 2026-11-06T07:54:31Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars across study views
 2026-11-06T08:23:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
 2026-11-06T08:36:36Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
+2026-11-06T08:41:07Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut in client store
