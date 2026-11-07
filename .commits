@@ -1,4 +1,3 @@
-2026-11-04T05:15:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
 2026-11-04T05:17:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
 2026-11-04T05:19:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
 2026-11-04T07:04:48Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
@@ -120,3 +119,4 @@ Prevent Recharts overflow on sidebar toggle.
 2026-11-07T19:17:34Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-json-backup)
 2026-11-07T19:29:14Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging [N5-N1]
 2026-11-07T19:30:47Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA [N5-N1]
+2026-11-07T20:04:35Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-json-backup)
