@@ -1,4 +1,3 @@
-2026-11-05T12:06:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
 2026-11-05T12:30:02Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
 2026-11-05T13:57:14Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
 2026-11-05T15:03:11Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
@@ -120,3 +119,4 @@ Prevent Recharts overflow on sidebar toggle.
 2026-11-08T22:34:12Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for static export
 2026-11-08T22:34:53Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for static export
 2026-11-08T23:39:29Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-json-backup)
+2026-11-08T23:52:31Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging
