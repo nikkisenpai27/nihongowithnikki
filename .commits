@@ -1,6 +1,3 @@
-2026-11-05T23:15:37Z | style/dashboard-progress-charts | Merge branch 'fix/chart-resize-observer' into style/dashboard-progress-charts
-
-Prevent Recharts overflow on sidebar toggle.
 2026-11-06T00:03:59Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
 2026-11-06T00:15:22Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
 2026-11-06T05:04:37Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
@@ -122,3 +119,4 @@ Prevent Recharts overflow on sidebar toggle.
 
 Add one-click study progress JSON export/import.
 2026-11-09T08:31:00Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON [N5-N1]
+2026-11-09T09:10:33Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging [N5-N1]
