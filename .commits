@@ -1,4 +1,3 @@
-2026-11-05T23:11:30Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
 2026-11-05T23:15:37Z | style/dashboard-progress-charts | Merge branch 'fix/chart-resize-observer' into style/dashboard-progress-charts
 
 Prevent Recharts overflow on sidebar toggle.
@@ -122,3 +121,4 @@ Prevent Recharts overflow on sidebar toggle.
 2026-11-09T07:20:04Z | feat/drive-study-notes-sync | Merge branch 'feat/drive-json-backup' into feat/drive-study-notes-sync
 
 Add one-click study progress JSON export/import.
+2026-11-09T08:31:00Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON [N5-N1]
