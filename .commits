@@ -1,4 +1,3 @@
-2026-11-05T15:21:48Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
 2026-11-05T15:28:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
 2026-11-05T18:09:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
 2026-11-05T18:15:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
@@ -120,3 +119,4 @@ Prevent Recharts overflow on sidebar toggle.
 2026-11-08T23:59:45Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA
 2026-11-09T00:13:59Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-json-backup)
 2026-11-09T00:19:33Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully
+2026-11-09T01:28:38Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes
