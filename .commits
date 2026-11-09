@@ -1,4 +1,3 @@
-2026-11-06T05:04:37Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
 2026-11-06T05:56:55Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
 2026-11-06T05:57:13Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
 2026-11-06T06:13:49Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
@@ -120,3 +119,4 @@ Add one-click study progress JSON export/import.
 2026-11-09T09:10:33Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging [N5-N1]
 2026-11-09T09:28:41Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA [N5-N1]
 2026-11-09T10:24:40Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component [N5-N1]
+2026-11-09T10:26:20Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
