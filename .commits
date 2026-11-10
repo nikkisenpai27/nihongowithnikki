@@ -1,4 +1,3 @@
-2026-11-06T17:08:23Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
 2026-11-06T17:36:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for static export
 2026-11-06T18:32:48Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
 2026-11-06T19:59:30Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
@@ -120,3 +119,4 @@ Add one-click study progress JSON export/import.
 2026-11-10T09:01:44Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging in client store
 2026-11-10T11:05:46Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA in client store
 2026-11-10T11:34:09Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-10T12:12:41Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully in client store
