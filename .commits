@@ -1,4 +1,3 @@
-2026-11-06T09:27:29Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
 2026-11-06T09:49:07Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
 2026-11-06T09:49:14Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut with keyboard focus support
 2026-11-06T09:58:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
@@ -120,3 +119,4 @@ Add one-click study progress JSON export/import.
 2026-11-09T18:26:11Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
 2026-11-09T20:17:33Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
 2026-11-09T20:31:45Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
+2026-11-10T00:41:13Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
