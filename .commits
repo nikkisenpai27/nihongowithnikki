@@ -1,4 +1,3 @@
-2026-11-07T15:01:27Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component for responsive layout
 2026-11-07T15:10:07Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for responsive layout
 2026-11-07T15:48:42Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for responsive layout
 2026-11-07T16:20:29Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON across study views
@@ -120,3 +119,4 @@ Add one-click study progress JSON export/import.
 2026-11-11T02:28:50Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for static export
 2026-11-11T03:33:41Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
 2026-11-11T03:48:42Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging
+2026-11-11T04:45:47Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA
