@@ -1,4 +1,3 @@
-2026-11-08T11:09:35Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging in client store
 2026-11-08T11:38:27Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA in client store
 2026-11-08T12:16:32Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-json-backup)
 2026-11-08T13:03:33Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully in client store
@@ -122,3 +121,4 @@ Improve empty deck onboarding prompt.
 2026-11-11T18:28:16Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON across study views
 2026-11-11T18:31:37Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
 2026-11-11T18:34:45Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA across study views
+2026-11-11T18:44:01Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component across study views
