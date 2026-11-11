@@ -1,4 +1,3 @@
-2026-11-08T01:25:16Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for responsive layout
 2026-11-08T02:32:35Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for responsive layout
 2026-11-08T03:26:43Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-json-backup)
 2026-11-08T03:45:33Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
@@ -122,3 +121,4 @@ Add one-click study progress JSON export/import.
 Improve empty deck onboarding prompt.
 2026-11-11T14:10:23Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
 2026-11-11T14:20:09Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
+2026-11-11T15:07:38Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON for responsive layout
