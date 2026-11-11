@@ -1,4 +1,3 @@
-2026-11-07T21:18:09Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-json-backup)
 2026-11-07T23:49:20Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
 2026-11-08T00:05:37Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
 2026-11-08T00:54:16Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-json-backup)
@@ -120,3 +119,4 @@ Add one-click study progress JSON export/import.
 2026-11-11T10:12:10Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
 2026-11-11T10:43:44Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
 2026-11-11T11:49:29Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
+2026-11-11T11:57:18Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
