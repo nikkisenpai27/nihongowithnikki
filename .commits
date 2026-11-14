@@ -1,4 +1,3 @@
-2026-11-11T09:32:52Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
 2026-11-11T10:09:22Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
 2026-11-11T10:11:24Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
 2026-11-11T10:12:10Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
@@ -122,3 +121,4 @@ Extract reusable deck action menu component.
 2026-11-14T09:38:20Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration [N5-N1]
 2026-11-14T09:43:12Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks [N5-N1]
 2026-11-14T10:40:48Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (basepath-image-urls)
+2026-11-14T10:49:22Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest [N5-N1]
