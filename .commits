@@ -1,4 +1,3 @@
-2026-11-13T03:48:36Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON across study views
 2026-11-13T04:15:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
 2026-11-13T04:44:52Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA across study views
 2026-11-13T05:07:50Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component across study views
@@ -120,3 +119,4 @@ Route static image assets consistently via asset.ts.
 2026-11-16T10:15:39Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks across study views
 2026-11-16T11:12:45Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
 2026-11-16T11:30:55Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest across study views
+2026-11-16T11:54:46Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
