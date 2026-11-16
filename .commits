@@ -1,4 +1,3 @@
-2026-11-12T23:17:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
 2026-11-12T23:30:21Z | feat/drive-study-notes-sync | Merge branch 'refactor/drive-card-actions' into feat/drive-study-notes-sync
 
 Extract reusable deck action menu component.
@@ -122,3 +121,4 @@ Route static image assets consistently via asset.ts.
 2026-11-16T07:54:52Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
 2026-11-16T08:30:59Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
 2026-11-16T08:51:47Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
+2026-11-16T08:56:55Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
