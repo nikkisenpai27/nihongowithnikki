@@ -1,4 +1,3 @@
-2026-11-14T13:47:06Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (basepath-image-urls)
 2026-11-14T13:47:30Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
 2026-11-14T14:26:30Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
 2026-11-14T14:27:00Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (basepath-image-urls)
@@ -122,3 +121,4 @@ Trim unused font weights from layout metadata.
 2026-11-17T12:20:50Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
 2026-11-17T12:29:30Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for responsive layout
 2026-11-17T13:01:19Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
+2026-11-17T16:10:33Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
