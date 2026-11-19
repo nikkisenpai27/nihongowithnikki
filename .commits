@@ -1,4 +1,3 @@
-2026-11-16T02:27:07Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
 2026-11-16T03:43:32Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for responsive layout
 2026-11-16T04:06:28Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
 2026-11-16T04:30:29Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
@@ -122,3 +121,4 @@ Resolve minor hook dependency lint warnings.
 2026-11-19T14:06:50Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for responsive layout
 2026-11-19T16:57:13Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
 2026-11-19T17:09:40Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
+2026-11-19T17:15:47Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper across study views
