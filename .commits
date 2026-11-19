@@ -1,4 +1,3 @@
-2026-11-16T07:40:07Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
 2026-11-16T07:44:11Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for responsive layout
 2026-11-16T07:54:52Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
 2026-11-16T08:30:59Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
@@ -122,3 +121,4 @@ Resolve minor hook dependency lint warnings.
 2026-11-19T18:28:36Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
 2026-11-19T18:36:54Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper in client store
 2026-11-19T18:38:24Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration in client store
+2026-11-19T19:26:25Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks in client store
