@@ -1,4 +1,3 @@
-2026-11-16T17:28:26Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
 2026-11-16T18:00:30Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
 2026-11-16T18:11:44Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
 2026-11-16T18:14:07Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
@@ -122,3 +121,4 @@ Resolve minor hook dependency lint warnings.
 2026-11-20T09:26:57Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
 2026-11-20T10:32:57Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for static export
 2026-11-20T11:35:26Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for static export
+2026-11-20T12:24:19Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards
