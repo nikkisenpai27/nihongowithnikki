@@ -1,4 +1,3 @@
-2026-11-16T11:12:45Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
 2026-11-16T11:30:55Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest across study views
 2026-11-16T11:54:46Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
 2026-11-16T14:04:04Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
@@ -122,3 +121,4 @@ Resolve minor hook dependency lint warnings.
 2026-11-20T03:48:59Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks with keyboard focus support
 2026-11-20T05:07:39Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes with keyboard focus support
 2026-11-20T05:10:57Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
+2026-11-20T06:34:19Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
