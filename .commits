@@ -1,6 +1,3 @@
-2026-11-19T13:05:26Z | perf/static-export-optimization | Merge branch 'chore/eslint-cleanups' into perf/static-export-optimization
-
-Resolve minor hook dependency lint warnings.
 2026-11-19T13:28:01Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
 2026-11-19T14:06:50Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for responsive layout
 2026-11-19T16:57:13Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
@@ -122,3 +119,4 @@ Render compact pitch accent step indicator.
 2026-11-22T14:01:20Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
 2026-11-22T15:59:15Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
 2026-11-22T16:57:00Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for responsive layout
+2026-11-22T17:36:03Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
