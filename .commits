@@ -1,4 +1,3 @@
-2026-11-19T04:51:40Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration [N5-N1]
 2026-11-19T05:53:54Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks [N5-N1]
 2026-11-19T07:00:28Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
 2026-11-19T08:21:28Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest [N5-N1]
@@ -122,3 +121,4 @@ Resolve minor hook dependency lint warnings.
 
 Render compact pitch accent step indicator.
 2026-11-22T13:01:13Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards [N5-N1]
+2026-11-22T13:24:54Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
