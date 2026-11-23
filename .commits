@@ -1,4 +1,3 @@
-2026-11-20T09:01:19Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper for static export
 2026-11-20T09:16:32Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
 2026-11-20T09:26:57Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
 2026-11-20T10:32:57Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for static export
@@ -120,3 +119,4 @@ Render compact pitch accent step indicator.
 2026-11-23T12:15:01Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
 2026-11-23T12:46:17Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
 2026-11-23T15:19:32Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
+2026-11-23T15:30:42Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
