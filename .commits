@@ -1,4 +1,3 @@
-2026-11-20T08:36:50Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest during review session
 2026-11-20T08:57:52Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers during review session
 2026-11-20T09:01:19Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper for static export
 2026-11-20T09:16:32Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
@@ -120,3 +119,4 @@ Render compact pitch accent step indicator.
 2026-11-23T12:00:27Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
 2026-11-23T12:13:29Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
 2026-11-23T12:15:01Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
+2026-11-23T12:46:17Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
