@@ -1,55 +1,3 @@
-2026-11-19T17:15:47Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper across study views
-2026-11-19T17:29:15Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration across study views
-2026-11-19T17:42:21Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks across study views
-2026-11-19T17:46:08Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes across study views
-2026-11-19T17:49:29Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest across study views
-2026-11-19T18:28:36Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
-2026-11-19T18:36:54Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper in client store
-2026-11-19T18:38:24Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration in client store
-2026-11-19T19:26:25Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks in client store
-2026-11-19T21:52:43Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes in client store
-2026-11-20T00:54:26Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest in client store
-2026-11-20T01:18:12Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers in client store
-2026-11-20T01:34:09Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper with keyboard focus support
-2026-11-20T02:45:59Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration with keyboard focus support
-2026-11-20T03:48:59Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks with keyboard focus support
-2026-11-20T05:07:39Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes with keyboard focus support
-2026-11-20T05:10:57Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
-2026-11-20T06:34:19Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
-2026-11-20T06:42:14Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper during review session
-2026-11-20T07:08:49Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration during review session
-2026-11-20T07:15:04Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks during review session
-2026-11-20T08:04:37Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes during review session
-2026-11-20T08:36:50Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest during review session
-2026-11-20T08:57:52Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers during review session
-2026-11-20T09:01:19Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper for static export
-2026-11-20T09:16:32Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
-2026-11-20T09:26:57Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
-2026-11-20T10:32:57Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for static export
-2026-11-20T11:35:26Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for static export
-2026-11-20T12:24:19Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards
-2026-11-20T12:33:04Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
-2026-11-20T13:20:30Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
-2026-11-20T14:29:25Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle
-2026-11-20T16:06:04Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
-2026-11-20T16:48:57Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
-2026-11-20T17:40:27Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards [N5-N1]
-2026-11-20T17:49:59Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
-2026-11-20T18:30:08Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
-2026-11-20T18:48:09Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle [N5-N1]
-2026-11-20T19:41:36Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
-2026-11-20T19:47:18Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
-2026-11-20T20:12:10Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for responsive layout
-2026-11-20T20:33:57Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
-2026-11-20T20:40:53Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for responsive layout
-2026-11-20T21:16:10Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for responsive layout
-2026-11-20T21:21:23Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
-2026-11-20T22:16:25Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
-2026-11-20T22:17:51Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards across study views
-2026-11-20T22:26:23Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens across study views
-2026-11-20T22:41:18Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators across study views
-2026-11-20T23:13:46Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle across study views
-2026-11-20T23:42:59Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
 2026-11-21T02:14:05Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
 2026-11-21T02:25:56Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (pitch-svg-curve)
 2026-11-21T03:24:25Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
@@ -120,3 +68,57 @@ Render compact pitch accent step indicator.
 2026-11-22T18:52:31Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for responsive layout
 2026-11-22T18:55:40Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
 2026-11-22T18:57:37Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
+2026-11-22T19:09:07Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
+2026-11-22T20:10:13Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-22T20:22:06Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
+2026-11-22T20:32:35Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
+2026-11-22T21:23:41Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-22T21:29:58Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
+2026-11-22T21:42:58Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for responsive layout
+2026-11-22T23:16:30Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-23T00:02:37Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
+2026-11-23T01:34:44Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
+2026-11-23T01:57:01Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T02:44:25Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens across study views
+2026-11-23T03:04:19Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators across study views
+2026-11-23T03:59:18Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-23T07:07:38Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views across study views
+2026-11-23T07:19:56Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip across study views
+2026-11-23T07:39:51Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T09:39:22Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens in client store
+2026-11-23T10:25:13Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators in client store
+2026-11-23T12:00:27Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-23T12:13:29Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
+2026-11-23T12:15:01Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
+2026-11-23T12:46:17Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T15:19:32Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
+2026-11-23T15:30:42Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
+2026-11-23T16:36:11Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-23T17:45:15Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views with keyboard focus support
+2026-11-23T17:47:09Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip with keyboard focus support
+2026-11-23T18:24:21Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T18:31:36Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens during review session
+2026-11-23T19:19:33Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators during review session
+2026-11-23T19:29:45Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-23T20:14:11Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views during review session
+2026-11-23T20:49:29Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip during review session
+2026-11-23T21:38:28Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T22:05:19Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for static export
+2026-11-23T23:35:19Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for static export
+2026-11-24T00:26:56Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T00:49:00Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for static export
+2026-11-24T00:59:53Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for static export
+2026-11-24T01:32:24Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-24T01:54:59Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
+2026-11-24T02:38:06Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
+2026-11-24T02:38:12Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T03:00:57Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
+2026-11-24T03:23:51Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
+2026-11-24T03:45:57Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-24T05:05:08Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
+2026-11-24T05:28:12Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
+2026-11-24T06:13:45Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T06:46:37Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
+2026-11-24T07:13:36Z | feat/pitch-accent-and-phonetics | Merge branch 'fix/furigana-katakana-hint' into feat/pitch-accent-and-phonetics
+
+Avoid redundant furigana on pure katakana words.
