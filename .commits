@@ -1,4 +1,3 @@
-2026-11-22T10:34:10Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
 2026-11-22T10:42:32Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
 2026-11-22T11:01:56Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (pitch-svg-curve)
 2026-11-22T11:05:23Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
@@ -122,3 +121,4 @@ Avoid redundant furigana on pure katakana words.
 2026-11-25T08:55:21Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
 2026-11-25T09:22:02Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
 2026-11-25T12:22:39Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
+2026-11-25T12:52:58Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
