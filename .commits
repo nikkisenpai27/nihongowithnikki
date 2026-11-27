@@ -1,6 +1,3 @@
-2026-11-24T07:13:36Z | feat/pitch-accent-and-phonetics | Merge branch 'fix/furigana-katakana-hint' into feat/pitch-accent-and-phonetics
-
-Avoid redundant furigana on pure katakana words.
 2026-11-24T08:16:29Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
 2026-11-24T09:07:42Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
 2026-11-24T10:50:01Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for responsive layout
@@ -122,3 +119,4 @@ Style compact mora accent pills in vocab cards.
 2026-11-27T19:37:29Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
 2026-11-27T20:12:59Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
 2026-11-27T21:09:49Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
+2026-11-27T22:00:15Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons across study views
