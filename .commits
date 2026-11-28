@@ -1,4 +1,3 @@
-2026-11-24T11:50:52Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for responsive layout
 2026-11-24T11:55:04Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
 2026-11-24T12:03:41Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
 2026-11-24T12:17:35Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards across study views
@@ -120,3 +119,4 @@ Style compact mora accent pills in vocab cards.
 2026-11-27T23:09:37Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
 2026-11-27T23:31:10Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
 2026-11-28T00:57:31Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
+2026-11-28T01:51:30Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons in client store
