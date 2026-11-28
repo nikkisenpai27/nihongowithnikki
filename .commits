@@ -1,4 +1,3 @@
-2026-11-25T12:52:58Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
 2026-11-25T13:43:18Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
 2026-11-25T13:50:04Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
 2026-11-25T14:00:09Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
@@ -120,3 +119,4 @@ Style compact mora accent pills in vocab cards.
 2026-11-28T22:10:38Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for static export
 2026-11-28T22:56:03Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (dialog-aria-titles)
 2026-11-28T23:02:09Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for static export
+2026-11-28T23:50:30Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for static export
