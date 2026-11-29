@@ -1,4 +1,3 @@
-2026-11-26T11:16:04Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
 2026-11-26T12:20:20Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
 2026-11-26T12:24:36Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle with keyboard focus support
 2026-11-26T14:03:19Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views with keyboard focus support
@@ -120,3 +119,4 @@ Ensure all modal dialogs expose accessible titles.
 2026-11-29T16:37:11Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
 2026-11-29T17:20:45Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
 2026-11-29T18:30:41Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
+2026-11-29T19:53:27Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
