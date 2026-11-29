@@ -1,4 +1,3 @@
-2026-11-26T05:32:05Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle in client store
 2026-11-26T05:42:09Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
 2026-11-26T08:34:31Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
 2026-11-26T09:51:31Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards with keyboard focus support
@@ -120,3 +119,4 @@ Ensure all modal dialogs expose accessible titles.
 2026-11-29T14:00:46Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
 2026-11-29T14:07:18Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
 2026-11-29T14:57:50Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-29T15:49:18Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
