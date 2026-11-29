@@ -1,4 +1,3 @@
-2026-11-26T04:09:27Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens in client store
 2026-11-26T04:50:56Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators in client store
 2026-11-26T05:32:05Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle in client store
 2026-11-26T05:42:09Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
@@ -120,3 +119,4 @@ Ensure all modal dialogs expose accessible titles.
 2026-11-29T09:14:54Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
 2026-11-29T13:13:53Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
 2026-11-29T14:00:46Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
+2026-11-29T14:07:18Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
