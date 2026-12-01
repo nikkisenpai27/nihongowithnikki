@@ -1,64 +1,3 @@
-2026-11-26T04:09:27Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens in client store
-2026-11-26T04:50:56Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators in client store
-2026-11-26T05:32:05Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle in client store
-2026-11-26T05:42:09Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
-2026-11-26T08:34:31Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
-2026-11-26T09:51:31Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards with keyboard focus support
-2026-11-26T11:16:04Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
-2026-11-26T12:20:20Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
-2026-11-26T12:24:36Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle with keyboard focus support
-2026-11-26T14:03:19Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views with keyboard focus support
-2026-11-26T15:17:37Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip with keyboard focus support
-2026-11-26T15:44:45Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards during review session
-2026-11-26T17:38:13Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens during review session
-2026-11-26T18:19:44Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators during review session
-2026-11-26T18:36:49Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle during review session
-2026-11-26T20:31:26Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views during review session
-2026-11-26T21:33:34Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip during review session
-2026-11-26T21:38:48Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for static export
-2026-11-26T22:19:39Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for static export
-2026-11-26T23:44:31Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for static export
-2026-11-27T00:17:18Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for static export
-2026-11-27T02:34:49Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for static export
-2026-11-27T03:22:55Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for static export
-2026-11-27T04:10:27Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards
-2026-11-27T04:21:55Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
-2026-11-27T04:44:39Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
-2026-11-27T04:56:15Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle
-2026-11-27T05:14:00Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
-2026-11-27T06:49:42Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons
-2026-11-27T07:01:32Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes
-2026-11-27T07:06:55Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell
-2026-11-27T07:16:32Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer
-2026-11-27T08:15:29Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order
-2026-11-27T08:43:06Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions
-2026-11-27T12:27:56Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons [N5-N1]
-2026-11-27T13:20:04Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
-2026-11-27T15:06:32Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
-2026-11-27T15:11:50Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer [N5-N1]
-2026-11-27T15:31:48Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
-2026-11-27T15:58:39Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
-2026-11-27T17:17:16Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons for responsive layout
-2026-11-27T18:32:54Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
-2026-11-27T19:36:19Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-11-27T19:37:29Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
-2026-11-27T20:12:59Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
-2026-11-27T21:09:49Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
-2026-11-27T22:00:15Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons across study views
-2026-11-27T22:12:28Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
-2026-11-27T22:58:14Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
-2026-11-27T23:09:37Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
-2026-11-27T23:31:10Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
-2026-11-28T00:57:31Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
-2026-11-28T01:51:30Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons in client store
-2026-11-28T02:09:23Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes in client store
-2026-11-28T02:16:58Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order
-2026-11-28T02:23:07Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions
-2026-11-28T03:33:09Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (dialog-aria-titles)
-2026-11-28T05:16:11Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
-2026-11-28T05:53:32Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
-2026-11-28T06:04:38Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (dialog-aria-titles)
-2026-11-28T06:26:46Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
 2026-11-28T06:30:52Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
 2026-11-28T06:58:19Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (dialog-aria-titles)
 2026-11-28T07:27:45Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
@@ -120,3 +59,66 @@ Ensure all modal dialogs expose accessible titles.
 2026-11-29T09:14:54Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
 2026-11-29T13:13:53Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
 2026-11-29T14:00:46Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
+2026-11-29T14:07:18Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
+2026-11-29T14:57:50Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-29T15:49:18Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
+2026-11-29T16:37:11Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
+2026-11-29T17:20:45Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-29T18:30:41Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
+2026-11-29T19:53:27Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
+2026-11-29T20:35:05Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-29T22:43:05Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
+2026-11-29T23:16:55Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
+2026-11-29T23:53:00Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T02:19:01Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
+2026-11-30T02:50:37Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
+2026-11-30T02:54:20Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T03:29:32Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
+2026-11-30T03:48:14Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
+2026-11-30T04:19:49Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T06:20:19Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes in client store
+2026-11-30T07:21:20Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell in client store
+2026-11-30T07:25:21Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T07:36:07Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order in client store
+2026-11-30T08:20:04Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions in client store
+2026-11-30T10:57:42Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T11:08:48Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes with keyboard focus support
+2026-11-30T11:32:21Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell with keyboard focus support
+2026-11-30T11:33:06Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T12:17:12Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order with keyboard focus support
+2026-11-30T12:43:30Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
+2026-11-30T12:48:06Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T13:36:20Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes during review session
+2026-11-30T13:45:11Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell during review session
+2026-11-30T13:54:32Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T14:05:02Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order during review session
+2026-11-30T14:16:47Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions during review session
+2026-11-30T14:55:08Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T16:00:57Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for static export
+2026-11-30T16:28:10Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for static export
+2026-11-30T17:22:02Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T18:33:58Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for static export
+2026-11-30T19:13:09Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for static export
+2026-11-30T19:46:23Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-11-30T20:08:16Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes
+2026-11-30T20:39:24Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell
+2026-11-30T21:07:27Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-11-30T21:26:19Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order
+2026-11-30T22:10:47Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions
+2026-11-30T22:45:39Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-12-01T00:06:53Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
+2026-12-01T00:17:12Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
+2026-12-01T00:21:09Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-12-01T00:21:42Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
+2026-12-01T00:33:03Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
+2026-12-01T00:56:24Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-12-01T01:17:18Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
+2026-12-01T01:33:22Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
+2026-12-01T01:48:28Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
+2026-12-01T02:34:18Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
+2026-12-01T02:36:22Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
+2026-12-01T03:24:47Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
+2026-12-01T04:42:25Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
+2026-12-01T05:01:49Z | fix/accessibility-and-aria-labels | Merge branch 'fix/contrast-muted-text' into fix/accessibility-and-aria-labels
+
+Boost muted foreground contrast in light themes.
