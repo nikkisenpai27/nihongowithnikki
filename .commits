@@ -1,4 +1,3 @@
-2026-11-30T02:50:37Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
 2026-11-30T02:54:20Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
 2026-11-30T03:29:32Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
 2026-11-30T03:48:14Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
@@ -122,3 +121,4 @@ Add keyboard skip-to-main-content landmark link.
 2026-12-03T13:43:58Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons across study views
 2026-12-03T14:20:41Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
 2026-12-03T15:13:29Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
+2026-12-03T15:18:16Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
