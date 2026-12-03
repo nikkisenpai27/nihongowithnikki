@@ -1,4 +1,3 @@
-2026-11-29T05:08:05Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
 2026-11-29T05:20:10Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (dialog-aria-titles)
 2026-11-29T05:35:16Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
 2026-11-29T06:12:32Z | fix/accessibility-and-aria-labels | Merge branch 'fix/dialog-aria-titles' into fix/accessibility-and-aria-labels
@@ -122,3 +121,4 @@ Boost muted foreground contrast in light themes.
 2026-12-02T19:57:51Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
 2026-12-02T22:27:57Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for static export
 2026-12-02T23:11:16Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for static export
+2026-12-03T00:47:16Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
