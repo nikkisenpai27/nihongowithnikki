@@ -1,4 +1,3 @@
-2026-11-29T13:13:53Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
 2026-11-29T14:00:46Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
 2026-11-29T14:07:18Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
 2026-11-29T14:57:50Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
@@ -120,3 +119,4 @@ Boost muted foreground contrast in light themes.
 2026-12-03T06:03:12Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
 2026-12-03T06:52:33Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
 2026-12-03T06:56:11Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
+2026-12-03T07:14:13Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
