@@ -1,4 +1,3 @@
-2026-12-01T02:36:22Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
 2026-12-01T03:24:47Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
 2026-12-01T04:42:25Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
 2026-12-01T05:01:49Z | fix/accessibility-and-aria-labels | Merge branch 'fix/contrast-muted-text' into fix/accessibility-and-aria-labels
@@ -122,3 +121,4 @@ Add keyboard skip-to-main-content landmark link.
 2026-12-04T16:29:48Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
 2026-12-04T16:51:45Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (reading-id-uniqueness)
 2026-12-04T17:15:12Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
+2026-12-04T17:23:09Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
