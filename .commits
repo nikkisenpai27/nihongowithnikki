@@ -1,4 +1,3 @@
-2026-11-30T19:13:09Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for static export
 2026-11-30T19:46:23Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
 2026-11-30T20:08:16Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes
 2026-11-30T20:39:24Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell
@@ -122,3 +121,4 @@ Add keyboard skip-to-main-content landmark link.
 2026-12-04T05:18:43Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples [N5-N1]
 2026-12-04T05:36:24Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses [N5-N1]
 2026-12-04T05:58:48Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
+2026-12-04T06:38:54Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages for responsive layout
