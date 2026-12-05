@@ -1,4 +1,3 @@
-2026-12-02T12:18:51Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell with keyboard focus support
 2026-12-02T13:08:19Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
 2026-12-02T14:52:27Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order with keyboard focus support
 2026-12-02T15:40:01Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
@@ -120,3 +119,4 @@ Add keyboard skip-to-main-content landmark link.
 2026-12-05T13:50:34Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for static export
 2026-12-05T13:59:30Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (reading-id-uniqueness)
 2026-12-05T17:21:45Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets
+2026-12-05T19:10:09Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders
