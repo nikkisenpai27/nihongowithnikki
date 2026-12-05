@@ -1,4 +1,3 @@
-2026-12-02T14:52:27Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order with keyboard focus support
 2026-12-02T15:40:01Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
 2026-12-02T17:06:02Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
 2026-12-02T17:10:29Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes during review session
@@ -120,3 +119,4 @@ Add keyboard skip-to-main-content landmark link.
 2026-12-05T17:21:45Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets
 2026-12-05T19:10:09Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders
 2026-12-05T19:21:31Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (reading-id-uniqueness)
+2026-12-05T19:42:24Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses
