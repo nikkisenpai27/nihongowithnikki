@@ -1,4 +1,3 @@
-2026-12-03T15:18:16Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
 2026-12-03T15:43:39Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
 2026-12-03T18:34:35Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
 2026-12-03T19:13:35Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons in client store
@@ -120,3 +119,4 @@ Ensure unique item IDs across N5-N1 reading sets.
 2026-12-06T20:19:58Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses across study views
 2026-12-06T21:54:34Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols across study views
 2026-12-06T23:04:07Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-07T00:02:20Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets in client store
