@@ -1,4 +1,3 @@
-2026-12-04T08:08:01Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
 2026-12-04T09:42:13Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
 2026-12-04T10:50:02Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
 2026-12-04T10:56:02Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages across study views
@@ -120,3 +119,4 @@ Ensure unique item IDs across N5-N1 reading sets.
 2026-12-07T19:43:37Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses
 2026-12-07T20:13:52Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols
 2026-12-07T20:41:34Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-07T21:00:30Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets [N5-N1]
