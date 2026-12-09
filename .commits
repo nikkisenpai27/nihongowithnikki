@@ -1,4 +1,3 @@
-2026-12-06T05:26:44Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages for responsive layout
 2026-12-06T06:10:05Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
 2026-12-06T06:45:06Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
 2026-12-06T06:49:34Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
@@ -120,3 +119,4 @@ Validate audio reference paths in listening data.
 2026-12-09T09:35:08Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
 2026-12-09T10:51:04Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
 2026-12-09T11:31:03Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
+2026-12-09T12:12:35Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
