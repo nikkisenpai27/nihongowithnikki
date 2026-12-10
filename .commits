@@ -1,4 +1,3 @@
-2026-12-07T04:18:01Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses in client store
 2026-12-07T04:26:30Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols in client store
 2026-12-07T05:27:05Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
 2026-12-07T06:00:30Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets with keyboard focus support
@@ -122,3 +121,4 @@ Tighten union types in src/lib/types.ts.
 2026-12-10T08:14:07Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples with keyboard focus support
 2026-12-10T08:54:10Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses with keyboard focus support
 2026-12-10T09:02:14Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols with keyboard focus support
+2026-12-10T09:16:32Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages during review session
