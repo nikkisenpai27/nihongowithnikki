@@ -42,7 +42,7 @@
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -80,7 +80,7 @@ The interface is built for **comfort first**: glassmorphism cards floating over 
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -146,7 +146,7 @@ A curated collection of free downloadable materials: handwritten grammar notes, 
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -235,7 +235,7 @@ _Screenshots from the live site_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -328,7 +328,7 @@ _Everything is adjustable — here's the personalization playground_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -357,7 +357,7 @@ _Every number is a step on your journey_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -392,7 +392,7 @@ _From the very first あ to the final N1 kanji_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -419,7 +419,7 @@ _Built with care, deployed with love_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -475,7 +475,7 @@ The repo includes a ready-to-use GitHub Actions workflow at `.github/workflows/d
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -515,7 +515,7 @@ nihongowithnikki/
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -545,7 +545,7 @@ _Little wisdom for your study journey_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -568,7 +568,7 @@ _You're always welcome_ ✿
 
 <br />
 
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 
@@ -589,7 +589,7 @@ The study data (kanji, vocabulary, grammar) follows the **Minna no Nihongo** tex
 <br />
 <br />
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="60%" alt="divider" />
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=torvalds&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
 <br />
 <br />
