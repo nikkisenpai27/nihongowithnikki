@@ -1,4 +1,3 @@
-2026-12-08T00:09:48Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
 2026-12-08T00:19:13Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
 2026-12-08T01:14:23Z | test/jlpt-data-integrity-checks | Merge branch 'fix/listening-audio-refs' into test/jlpt-data-integrity-checks
 
@@ -122,3 +121,4 @@ Tighten union types in src/lib/types.ts.
 2026-12-11T07:20:21Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state for responsive layout
 2026-12-11T08:17:53Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for responsive layout
 2026-12-11T08:54:46Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for responsive layout
+2026-12-11T09:18:59Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting across study views
