@@ -1,4 +1,3 @@
-2026-12-08T03:56:56Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
 2026-12-08T04:14:57Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
 2026-12-08T04:44:32Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
 2026-12-08T05:05:48Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
@@ -120,3 +119,4 @@ Tighten union types in src/lib/types.ts.
 2026-12-11T12:08:37Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers
 2026-12-11T13:31:10Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
 2026-12-11T13:35:53Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
+2026-12-11T14:52:31Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
