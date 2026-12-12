@@ -1,4 +1,3 @@
-2026-12-08T19:53:23Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses with keyboard focus support
 2026-12-08T19:57:04Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols with keyboard focus support
 2026-12-08T20:25:33Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
 2026-12-08T21:01:53Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets during review session
@@ -120,3 +119,4 @@ Tighten union types in src/lib/types.ts.
 2026-12-12T07:01:19Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
 2026-12-12T07:09:50Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
 2026-12-12T07:18:53Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements with keyboard focus support
+2026-12-12T07:44:44Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
