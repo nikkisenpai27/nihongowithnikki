@@ -1,4 +1,3 @@
-2026-12-09T07:01:06Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
 2026-12-09T08:28:38Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
 2026-12-09T08:45:48Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
 2026-12-09T09:35:08Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
@@ -120,3 +119,4 @@ Tighten union types in src/lib/types.ts.
 2026-12-12T23:12:32Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
 2026-12-13T00:49:50Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
 2026-12-13T01:34:41Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-13T01:58:24Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
