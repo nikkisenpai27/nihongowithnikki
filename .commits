@@ -1,6 +1,3 @@
-2026-12-09T13:20:46Z | test/jlpt-data-integrity-checks | Merge branch 'refactor/shared-jlpt-types' into test/jlpt-data-integrity-checks
-
-Tighten union types in src/lib/types.ts.
 2026-12-09T13:44:57Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
 2026-12-09T16:03:35Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
 2026-12-09T16:32:04Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
@@ -122,3 +119,4 @@ Tighten union types in src/lib/types.ts.
 
 Finalize N5-N1 study progression checkpoints.
 2026-12-13T08:20:05Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting [N5-N1]
+2026-12-13T08:35:55Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
