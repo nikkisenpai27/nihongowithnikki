@@ -1,64 +1,3 @@
-2026-12-08T01:46:20Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
-2026-12-08T02:46:49Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages for responsive layout
-2026-12-08T03:01:39Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
-2026-12-08T03:26:42Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
-2026-12-08T03:56:56Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
-2026-12-08T04:14:57Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
-2026-12-08T04:44:32Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
-2026-12-08T05:05:48Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T05:24:52Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
-2026-12-08T06:12:26Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
-2026-12-08T06:12:49Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-08T06:30:14Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
-2026-12-08T07:32:08Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
-2026-12-08T09:00:40Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T10:30:29Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets across study views
-2026-12-08T10:46:12Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders across study views
-2026-12-08T11:00:47Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-08T11:10:45Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses across study views
-2026-12-08T11:42:36Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols across study views
-2026-12-08T11:43:05Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T12:31:07Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets in client store
-2026-12-08T13:09:07Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders in client store
-2026-12-08T14:02:13Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-08T14:12:13Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses in client store
-2026-12-08T15:57:08Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols in client store
-2026-12-08T16:12:14Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T17:56:14Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets with keyboard focus support
-2026-12-08T18:10:46Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders with keyboard focus support
-2026-12-08T18:42:58Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-08T19:53:23Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses with keyboard focus support
-2026-12-08T19:57:04Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols with keyboard focus support
-2026-12-08T20:25:33Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T21:01:53Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets during review session
-2026-12-08T21:17:34Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders during review session
-2026-12-08T22:09:58Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-08T22:25:24Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses during review session
-2026-12-08T22:33:14Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols during review session
-2026-12-08T23:27:51Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-08T23:29:42Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for static export
-2026-12-08T23:32:57Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for static export
-2026-12-08T23:52:21Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-09T00:16:42Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for static export
-2026-12-09T00:16:46Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for static export
-2026-12-09T00:39:14Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-09T01:05:27Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets
-2026-12-09T01:50:17Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders
-2026-12-09T02:30:33Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-09T03:02:22Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses
-2026-12-09T03:36:17Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols
-2026-12-09T04:03:05Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-09T05:23:04Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets [N5-N1]
-2026-12-09T05:27:25Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders [N5-N1]
-2026-12-09T05:48:40Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-09T06:23:38Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses [N5-N1]
-2026-12-09T07:01:06Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
-2026-12-09T08:28:38Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
-2026-12-09T08:45:48Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
-2026-12-09T09:35:08Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
-2026-12-09T10:51:04Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
-2026-12-09T11:31:03Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
-2026-12-09T12:12:35Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
 2026-12-09T12:41:59Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
 2026-12-09T13:20:46Z | test/jlpt-data-integrity-checks | Merge branch 'refactor/shared-jlpt-types' into test/jlpt-data-integrity-checks
 
@@ -120,3 +59,66 @@ Tighten union types in src/lib/types.ts.
 2026-12-11T09:25:41Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure across study views
 2026-12-11T09:55:14Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements across study views
 2026-12-11T10:01:21Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state across study views
+2026-12-11T11:19:15Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes
+2026-12-11T12:08:37Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers
+2026-12-11T13:31:10Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-11T13:35:53Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
+2026-12-11T14:52:31Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
+2026-12-11T15:10:24Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-11T15:11:18Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
+2026-12-11T15:56:43Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
+2026-12-11T15:56:53Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-11T17:26:39Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for responsive layout
+2026-12-11T17:51:45Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for responsive layout
+2026-12-11T18:19:47Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-11T20:51:10Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for responsive layout
+2026-12-11T21:52:17Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for responsive layout
+2026-12-11T21:58:31Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-11T23:49:22Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure across study views
+2026-12-11T23:51:19Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements across study views
+2026-12-12T00:08:47Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T00:53:52Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes across study views
+2026-12-12T01:39:18Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers across study views
+2026-12-12T01:43:07Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T01:57:08Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure in client store
+2026-12-12T02:40:11Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements in client store
+2026-12-12T03:03:08Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T03:26:11Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes in client store
+2026-12-12T05:31:47Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers in client store
+2026-12-12T07:01:19Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T07:09:50Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
+2026-12-12T07:18:53Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements with keyboard focus support
+2026-12-12T07:44:44Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T07:47:18Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes with keyboard focus support
+2026-12-12T08:06:09Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers with keyboard focus support
+2026-12-12T08:47:37Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T09:05:11Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure during review session
+2026-12-12T09:40:46Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements during review session
+2026-12-12T09:43:32Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T10:23:17Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes during review session
+2026-12-12T12:11:55Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers during review session
+2026-12-12T12:51:35Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T13:50:47Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for static export
+2026-12-12T13:52:47Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for static export
+2026-12-12T15:03:13Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T15:54:03Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for static export
+2026-12-12T16:57:29Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for static export
+2026-12-12T18:48:50Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T19:23:39Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure
+2026-12-12T19:39:55Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements
+2026-12-12T19:48:43Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-12T20:32:29Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes
+2026-12-12T21:21:15Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers
+2026-12-12T21:38:00Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-12T23:12:32Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
+2026-12-13T00:49:50Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
+2026-12-13T01:34:41Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-13T01:58:24Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
+2026-12-13T03:07:06Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
+2026-12-13T03:52:16Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
+2026-12-13T05:29:20Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for responsive layout
+2026-12-13T05:56:25Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for responsive layout
+2026-12-13T06:28:02Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
+2026-12-13T07:24:05Z | chore/release-readiness-and-cleanup | Merge branch 'docs/study-roadmap-notes' into chore/release-readiness-and-cleanup
+
+Finalize N5-N1 study progression checkpoints.
