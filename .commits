@@ -1,4 +1,3 @@
-2026-12-09T17:23:43Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
 2026-12-09T20:46:13Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages across study views
 2026-12-09T21:26:23Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets across study views
 2026-12-09T21:34:52Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders across study views
@@ -120,3 +119,4 @@ Finalize N5-N1 study progression checkpoints.
 2026-12-13T08:38:45Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
 2026-12-13T09:04:51Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state [N5-N1]
 2026-12-13T09:32:54Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
+2026-12-13T09:50:36Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
