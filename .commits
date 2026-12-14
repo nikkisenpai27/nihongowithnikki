@@ -1,4 +1,3 @@
-2026-12-10T18:26:28Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages
 2026-12-10T20:01:01Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting
 2026-12-10T20:15:22Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure
 2026-12-10T21:16:16Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements
@@ -120,3 +119,4 @@ Finalize N5-N1 study progression checkpoints.
 2026-12-14T01:53:12Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (verify-static-routes)
 2026-12-14T02:22:38Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes with keyboard focus support
 2026-12-14T03:47:38Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers with keyboard focus support
+2026-12-14T03:52:48Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (verify-static-routes)
