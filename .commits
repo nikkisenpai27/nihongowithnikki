@@ -1,4 +1,3 @@
-2026-12-10T13:55:57Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for static export
 2026-12-10T16:06:53Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for static export
 2026-12-10T16:23:50Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for static export
 2026-12-10T16:26:03Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for static export
@@ -120,3 +119,4 @@ Finalize N5-N1 study progression checkpoints.
 2026-12-13T21:54:30Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes in client store
 2026-12-13T23:05:22Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers in client store
 2026-12-14T00:09:07Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (verify-static-routes)
+2026-12-14T01:04:36Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
