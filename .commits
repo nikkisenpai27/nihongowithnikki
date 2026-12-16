@@ -1,4 +1,3 @@
-2026-12-12T10:23:17Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes during review session
 2026-12-12T12:11:55Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers during review session
 2026-12-12T12:51:35Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
 2026-12-12T13:50:47Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for static export
@@ -122,3 +121,4 @@ Confirm all static export pages build cleanly.
 2026-12-16T03:32:29Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
 2026-12-16T04:54:47Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
 2026-12-16T05:07:14Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements with keyboard focus support
+2026-12-16T06:05:11Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
