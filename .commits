@@ -1,54 +1,3 @@
-2026-12-11T23:49:22Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure across study views
-2026-12-11T23:51:19Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements across study views
-2026-12-12T00:08:47Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T00:53:52Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes across study views
-2026-12-12T01:39:18Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers across study views
-2026-12-12T01:43:07Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T01:57:08Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure in client store
-2026-12-12T02:40:11Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements in client store
-2026-12-12T03:03:08Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T03:26:11Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes in client store
-2026-12-12T05:31:47Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers in client store
-2026-12-12T07:01:19Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T07:09:50Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
-2026-12-12T07:18:53Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements with keyboard focus support
-2026-12-12T07:44:44Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T07:47:18Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes with keyboard focus support
-2026-12-12T08:06:09Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers with keyboard focus support
-2026-12-12T08:47:37Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T09:05:11Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure during review session
-2026-12-12T09:40:46Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements during review session
-2026-12-12T09:43:32Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T10:23:17Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes during review session
-2026-12-12T12:11:55Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers during review session
-2026-12-12T12:51:35Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T13:50:47Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for static export
-2026-12-12T13:52:47Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for static export
-2026-12-12T15:03:13Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T15:54:03Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for static export
-2026-12-12T16:57:29Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for static export
-2026-12-12T18:48:50Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T19:23:39Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure
-2026-12-12T19:39:55Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements
-2026-12-12T19:48:43Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-12T20:32:29Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes
-2026-12-12T21:21:15Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers
-2026-12-12T21:38:00Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-12T23:12:32Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
-2026-12-13T00:49:50Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
-2026-12-13T01:34:41Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-13T01:58:24Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
-2026-12-13T03:07:06Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
-2026-12-13T03:52:16Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (study-roadmap-notes)
-2026-12-13T05:29:20Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for responsive layout
-2026-12-13T05:56:25Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for responsive layout
-2026-12-13T06:28:02Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (study-roadmap-notes)
-2026-12-13T07:24:05Z | chore/release-readiness-and-cleanup | Merge branch 'docs/study-roadmap-notes' into chore/release-readiness-and-cleanup
-
-Finalize N5-N1 study progression checkpoints.
-2026-12-13T08:20:05Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting [N5-N1]
-2026-12-13T08:35:55Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
-2026-12-13T08:38:45Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
 2026-12-13T09:04:51Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state [N5-N1]
 2026-12-13T09:32:54Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
 2026-12-13T09:50:36Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
@@ -122,3 +71,54 @@ Confirm all static export pages build cleanly.
 2026-12-15T10:21:05Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting across study views
 2026-12-15T11:33:04Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure across study views
 2026-12-15T11:56:09Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements across study views
+2026-12-15T13:13:51Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-15T16:09:38Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for responsive layout
+2026-12-15T16:16:49Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for responsive layout
+2026-12-15T16:19:38Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-15T17:12:06Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for responsive layout
+2026-12-15T17:21:48Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for responsive layout
+2026-12-15T18:16:40Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-15T19:30:42Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure across study views
+2026-12-15T20:15:28Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements across study views
+2026-12-15T22:05:14Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-15T22:31:21Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes across study views
+2026-12-15T22:41:57Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers across study views
+2026-12-15T23:20:12Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T00:06:21Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure in client store
+2026-12-16T00:29:03Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements in client store
+2026-12-16T01:41:32Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T03:24:50Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes in client store
+2026-12-16T03:31:42Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers in client store
+2026-12-16T03:32:29Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T04:54:47Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure with keyboard focus support
+2026-12-16T05:07:14Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements with keyboard focus support
+2026-12-16T06:05:11Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T06:06:39Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes with keyboard focus support
+2026-12-16T06:26:59Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers with keyboard focus support
+2026-12-16T06:54:01Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T07:01:53Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure during review session
+2026-12-16T07:06:31Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements during review session
+2026-12-16T07:24:50Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T07:32:16Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes during review session
+2026-12-16T08:13:54Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers during review session
+2026-12-16T08:14:42Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T09:52:08Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure for static export
+2026-12-16T10:42:16Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements for static export
+2026-12-16T11:45:28Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T12:06:49Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes for static export
+2026-12-16T12:13:37Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers for static export
+2026-12-16T12:49:56Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T13:29:29Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure
+2026-12-16T15:00:07Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements
+2026-12-16T15:04:52Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T15:51:18Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes
+2026-12-16T16:05:36Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers
+2026-12-16T18:35:10Z | chore/release-readiness-and-cleanup | docs(readme): refine study journey section formatting (hide-commit-tracker)
+2026-12-16T19:15:54Z | chore/release-readiness-and-cleanup | chore(release): verify static build output directory structure [N5-N1]
+2026-12-16T19:47:09Z | chore/release-readiness-and-cleanup | docs(changelog): summarize N5-N1 study enhancements [N5-N1]
+2026-12-16T21:16:33Z | chore/release-readiness-and-cleanup | chore(cleanup): prepare repository tree for clean release state (hide-commit-tracker)
+2026-12-16T22:04:35Z | chore/release-readiness-and-cleanup | fix(docs): align feature matrix labels with current UI routes [N5-N1]
+2026-12-16T22:29:20Z | chore/release-readiness-and-cleanup | chore(release): double-check package metadata and license headers [N5-N1]
+2026-12-16T23:41:17Z | chore/release-readiness-and-cleanup | Merge branch 'chore/hide-commit-tracker' into chore/release-readiness-and-cleanup
+
+Prepare repository root cleanup before release.
