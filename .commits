@@ -1,124 +1,124 @@
-2026-08-27T18:21:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
-2026-08-27T18:26:45Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
-2026-08-27T18:48:41Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
-2026-08-27T19:29:44Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
-2026-08-27T21:14:35Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
-2026-08-27T21:41:42Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
-2026-08-28T01:04:21Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
-2026-08-28T02:29:51Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
-2026-08-28T03:09:25Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
-2026-08-28T03:22:45Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
-2026-08-28T04:55:23Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
-2026-08-28T05:17:01Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for static export
-2026-08-28T06:03:46Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
-2026-08-28T06:34:29Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection
-2026-08-28T07:11:44Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules
-2026-08-28T07:13:28Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
-2026-08-28T07:21:58Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
-2026-08-28T07:28:04Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
-2026-08-28T07:39:32Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
-2026-08-28T08:17:03Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
-2026-08-28T11:25:34Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
-2026-08-28T11:42:11Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
-2026-08-28T12:03:09Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
-2026-08-28T12:09:36Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
-2026-08-28T12:54:54Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
-2026-08-28T13:10:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
-2026-08-28T15:40:02Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
-2026-08-28T16:35:45Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
-2026-08-28T16:41:17Z | refactor/app-shell-navigation | Merge branch 'fix/sidebar-scroll-lock' into refactor/app-shell-navigation
+2026-09-03T15:40:52Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
+2026-09-03T17:48:40Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
+2026-09-03T18:20:39Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
+2026-09-03T20:29:54Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
+2026-09-03T21:03:58Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
+2026-09-03T22:22:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
+2026-09-03T22:23:41Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
+2026-09-03T22:24:01Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
+2026-09-03T22:57:40Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
+2026-09-03T23:18:26Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
+2026-09-03T23:22:18Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
+2026-09-03T23:24:47Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
+2026-09-03T23:36:16Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
+2026-09-04T00:02:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
+2026-09-04T00:19:50Z | feat/jlpt-n2-vocab-expansion | Merge branch 'fix/n2-duplicate-entries' into feat/jlpt-n2-vocab-expansion
 
-Prevent background scroll when mobile drawer opens.
-2026-08-28T16:50:53Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
-2026-08-28T17:32:47Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
-2026-08-28T18:08:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for responsive layout
-2026-08-28T18:54:42Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
-2026-08-28T20:24:27Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
-2026-08-28T20:59:56Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for responsive layout
-2026-08-28T21:12:59Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
-2026-08-28T22:59:58Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
-2026-08-28T23:09:41Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-28T23:46:24Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
-2026-08-28T23:56:28Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
-2026-08-29T01:32:15Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T01:47:20Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
-2026-08-29T03:03:44Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
-2026-08-29T04:04:23Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T06:02:19Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection across study views
-2026-08-29T07:12:07Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules across study views
-2026-08-29T07:12:58Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T08:57:23Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view across study views
-2026-08-29T09:27:57Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
-2026-08-29T09:29:32Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T09:33:30Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
-2026-08-29T09:54:39Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
-2026-08-29T10:32:43Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T10:55:38Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
-2026-08-29T11:45:14Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
-2026-08-29T12:14:52Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T12:34:48Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
-2026-08-29T13:04:36Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
-2026-08-29T13:05:23Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T13:20:37Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view with keyboard focus support
-2026-08-29T14:19:26Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports with keyboard focus support
-2026-08-29T14:33:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T14:36:45Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
-2026-08-29T14:43:50Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
-2026-08-29T14:57:44Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T14:59:08Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
-2026-08-29T15:05:55Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
-2026-08-29T15:20:46Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T15:23:08Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
-2026-08-29T16:13:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
-2026-08-29T17:06:03Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T18:18:05Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
-2026-08-29T18:55:41Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for static export
-2026-08-29T19:23:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-29T20:46:12Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection
-2026-08-29T21:08:58Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules
-2026-08-29T22:36:37Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-29T23:41:54Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
-2026-08-30T01:47:19Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
-2026-08-30T02:45:13Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-30T03:01:32Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
-2026-08-30T03:07:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
-2026-08-30T04:07:09Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
-2026-08-30T04:23:11Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
-2026-08-30T04:25:03Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
-2026-08-30T04:31:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
-2026-08-30T05:20:15Z | refactor/app-shell-navigation | Merge branch 'refactor/icon-map-types' into refactor/app-shell-navigation
+Deduplicate overlapping N2 and N3 headwords.
+2026-09-04T00:20:30Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
+2026-09-04T00:31:54Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
+2026-09-04T00:54:39Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for responsive layout
+2026-09-04T01:13:32Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
+2026-09-04T01:21:02Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
+2026-09-04T02:00:59Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for responsive layout
+2026-09-04T02:10:00Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
+2026-09-04T04:15:02Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
+2026-09-04T04:39:37Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme across study views
+2026-09-04T05:05:01Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-04T05:06:36Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
+2026-09-04T08:29:40Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
+2026-09-04T08:32:30Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-04T08:50:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
+2026-09-04T08:50:55Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
+2026-09-04T09:20:27Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-04T10:11:00Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
+2026-09-04T10:53:32Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count across study views
+2026-09-04T11:15:44Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-04T11:16:24Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions across study views
+2026-09-04T12:09:45Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts across study views
+2026-09-04T13:18:28Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-04T13:32:31Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations in client store
+2026-09-04T13:40:17Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count in client store
+2026-09-04T14:47:40Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-04T14:47:51Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions in client store
+2026-09-04T17:12:01Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts in client store
+2026-09-04T18:33:33Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-04T19:01:38Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations with keyboard focus support
+2026-09-04T20:03:57Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count with keyboard focus support
+2026-09-04T20:20:09Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-04T20:28:13Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions with keyboard focus support
+2026-09-04T22:37:53Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts with keyboard focus support
+2026-09-04T22:48:39Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-04T23:19:58Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations during review session
+2026-09-04T23:47:29Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count during review session
+2026-09-05T00:15:33Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-05T02:33:21Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
+2026-09-05T03:07:09Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
+2026-09-05T04:25:02Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-05T05:14:18Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
+2026-09-05T05:52:47Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
+2026-09-05T06:56:01Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-05T08:38:03Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
+2026-09-05T08:45:48Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
+2026-09-05T09:40:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-05T11:21:38Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
+2026-09-05T11:33:07Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
+2026-09-05T12:29:05Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-05T12:51:53Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
+2026-09-05T14:39:56Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
+2026-09-05T14:54:41Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-05T15:46:28Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
+2026-09-05T16:51:22Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
+2026-09-05T17:23:07Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-05T18:27:56Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
+2026-09-05T18:50:35Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
+2026-09-05T19:23:08Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-05T19:28:04Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
+2026-09-05T19:52:12Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
+2026-09-05T20:20:36Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
+2026-09-05T20:50:00Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
+2026-09-05T21:24:56Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
+2026-09-05T22:01:06Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
+2026-09-05T22:37:03Z | feat/jlpt-n2-vocab-expansion | Merge branch 'perf/vocab-virtual-list' into feat/jlpt-n2-vocab-expansion
 
-Strongly type icon lookup keys in icon-map.ts.
-2026-08-30T05:39:22Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
-2026-08-30T06:47:36Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for responsive layout
-2026-08-30T07:05:45Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
-2026-08-30T07:49:16Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
-2026-08-30T08:40:20Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching across study views
-2026-08-30T08:44:19Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection across study views
-2026-08-30T09:52:10Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules across study views
-2026-08-30T11:41:56Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing across study views
-2026-08-30T12:31:32Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view across study views
-2026-08-30T12:50:19Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
-2026-08-30T13:45:26Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching in client store
-2026-08-30T14:53:04Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
-2026-08-30T15:02:45Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
-2026-08-30T15:35:46Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing in client store
-2026-08-30T15:38:21Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
-2026-08-30T18:06:23Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
-2026-08-30T18:07:27Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching with keyboard focus support
-2026-08-30T18:59:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
-2026-08-30T20:50:43Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
-2026-08-30T21:10:02Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing with keyboard focus support
-2026-08-30T21:59:19Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view with keyboard focus support
-2026-08-30T23:48:38Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports with keyboard focus support
-2026-08-31T01:05:48Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching during review session
-2026-08-31T01:31:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
-2026-08-31T01:40:22Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
-2026-08-31T01:42:39Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing during review session
-2026-08-31T01:53:20Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
-2026-08-31T02:20:37Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
-2026-08-31T02:36:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for static export
-2026-08-31T02:37:27Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
-2026-08-31T03:15:13Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
-2026-08-31T04:11:02Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for static export
-2026-08-31T04:37:32Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
+Optimize large N2 list rendering performance.
+2026-09-05T22:52:32Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
+2026-09-05T23:19:49Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for responsive layout
+2026-09-06T00:31:03Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
+2026-09-06T00:51:38Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
+2026-09-06T01:09:23Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme across study views
+2026-09-06T01:18:30Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
+2026-09-06T01:58:45Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count across study views
+2026-09-06T03:08:15Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings across study views
+2026-09-06T03:46:54Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions across study views
+2026-09-06T03:50:32Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts across study views
+2026-09-06T05:00:14Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme in client store
+2026-09-06T05:28:10Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations in client store
+2026-09-06T05:36:35Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count in client store
+2026-09-06T05:37:59Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings in client store
+2026-09-06T05:48:25Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions in client store
+2026-09-06T06:08:19Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts in client store
+2026-09-06T06:20:49Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme with keyboard focus support
+2026-09-06T06:30:27Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations with keyboard focus support
+2026-09-06T06:41:14Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count with keyboard focus support
+2026-09-06T07:15:47Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings with keyboard focus support
+2026-09-06T07:37:52Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions with keyboard focus support
+2026-09-06T08:24:58Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts with keyboard focus support
+2026-09-06T09:11:27Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme during review session
+2026-09-06T10:40:16Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations during review session
+2026-09-06T12:09:30Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count during review session
+2026-09-06T12:18:36Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings during review session
+2026-09-06T12:19:39Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
+2026-09-06T13:55:05Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
+2026-09-06T14:09:44Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for static export
+2026-09-06T15:33:24Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
+2026-09-06T15:56:37Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
+2026-09-06T16:05:34Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for static export
+2026-09-06T16:27:42Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
+2026-09-06T16:49:25Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
+2026-09-06T16:55:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme
+2026-09-06T17:27:45Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
+2026-09-06T18:46:09Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
+2026-09-06T20:19:13Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings
+2026-09-06T20:42:26Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
+2026-09-06T23:28:39Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
