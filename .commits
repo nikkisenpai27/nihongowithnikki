@@ -1,124 +1,124 @@
-2026-07-18T07:08:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
-2026-07-18T08:07:10Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
-2026-07-18T09:17:17Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
-2026-07-18T11:44:35Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
-2026-07-18T11:45:08Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
-2026-07-18T12:27:50Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
-2026-07-18T13:08:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
-2026-07-18T13:28:44Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
-2026-07-18T13:28:47Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
-2026-07-18T13:44:56Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
-2026-07-18T13:54:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
-2026-07-18T15:53:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
-2026-07-18T15:55:58Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
-2026-07-18T16:10:47Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
-2026-07-18T18:01:59Z | feat/jlpt-n4-grammar-patterns | Merge branch 'fix/grammar-furigana-align' into feat/jlpt-n4-grammar-patterns
+2026-07-24T14:29:56Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation during review session
+2026-07-24T15:06:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-24T15:11:31Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for static export
+2026-07-24T15:33:33Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
+2026-07-24T15:33:45Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
+2026-07-24T16:11:50Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for static export
+2026-07-24T17:21:41Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for static export
+2026-07-24T17:46:07Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-24T17:49:00Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
+2026-07-24T17:49:07Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
+2026-07-24T19:28:49Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
+2026-07-24T20:27:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper
+2026-07-24T21:18:17Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation
+2026-07-24T21:25:52Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-24T22:37:36Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
+2026-07-25T00:01:54Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
+2026-07-25T00:46:12Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
+2026-07-25T01:04:36Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
+2026-07-25T01:06:38Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
+2026-07-25T01:42:50Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-25T02:08:39Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
+2026-07-25T03:09:35Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
+2026-07-25T03:25:17Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
+2026-07-25T04:06:01Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
+2026-07-25T04:28:51Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
+2026-07-25T04:29:30Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
+2026-07-25T06:10:45Z | feat/guided-writing-canvas | Merge branch 'fix/canvas-dpr-scaling' into feat/guided-writing-canvas
 
-Fix ruby furigana baseline alignment inside examples.
-2026-07-18T18:26:24Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
-2026-07-18T18:34:29Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
-2026-07-18T19:10:07Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for responsive layout
-2026-07-18T19:18:13Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
-2026-07-18T19:29:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
-2026-07-18T19:31:39Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for responsive layout
-2026-07-18T19:38:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
-2026-07-18T20:23:45Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
-2026-07-18T20:31:48Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
-2026-07-18T21:58:17Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-18T22:27:21Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
-2026-07-18T22:55:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
-2026-07-18T23:05:07Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-18T23:23:03Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
-2026-07-19T00:24:14Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
-2026-07-19T01:16:32Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T01:26:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
-2026-07-19T03:41:57Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
-2026-07-19T03:51:12Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T04:35:52Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
-2026-07-19T04:48:47Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
-2026-07-19T04:49:25Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T05:05:10Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
-2026-07-19T05:44:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
-2026-07-19T06:55:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T08:30:16Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
-2026-07-19T08:41:52Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
-2026-07-19T08:42:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T08:48:44Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
-2026-07-19T09:28:28Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
-2026-07-19T09:39:52Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T09:57:10Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
-2026-07-19T10:58:20Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
-2026-07-19T12:02:18Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T12:23:15Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
-2026-07-19T13:21:39Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
-2026-07-19T14:01:22Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T14:14:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
-2026-07-19T14:17:42Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
-2026-07-19T14:19:16Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T15:53:09Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
-2026-07-19T16:25:26Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
-2026-07-19T16:31:14Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T17:02:31Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
-2026-07-19T18:02:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
-2026-07-19T18:30:39Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-19T18:46:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
-2026-07-19T19:46:08Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
-2026-07-19T20:11:49Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-19T20:54:27Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
-2026-07-19T22:42:13Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
-2026-07-19T23:46:06Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
-2026-07-20T00:37:43Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
-2026-07-20T01:07:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
-2026-07-20T01:46:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
-2026-07-20T02:04:30Z | feat/jlpt-n4-grammar-patterns | Merge branch 'docs/n4-grammar-nuances' into feat/jlpt-n4-grammar-patterns
+Fix devicePixelRatio scaling on high-DPI displays.
+2026-07-25T06:19:57Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
+2026-07-25T06:38:58Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
+2026-07-25T07:32:03Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths for responsive layout
+2026-07-25T07:51:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
+2026-07-25T08:02:56Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
+2026-07-25T09:08:27Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
+2026-07-25T10:08:07Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
+2026-07-25T11:05:28Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
+2026-07-25T11:27:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
+2026-07-25T11:37:16Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
+2026-07-25T11:51:40Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
+2026-07-25T12:01:52Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-25T14:23:34Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
+2026-07-25T14:28:30Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
+2026-07-25T14:32:01Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-25T18:14:00Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
+2026-07-25T21:23:06Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
+2026-07-25T21:25:13Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-25T22:16:52Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
+2026-07-25T22:19:42Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
+2026-07-25T22:50:11Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-25T23:05:56Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
+2026-07-25T23:13:17Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
+2026-07-26T00:04:55Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-26T03:58:59Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
+2026-07-26T04:09:15Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
+2026-07-26T04:56:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-26T07:34:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
+2026-07-26T07:42:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
+2026-07-26T07:46:31Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-26T07:58:29Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
+2026-07-26T10:44:44Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack with keyboard focus support
+2026-07-26T11:09:34Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-26T11:53:52Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
+2026-07-26T12:16:40Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
+2026-07-26T13:25:58Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-26T13:25:59Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
+2026-07-26T13:33:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack during review session
+2026-07-26T13:42:22Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-26T13:51:07Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper during review session
+2026-07-26T14:49:33Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation during review session
+2026-07-26T15:51:33Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-26T16:31:48Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for static export
+2026-07-26T17:30:37Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
+2026-07-26T18:46:12Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-26T18:47:12Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for static export
+2026-07-26T19:30:15Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for static export
+2026-07-26T21:30:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-26T23:38:57Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
+2026-07-26T23:47:45Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
+2026-07-26T23:54:54Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-27T01:25:57Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper
+2026-07-27T03:39:10Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation
+2026-07-27T03:52:10Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-27T06:03:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
+2026-07-27T07:16:49Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
+2026-07-27T07:43:17Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-27T09:32:56Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
+2026-07-27T10:07:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
+2026-07-27T10:19:17Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-27T11:51:34Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
+2026-07-27T12:33:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
+2026-07-27T12:54:39Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
+2026-07-27T14:03:55Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
+2026-07-27T14:18:44Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
+2026-07-27T16:04:42Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
+2026-07-27T16:28:27Z | feat/guided-writing-canvas | Merge branch 'perf/canvas-pointer-batch' into feat/guided-writing-canvas
 
-Document common N4 particle contrast notes.
-2026-07-20T02:17:09Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
-2026-07-20T02:27:23Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for responsive layout
-2026-07-20T02:52:48Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
-2026-07-20T03:36:51Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
-2026-07-20T04:08:59Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
-2026-07-20T04:21:53Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
-2026-07-20T04:47:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
-2026-07-20T05:10:24Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards across study views
-2026-07-20T05:21:29Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
-2026-07-20T05:36:59Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
-2026-07-20T06:35:50Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table in client store
-2026-07-20T06:37:18Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
-2026-07-20T08:32:16Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
-2026-07-20T08:58:00Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards in client store
-2026-07-20T09:27:01Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
-2026-07-20T10:56:53Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
-2026-07-20T13:17:42Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table with keyboard focus support
-2026-07-20T14:13:57Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
-2026-07-20T15:02:44Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
-2026-07-20T15:04:46Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards with keyboard focus support
-2026-07-20T15:06:11Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
-2026-07-20T16:01:37Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
-2026-07-20T16:42:51Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table during review session
-2026-07-20T21:17:59Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
-2026-07-20T21:55:54Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
-2026-07-20T23:46:31Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards during review session
-2026-07-21T00:32:44Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
-2026-07-21T00:54:09Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
-2026-07-21T02:59:36Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for static export
-2026-07-21T03:02:49Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
-2026-07-21T03:16:36Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
-2026-07-21T03:29:41Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for static export
-2026-07-21T03:30:34Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
-2026-07-21T04:06:25Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
-2026-07-21T05:29:28Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table
-2026-07-21T05:38:22Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
-2026-07-21T07:16:04Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
-2026-07-21T08:21:20Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards
-2026-07-21T08:21:53Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
-2026-07-21T09:15:22Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
-2026-07-21T09:15:38Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table [N5-N1]
-2026-07-21T09:22:13Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
-2026-07-21T10:54:13Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
-2026-07-21T11:08:00Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards [N5-N1]
-2026-07-21T11:15:25Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
-2026-07-21T11:20:26Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
-2026-07-21T11:41:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for responsive layout
-2026-07-21T11:41:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
-2026-07-21T12:55:27Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
+Batch pointermove redraw frames with requestAnimationFrame.
+2026-07-27T16:44:15Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
+2026-07-27T17:05:40Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
+2026-07-27T17:13:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
+2026-07-27T17:40:42Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
+2026-07-27T18:52:32Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
+2026-07-27T19:00:55Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
+2026-07-27T19:55:13Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
+2026-07-27T20:33:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode across study views
+2026-07-27T20:49:28Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
+2026-07-27T21:08:37Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
+2026-07-27T22:41:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths in client store
+2026-07-27T22:49:26Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
+2026-07-28T00:20:59Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
+2026-07-28T00:28:10Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode in client store
+2026-07-28T01:53:24Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
+2026-07-28T02:47:15Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
+2026-07-28T03:25:45Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths with keyboard focus support
+2026-07-28T03:26:14Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
+2026-07-28T04:16:07Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack with keyboard focus support
+2026-07-28T04:47:40Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode with keyboard focus support
+2026-07-28T04:52:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
+2026-07-28T05:01:00Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
+2026-07-28T05:53:39Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths during review session
+2026-07-28T07:25:53Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
+2026-07-28T07:26:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack during review session
+2026-07-28T07:40:20Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode during review session
