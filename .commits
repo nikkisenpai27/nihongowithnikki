@@ -1,124 +1,124 @@
-2026-07-11T10:32:24Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
-2026-07-11T12:23:35Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
-2026-07-11T12:54:50Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
-2026-07-11T13:10:07Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
-2026-07-11T13:45:32Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
-2026-07-11T14:20:59Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
-2026-07-11T14:26:06Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
-2026-07-11T14:26:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
-2026-07-11T15:24:44Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
-2026-07-11T15:28:55Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
-2026-07-11T15:45:44Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
-2026-07-11T15:48:39Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
-2026-07-11T16:40:20Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart
-2026-07-11T16:54:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
-2026-07-11T18:32:10Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs [N5-N1]
-2026-07-11T18:47:12Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
-2026-07-11T19:01:19Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
-2026-07-11T19:12:18Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
-2026-07-11T20:23:35Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
-2026-07-11T20:26:18Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
-2026-07-11T20:44:39Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
-2026-07-11T21:10:51Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
-2026-07-11T21:55:58Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
-2026-07-11T21:57:26Z | feat/kana-trainer-audio-sync | Merge branch 'fix/kana-audio-overlap' into feat/kana-trainer-audio-sync
+2026-07-18T07:08:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
+2026-07-18T08:07:10Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
+2026-07-18T09:17:17Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
+2026-07-18T11:44:35Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
+2026-07-18T11:45:08Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
+2026-07-18T12:27:50Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
+2026-07-18T13:08:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
+2026-07-18T13:28:44Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
+2026-07-18T13:28:47Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
+2026-07-18T13:44:56Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
+2026-07-18T13:54:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (grammar-furigana-align)
+2026-07-18T15:53:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
+2026-07-18T15:55:58Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
+2026-07-18T16:10:47Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (grammar-furigana-align)
+2026-07-18T18:01:59Z | feat/jlpt-n4-grammar-patterns | Merge branch 'fix/grammar-furigana-align' into feat/jlpt-n4-grammar-patterns
 
-Prevent overlapping speech synthesis instances.
-2026-07-11T22:23:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
-2026-07-11T23:02:34Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
-2026-07-11T23:27:42Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for responsive layout
-2026-07-12T00:11:29Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
-2026-07-12T00:44:42Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
-2026-07-12T00:59:08Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
-2026-07-12T01:07:32Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
-2026-07-12T01:51:12Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
-2026-07-12T02:13:42Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
-2026-07-12T03:04:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-12T03:10:01Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
-2026-07-12T03:35:03Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
-2026-07-12T03:47:51Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-12T04:03:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
-2026-07-12T05:19:55Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
-2026-07-12T05:27:03Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-12T05:38:58Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
-2026-07-12T06:39:53Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports across study views
-2026-07-12T07:36:25Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-12T07:49:39Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana across study views
-2026-07-12T08:09:09Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart across study views
-2026-07-12T09:03:35Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-12T09:18:38Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
-2026-07-12T09:52:13Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
-2026-07-12T10:21:54Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-12T10:22:49Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
-2026-07-12T10:50:54Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
-2026-07-12T13:01:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-12T15:19:26Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs with keyboard focus support
-2026-07-12T15:55:50Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports with keyboard focus support
-2026-07-12T16:10:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-12T16:34:43Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
-2026-07-12T17:31:39Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
-2026-07-12T18:54:44Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-12T20:43:57Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs during review session
-2026-07-12T22:38:27Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports during review session
-2026-07-12T23:01:52Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-12T23:50:24Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana during review session
-2026-07-13T00:03:07Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
-2026-07-13T01:06:16Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-13T01:21:19Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
-2026-07-13T02:43:41Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
-2026-07-13T03:29:34Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-13T05:49:14Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
-2026-07-13T06:50:52Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
-2026-07-13T06:57:20Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-13T07:32:13Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
-2026-07-13T07:42:50Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
-2026-07-13T08:59:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-13T10:23:41Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
-2026-07-13T10:58:22Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart
-2026-07-13T11:22:25Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
-2026-07-13T12:33:35Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs [N5-N1]
-2026-07-13T13:00:35Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
-2026-07-13T14:04:36Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
-2026-07-13T14:04:46Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
-2026-07-13T14:54:58Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
-2026-07-13T15:28:03Z | feat/kana-trainer-audio-sync | Merge branch 'style/kana-card-focus' into feat/kana-trainer-audio-sync
+Fix ruby furigana baseline alignment inside examples.
+2026-07-18T18:26:24Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
+2026-07-18T18:34:29Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
+2026-07-18T19:10:07Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for responsive layout
+2026-07-18T19:18:13Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
+2026-07-18T19:29:35Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
+2026-07-18T19:31:39Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for responsive layout
+2026-07-18T19:38:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
+2026-07-18T20:23:45Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
+2026-07-18T20:31:48Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
+2026-07-18T21:58:17Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-18T22:27:21Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
+2026-07-18T22:55:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
+2026-07-18T23:05:07Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-18T23:23:03Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
+2026-07-19T00:24:14Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
+2026-07-19T01:16:32Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T01:26:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
+2026-07-19T03:41:57Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
+2026-07-19T03:51:12Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T04:35:52Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
+2026-07-19T04:48:47Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
+2026-07-19T04:49:25Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T05:05:10Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
+2026-07-19T05:44:38Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
+2026-07-19T06:55:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T08:30:16Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
+2026-07-19T08:41:52Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
+2026-07-19T08:42:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T08:48:44Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
+2026-07-19T09:28:28Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
+2026-07-19T09:39:52Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T09:57:10Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
+2026-07-19T10:58:20Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
+2026-07-19T12:02:18Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T12:23:15Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
+2026-07-19T13:21:39Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
+2026-07-19T14:01:22Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T14:14:59Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
+2026-07-19T14:17:42Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
+2026-07-19T14:19:16Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T15:53:09Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
+2026-07-19T16:25:26Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
+2026-07-19T16:31:14Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T17:02:31Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
+2026-07-19T18:02:39Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
+2026-07-19T18:30:39Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-19T18:46:48Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
+2026-07-19T19:46:08Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
+2026-07-19T20:11:49Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-19T20:54:27Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
+2026-07-19T22:42:13Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
+2026-07-19T23:46:06Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table (n4-grammar-nuances)
+2026-07-20T00:37:43Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
+2026-07-20T01:07:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
+2026-07-20T01:46:19Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards (n4-grammar-nuances)
+2026-07-20T02:04:30Z | feat/jlpt-n4-grammar-patterns | Merge branch 'docs/n4-grammar-nuances' into feat/jlpt-n4-grammar-patterns
 
-Refine focus states and kana typography spacing.
-2026-07-13T16:05:41Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
-2026-07-13T16:50:19Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
-2026-07-13T17:31:17Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
-2026-07-13T17:58:51Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
-2026-07-13T18:06:48Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
-2026-07-13T18:29:53Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
-2026-07-13T19:19:58Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports across study views
-2026-07-13T19:46:06Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks across study views
-2026-07-13T19:46:21Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana across study views
-2026-07-13T20:25:46Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart across study views
-2026-07-13T20:39:55Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle in client store
-2026-07-13T23:14:17Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
-2026-07-13T23:18:47Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
-2026-07-13T23:28:46Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks in client store
-2026-07-14T00:47:42Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
-2026-07-14T02:01:59Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
-2026-07-14T02:03:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle with keyboard focus support
-2026-07-14T02:13:13Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs with keyboard focus support
-2026-07-14T02:39:57Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports with keyboard focus support
-2026-07-14T03:23:50Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks with keyboard focus support
-2026-07-14T04:11:02Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
-2026-07-14T04:32:13Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
-2026-07-14T05:09:46Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle during review session
-2026-07-14T06:43:29Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs during review session
-2026-07-14T06:59:14Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports during review session
-2026-07-14T07:04:49Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks during review session
-2026-07-14T07:07:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana during review session
-2026-07-14T07:14:26Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
-2026-07-14T08:50:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for static export
-2026-07-14T09:38:23Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
-2026-07-14T10:19:46Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
-2026-07-14T12:40:11Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for static export
-2026-07-14T14:19:03Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
-2026-07-14T14:54:00Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
-2026-07-14T16:01:32Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle
-2026-07-14T16:36:21Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
-2026-07-14T17:04:22Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
-2026-07-14T18:01:32Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks
+Document common N4 particle contrast notes.
+2026-07-20T02:17:09Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
+2026-07-20T02:27:23Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for responsive layout
+2026-07-20T02:52:48Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for responsive layout
+2026-07-20T03:36:51Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for responsive layout
+2026-07-20T04:08:59Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table across study views
+2026-07-20T04:21:53Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences across study views
+2026-07-20T04:47:52Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく across study views
+2026-07-20T05:10:24Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards across study views
+2026-07-20T05:21:29Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields across study views
+2026-07-20T05:36:59Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results across study views
+2026-07-20T06:35:50Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table in client store
+2026-07-20T06:37:18Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences in client store
+2026-07-20T08:32:16Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく in client store
+2026-07-20T08:58:00Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards in client store
+2026-07-20T09:27:01Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields in client store
+2026-07-20T10:56:53Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results in client store
+2026-07-20T13:17:42Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table with keyboard focus support
+2026-07-20T14:13:57Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences with keyboard focus support
+2026-07-20T15:02:44Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく with keyboard focus support
+2026-07-20T15:04:46Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards with keyboard focus support
+2026-07-20T15:06:11Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields with keyboard focus support
+2026-07-20T16:01:37Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results with keyboard focus support
+2026-07-20T16:42:51Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table during review session
+2026-07-20T21:17:59Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences during review session
+2026-07-20T21:55:54Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく during review session
+2026-07-20T23:46:31Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards during review session
+2026-07-21T00:32:44Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields during review session
+2026-07-21T00:54:09Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results during review session
+2026-07-21T02:59:36Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for static export
+2026-07-21T03:02:49Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for static export
+2026-07-21T03:16:36Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for static export
+2026-07-21T03:29:41Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards for static export
+2026-07-21T03:30:34Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields for static export
+2026-07-21T04:06:25Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results for static export
+2026-07-21T05:29:28Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table
+2026-07-21T05:38:22Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences
+2026-07-21T07:16:04Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく
+2026-07-21T08:21:20Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards
+2026-07-21T08:21:53Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields
+2026-07-21T09:15:22Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results
+2026-07-21T09:15:38Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table [N5-N1]
+2026-07-21T09:22:13Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences [N5-N1]
+2026-07-21T10:54:13Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく [N5-N1]
+2026-07-21T11:08:00Z | feat/jlpt-n4-grammar-patterns | style(grammar): highlight target particle inside example cards [N5-N1]
+2026-07-21T11:15:25Z | feat/jlpt-n4-grammar-patterns | refactor(grammar): normalize grammar entry metadata fields [N5-N1]
+2026-07-21T11:20:26Z | feat/jlpt-n4-grammar-patterns | perf(grammar): memoize JLPT level filter results [N5-N1]
+2026-07-21T11:41:33Z | feat/jlpt-n4-grammar-patterns | feat(grammar): add N4 polite vs casual transformation table for responsive layout
+2026-07-21T11:41:45Z | feat/jlpt-n4-grammar-patterns | fix(grammar): fix furigana wrapping inside long example sentences for responsive layout
+2026-07-21T12:55:27Z | feat/jlpt-n4-grammar-patterns | docs(grammar): clarify usage contrast between 〜てみる and 〜ておく for responsive layout
