@@ -1,124 +1,124 @@
-2026-07-31T17:08:44Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
-2026-07-31T17:16:26Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
-2026-07-31T18:12:08Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
-2026-07-31T18:57:51Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
-2026-07-31T19:51:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
-2026-07-31T20:04:01Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
-2026-07-31T20:41:29Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
-2026-07-31T21:17:55Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
-2026-07-31T21:47:43Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
-2026-07-31T23:00:48Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
-2026-08-01T00:31:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
-2026-08-01T00:42:28Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
-2026-08-01T00:48:20Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
-2026-08-01T01:45:07Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
-2026-08-01T01:45:53Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for static export
-2026-08-01T02:32:00Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for static export
-2026-08-01T03:06:43Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
-2026-08-01T03:07:23Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
-2026-08-01T03:16:39Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
-2026-08-01T05:04:39Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
-2026-08-01T05:28:29Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
-2026-08-01T06:05:16Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
-2026-08-01T08:02:53Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
-2026-08-01T08:04:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
-2026-08-01T08:45:54Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
-2026-08-01T09:46:18Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
-2026-08-01T11:17:21Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
-2026-08-01T11:54:29Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
-2026-08-01T12:13:23Z | feat/vocab-srs-scheduler | Merge branch 'fix/vocab-filter-reset' into feat/vocab-srs-scheduler
+2026-08-07T18:56:44Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
+2026-08-07T20:00:59Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-07T22:51:34Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
+2026-08-07T23:05:18Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
+2026-08-07T23:32:28Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-07T23:55:41Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
+2026-08-08T00:20:17Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
+2026-08-08T01:04:21Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T01:34:03Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
+2026-08-08T01:40:14Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
+2026-08-08T02:06:40Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-08T02:44:58Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard with keyboard focus support
+2026-08-08T02:46:08Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases with keyboard focus support
+2026-08-08T03:26:51Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T03:57:16Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render during review session
+2026-08-08T05:48:37Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables during review session
+2026-08-08T06:26:41Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-08T06:35:59Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard during review session
+2026-08-08T06:39:06Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases during review session
+2026-08-08T06:51:11Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T07:07:09Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for static export
+2026-08-08T07:21:12Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for static export
+2026-08-08T07:29:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-08T07:40:59Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
+2026-08-08T07:54:21Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for static export
+2026-08-08T08:02:54Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T08:33:17Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render
+2026-08-08T09:18:18Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables
+2026-08-08T09:23:57Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-08T09:41:03Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
+2026-08-08T11:45:59Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
+2026-08-08T12:34:32Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T12:45:36Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
+2026-08-08T15:51:04Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
+2026-08-08T15:52:32Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (store-rehydrate-hook)
+2026-08-08T15:59:12Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
+2026-08-08T16:13:23Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
+2026-08-08T16:56:12Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (store-rehydrate-hook)
+2026-08-08T18:02:39Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-08T19:22:59Z | fix/hydration-and-theme-flicker | Merge branch 'fix/store-rehydrate-hook' into fix/hydration-and-theme-flicker
 
-Preserve JLPT level filter when exiting review mode.
-2026-08-01T12:17:19Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
-2026-08-01T12:31:06Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
-2026-08-01T15:04:22Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for responsive layout
-2026-08-01T15:07:34Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
-2026-08-01T15:48:08Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
-2026-08-01T16:23:11Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
-2026-08-01T16:41:01Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
-2026-08-01T16:44:00Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
-2026-08-01T18:38:09Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating across study views
-2026-08-01T18:51:03Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-01T19:06:13Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
-2026-08-01T19:37:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
-2026-08-01T20:12:36Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-01T20:17:50Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
-2026-08-01T20:22:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
-2026-08-01T20:37:06Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-01T20:42:18Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
-2026-08-01T20:55:26Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
-2026-08-01T21:54:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-01T22:37:41Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
-2026-08-01T22:39:58Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
-2026-08-01T23:27:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T01:00:13Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
-2026-08-02T01:04:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
-2026-08-02T01:20:41Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T01:57:55Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
-2026-08-02T01:59:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
-2026-08-02T02:45:14Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T02:48:00Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session with keyboard focus support
-2026-08-02T02:50:13Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
-2026-08-02T04:43:49Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T05:00:22Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
-2026-08-02T05:06:13Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
-2026-08-02T05:44:17Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T06:25:49Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
-2026-08-02T06:26:24Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
-2026-08-02T06:51:28Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T07:31:34Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
-2026-08-02T07:34:35Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
-2026-08-02T07:59:42Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T09:12:18Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
-2026-08-02T11:21:33Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
-2026-08-02T12:05:50Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T12:51:13Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for static export
-2026-08-02T14:14:52Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for static export
-2026-08-02T15:07:56Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T15:38:02Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
-2026-08-02T17:45:54Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
-2026-08-02T19:16:12Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T19:16:42Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
-2026-08-02T19:53:21Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
-2026-08-02T20:34:19Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T21:00:15Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
-2026-08-02T21:01:10Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
-2026-08-02T21:03:55Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
-2026-08-02T21:15:53Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
-2026-08-02T21:48:20Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
-2026-08-02T23:33:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
-2026-08-02T23:58:33Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
-2026-08-03T01:23:54Z | feat/vocab-srs-scheduler | Merge branch 'test/srs-interval-bounds' into feat/vocab-srs-scheduler
+Add safe hydration gate in settings-store.
+2026-08-08T20:15:13Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
+2026-08-08T20:38:57Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
+2026-08-08T20:43:14Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount for responsive layout
+2026-08-08T22:14:13Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-08T22:16:59Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
+2026-08-08T22:39:35Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch for responsive layout
+2026-08-08T22:46:59Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
+2026-08-08T23:06:09Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
+2026-08-09T00:52:30Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
+2026-08-09T02:06:16Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
+2026-08-09T02:23:52Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T03:40:48Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-09T03:51:43Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
+2026-08-09T06:24:15Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T07:00:32Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
+2026-08-09T07:29:25Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
+2026-08-09T08:17:43Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T08:46:29Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
+2026-08-09T08:48:36Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables across study views
+2026-08-09T08:48:45Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T09:31:48Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
+2026-08-09T12:55:45Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
+2026-08-09T13:25:46Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T13:51:33Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
+2026-08-09T14:08:51Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
+2026-08-09T14:57:44Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T15:13:04Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
+2026-08-09T15:21:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
+2026-08-09T15:44:16Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T16:13:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
+2026-08-09T16:24:00Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
+2026-08-09T16:42:24Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T17:33:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard with keyboard focus support
+2026-08-09T17:39:18Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases with keyboard focus support
+2026-08-09T18:53:31Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T19:55:49Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render during review session
+2026-08-09T21:28:59Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables during review session
+2026-08-09T21:29:49Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-09T21:49:51Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard during review session
+2026-08-09T22:37:29Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases during review session
+2026-08-09T22:38:35Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-09T23:15:28Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for static export
+2026-08-10T00:03:29Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for static export
+2026-08-10T00:46:50Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T00:52:29Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for static export
+2026-08-10T01:16:11Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for static export
+2026-08-10T01:32:37Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T01:33:45Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render
+2026-08-10T01:37:10Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables
+2026-08-10T01:56:08Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T03:52:10Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard
+2026-08-10T04:04:37Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases
+2026-08-10T04:18:26Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T04:27:08Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render [N5-N1]
+2026-08-10T05:13:58Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables [N5-N1]
+2026-08-10T05:20:10Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch (theme-tokens)
+2026-08-10T05:40:41Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard [N5-N1]
+2026-08-10T06:19:23Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases [N5-N1]
+2026-08-10T06:39:06Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount (theme-tokens)
+2026-08-10T06:55:44Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render for responsive layout
+2026-08-10T07:43:39Z | fix/hydration-and-theme-flicker | Merge branch 'refactor/theme-tokens' into fix/hydration-and-theme-flicker
 
-Verify interval clamping for lapsed review cards.
-2026-08-03T02:15:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
-2026-08-03T02:17:20Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
-2026-08-03T02:48:09Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
-2026-08-03T03:26:06Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
-2026-08-03T04:23:34Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating across study views
-2026-08-03T04:33:57Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
-2026-08-03T05:44:43Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
-2026-08-03T07:24:48Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper across study views
-2026-08-03T07:49:30Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
-2026-08-03T09:14:19Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
-2026-08-03T09:32:40Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating in client store
-2026-08-03T09:42:20Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
-2026-08-03T10:01:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
-2026-08-03T10:16:13Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper in client store
-2026-08-03T12:31:36Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
-2026-08-03T12:36:59Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
-2026-08-03T14:25:32Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating with keyboard focus support
-2026-08-03T14:45:45Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session with keyboard focus support
-2026-08-03T16:03:04Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
-2026-08-03T17:43:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper with keyboard focus support
-2026-08-03T18:41:03Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
-2026-08-03T18:59:07Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
-2026-08-03T19:09:04Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating during review session
-2026-08-03T20:50:03Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
-2026-08-03T20:54:02Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
-2026-08-03T21:32:36Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper during review session
-2026-08-03T21:41:27Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
-2026-08-03T22:50:33Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
-2026-08-03T23:41:49Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for static export
-2026-08-03T23:44:44Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
-2026-08-04T02:23:11Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
+Consolidate CSS custom properties in globals.css.
+2026-08-10T09:04:46Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables for responsive layout
+2026-08-10T09:37:39Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch for responsive layout
+2026-08-10T10:24:48Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard for responsive layout
+2026-08-10T10:28:17Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases for responsive layout
+2026-08-10T11:19:23Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount across study views
+2026-08-10T14:18:33Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render across study views
+2026-08-10T15:11:26Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables across study views
+2026-08-10T15:20:34Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch across study views
+2026-08-10T15:23:43Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard across study views
+2026-08-10T15:42:23Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases across study views
+2026-08-10T16:19:29Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount in client store
+2026-08-10T16:22:30Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render in client store
+2026-08-10T18:00:17Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables in client store
+2026-08-10T18:53:17Z | fix/hydration-and-theme-flicker | style(theme): smooth background transition on theme switch in client store
+2026-08-10T18:57:05Z | fix/hydration-and-theme-flicker | fix(hydration): stabilize initial greeting timestamp on dashboard in client store
+2026-08-10T19:03:01Z | fix/hydration-and-theme-flicker | chore(theme): clean up unused CSS variable aliases in client store
+2026-08-10T20:08:13Z | fix/hydration-and-theme-flicker | fix(theme): defer dynamic theme icon rendering until client mount with keyboard focus support
+2026-08-10T20:51:09Z | fix/hydration-and-theme-flicker | fix(store): guard localStorage access during SSR pre-render with keyboard focus support
+2026-08-10T20:53:03Z | fix/hydration-and-theme-flicker | refactor(theme): unify Sakura and Midnight palette CSS variables with keyboard focus support
