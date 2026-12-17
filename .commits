@@ -1,0 +1,124 @@
+2026-07-04T02:31:09Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for static export
+2026-07-04T03:10:01Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group
+2026-07-04T03:33:54Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-stroke-svg-bounds)
+2026-07-04T03:39:04Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
+2026-07-04T04:16:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel
+2026-07-04T05:38:15Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
+2026-07-04T06:09:50Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals
+2026-07-04T06:42:29Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency
+2026-07-04T08:36:10Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-stroke-svg-bounds)
+2026-07-04T09:18:51Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card [N5-N1]
+2026-07-04T09:25:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller [N5-N1]
+2026-07-04T11:11:46Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-stroke-svg-bounds)
+2026-07-04T11:20:22Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches [N5-N1]
+2026-07-04T11:46:54Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
+2026-07-04T11:59:21Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-stroke-svg-bounds)
+2026-07-04T15:20:55Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
+2026-07-04T17:14:58Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
+2026-07-04T17:27:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-stroke-svg-bounds)
+2026-07-04T18:00:20Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
+2026-07-04T19:06:43Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for responsive layout
+2026-07-04T19:21:19Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-stroke-svg-bounds)
+2026-07-04T20:26:18Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
+2026-07-04T20:57:19Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
+2026-07-04T21:10:11Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-stroke-svg-bounds)
+2026-07-04T21:24:45Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller across study views
+2026-07-04T22:05:46Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
+2026-07-04T22:12:27Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
+2026-07-04T22:12:59Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
+2026-07-04T22:14:54Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
+2026-07-04T23:25:12Z | feat/jlpt-n5-kanji-foundations | Merge branch 'fix/n5-stroke-svg-bounds' into feat/jlpt-n5-kanji-foundations
+
+Normalize viewBox bounds in stroke-order SVG renderer.
+2026-07-04T23:51:02Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
+2026-07-05T01:31:27Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
+2026-07-05T02:15:26Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
+2026-07-05T02:34:07Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card in client store
+2026-07-05T03:12:07Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
+2026-07-05T03:51:36Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
+2026-07-05T05:36:04Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches in client store
+2026-07-05T06:12:19Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
+2026-07-05T08:18:57Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
+2026-07-05T08:57:09Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
+2026-07-05T10:02:04Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
+2026-07-05T13:27:37Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
+2026-07-05T13:54:09Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
+2026-07-05T14:51:57Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches across study views
+2026-07-05T15:21:11Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
+2026-07-05T15:26:55Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
+2026-07-05T17:23:50Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
+2026-07-05T18:35:10Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
+2026-07-05T19:46:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
+2026-07-05T19:58:48Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
+2026-07-05T21:05:01Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-kanji-memoize)
+2026-07-05T21:23:58Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
+2026-07-05T21:24:05Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
+2026-07-05T23:01:07Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-kanji-memoize)
+2026-07-05T23:01:16Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
+2026-07-06T00:19:57Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
+2026-07-06T01:16:24Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-kanji-memoize)
+2026-07-06T01:59:12Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
+2026-07-06T03:01:56Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
+2026-07-06T03:24:47Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
+2026-07-06T04:06:23Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group during review session
+2026-07-06T04:23:57Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
+2026-07-06T05:04:58Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
+2026-07-06T06:29:40Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel during review session
+2026-07-06T06:32:32Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches during review session
+2026-07-06T06:35:06Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
+2026-07-06T08:07:39Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency during review session
+2026-07-06T08:58:55Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for static export
+2026-07-06T10:21:30Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
+2026-07-06T11:56:52Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for static export
+2026-07-06T13:31:36Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for static export
+2026-07-06T14:27:45Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-kanji-memoize)
+2026-07-06T14:30:46Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for static export
+2026-07-06T14:55:28Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for static export
+2026-07-06T15:47:53Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-kanji-memoize)
+2026-07-06T16:15:19Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card
+2026-07-06T16:15:39Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
+2026-07-06T19:20:55Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-kanji-memoize)
+2026-07-06T20:09:33Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches
+2026-07-06T21:05:36Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals
+2026-07-06T21:19:34Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
+2026-07-06T21:22:57Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group [N5-N1]
+2026-07-06T21:26:44Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card [N5-N1]
+2026-07-06T22:53:42Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
+2026-07-06T23:07:27Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel [N5-N1]
+2026-07-07T00:30:59Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches [N5-N1]
+2026-07-07T01:55:49Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
+2026-07-07T03:03:52Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
+2026-07-07T06:55:25Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
+2026-07-07T08:01:12Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
+2026-07-07T08:06:46Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for responsive layout
+2026-07-07T08:19:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
+2026-07-07T08:23:22Z | feat/jlpt-n5-kanji-foundations | Merge branch 'perf/n5-kanji-memoize' into feat/jlpt-n5-kanji-foundations
+
+Memoize kanji filter queries in kanji-view.
+2026-07-07T08:46:34Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
+2026-07-07T09:18:52Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
+2026-07-07T09:50:56Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for responsive layout
+2026-07-07T09:53:03Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
+2026-07-07T10:12:37Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for responsive layout
+2026-07-07T10:15:04Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for responsive layout
+2026-07-07T10:51:35Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
+2026-07-07T11:07:40Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
+2026-07-07T12:05:09Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
+2026-07-07T13:38:18Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller across study views
+2026-07-07T14:04:30Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
+2026-07-07T14:09:38Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches across study views
+2026-07-07T14:56:38Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
+2026-07-07T15:18:00Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
+2026-07-07T15:31:36Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
+2026-07-07T16:08:52Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card in client store
+2026-07-07T16:40:04Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
+2026-07-07T17:50:45Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
+2026-07-07T18:10:02Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches in client store
+2026-07-07T18:15:15Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
+2026-07-07T19:23:23Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
+2026-07-07T19:27:47Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group with keyboard focus support
+2026-07-07T20:31:30Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
+2026-07-07T20:36:25Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
+2026-07-07T20:52:28Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel with keyboard focus support
+2026-07-07T22:55:49Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
+2026-07-07T23:18:48Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
