@@ -1,124 +1,124 @@
-2026-11-30T12:43:30Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
-2026-11-30T12:48:06Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-11-30T13:36:20Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes during review session
-2026-11-30T13:45:11Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell during review session
-2026-11-30T13:54:32Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
-2026-11-30T14:05:02Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order during review session
-2026-11-30T14:16:47Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions during review session
-2026-11-30T14:55:08Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-11-30T16:00:57Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for static export
-2026-11-30T16:28:10Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for static export
-2026-11-30T17:22:02Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
-2026-11-30T18:33:58Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for static export
-2026-11-30T19:13:09Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for static export
-2026-11-30T19:46:23Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-11-30T20:08:16Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes
-2026-11-30T20:39:24Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell
-2026-11-30T21:07:27Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
-2026-11-30T21:26:19Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order
-2026-11-30T22:10:47Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions
-2026-11-30T22:45:39Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-12-01T00:06:53Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
-2026-12-01T00:17:12Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
-2026-12-01T00:21:09Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
-2026-12-01T00:21:42Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
-2026-12-01T00:33:03Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
-2026-12-01T00:56:24Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-12-01T01:17:18Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
-2026-12-01T01:33:22Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-12-01T01:48:28Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (contrast-muted-text)
-2026-12-01T02:34:18Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
-2026-12-01T02:36:22Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
-2026-12-01T03:24:47Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (contrast-muted-text)
-2026-12-01T04:42:25Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
-2026-12-01T05:01:49Z | fix/accessibility-and-aria-labels | Merge branch 'fix/contrast-muted-text' into fix/accessibility-and-aria-labels
+2026-12-07T13:29:08Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols during review session
+2026-12-07T13:39:29Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-07T15:06:29Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for static export
+2026-12-07T15:09:02Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for static export
+2026-12-07T15:44:47Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (listening-audio-refs)
+2026-12-07T16:17:14Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for static export
+2026-12-07T16:43:05Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for static export
+2026-12-07T17:09:12Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-07T18:16:51Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets
+2026-12-07T18:30:15Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders
+2026-12-07T18:48:51Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (listening-audio-refs)
+2026-12-07T19:43:37Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses
+2026-12-07T20:13:52Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols
+2026-12-07T20:41:34Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-07T21:00:30Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets [N5-N1]
+2026-12-07T22:28:53Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders [N5-N1]
+2026-12-07T22:55:48Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (listening-audio-refs)
+2026-12-07T23:35:01Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses [N5-N1]
+2026-12-08T00:09:48Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
+2026-12-08T00:19:13Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (listening-audio-refs)
+2026-12-08T01:14:23Z | test/jlpt-data-integrity-checks | Merge branch 'fix/listening-audio-refs' into test/jlpt-data-integrity-checks
 
-Boost muted foreground contrast in light themes.
-2026-12-01T06:57:25Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
-2026-12-01T07:31:55Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
-2026-12-01T07:32:28Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons for responsive layout
-2026-12-01T08:16:35Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
-2026-12-01T08:37:56Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-12-01T09:29:23Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
-2026-12-01T10:31:18Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
-2026-12-01T12:05:26Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
-2026-12-01T12:56:11Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons across study views
-2026-12-01T13:41:34Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
-2026-12-01T15:50:12Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
-2026-12-01T15:54:29Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
-2026-12-01T16:45:08Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-01T17:22:12Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
-2026-12-01T17:27:48Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-12-01T17:34:30Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-02T01:40:04Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
-2026-12-02T02:29:15Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
-2026-12-02T02:30:02Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-02T03:09:12Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
-2026-12-02T03:13:27Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
-2026-12-02T03:34:38Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-02T03:41:49Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
-2026-12-02T03:51:36Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
-2026-12-02T04:42:52Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-02T06:29:02Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes in client store
-2026-12-02T06:38:40Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell in client store
-2026-12-02T06:38:53Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-02T07:47:28Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order in client store
-2026-12-02T10:04:16Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions in client store
-2026-12-02T11:24:12Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-02T11:45:03Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes with keyboard focus support
-2026-12-02T12:18:51Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell with keyboard focus support
-2026-12-02T13:08:19Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-02T14:52:27Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order with keyboard focus support
-2026-12-02T15:40:01Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
-2026-12-02T17:06:02Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-02T17:10:29Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes during review session
-2026-12-02T18:27:30Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell during review session
-2026-12-02T19:38:40Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-02T19:43:22Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order during review session
-2026-12-02T19:48:56Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions during review session
-2026-12-02T19:57:51Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-02T22:27:57Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for static export
-2026-12-02T23:11:16Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for static export
-2026-12-03T00:47:16Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-03T02:01:34Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for static export
-2026-12-03T02:43:11Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for static export
-2026-12-03T02:50:30Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-03T03:30:51Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes
-2026-12-03T03:46:59Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell
-2026-12-03T04:06:31Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-03T04:40:57Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order
-2026-12-03T04:54:38Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions
-2026-12-03T06:03:12Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-03T06:52:33Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes [N5-N1]
-2026-12-03T06:56:11Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell [N5-N1]
-2026-12-03T07:14:13Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer (skip-to-content)
-2026-12-03T07:14:26Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order [N5-N1]
-2026-12-03T07:22:30Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions [N5-N1]
-2026-12-03T07:28:31Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons (skip-to-content)
-2026-12-03T08:38:30Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes for responsive layout
-2026-12-03T09:04:40Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-12-03T10:15:51Z | fix/accessibility-and-aria-labels | Merge branch 'feat/skip-to-content' into fix/accessibility-and-aria-labels
+Validate audio reference paths in listening data.
+2026-12-08T01:42:34Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses [N5-N1]
+2026-12-08T01:46:20Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
+2026-12-08T02:46:49Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages for responsive layout
+2026-12-08T03:01:39Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
+2026-12-08T03:26:42Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
+2026-12-08T03:56:56Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
+2026-12-08T04:14:57Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
+2026-12-08T04:44:32Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
+2026-12-08T05:05:48Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T05:24:52Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
+2026-12-08T06:12:26Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
+2026-12-08T06:12:49Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-08T06:30:14Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
+2026-12-08T07:32:08Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
+2026-12-08T09:00:40Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T10:30:29Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets across study views
+2026-12-08T10:46:12Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders across study views
+2026-12-08T11:00:47Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-08T11:10:45Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses across study views
+2026-12-08T11:42:36Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols across study views
+2026-12-08T11:43:05Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T12:31:07Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets in client store
+2026-12-08T13:09:07Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders in client store
+2026-12-08T14:02:13Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-08T14:12:13Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses in client store
+2026-12-08T15:57:08Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols in client store
+2026-12-08T16:12:14Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T17:56:14Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets with keyboard focus support
+2026-12-08T18:10:46Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders with keyboard focus support
+2026-12-08T18:42:58Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-08T19:53:23Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses with keyboard focus support
+2026-12-08T19:57:04Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols with keyboard focus support
+2026-12-08T20:25:33Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T21:01:53Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets during review session
+2026-12-08T21:17:34Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders during review session
+2026-12-08T22:09:58Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-08T22:25:24Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses during review session
+2026-12-08T22:33:14Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols during review session
+2026-12-08T23:27:51Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-08T23:29:42Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for static export
+2026-12-08T23:32:57Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for static export
+2026-12-08T23:52:21Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-09T00:16:42Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for static export
+2026-12-09T00:16:46Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for static export
+2026-12-09T00:39:14Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-09T01:05:27Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets
+2026-12-09T01:50:17Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders
+2026-12-09T02:30:33Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-09T03:02:22Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses
+2026-12-09T03:36:17Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols
+2026-12-09T04:03:05Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-09T05:23:04Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets [N5-N1]
+2026-12-09T05:27:25Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders [N5-N1]
+2026-12-09T05:48:40Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-09T06:23:38Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses [N5-N1]
+2026-12-09T07:01:06Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols [N5-N1]
+2026-12-09T08:28:38Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-09T08:45:48Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for responsive layout
+2026-12-09T09:35:08Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
+2026-12-09T10:51:04Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples (shared-jlpt-types)
+2026-12-09T11:31:03Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
+2026-12-09T12:12:35Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
+2026-12-09T12:41:59Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages (shared-jlpt-types)
+2026-12-09T13:20:46Z | test/jlpt-data-integrity-checks | Merge branch 'refactor/shared-jlpt-types' into test/jlpt-data-integrity-checks
 
-Add keyboard skip-to-main-content landmark link.
-2026-12-03T10:37:45Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell for responsive layout
-2026-12-03T12:57:50Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer for responsive layout
-2026-12-03T13:12:23Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order for responsive layout
-2026-12-03T13:24:06Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions for responsive layout
-2026-12-03T13:43:58Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons across study views
-2026-12-03T14:20:41Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes across study views
-2026-12-03T15:13:29Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell across study views
-2026-12-03T15:18:16Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer across study views
-2026-12-03T15:43:39Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order across study views
-2026-12-03T18:34:35Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions across study views
-2026-12-03T19:13:35Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons in client store
-2026-12-03T19:16:25Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes in client store
-2026-12-03T19:51:42Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell in client store
-2026-12-03T19:58:15Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer in client store
-2026-12-03T20:10:40Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order in client store
-2026-12-03T21:29:39Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions in client store
-2026-12-03T21:46:03Z | fix/accessibility-and-aria-labels | fix(a11y): add descriptive aria-label to icon-only audio buttons with keyboard focus support
-2026-12-03T22:12:53Z | fix/accessibility-and-aria-labels | fix(a11y): improve focus-visible ring contrast across themes with keyboard focus support
-2026-12-03T22:59:09Z | fix/accessibility-and-aria-labels | feat(a11y): add skip-to-content link in app shell with keyboard focus support
-2026-12-03T23:39:19Z | fix/accessibility-and-aria-labels | fix(a11y): expose ScreenReader status announcement on quiz answer with keyboard focus support
-2026-12-03T23:50:51Z | fix/accessibility-and-aria-labels | fix(a11y): ensure dialog close button follows tab order with keyboard focus support
-2026-12-04T00:47:52Z | fix/accessibility-and-aria-labels | style(a11y): meet WCAG AA contrast for secondary captions with keyboard focus support
+Tighten union types in src/lib/types.ts.
+2026-12-09T13:44:57Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for responsive layout
+2026-12-09T16:03:35Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for responsive layout
+2026-12-09T16:32:04Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for responsive layout
+2026-12-09T17:23:43Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for responsive layout
+2026-12-09T20:46:13Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages across study views
+2026-12-09T21:26:23Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets across study views
+2026-12-09T21:34:52Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders across study views
+2026-12-09T22:25:06Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples across study views
+2026-12-09T23:14:53Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses across study views
+2026-12-09T23:23:43Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols across study views
+2026-12-09T23:27:09Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages in client store
+2026-12-10T00:18:10Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets in client store
+2026-12-10T00:40:20Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders in client store
+2026-12-10T02:00:27Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples in client store
+2026-12-10T03:40:45Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses in client store
+2026-12-10T04:55:06Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols in client store
+2026-12-10T05:03:47Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages with keyboard focus support
+2026-12-10T05:47:12Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets with keyboard focus support
+2026-12-10T06:55:21Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders with keyboard focus support
+2026-12-10T08:14:07Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples with keyboard focus support
+2026-12-10T08:54:10Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses with keyboard focus support
+2026-12-10T09:02:14Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols with keyboard focus support
+2026-12-10T09:16:32Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages during review session
+2026-12-10T09:35:49Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets during review session
+2026-12-10T11:54:13Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders during review session
+2026-12-10T12:24:08Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples during review session
+2026-12-10T12:40:42Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses during review session
+2026-12-10T13:25:42Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols during review session
+2026-12-10T13:51:19Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages for static export
+2026-12-10T13:55:57Z | test/jlpt-data-integrity-checks | fix(data): verify audio asset path references in listening sets for static export
+2026-12-10T16:06:53Z | test/jlpt-data-integrity-checks | refactor(types): tighten JLPTLevel union across data loaders for static export
+2026-12-10T16:23:50Z | test/jlpt-data-integrity-checks | test(data): check N5-N1 grammar entries for non-empty examples for static export
+2026-12-10T16:26:03Z | test/jlpt-data-integrity-checks | fix(data): normalize trailing punctuation in vocab glosses for static export
+2026-12-10T17:30:10Z | test/jlpt-data-integrity-checks | chore(data): audit exported index barrels for unused symbols for static export
+2026-12-10T18:26:28Z | test/jlpt-data-integrity-checks | fix(data): ensure unique entry IDs across reading passages
