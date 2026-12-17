@@ -1,124 +1,124 @@
-2026-10-07T09:19:42Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-07T09:32:05Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
-2026-10-07T10:52:48Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
-2026-10-07T10:54:33Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-07T11:00:58Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers with keyboard focus support
-2026-10-07T11:16:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior with keyboard focus support
-2026-10-07T12:24:36Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-07T14:56:44Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px during review session
-2026-10-07T15:36:23Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports during review session
-2026-10-07T16:35:36Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-07T17:12:06Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers during review session
-2026-10-07T18:51:35Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior during review session
-2026-10-07T19:16:12Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-07T19:29:33Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for static export
-2026-10-07T20:11:16Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
-2026-10-07T20:57:19Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-07T21:10:51Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for static export
-2026-10-07T21:20:33Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for static export
-2026-10-07T22:26:18Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-07T22:51:36Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
-2026-10-08T00:22:14Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
-2026-10-08T01:51:27Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-08T02:04:13Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers
-2026-10-08T02:12:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior
-2026-10-08T02:37:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-08T02:54:00Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px [N5-N1]
-2026-10-08T03:55:03Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports [N5-N1]
-2026-10-08T04:32:00Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-08T04:56:59Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
-2026-10-08T05:19:54Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
-2026-10-08T05:36:38Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-08T08:21:57Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
-2026-10-08T08:50:15Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
-2026-10-08T09:16:55Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
-2026-10-08T09:40:45Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
-2026-10-08T10:02:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
-2026-10-08T10:26:26Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
-2026-10-08T10:44:29Z | fix/mobile-touch-writing-canvas | Merge branch 'fix/mobile-popover-width' into fix/mobile-touch-writing-canvas
+2026-10-14T02:17:31Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T03:15:52Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
+2026-10-14T03:46:50Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
+2026-10-14T04:14:19Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T04:33:54Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
+2026-10-14T06:49:34Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
+2026-10-14T07:03:05Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T07:44:36Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips during review session
+2026-10-14T09:48:45Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility during review session
+2026-10-14T10:34:09Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T10:43:50Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for static export
+2026-10-14T11:20:30Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for static export
+2026-10-14T13:50:48Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T15:01:30Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for static export
+2026-10-14T16:02:12Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for static export
+2026-10-14T17:09:35Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T18:05:03Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
+2026-10-14T18:39:25Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
+2026-10-14T19:48:00Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T20:00:38Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
+2026-10-14T20:06:57Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
+2026-10-14T20:58:07Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-14T21:16:57Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
+2026-10-14T22:03:55Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
+2026-10-14T22:42:23Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (export-font-fallback)
+2026-10-14T23:03:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-14T23:21:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-15T00:39:59Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (export-font-fallback)
+2026-10-15T01:24:34Z | feat/flashcard-export-and-print | Merge branch 'fix/export-font-fallback' into feat/flashcard-export-and-print
 
-Clamp popover max-width on narrow viewports.
-2026-10-08T11:00:10Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
-2026-10-08T13:45:25Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
-2026-10-08T14:55:12Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing for responsive layout
-2026-10-08T15:23:20Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
-2026-10-08T16:05:53Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
-2026-10-08T17:00:56Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
-2026-10-08T17:15:48Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
-2026-10-08T17:23:39Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
-2026-10-08T18:10:37Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
-2026-10-08T19:14:39Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
-2026-10-08T19:20:04Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
-2026-10-08T19:46:00Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-08T20:22:01Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
-2026-10-08T20:26:59Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
-2026-10-08T20:40:11Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-08T21:08:58Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
-2026-10-08T21:19:23Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
-2026-10-08T21:34:18Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-08T21:56:15Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
-2026-10-09T00:49:09Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
-2026-10-09T00:59:26Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T02:44:35Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
-2026-10-09T02:50:05Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
-2026-10-09T03:13:02Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-09T03:24:27Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
-2026-10-09T04:28:00Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
-2026-10-09T05:32:44Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T06:47:19Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
-2026-10-09T07:35:41Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
-2026-10-09T07:54:54Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-09T08:25:05Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
-2026-10-09T09:21:02Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
-2026-10-09T10:03:09Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T10:24:51Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers with keyboard focus support
-2026-10-09T10:29:40Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior with keyboard focus support
-2026-10-09T11:22:08Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-09T11:23:12Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px during review session
-2026-10-09T12:01:33Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports during review session
-2026-10-09T12:14:04Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T12:58:56Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers during review session
-2026-10-09T14:15:07Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior during review session
-2026-10-09T14:33:58Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-09T14:37:06Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for static export
-2026-10-09T16:53:55Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
-2026-10-09T18:44:39Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T18:53:41Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for static export
-2026-10-09T19:43:24Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for static export
-2026-10-09T19:52:38Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-09T19:57:45Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
-2026-10-09T20:36:58Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
-2026-10-09T22:06:38Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-09T23:33:35Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers
-2026-10-10T01:49:45Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior
-2026-10-10T02:09:51Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-10T02:13:32Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px [N5-N1]
-2026-10-10T02:18:57Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports [N5-N1]
-2026-10-10T02:35:01Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
-2026-10-10T02:50:31Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
-2026-10-10T04:54:47Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
-2026-10-10T05:21:14Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
-2026-10-10T06:19:26Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
-2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
+Embed Japanese font fallback stack in SVG export.
+2026-10-15T03:25:25Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-15T04:05:13Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-15T04:55:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets for responsive layout
+2026-10-15T05:50:48Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
+2026-10-15T05:55:32Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-15T06:17:42Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
+2026-10-15T06:22:31Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
+2026-10-15T06:30:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
+2026-10-15T07:17:12Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets across study views
+2026-10-15T07:37:51Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
+2026-10-15T09:22:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
+2026-10-15T10:15:10Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back across study views
+2026-10-15T11:27:46Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-15T12:02:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
+2026-10-15T13:23:17Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-15T13:47:46Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-15T14:11:57Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
+2026-10-15T17:00:24Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
+2026-10-15T17:23:09Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-15T18:06:48Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
+2026-10-15T18:12:57Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
+2026-10-15T20:00:38Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-15T20:32:53Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
+2026-10-15T22:16:44Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
+2026-10-15T22:17:43Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-15T22:31:46Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
+2026-10-15T22:45:02Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
+2026-10-16T00:13:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T00:52:02Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
+2026-10-16T00:54:52Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
+2026-10-16T01:39:55Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T02:11:10Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
+2026-10-16T02:34:52Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
+2026-10-16T02:41:41Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T02:53:53Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
+2026-10-16T04:35:50Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
+2026-10-16T04:38:32Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T05:39:07Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
+2026-10-16T05:41:32Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
+2026-10-16T06:12:04Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T06:26:55Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips during review session
+2026-10-16T08:10:10Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility during review session
+2026-10-16T08:28:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T09:18:30Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for static export
+2026-10-16T09:29:31Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for static export
+2026-10-16T09:46:46Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T09:56:30Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for static export
+2026-10-16T10:39:21Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for static export
+2026-10-16T11:11:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T14:17:54Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler
+2026-10-16T14:52:57Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing
+2026-10-16T15:05:24Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T15:22:51Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips
+2026-10-16T17:09:31Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility
+2026-10-16T17:26:29Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T17:35:21Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler [N5-N1]
+2026-10-16T18:02:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing [N5-N1]
+2026-10-16T18:44:28Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T20:31:46Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips [N5-N1]
+2026-10-16T20:39:29Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility [N5-N1]
+2026-10-16T21:45:38Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets (flashcard-flip-3d)
+2026-10-16T21:54:38Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler for responsive layout
+2026-10-16T22:49:55Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-16T22:54:40Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back (flashcard-flip-3d)
+2026-10-16T23:28:50Z | feat/flashcard-export-and-print | Merge branch 'style/flashcard-flip-3d' into feat/flashcard-export-and-print
 
-Add safe-area bottom spacing on mobile views.
-2026-10-10T06:35:35Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
-2026-10-10T07:01:16Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
-2026-10-10T07:23:36Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
-2026-10-10T07:31:10Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
-2026-10-10T07:36:09Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
-2026-10-10T09:20:08Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
-2026-10-10T12:15:14Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
-2026-10-10T12:18:14Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar across study views
-2026-10-10T13:20:28Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
-2026-10-10T13:49:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
-2026-10-10T14:26:44Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing in client store
-2026-10-10T14:43:23Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
-2026-10-10T15:23:08Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
-2026-10-10T15:28:30Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar in client store
-2026-10-10T17:10:07Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
-2026-10-10T17:19:46Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
-2026-10-10T18:28:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing with keyboard focus support
-2026-10-10T18:40:49Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
-2026-10-10T19:30:43Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
-2026-10-10T19:45:58Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar with keyboard focus support
+Smooth CSS 3D preserve-3d flip transition.
+2026-10-16T23:46:03Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing for responsive layout
+2026-10-16T23:50:21Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back for responsive layout
+2026-10-17T00:06:07Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips for responsive layout
+2026-10-17T00:45:28Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility for responsive layout
+2026-10-17T00:54:28Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets across study views
+2026-10-17T02:03:21Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler across study views
+2026-10-17T02:27:23Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing across study views
+2026-10-17T03:09:50Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back across study views
+2026-10-17T03:17:39Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips across study views
+2026-10-17T03:23:33Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility across study views
+2026-10-17T04:59:52Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets in client store
+2026-10-17T05:32:23Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler in client store
+2026-10-17T06:14:54Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing in client store
+2026-10-17T08:18:34Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back in client store
+2026-10-17T09:06:28Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips in client store
+2026-10-17T10:01:34Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility in client store
+2026-10-17T11:00:23Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets with keyboard focus support
+2026-10-17T11:25:05Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler with keyboard focus support
+2026-10-17T11:36:22Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing with keyboard focus support
+2026-10-17T12:00:43Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back with keyboard focus support
+2026-10-17T12:57:13Z | feat/flashcard-export-and-print | fix(flashcards): prevent text selection during rapid card flips with keyboard focus support
+2026-10-17T13:25:47Z | feat/flashcard-export-and-print | refactor(flashcards): extract SVG card markup builder utility with keyboard focus support
+2026-10-17T13:57:22Z | feat/flashcard-export-and-print | feat(flashcards): add minimalist and sakura SVG card presets during review session
+2026-10-17T14:13:16Z | feat/flashcard-export-and-print | fix(flashcards): sanitize kanji filename in SVG download handler during review session
+2026-10-17T14:14:13Z | feat/flashcard-export-and-print | style(flashcards): refine 3D card flip perspective and easing during review session
+2026-10-17T14:30:27Z | feat/flashcard-export-and-print | feat(flashcards): include stroke order sequence on card back during review session
