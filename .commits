@@ -1,124 +1,124 @@
-2026-09-23T20:59:10Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
-2026-09-23T21:54:10Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
-2026-09-23T21:55:49Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing during review session
-2026-09-23T22:20:42Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
-2026-09-23T22:22:28Z | feat/global-search-command-palette | feat(search): remember last five searched study items during review session
-2026-09-23T22:26:46Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query during review session
-2026-09-23T22:44:41Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
-2026-09-24T00:34:14Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for static export
-2026-09-24T01:26:53Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for static export
-2026-09-24T02:10:47Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
-2026-09-24T04:04:43Z | feat/global-search-command-palette | feat(search): remember last five searched study items for static export
-2026-09-24T04:44:45Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for static export
-2026-09-24T05:06:08Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
-2026-09-24T05:11:48Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette
-2026-09-24T05:39:05Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing
-2026-09-24T05:40:55Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
-2026-09-24T06:08:42Z | feat/global-search-command-palette | feat(search): remember last five searched study items
-2026-09-24T06:37:54Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
-2026-09-24T09:03:05Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
-2026-09-24T10:58:09Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
-2026-09-24T11:16:52Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
-2026-09-24T11:21:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
-2026-09-24T11:27:12Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
-2026-09-24T12:32:36Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
-2026-09-24T13:21:21Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
-2026-09-24T13:45:17Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
-2026-09-24T15:38:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
-2026-09-24T15:54:32Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
-2026-09-24T16:32:22Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
-2026-09-24T17:26:17Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
-2026-09-24T17:49:56Z | feat/global-search-command-palette | Merge branch 'fix/search-dialog-esc' into feat/global-search-command-palette
+2026-09-30T13:36:52Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
+2026-09-30T13:52:02Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
+2026-09-30T14:07:45Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
+2026-09-30T14:24:38Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
+2026-09-30T14:48:33Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
+2026-09-30T17:32:46Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
+2026-09-30T17:55:41Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
+2026-09-30T20:15:39Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
+2026-09-30T20:33:59Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
+2026-09-30T21:47:04Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
+2026-09-30T22:08:03Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
+2026-09-30T22:41:51Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
+2026-09-30T23:48:46Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
+2026-10-01T01:31:39Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
+2026-10-01T04:01:46Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
+2026-10-01T04:07:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
+2026-10-01T04:12:14Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
+2026-10-01T04:33:03Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
+2026-10-01T06:12:01Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
+2026-10-01T06:16:30Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
+2026-10-01T06:23:26Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
+2026-10-01T06:55:02Z | feat/jlpt-n1-kanji-mastery | Merge branch 'fix/n1-reading-badges' into feat/jlpt-n1-kanji-mastery
 
-Ensure Escape key cleanly resets search input.
-2026-09-24T18:38:31Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
-2026-09-24T18:41:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
-2026-09-24T19:51:12Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search for responsive layout
-2026-09-24T20:16:50Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
-2026-09-24T20:17:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
-2026-09-24T20:19:35Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar for responsive layout
-2026-09-24T20:34:24Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
-2026-09-24T21:32:05Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
-2026-09-24T22:03:38Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
-2026-09-24T22:12:10Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
-2026-09-24T22:45:25Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
-2026-09-25T00:23:14Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-25T01:16:33Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
-2026-09-25T01:27:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
-2026-09-25T02:59:50Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-25T03:21:51Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
-2026-09-25T04:08:29Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
-2026-09-25T04:41:14Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-25T05:02:36Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
-2026-09-25T06:21:55Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
-2026-09-25T07:10:58Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-25T07:16:07Z | feat/global-search-command-palette | feat(search): remember last five searched study items across study views
-2026-09-25T07:36:08Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query across study views
-2026-09-25T07:40:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-25T08:39:13Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
-2026-09-25T09:41:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
-2026-09-25T11:33:47Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-25T14:58:49Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
-2026-09-25T15:59:08Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
-2026-09-25T16:51:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-25T19:45:41Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
-2026-09-25T21:50:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
-2026-09-25T21:53:03Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-25T22:03:52Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
-2026-09-25T23:04:58Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
-2026-09-25T23:46:25Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-26T00:20:03Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
-2026-09-26T01:32:07Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing during review session
-2026-09-26T02:14:49Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-26T02:47:19Z | feat/global-search-command-palette | feat(search): remember last five searched study items during review session
-2026-09-26T04:57:25Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query during review session
-2026-09-26T05:06:01Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-26T05:13:05Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for static export
-2026-09-26T05:43:24Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for static export
-2026-09-26T05:45:05Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-26T05:58:15Z | feat/global-search-command-palette | feat(search): remember last five searched study items for static export
-2026-09-26T06:54:25Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for static export
-2026-09-26T07:23:55Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-26T07:33:29Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette
-2026-09-26T07:34:06Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing
-2026-09-26T07:41:57Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-26T09:44:07Z | feat/global-search-command-palette | feat(search): remember last five searched study items
-2026-09-26T09:57:09Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
-2026-09-26T11:08:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-26T11:24:55Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
-2026-09-26T11:28:51Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
-2026-09-26T12:03:46Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-26T12:14:39Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
-2026-09-26T12:55:42Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
-2026-09-26T14:18:54Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
-2026-09-26T15:37:29Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
-2026-09-26T16:08:03Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
-2026-09-26T17:04:20Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
-2026-09-26T17:53:42Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
-2026-09-26T18:17:45Z | feat/global-search-command-palette | Merge branch 'perf/search-debounce' into feat/global-search-command-palette
+Distinguish regular vs irregular N1 readings.
+2026-10-01T07:33:18Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
+2026-10-01T07:36:08Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
+2026-10-01T07:59:30Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer for responsive layout
+2026-10-01T08:12:52Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
+2026-10-01T09:17:39Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
+2026-10-01T10:03:15Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for responsive layout
+2026-10-01T10:07:06Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
+2026-10-01T10:32:35Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
+2026-10-01T10:56:22Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer across study views
+2026-10-01T12:56:24Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T13:39:07Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
+2026-10-01T13:52:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
+2026-10-01T13:53:23Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T14:01:47Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
+2026-10-01T14:54:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
+2026-10-01T14:59:54Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T16:17:05Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
+2026-10-01T17:14:33Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
+2026-10-01T17:51:15Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T18:06:30Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
+2026-10-01T18:58:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
+2026-10-01T19:37:18Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T19:40:08Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
+2026-10-01T21:13:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
+2026-10-01T21:20:36Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-01T21:33:59Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
+2026-10-01T22:03:22Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
+2026-10-01T22:21:51Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-01T22:32:22Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
+2026-10-02T00:14:21Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
+2026-10-02T01:22:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T02:51:04Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
+2026-10-02T04:55:23Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
+2026-10-02T05:52:16Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T05:56:56Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
+2026-10-02T06:04:07Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
+2026-10-02T07:34:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T07:50:22Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
+2026-10-02T09:10:52Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
+2026-10-02T09:11:40Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T09:18:23Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
+2026-10-02T09:59:13Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
+2026-10-02T11:25:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T11:32:29Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
+2026-10-02T11:52:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
+2026-10-02T12:26:20Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T12:43:00Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
+2026-10-02T13:04:47Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
+2026-10-02T14:32:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T15:26:27Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
+2026-10-02T16:10:54Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
+2026-10-02T16:40:12Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
+2026-10-02T16:46:27Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
+2026-10-02T16:59:04Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
+2026-10-02T18:04:03Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
+2026-10-02T18:08:31Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
+2026-10-02T18:39:59Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
+2026-10-02T19:14:49Z | feat/jlpt-n1-kanji-mastery | Merge branch 'docs/n1-mnemonic-notes' into feat/jlpt-n1-kanji-mastery
 
-Debounce query filtering for large N1 datasets.
-2026-09-26T18:52:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
-2026-09-26T19:42:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar for responsive layout
-2026-09-26T20:30:03Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
-2026-09-26T20:47:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
-2026-09-26T20:54:04Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
-2026-09-26T21:17:04Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
-2026-09-26T21:24:46Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
-2026-09-26T22:09:20Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar across study views
-2026-09-26T22:19:16Z | feat/global-search-command-palette | feat(search): remember last five searched study items across study views
-2026-09-26T22:21:56Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query across study views
-2026-09-26T22:32:09Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search in client store
-2026-09-26T22:40:56Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
-2026-09-26T23:10:28Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
-2026-09-26T23:17:06Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar in client store
-2026-09-26T23:41:47Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
-2026-09-27T00:55:07Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
-2026-09-27T02:34:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search with keyboard focus support
-2026-09-27T03:16:58Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
-2026-09-27T04:11:42Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
-2026-09-27T05:04:12Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar with keyboard focus support
-2026-09-27T05:16:02Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
-2026-09-27T05:54:32Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
-2026-09-27T06:11:42Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search during review session
-2026-09-27T06:58:49Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
+Standardize concise kanji memory cues.
+2026-10-02T19:43:49Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
+2026-10-02T20:06:25Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for responsive layout
+2026-10-02T20:28:18Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
+2026-10-02T20:34:38Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
+2026-10-02T22:42:37Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer across study views
+2026-10-02T23:16:26Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
+2026-10-03T00:26:38Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
+2026-10-03T01:43:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop across study views
+2026-10-03T02:06:42Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
+2026-10-03T02:07:17Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
+2026-10-03T02:07:25Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer in client store
+2026-10-03T05:46:59Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
+2026-10-03T06:52:06Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
+2026-10-03T07:52:58Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop in client store
+2026-10-03T08:26:47Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
+2026-10-03T08:42:09Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
+2026-10-03T09:03:13Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer with keyboard focus support
+2026-10-03T09:05:58Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
+2026-10-03T09:31:13Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
+2026-10-03T10:02:27Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop with keyboard focus support
+2026-10-03T10:30:34Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
+2026-10-03T10:49:18Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
+2026-10-03T12:07:41Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer during review session
+2026-10-03T12:58:04Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
+2026-10-03T13:26:19Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
+2026-10-03T13:33:30Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop during review session
+2026-10-03T14:11:17Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
+2026-10-03T14:56:39Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
+2026-10-03T15:11:00Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer for static export
+2026-10-03T15:21:35Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
+2026-10-03T15:39:07Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
+2026-10-03T16:43:08Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for static export
+2026-10-03T18:12:58Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
+2026-10-03T19:55:51Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
+2026-10-03T20:32:06Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer
+2026-10-03T21:37:47Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
+2026-10-03T22:35:04Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
+2026-10-04T00:22:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop
+2026-10-04T00:56:02Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
+2026-10-04T01:18:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
