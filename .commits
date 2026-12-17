@@ -1,124 +1,124 @@
-2026-09-03T15:40:52Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
-2026-09-03T17:48:40Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
-2026-09-03T18:20:39Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
-2026-09-03T20:29:54Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
-2026-09-03T21:03:58Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
-2026-09-03T22:22:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
-2026-09-03T22:23:41Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
-2026-09-03T22:24:01Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
-2026-09-03T22:57:40Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
-2026-09-03T23:18:26Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
-2026-09-03T23:22:18Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (n2-duplicate-entries)
-2026-09-03T23:24:47Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
-2026-09-03T23:36:16Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
-2026-09-04T00:02:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (n2-duplicate-entries)
-2026-09-04T00:19:50Z | feat/jlpt-n2-vocab-expansion | Merge branch 'fix/n2-duplicate-entries' into feat/jlpt-n2-vocab-expansion
+2026-09-10T15:05:48Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
+2026-09-10T16:30:37Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards during review session
+2026-09-10T16:35:00Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option during review session
+2026-09-10T16:50:08Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
+2026-09-10T17:20:06Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter during review session
+2026-09-10T17:38:45Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open during review session
+2026-09-10T17:50:07Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
+2026-09-10T18:01:46Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for static export
+2026-09-10T18:29:37Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for static export
+2026-09-10T18:40:08Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
+2026-09-10T19:19:56Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for static export
+2026-09-10T19:31:39Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for static export
+2026-09-10T20:49:10Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
+2026-09-10T21:10:05Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards
+2026-09-10T22:09:42Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option
+2026-09-10T23:49:34Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
+2026-09-10T23:50:47Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter
+2026-09-10T23:57:58Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open
+2026-09-11T01:10:30Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
+2026-09-11T01:32:39Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards [N5-N1]
+2026-09-11T01:34:52Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option [N5-N1]
+2026-09-11T01:40:27Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-ruby-size)
+2026-09-11T01:49:46Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter [N5-N1]
+2026-09-11T01:59:23Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open [N5-N1]
+2026-09-11T03:03:29Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-ruby-size)
+2026-09-11T03:05:27Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for responsive layout
+2026-09-11T04:30:22Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for responsive layout
+2026-09-11T04:36:06Z | feat/story-reader-immersive | Merge branch 'feat/story-ruby-size' into feat/story-reader-immersive
 
-Deduplicate overlapping N2 and N3 headwords.
-2026-09-04T00:20:30Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
-2026-09-04T00:31:54Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
-2026-09-04T00:54:39Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for responsive layout
-2026-09-04T01:13:32Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
-2026-09-04T01:21:02Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
-2026-09-04T02:00:59Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for responsive layout
-2026-09-04T02:10:00Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
-2026-09-04T04:15:02Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
-2026-09-04T04:39:37Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme across study views
-2026-09-04T05:05:01Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-04T05:06:36Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
-2026-09-04T08:29:40Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
-2026-09-04T08:32:30Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-04T08:50:07Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
-2026-09-04T08:50:55Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
-2026-09-04T09:20:27Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-04T10:11:00Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
-2026-09-04T10:53:32Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count across study views
-2026-09-04T11:15:44Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-04T11:16:24Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions across study views
-2026-09-04T12:09:45Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts across study views
-2026-09-04T13:18:28Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-04T13:32:31Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations in client store
-2026-09-04T13:40:17Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count in client store
-2026-09-04T14:47:40Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-04T14:47:51Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions in client store
-2026-09-04T17:12:01Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts in client store
-2026-09-04T18:33:33Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-04T19:01:38Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations with keyboard focus support
-2026-09-04T20:03:57Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count with keyboard focus support
-2026-09-04T20:20:09Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-04T20:28:13Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions with keyboard focus support
-2026-09-04T22:37:53Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts with keyboard focus support
-2026-09-04T22:48:39Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-04T23:19:58Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations during review session
-2026-09-04T23:47:29Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count during review session
-2026-09-05T00:15:33Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-05T02:33:21Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
-2026-09-05T03:07:09Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
-2026-09-05T04:25:02Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-05T05:14:18Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
-2026-09-05T05:52:47Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
-2026-09-05T06:56:01Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-05T08:38:03Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
-2026-09-05T08:45:48Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
-2026-09-05T09:40:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-05T11:21:38Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
-2026-09-05T11:33:07Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
-2026-09-05T12:29:05Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-05T12:51:53Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
-2026-09-05T14:39:56Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
-2026-09-05T14:54:41Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-05T15:46:28Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations [N5-N1]
-2026-09-05T16:51:22Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count [N5-N1]
-2026-09-05T17:23:07Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-05T18:27:56Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions [N5-N1]
-2026-09-05T18:50:35Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts [N5-N1]
-2026-09-05T19:23:08Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-05T19:28:04Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for responsive layout
-2026-09-05T19:52:12Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
-2026-09-05T20:20:36Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings (vocab-virtual-list)
-2026-09-05T20:50:00Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
-2026-09-05T21:24:56Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
-2026-09-05T22:01:06Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme (vocab-virtual-list)
-2026-09-05T22:37:03Z | feat/jlpt-n2-vocab-expansion | Merge branch 'perf/vocab-virtual-list' into feat/jlpt-n2-vocab-expansion
+Scale furigana proportionally with reader font size.
+2026-09-11T04:36:09Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter [N5-N1]
+2026-09-11T05:15:33Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open [N5-N1]
+2026-09-11T05:50:49Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store for responsive layout
+2026-09-11T05:56:16Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for responsive layout
+2026-09-11T06:04:06Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for responsive layout
+2026-09-11T06:11:33Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence for responsive layout
+2026-09-11T06:18:34Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for responsive layout
+2026-09-11T06:57:35Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
+2026-09-11T08:37:17Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store across study views
+2026-09-11T08:41:02Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
+2026-09-11T08:52:51Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-11T09:38:30Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for responsive layout
+2026-09-11T09:46:08Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for responsive layout
+2026-09-11T12:16:00Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-11T12:48:05Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for responsive layout
+2026-09-11T14:08:25Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
+2026-09-11T14:18:28Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-11T14:33:43Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
+2026-09-11T14:40:38Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option across study views
+2026-09-11T15:12:12Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-11T15:19:54Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter across study views
+2026-09-11T19:17:02Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open across study views
+2026-09-11T19:22:08Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-11T21:04:35Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards in client store
+2026-09-11T21:42:14Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option in client store
+2026-09-11T21:48:29Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-11T22:40:04Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter in client store
+2026-09-12T00:30:46Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open in client store
+2026-09-12T00:58:05Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T01:07:58Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards with keyboard focus support
+2026-09-12T01:44:40Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option with keyboard focus support
+2026-09-12T02:50:54Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-12T03:19:24Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter with keyboard focus support
+2026-09-12T04:27:23Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open with keyboard focus support
+2026-09-12T05:11:37Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T05:24:10Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards during review session
+2026-09-12T07:18:39Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option during review session
+2026-09-12T08:26:53Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-12T09:53:43Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter during review session
+2026-09-12T10:11:46Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open during review session
+2026-09-12T11:35:06Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T12:12:42Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for static export
+2026-09-12T12:28:06Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for static export
+2026-09-12T13:59:50Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-12T14:01:27Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for static export
+2026-09-12T14:41:31Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for static export
+2026-09-12T15:06:50Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T15:34:45Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards
+2026-09-12T16:25:46Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option
+2026-09-12T16:50:07Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-12T17:14:11Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter
+2026-09-12T17:51:13Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open
+2026-09-12T19:36:35Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T21:12:01Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards [N5-N1]
+2026-09-12T21:39:27Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option [N5-N1]
+2026-09-12T21:58:57Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence (story-prev-next-nav)
+2026-09-12T22:09:45Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter [N5-N1]
+2026-09-12T22:15:30Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open [N5-N1]
+2026-09-12T22:51:45Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store (story-prev-next-nav)
+2026-09-12T23:08:51Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for responsive layout
+2026-09-12T23:12:38Z | feat/story-reader-immersive | Merge branch 'fix/story-prev-next-nav' into feat/story-reader-immersive
 
-Optimize large N2 list rendering performance.
-2026-09-05T22:52:32Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for responsive layout
-2026-09-05T23:19:49Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for responsive layout
-2026-09-06T00:31:03Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for responsive layout
-2026-09-06T00:51:38Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for responsive layout
-2026-09-06T01:09:23Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme across study views
-2026-09-06T01:18:30Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations across study views
-2026-09-06T01:58:45Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count across study views
-2026-09-06T03:08:15Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings across study views
-2026-09-06T03:46:54Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions across study views
-2026-09-06T03:50:32Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts across study views
-2026-09-06T05:00:14Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme in client store
-2026-09-06T05:28:10Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations in client store
-2026-09-06T05:36:35Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count in client store
-2026-09-06T05:37:59Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings in client store
-2026-09-06T05:48:25Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions in client store
-2026-09-06T06:08:19Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts in client store
-2026-09-06T06:20:49Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme with keyboard focus support
-2026-09-06T06:30:27Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations with keyboard focus support
-2026-09-06T06:41:14Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count with keyboard focus support
-2026-09-06T07:15:47Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings with keyboard focus support
-2026-09-06T07:37:52Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions with keyboard focus support
-2026-09-06T08:24:58Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts with keyboard focus support
-2026-09-06T09:11:27Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme during review session
-2026-09-06T10:40:16Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations during review session
-2026-09-06T12:09:30Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count during review session
-2026-09-06T12:18:36Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings during review session
-2026-09-06T12:19:39Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions during review session
-2026-09-06T13:55:05Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts during review session
-2026-09-06T14:09:44Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme for static export
-2026-09-06T15:33:24Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations for static export
-2026-09-06T15:56:37Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count for static export
-2026-09-06T16:05:34Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings for static export
-2026-09-06T16:27:42Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions for static export
-2026-09-06T16:49:25Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts for static export
-2026-09-06T16:55:45Z | feat/jlpt-n2-vocab-expansion | feat(vocab): group N2 vocabulary by semantic theme
-2026-09-06T17:27:45Z | feat/jlpt-n2-vocab-expansion | fix(vocab): clean up stray whitespace in N2 example translations
-2026-09-06T18:46:09Z | feat/jlpt-n2-vocab-expansion | perf(vocab): paginate N2 word grid to reduce DOM node count
-2026-09-06T20:19:13Z | feat/jlpt-n2-vocab-expansion | style(vocab): align pitch accent indicators next to kana readings
-2026-09-06T20:42:26Z | feat/jlpt-n2-vocab-expansion | docs(vocab): add register labels for formal N2 expressions
-2026-09-06T23:28:39Z | feat/jlpt-n2-vocab-expansion | refactor(vocab): consolidate N2 shard exports in vocab.ts
+Fix chapter boundary navigation in story-reader.
+2026-09-12T23:49:13Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for responsive layout
+2026-09-13T01:05:19Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence for responsive layout
+2026-09-13T02:09:20Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter for responsive layout
+2026-09-13T04:00:51Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open for responsive layout
+2026-09-13T04:57:51Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store across study views
+2026-09-13T04:59:12Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards across study views
+2026-09-13T05:03:25Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option across study views
+2026-09-13T05:25:47Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence across study views
+2026-09-13T05:26:48Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter across study views
+2026-09-13T05:56:25Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open across study views
+2026-09-13T06:33:44Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store in client store
+2026-09-13T06:52:48Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards in client store
+2026-09-13T07:09:10Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option in client store
+2026-09-13T08:19:22Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence in client store
+2026-09-13T09:29:02Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter in client store
+2026-09-13T10:06:18Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open in client store
+2026-09-13T10:18:09Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store with keyboard focus support
+2026-09-13T10:22:43Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards with keyboard focus support
+2026-09-13T10:55:48Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option with keyboard focus support
+2026-09-13T10:58:15Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence with keyboard focus support
+2026-09-13T11:21:24Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter with keyboard focus support
+2026-09-13T11:40:37Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open with keyboard focus support
+2026-09-13T12:30:41Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store during review session
+2026-09-13T12:56:02Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards during review session
+2026-09-13T13:27:34Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option during review session
+2026-09-13T14:00:52Z | feat/story-reader-immersive | feat(stories): toggle inline English gloss per sentence during review session
+2026-09-13T14:25:46Z | feat/story-reader-immersive | fix(stories): disable previous button on first story chapter during review session
+2026-09-13T14:38:08Z | feat/story-reader-immersive | perf(stories): lazy-load full story body on reader open during review session
+2026-09-13T14:49:03Z | feat/story-reader-immersive | feat(stories): save reading bookmark position in progress store for static export
+2026-09-13T15:39:02Z | feat/story-reader-immersive | fix(stories): handle missing cover gradient on story cards for static export
+2026-09-13T16:50:41Z | feat/story-reader-immersive | style(stories): add cozy reading width cap and serif option for static export
