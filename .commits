@@ -1,124 +1,124 @@
-2026-10-27T14:51:36Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently during review session
-2026-10-27T15:36:52Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail during review session
-2026-10-27T16:19:10Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
-2026-10-27T16:49:24Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for static export
-2026-10-27T17:41:38Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for static export
-2026-10-27T18:37:12Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
-2026-10-27T18:57:08Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for static export
-2026-10-27T19:28:54Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for static export
-2026-10-27T19:37:07Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
-2026-10-27T20:30:13Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter
-2026-10-27T20:34:18Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage
-2026-10-27T21:08:35Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
-2026-10-27T21:29:26Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently
-2026-10-27T21:41:47Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail
-2026-10-27T22:18:15Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
-2026-10-27T22:51:56Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter [N5-N1]
-2026-10-27T23:23:10Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage [N5-N1]
-2026-10-27T23:43:26Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
-2026-10-28T01:28:58Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently [N5-N1]
-2026-10-28T01:38:43Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail [N5-N1]
-2026-10-28T03:13:22Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-search-tags)
-2026-10-28T03:44:41Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
-2026-10-28T03:45:47Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
-2026-10-28T04:01:10Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-search-tags)
-2026-10-28T04:15:26Z | feat/jlpt-n1-grammar-nuances | Merge branch 'fix/grammar-search-tags' into feat/jlpt-n1-grammar-nuances
+2026-11-03T16:27:54Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
+2026-11-03T18:21:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
+2026-11-03T18:28:07Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
+2026-11-03T19:57:13Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
+2026-11-03T20:53:34Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
+2026-11-03T20:54:08Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
+2026-11-03T21:02:47Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
+2026-11-03T21:34:19Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
+2026-11-03T21:52:41Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
+2026-11-03T23:15:02Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
+2026-11-03T23:45:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
+2026-11-04T00:28:07Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-11-04T01:02:42Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
+2026-11-04T01:08:41Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
+2026-11-04T02:00:31Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
+2026-11-04T02:07:14Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
+2026-11-04T02:28:19Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
+2026-11-04T02:33:19Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
+2026-11-04T02:54:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
+2026-11-04T02:56:05Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
+2026-11-04T03:46:33Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
+2026-11-04T04:16:29Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
+2026-11-04T04:33:06Z | style/dashboard-progress-charts | Merge branch 'style/heatmap-palette' into style/dashboard-progress-charts
 
-Normalize full-width tilde in grammar search.
-2026-10-28T05:23:50Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently [N5-N1]
-2026-10-28T06:32:30Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail [N5-N1]
-2026-10-28T07:22:30Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns for responsive layout
-2026-10-28T07:39:08Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
-2026-10-28T07:51:57Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
-2026-10-28T08:01:45Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting for responsive layout
-2026-10-28T08:16:41Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
-2026-10-28T08:27:48Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
-2026-10-28T09:28:24Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
-2026-10-28T10:10:50Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-28T10:22:59Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
-2026-10-28T10:26:58Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
-2026-10-28T10:35:28Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-28T12:05:54Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
-2026-10-28T12:39:52Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
-2026-10-28T12:40:17Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-28T14:07:58Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter across study views
-2026-10-28T14:11:41Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage across study views
-2026-10-28T14:55:28Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-28T15:06:45Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently across study views
-2026-10-28T16:50:36Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail across study views
-2026-10-28T17:24:51Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-28T17:35:20Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter in client store
-2026-10-28T18:07:11Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage in client store
-2026-10-28T18:37:00Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-28T18:58:16Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently in client store
-2026-10-28T19:14:45Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail in client store
-2026-10-28T19:29:30Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-28T20:43:47Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter with keyboard focus support
-2026-10-28T21:55:23Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage with keyboard focus support
-2026-10-28T22:38:17Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-28T23:11:36Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently with keyboard focus support
-2026-10-28T23:13:37Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail with keyboard focus support
-2026-10-28T23:48:59Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-29T00:38:27Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter during review session
-2026-10-29T01:48:49Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage during review session
-2026-10-29T02:02:18Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-29T02:41:46Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently during review session
-2026-10-29T02:56:05Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail during review session
-2026-10-29T02:59:19Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-29T04:13:18Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for static export
-2026-10-29T04:16:00Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for static export
-2026-10-29T04:50:03Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-29T04:52:46Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for static export
-2026-10-29T05:17:44Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for static export
-2026-10-29T06:24:32Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-29T06:45:05Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter
-2026-10-29T08:44:18Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage
-2026-10-29T08:56:33Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-29T10:32:23Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently
-2026-10-29T11:03:45Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail
-2026-10-29T13:27:16Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-29T14:22:57Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter [N5-N1]
-2026-10-29T16:03:31Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage [N5-N1]
-2026-10-29T17:40:33Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting (grammar-badge-colors)
-2026-10-29T19:02:09Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently [N5-N1]
-2026-10-29T19:38:21Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail [N5-N1]
-2026-10-29T20:03:42Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns (grammar-badge-colors)
-2026-10-29T20:17:40Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for responsive layout
-2026-10-29T20:24:50Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
-2026-10-29T20:44:29Z | feat/jlpt-n1-grammar-nuances | Merge branch 'style/grammar-badge-colors' into feat/jlpt-n1-grammar-nuances
+Harmonize streak calendar colors across themes.
+2026-11-04T04:38:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
+2026-11-04T04:38:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
+2026-11-04T05:15:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
+2026-11-04T05:17:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
+2026-11-04T05:19:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
+2026-11-04T07:04:48Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
+2026-11-04T07:14:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
+2026-11-04T07:40:27Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
+2026-11-04T08:28:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
+2026-11-04T09:04:37Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
+2026-11-04T11:14:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T11:43:38Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
+2026-11-04T13:20:51Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
+2026-11-04T13:27:01Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-04T15:39:12Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
+2026-11-04T18:31:51Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
+2026-11-04T18:41:04Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T18:57:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
+2026-11-04T19:06:58Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
+2026-11-04T19:43:11Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-04T19:47:32Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
+2026-11-04T23:02:42Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
+2026-11-04T23:02:47Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-04T23:17:19Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
+2026-11-05T01:29:04Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
+2026-11-05T01:50:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T02:55:59Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
+2026-11-05T02:58:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
+2026-11-05T03:53:24Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T04:09:55Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
+2026-11-05T05:33:00Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
+2026-11-05T05:46:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T06:33:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
+2026-11-05T07:13:58Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
+2026-11-05T07:33:34Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T07:55:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
+2026-11-05T08:24:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
+2026-11-05T08:50:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T09:02:39Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
+2026-11-05T09:24:16Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
+2026-11-05T09:39:20Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T11:53:40Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
+2026-11-05T12:06:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
+2026-11-05T12:30:02Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T13:57:14Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
+2026-11-05T15:03:11Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
+2026-11-05T15:21:48Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T15:28:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-11-05T18:09:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
+2026-11-05T18:15:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T19:11:20Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
+2026-11-05T19:37:46Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
+2026-11-05T20:46:19Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T21:13:46Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
+2026-11-05T21:52:03Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
+2026-11-05T22:08:59Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
+2026-11-05T22:41:23Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
+2026-11-05T22:52:53Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
+2026-11-05T23:11:30Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
+2026-11-05T23:15:37Z | style/dashboard-progress-charts | Merge branch 'fix/chart-resize-observer' into style/dashboard-progress-charts
 
-Apply consistent JLPT tier badge colors.
-2026-10-29T20:44:54Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for responsive layout
-2026-10-29T21:08:25Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting for responsive layout
-2026-10-29T21:29:33Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for responsive layout
-2026-10-29T23:39:24Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for responsive layout
-2026-10-30T00:11:19Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns across study views
-2026-10-30T01:21:48Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter across study views
-2026-10-30T01:50:59Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage across study views
-2026-10-30T02:35:05Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting across study views
-2026-10-30T03:37:00Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently across study views
-2026-10-30T08:35:55Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail across study views
-2026-10-30T08:37:47Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns in client store
-2026-10-30T08:43:26Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter in client store
-2026-10-30T09:25:04Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage in client store
-2026-10-30T13:12:49Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting in client store
-2026-10-30T13:53:29Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently in client store
-2026-10-30T14:34:04Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail in client store
-2026-10-30T15:12:05Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns with keyboard focus support
-2026-10-30T15:51:28Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter with keyboard focus support
-2026-10-30T16:16:28Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage with keyboard focus support
-2026-10-30T16:47:15Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting with keyboard focus support
-2026-10-30T16:47:39Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently with keyboard focus support
-2026-10-30T17:14:28Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail with keyboard focus support
-2026-10-30T17:16:20Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns during review session
-2026-10-30T17:59:45Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter during review session
-2026-10-30T19:08:36Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage during review session
-2026-10-30T22:30:50Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting during review session
-2026-10-30T23:36:28Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently during review session
-2026-10-31T00:00:04Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail during review session
-2026-10-31T00:13:56Z | feat/jlpt-n1-grammar-nuances | feat(grammar): cross-link related N1 formal grammar patterns for static export
-2026-10-31T00:22:45Z | feat/jlpt-n1-grammar-nuances | fix(grammar): normalize full-width punctuation in pattern filter for static export
-2026-10-31T00:28:06Z | feat/jlpt-n1-grammar-nuances | docs(grammar): distinguish literary vs journalistic N1 usage for static export
-2026-10-31T01:19:48Z | feat/jlpt-n1-grammar-nuances | style(grammar): refine formation rule pill formatting for static export
-2026-10-31T02:38:12Z | feat/jlpt-n1-grammar-nuances | refactor(grammar): group N1 grammar shards consistently for static export
-2026-10-31T02:41:37Z | feat/jlpt-n1-grammar-nuances | fix(grammar): guard empty example list in grammar-detail for static export
+Prevent Recharts overflow on sidebar toggle.
+2026-11-06T00:03:59Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
+2026-11-06T00:15:22Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
+2026-11-06T05:04:37Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
+2026-11-06T05:56:55Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
+2026-11-06T05:57:13Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
+2026-11-06T06:13:49Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
+2026-11-06T06:34:22Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
+2026-11-06T07:54:31Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars across study views
+2026-11-06T08:23:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
+2026-11-06T08:36:36Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
+2026-11-06T08:41:07Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut in client store
+2026-11-06T09:10:55Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
+2026-11-06T09:20:47Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
+2026-11-06T09:23:15Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars in client store
+2026-11-06T09:27:29Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
+2026-11-06T09:49:07Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
+2026-11-06T09:49:14Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut with keyboard focus support
+2026-11-06T09:58:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
+2026-11-06T10:11:22Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
+2026-11-06T10:15:28Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars with keyboard focus support
+2026-11-06T12:47:46Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
+2026-11-06T12:52:12Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
+2026-11-06T13:56:52Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut during review session
+2026-11-06T14:13:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
+2026-11-06T15:42:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
+2026-11-06T15:42:50Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars during review session
+2026-11-06T15:44:49Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
+2026-11-06T15:46:00Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
+2026-11-06T15:49:42Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for static export
+2026-11-06T15:55:54Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
+2026-11-06T17:08:23Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
+2026-11-06T17:36:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for static export
+2026-11-06T18:32:48Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
+2026-11-06T19:59:30Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
+2026-11-06T20:03:06Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut
+2026-11-06T20:27:51Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
+2026-11-06T21:04:49Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
