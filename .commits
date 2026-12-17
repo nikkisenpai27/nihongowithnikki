@@ -1,124 +1,124 @@
-2026-07-04T02:31:09Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for static export
-2026-07-04T03:10:01Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group
-2026-07-04T03:33:54Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-stroke-svg-bounds)
-2026-07-04T03:39:04Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
-2026-07-04T04:16:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel
-2026-07-04T05:38:15Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
-2026-07-04T06:09:50Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals
-2026-07-04T06:42:29Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency
-2026-07-04T08:36:10Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-stroke-svg-bounds)
-2026-07-04T09:18:51Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card [N5-N1]
-2026-07-04T09:25:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller [N5-N1]
-2026-07-04T11:11:46Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-stroke-svg-bounds)
-2026-07-04T11:20:22Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches [N5-N1]
-2026-07-04T11:46:54Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals [N5-N1]
-2026-07-04T11:59:21Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-stroke-svg-bounds)
-2026-07-04T15:20:55Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
-2026-07-04T17:14:58Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
-2026-07-04T17:27:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-stroke-svg-bounds)
-2026-07-04T18:00:20Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
-2026-07-04T19:06:43Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for responsive layout
-2026-07-04T19:21:19Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-stroke-svg-bounds)
-2026-07-04T20:26:18Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
-2026-07-04T20:57:19Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
-2026-07-04T21:10:11Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-stroke-svg-bounds)
-2026-07-04T21:24:45Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller across study views
-2026-07-04T22:05:46Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
-2026-07-04T22:12:27Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-stroke-svg-bounds)
-2026-07-04T22:12:59Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
-2026-07-04T22:14:54Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
-2026-07-04T23:25:12Z | feat/jlpt-n5-kanji-foundations | Merge branch 'fix/n5-stroke-svg-bounds' into feat/jlpt-n5-kanji-foundations
+2026-07-11T10:32:24Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
+2026-07-11T12:23:35Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
+2026-07-11T12:54:50Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
+2026-07-11T13:10:07Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
+2026-07-11T13:45:32Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
+2026-07-11T14:20:59Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
+2026-07-11T14:26:06Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
+2026-07-11T14:26:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
+2026-07-11T15:24:44Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
+2026-07-11T15:28:55Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
+2026-07-11T15:45:44Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
+2026-07-11T15:48:39Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
+2026-07-11T16:40:20Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart
+2026-07-11T16:54:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
+2026-07-11T18:32:10Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs [N5-N1]
+2026-07-11T18:47:12Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
+2026-07-11T19:01:19Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
+2026-07-11T19:12:18Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
+2026-07-11T20:23:35Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
+2026-07-11T20:26:18Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-audio-overlap)
+2026-07-11T20:44:39Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
+2026-07-11T21:10:51Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
+2026-07-11T21:55:58Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-audio-overlap)
+2026-07-11T21:57:26Z | feat/kana-trainer-audio-sync | Merge branch 'fix/kana-audio-overlap' into feat/kana-trainer-audio-sync
 
-Normalize viewBox bounds in stroke-order SVG renderer.
-2026-07-04T23:51:02Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
-2026-07-05T01:31:27Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
-2026-07-05T02:15:26Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
-2026-07-05T02:34:07Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card in client store
-2026-07-05T03:12:07Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
-2026-07-05T03:51:36Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
-2026-07-05T05:36:04Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches in client store
-2026-07-05T06:12:19Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
-2026-07-05T08:18:57Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
-2026-07-05T08:57:09Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
-2026-07-05T10:02:04Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
-2026-07-05T13:27:37Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
-2026-07-05T13:54:09Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
-2026-07-05T14:51:57Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches across study views
-2026-07-05T15:21:11Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
-2026-07-05T15:26:55Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
-2026-07-05T17:23:50Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
-2026-07-05T18:35:10Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
-2026-07-05T19:46:51Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
-2026-07-05T19:58:48Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
-2026-07-05T21:05:01Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-kanji-memoize)
-2026-07-05T21:23:58Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
-2026-07-05T21:24:05Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
-2026-07-05T23:01:07Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-kanji-memoize)
-2026-07-05T23:01:16Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
-2026-07-06T00:19:57Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
-2026-07-06T01:16:24Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-kanji-memoize)
-2026-07-06T01:59:12Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
-2026-07-06T03:01:56Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
-2026-07-06T03:24:47Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
-2026-07-06T04:06:23Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group during review session
-2026-07-06T04:23:57Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card during review session
-2026-07-06T05:04:58Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
-2026-07-06T06:29:40Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel during review session
-2026-07-06T06:32:32Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches during review session
-2026-07-06T06:35:06Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
-2026-07-06T08:07:39Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency during review session
-2026-07-06T08:58:55Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for static export
-2026-07-06T10:21:30Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
-2026-07-06T11:56:52Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for static export
-2026-07-06T13:31:36Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for static export
-2026-07-06T14:27:45Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches (n5-kanji-memoize)
-2026-07-06T14:30:46Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for static export
-2026-07-06T14:55:28Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for static export
-2026-07-06T15:47:53Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group (n5-kanji-memoize)
-2026-07-06T16:15:19Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card
-2026-07-06T16:15:39Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller
-2026-07-06T19:20:55Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel (n5-kanji-memoize)
-2026-07-06T20:09:33Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches
-2026-07-06T21:05:36Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals
-2026-07-06T21:19:34Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency (n5-kanji-memoize)
-2026-07-06T21:22:57Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group [N5-N1]
-2026-07-06T21:26:44Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card [N5-N1]
-2026-07-06T22:53:42Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller (n5-kanji-memoize)
-2026-07-06T23:07:27Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel [N5-N1]
-2026-07-07T00:30:59Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches [N5-N1]
-2026-07-07T01:55:49Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals (n5-kanji-memoize)
-2026-07-07T03:03:52Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency [N5-N1]
-2026-07-07T06:55:25Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
-2026-07-07T08:01:12Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card (n5-kanji-memoize)
-2026-07-07T08:06:46Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for responsive layout
-2026-07-07T08:19:08Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
-2026-07-07T08:23:22Z | feat/jlpt-n5-kanji-foundations | Merge branch 'perf/n5-kanji-memoize' into feat/jlpt-n5-kanji-foundations
+Prevent overlapping speech synthesis instances.
+2026-07-11T22:23:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
+2026-07-11T23:02:34Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
+2026-07-11T23:27:42Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for responsive layout
+2026-07-12T00:11:29Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
+2026-07-12T00:44:42Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
+2026-07-12T00:59:08Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
+2026-07-12T01:07:32Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
+2026-07-12T01:51:12Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
+2026-07-12T02:13:42Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
+2026-07-12T03:04:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-12T03:10:01Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for responsive layout
+2026-07-12T03:35:03Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
+2026-07-12T03:47:51Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-12T04:03:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
+2026-07-12T05:19:55Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
+2026-07-12T05:27:03Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-12T05:38:58Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
+2026-07-12T06:39:53Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports across study views
+2026-07-12T07:36:25Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-12T07:49:39Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana across study views
+2026-07-12T08:09:09Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart across study views
+2026-07-12T09:03:35Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-12T09:18:38Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
+2026-07-12T09:52:13Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
+2026-07-12T10:21:54Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-12T10:22:49Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
+2026-07-12T10:50:54Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
+2026-07-12T13:01:39Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-12T15:19:26Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs with keyboard focus support
+2026-07-12T15:55:50Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports with keyboard focus support
+2026-07-12T16:10:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-12T16:34:43Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
+2026-07-12T17:31:39Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
+2026-07-12T18:54:44Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-12T20:43:57Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs during review session
+2026-07-12T22:38:27Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports during review session
+2026-07-12T23:01:52Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-12T23:50:24Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana during review session
+2026-07-13T00:03:07Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
+2026-07-13T01:06:16Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-13T01:21:19Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
+2026-07-13T02:43:41Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
+2026-07-13T03:29:34Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-13T05:49:14Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
+2026-07-13T06:50:52Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
+2026-07-13T06:57:20Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-13T07:32:13Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
+2026-07-13T07:42:50Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
+2026-07-13T08:59:30Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-13T10:23:41Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana
+2026-07-13T10:58:22Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart
+2026-07-13T11:22:25Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle (kana-card-focus)
+2026-07-13T12:33:35Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs [N5-N1]
+2026-07-13T13:00:35Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports [N5-N1]
+2026-07-13T14:04:36Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks (kana-card-focus)
+2026-07-13T14:04:46Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana [N5-N1]
+2026-07-13T14:54:58Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart [N5-N1]
+2026-07-13T15:28:03Z | feat/kana-trainer-audio-sync | Merge branch 'style/kana-card-focus' into feat/kana-trainer-audio-sync
 
-Memoize kanji filter queries in kanji-view.
-2026-07-07T08:46:34Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group for responsive layout
-2026-07-07T09:18:52Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card for responsive layout
-2026-07-07T09:50:56Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller for responsive layout
-2026-07-07T09:53:03Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel for responsive layout
-2026-07-07T10:12:37Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches for responsive layout
-2026-07-07T10:15:04Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals for responsive layout
-2026-07-07T10:51:35Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency for responsive layout
-2026-07-07T11:07:40Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group across study views
-2026-07-07T12:05:09Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card across study views
-2026-07-07T13:38:18Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller across study views
-2026-07-07T14:04:30Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel across study views
-2026-07-07T14:09:38Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches across study views
-2026-07-07T14:56:38Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals across study views
-2026-07-07T15:18:00Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency across study views
-2026-07-07T15:31:36Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group in client store
-2026-07-07T16:08:52Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card in client store
-2026-07-07T16:40:04Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller in client store
-2026-07-07T17:50:45Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel in client store
-2026-07-07T18:10:02Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches in client store
-2026-07-07T18:15:15Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals in client store
-2026-07-07T19:23:23Z | feat/jlpt-n5-kanji-foundations | test(kanji): verify N5 kanji index ordering consistency in client store
-2026-07-07T19:27:47Z | feat/jlpt-n5-kanji-foundations | feat(kanji): add stroke count badge for N5 lesson group with keyboard focus support
-2026-07-07T20:31:30Z | feat/jlpt-n5-kanji-foundations | fix(kanji): correct kunyomi reading display on mobile card with keyboard focus support
-2026-07-07T20:36:25Z | feat/jlpt-n5-kanji-foundations | refactor(kanji): extract stroke animation step controller with keyboard focus support
-2026-07-07T20:52:28Z | feat/jlpt-n5-kanji-foundations | style(kanji): align radical breakdown chips in detail panel with keyboard focus support
-2026-07-07T22:55:49Z | feat/jlpt-n5-kanji-foundations | perf(kanji): cache filtered N5 kanji list across tab switches with keyboard focus support
-2026-07-07T23:18:48Z | feat/jlpt-n5-kanji-foundations | docs(kanji): refine N5 mnemonic hints for elementary radicals with keyboard focus support
+Refine focus states and kana typography spacing.
+2026-07-13T16:05:41Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for responsive layout
+2026-07-13T16:50:19Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for responsive layout
+2026-07-13T17:31:17Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for responsive layout
+2026-07-13T17:58:51Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for responsive layout
+2026-07-13T18:06:48Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle across study views
+2026-07-13T18:29:53Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs across study views
+2026-07-13T19:19:58Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports across study views
+2026-07-13T19:46:06Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks across study views
+2026-07-13T19:46:21Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana across study views
+2026-07-13T20:25:46Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart across study views
+2026-07-13T20:39:55Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle in client store
+2026-07-13T23:14:17Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs in client store
+2026-07-13T23:18:47Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports in client store
+2026-07-13T23:28:46Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks in client store
+2026-07-14T00:47:42Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana in client store
+2026-07-14T02:01:59Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart in client store
+2026-07-14T02:03:40Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle with keyboard focus support
+2026-07-14T02:13:13Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs with keyboard focus support
+2026-07-14T02:39:57Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports with keyboard focus support
+2026-07-14T03:23:50Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks with keyboard focus support
+2026-07-14T04:11:02Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana with keyboard focus support
+2026-07-14T04:32:13Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart with keyboard focus support
+2026-07-14T05:09:46Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle during review session
+2026-07-14T06:43:29Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs during review session
+2026-07-14T06:59:14Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports during review session
+2026-07-14T07:04:49Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks during review session
+2026-07-14T07:07:04Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana during review session
+2026-07-14T07:14:26Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart during review session
+2026-07-14T08:50:38Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle for static export
+2026-07-14T09:38:23Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs for static export
+2026-07-14T10:19:46Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports for static export
+2026-07-14T12:40:11Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks for static export
+2026-07-14T14:19:03Z | feat/kana-trainer-audio-sync | refactor(kana): share kana row renderer between hiragana and katakana for static export
+2026-07-14T14:54:00Z | feat/kana-trainer-audio-sync | feat(kana): support arrow key traversal in character chart for static export
+2026-07-14T16:01:32Z | feat/kana-trainer-audio-sync | feat(kana): add dakuten and handakuten practice toggle
+2026-07-14T16:36:21Z | feat/kana-trainer-audio-sync | fix(kana): reset audio highlight state when switching tabs
+2026-07-14T17:04:22Z | feat/kana-trainer-audio-sync | style(kana): balance grid spacing on tablet viewports
+2026-07-14T18:01:32Z | feat/kana-trainer-audio-sync | perf(kana): debounce rapid audio button clicks
