@@ -1,124 +1,124 @@
-2026-11-16T17:28:26Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
-2026-11-16T18:00:30Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
-2026-11-16T18:11:44Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
-2026-11-16T18:14:07Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
-2026-11-16T18:31:48Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration during review session
-2026-11-16T20:21:49Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks during review session
-2026-11-16T20:24:49Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
-2026-11-16T20:39:10Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest during review session
-2026-11-16T21:14:54Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers during review session
-2026-11-16T22:03:05Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
-2026-11-16T22:11:03Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
-2026-11-16T22:18:28Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
-2026-11-16T22:51:35Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
-2026-11-17T00:10:44Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for static export
-2026-11-17T00:13:43Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for static export
-2026-11-17T00:25:54Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
-2026-11-17T00:39:31Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration
-2026-11-17T00:43:36Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks
-2026-11-17T01:27:26Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
-2026-11-17T01:28:44Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest
-2026-11-17T01:51:23Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers
-2026-11-17T01:58:06Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (font-preload-subsets)
-2026-11-17T02:11:47Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration [N5-N1]
-2026-11-17T03:15:41Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks [N5-N1]
-2026-11-17T03:31:25Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (font-preload-subsets)
-2026-11-17T03:32:26Z | perf/static-export-optimization | Merge branch 'perf/font-preload-subsets' into perf/static-export-optimization
+2026-11-23T20:49:29Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip during review session
+2026-11-23T21:38:28Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-23T22:05:19Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for static export
+2026-11-23T23:35:19Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for static export
+2026-11-24T00:26:56Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T00:49:00Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for static export
+2026-11-24T00:59:53Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for static export
+2026-11-24T01:32:24Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-24T01:54:59Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
+2026-11-24T02:38:06Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
+2026-11-24T02:38:12Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T03:00:57Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
+2026-11-24T03:23:51Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
+2026-11-24T03:45:57Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (furigana-katakana-hint)
+2026-11-24T05:05:08Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
+2026-11-24T05:28:12Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
+2026-11-24T06:13:45Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (furigana-katakana-hint)
+2026-11-24T06:46:37Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
+2026-11-24T07:13:36Z | feat/pitch-accent-and-phonetics | Merge branch 'fix/furigana-katakana-hint' into feat/pitch-accent-and-phonetics
 
-Trim unused font weights from layout metadata.
-2026-11-17T03:39:06Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest [N5-N1]
-2026-11-17T04:17:27Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers [N5-N1]
-2026-11-17T04:39:16Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper for responsive layout
-2026-11-17T06:39:42Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for responsive layout
-2026-11-17T07:12:38Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
-2026-11-17T08:24:36Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for responsive layout
-2026-11-17T08:47:58Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
-2026-11-17T09:41:28Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
-2026-11-17T09:48:30Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper across study views
-2026-11-17T10:20:01Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration across study views
-2026-11-17T12:05:23Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks across study views
-2026-11-17T12:20:50Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-17T12:29:30Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for responsive layout
-2026-11-17T13:01:19Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
-2026-11-17T16:10:33Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-17T17:14:20Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
-2026-11-17T18:04:22Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
-2026-11-17T19:00:02Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-17T19:07:45Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration across study views
-2026-11-17T19:30:31Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks across study views
-2026-11-17T20:11:08Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-17T21:27:53Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest across study views
-2026-11-17T21:51:03Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
-2026-11-17T23:19:26Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-17T23:25:14Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration in client store
-2026-11-17T23:29:13Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks in client store
-2026-11-17T23:51:37Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-17T23:54:55Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest in client store
-2026-11-17T23:57:24Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers in client store
-2026-11-18T01:09:06Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-18T01:38:48Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration with keyboard focus support
-2026-11-18T03:40:37Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks with keyboard focus support
-2026-11-18T05:20:08Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-18T07:59:31Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
-2026-11-18T08:31:07Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
-2026-11-18T08:44:44Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-18T12:49:43Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration during review session
-2026-11-18T12:50:22Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks during review session
-2026-11-18T14:28:12Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-18T15:17:08Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest during review session
-2026-11-18T17:00:09Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers during review session
-2026-11-18T18:06:27Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-18T18:38:34Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
-2026-11-18T18:39:19Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
-2026-11-18T19:44:25Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-18T22:08:28Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for static export
-2026-11-18T23:17:01Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for static export
-2026-11-18T23:22:32Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-18T23:26:06Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration
-2026-11-19T00:04:32Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks
-2026-11-19T00:32:33Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-19T02:54:42Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest
-2026-11-19T03:21:14Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers
-2026-11-19T04:31:08Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-19T04:51:40Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration [N5-N1]
-2026-11-19T05:53:54Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks [N5-N1]
-2026-11-19T07:00:28Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes (eslint-cleanups)
-2026-11-19T08:21:28Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest [N5-N1]
-2026-11-19T09:38:21Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers [N5-N1]
-2026-11-19T12:28:51Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper (eslint-cleanups)
-2026-11-19T13:05:26Z | perf/static-export-optimization | Merge branch 'chore/eslint-cleanups' into perf/static-export-optimization
+Avoid redundant furigana on pure katakana words.
+2026-11-24T08:16:29Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
+2026-11-24T09:07:42Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
+2026-11-24T10:50:01Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for responsive layout
+2026-11-24T11:29:15Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
+2026-11-24T11:30:41Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for responsive layout
+2026-11-24T11:50:52Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for responsive layout
+2026-11-24T11:55:04Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
+2026-11-24T12:03:41Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
+2026-11-24T12:17:35Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards across study views
+2026-11-24T12:22:45Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens across study views
+2026-11-24T12:50:05Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators across study views
+2026-11-24T12:54:50Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-24T13:19:12Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
+2026-11-24T13:37:53Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for responsive layout
+2026-11-24T13:50:27Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-24T14:04:03Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
+2026-11-24T14:17:24Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
+2026-11-24T15:09:44Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-24T15:35:48Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens across study views
+2026-11-24T15:50:41Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators across study views
+2026-11-24T15:57:51Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-24T16:09:44Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views across study views
+2026-11-24T17:44:29Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip across study views
+2026-11-24T19:21:09Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-24T19:59:25Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens in client store
+2026-11-24T20:11:27Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators in client store
+2026-11-24T21:34:54Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-24T22:07:53Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
+2026-11-24T22:16:25Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
+2026-11-24T22:18:25Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-24T22:46:51Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
+2026-11-24T22:48:24Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
+2026-11-24T22:49:39Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-24T23:28:06Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views with keyboard focus support
+2026-11-25T00:09:09Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip with keyboard focus support
+2026-11-25T00:13:38Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-25T00:18:30Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens during review session
+2026-11-25T00:34:48Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators during review session
+2026-11-25T02:07:19Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-25T03:22:22Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views during review session
+2026-11-25T04:22:02Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip during review session
+2026-11-25T04:23:41Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-25T06:07:33Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for static export
+2026-11-25T06:10:42Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for static export
+2026-11-25T07:21:15Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-25T07:36:37Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for static export
+2026-11-25T07:59:20Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for static export
+2026-11-25T08:55:21Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-25T09:22:02Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
+2026-11-25T12:22:39Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
+2026-11-25T12:52:58Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-25T13:43:18Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
+2026-11-25T13:50:04Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip
+2026-11-25T14:00:09Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-25T14:59:43Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens [N5-N1]
+2026-11-25T15:44:48Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators [N5-N1]
+2026-11-25T16:15:36Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle (phonetic-pill-ui)
+2026-11-25T16:19:46Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views [N5-N1]
+2026-11-25T16:32:53Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip [N5-N1]
+2026-11-25T16:45:40Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards (phonetic-pill-ui)
+2026-11-25T17:31:24Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for responsive layout
+2026-11-25T18:00:52Z | feat/pitch-accent-and-phonetics | Merge branch 'style/phonetic-pill-ui' into feat/pitch-accent-and-phonetics
 
-Resolve minor hook dependency lint warnings.
-2026-11-19T13:28:01Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for responsive layout
-2026-11-19T14:06:50Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for responsive layout
-2026-11-19T16:57:13Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for responsive layout
-2026-11-19T17:09:40Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers for responsive layout
-2026-11-19T17:15:47Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper across study views
-2026-11-19T17:29:15Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration across study views
-2026-11-19T17:42:21Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks across study views
-2026-11-19T17:46:08Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes across study views
-2026-11-19T17:49:29Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest across study views
-2026-11-19T18:28:36Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers across study views
-2026-11-19T18:36:54Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper in client store
-2026-11-19T18:38:24Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration in client store
-2026-11-19T19:26:25Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks in client store
-2026-11-19T21:52:43Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes in client store
-2026-11-20T00:54:26Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest in client store
-2026-11-20T01:18:12Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers in client store
-2026-11-20T01:34:09Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper with keyboard focus support
-2026-11-20T02:45:59Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration with keyboard focus support
-2026-11-20T03:48:59Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks with keyboard focus support
-2026-11-20T05:07:39Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes with keyboard focus support
-2026-11-20T05:10:57Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest with keyboard focus support
-2026-11-20T06:34:19Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers with keyboard focus support
-2026-11-20T06:42:14Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper during review session
-2026-11-20T07:08:49Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration during review session
-2026-11-20T07:15:04Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks during review session
-2026-11-20T08:04:37Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes during review session
-2026-11-20T08:36:50Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest during review session
-2026-11-20T08:57:52Z | perf/static-export-optimization | chore(ci): verify deploy workflow path triggers during review session
-2026-11-20T09:01:19Z | perf/static-export-optimization | fix(build): normalize basePath prefix in asset helper for static export
-2026-11-20T09:16:32Z | perf/static-export-optimization | perf(build): optimize Next.js font subset configuration for static export
-2026-11-20T09:26:57Z | perf/static-export-optimization | chore(lint): resolve exhaustive-deps warning in study hooks for static export
-2026-11-20T10:32:57Z | perf/static-export-optimization | fix(build): ensure static export skips dynamic server routes for static export
-2026-11-20T11:35:26Z | perf/static-export-optimization | perf(assets): trim redundant metadata in public manifest for static export
+Style compact mora accent pills in vocab cards.
+2026-11-25T18:24:25Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for responsive layout
+2026-11-25T18:48:55Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for responsive layout
+2026-11-25T18:51:24Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for responsive layout
+2026-11-25T19:13:10Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for responsive layout
+2026-11-25T19:15:35Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards across study views
+2026-11-25T21:49:19Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens across study views
+2026-11-25T22:55:35Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators across study views
+2026-11-25T23:06:41Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle across study views
+2026-11-25T23:32:45Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views across study views
+2026-11-26T00:21:17Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip across study views
+2026-11-26T04:02:19Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards in client store
+2026-11-26T04:09:27Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens in client store
+2026-11-26T04:50:56Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators in client store
+2026-11-26T05:32:05Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle in client store
+2026-11-26T05:42:09Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views in client store
+2026-11-26T08:34:31Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip in client store
+2026-11-26T09:51:31Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards with keyboard focus support
+2026-11-26T11:16:04Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens with keyboard focus support
+2026-11-26T12:20:20Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators with keyboard focus support
+2026-11-26T12:24:36Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle with keyboard focus support
+2026-11-26T14:03:19Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views with keyboard focus support
+2026-11-26T15:17:37Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip with keyboard focus support
+2026-11-26T15:44:45Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards during review session
+2026-11-26T17:38:13Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens during review session
+2026-11-26T18:19:44Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators during review session
+2026-11-26T18:36:49Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle during review session
+2026-11-26T20:31:26Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views during review session
+2026-11-26T21:33:34Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip during review session
+2026-11-26T21:38:48Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards for static export
+2026-11-26T22:19:39Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens for static export
+2026-11-26T23:44:31Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators for static export
+2026-11-27T00:17:18Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle for static export
+2026-11-27T02:34:49Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views for static export
+2026-11-27T03:22:55Z | feat/pitch-accent-and-phonetics | docs(phonetics): add brief pitch accent legend tooltip for static export
+2026-11-27T04:10:27Z | feat/pitch-accent-and-phonetics | feat(audio): render pitch accent drop indicator on vocab cards
+2026-11-27T04:21:55Z | feat/pitch-accent-and-phonetics | fix(furigana): skip ruby annotations on pure katakana tokens
+2026-11-27T04:44:39Z | feat/pitch-accent-and-phonetics | style(phonetics): refine mora boundary dot separators
+2026-11-27T04:56:15Z | feat/pitch-accent-and-phonetics | feat(audio): support slow mora-by-mora pronunciation toggle
+2026-11-27T05:14:00Z | feat/pitch-accent-and-phonetics | refactor(phonetics): share pitch pattern parser across views
