@@ -1,124 +1,124 @@
-2026-09-17T10:19:01Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover with keyboard focus support
-2026-09-17T11:14:17Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
-2026-09-17T11:45:40Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports with keyboard focus support
-2026-09-17T11:48:16Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components with keyboard focus support
-2026-09-17T12:01:01Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
-2026-09-17T12:19:56Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions during review session
-2026-09-17T13:47:40Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover during review session
-2026-09-17T13:49:40Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
-2026-09-17T13:57:03Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports during review session
-2026-09-17T15:09:45Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components during review session
-2026-09-17T15:39:52Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
-2026-09-17T16:02:47Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for static export
-2026-09-17T16:36:39Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for static export
-2026-09-17T17:06:37Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
-2026-09-17T17:28:55Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for static export
-2026-09-17T18:47:46Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for static export
-2026-09-17T19:19:21Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
-2026-09-17T19:58:14Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions
-2026-09-17T20:08:48Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover
-2026-09-17T20:54:13Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
-2026-09-17T21:47:17Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports
-2026-09-17T22:58:53Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components
-2026-09-17T23:17:35Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (dynamic-vocab-chunks)
-2026-09-18T00:16:26Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
-2026-09-18T01:02:52Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
-2026-09-18T01:10:14Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (dynamic-vocab-chunks)
-2026-09-18T01:17:15Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
-2026-09-18T02:05:10Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
-2026-09-18T03:14:18Z | perf/data-chunk-splitting | Merge branch 'perf/dynamic-vocab-chunks' into perf/data-chunk-splitting
+2026-09-23T20:59:10Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
+2026-09-23T21:54:10Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
+2026-09-23T21:55:49Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing during review session
+2026-09-23T22:20:42Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-23T22:22:28Z | feat/global-search-command-palette | feat(search): remember last five searched study items during review session
+2026-09-23T22:26:46Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query during review session
+2026-09-23T22:44:41Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
+2026-09-24T00:34:14Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for static export
+2026-09-24T01:26:53Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for static export
+2026-09-24T02:10:47Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-24T04:04:43Z | feat/global-search-command-palette | feat(search): remember last five searched study items for static export
+2026-09-24T04:44:45Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for static export
+2026-09-24T05:06:08Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
+2026-09-24T05:11:48Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette
+2026-09-24T05:39:05Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing
+2026-09-24T05:40:55Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-24T06:08:42Z | feat/global-search-command-palette | feat(search): remember last five searched study items
+2026-09-24T06:37:54Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
+2026-09-24T09:03:05Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
+2026-09-24T10:58:09Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
+2026-09-24T11:16:52Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
+2026-09-24T11:21:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-24T11:27:12Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
+2026-09-24T12:32:36Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
+2026-09-24T13:21:21Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-dialog-esc)
+2026-09-24T13:45:17Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
+2026-09-24T15:38:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
+2026-09-24T15:54:32Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-dialog-esc)
+2026-09-24T16:32:22Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-24T17:26:17Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
+2026-09-24T17:49:56Z | feat/global-search-command-palette | Merge branch 'fix/search-dialog-esc' into feat/global-search-command-palette
 
-Lazy load N1-N5 vocab shards per selected tab.
-2026-09-18T03:16:03Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
-2026-09-18T03:38:57Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
-2026-09-18T04:04:41Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports for responsive layout
-2026-09-18T04:15:12Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
-2026-09-18T04:15:52Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
-2026-09-18T04:28:21Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling for responsive layout
-2026-09-18T04:44:24Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
-2026-09-18T05:41:32Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
-2026-09-18T06:41:35Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports across study views
-2026-09-18T06:42:20Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
-2026-09-18T06:53:32Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
-2026-09-18T07:38:13Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-18T07:48:51Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
-2026-09-18T08:36:38Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
-2026-09-18T09:09:17Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-18T14:13:29Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
-2026-09-18T15:15:32Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
-2026-09-18T15:29:00Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-18T15:51:15Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
-2026-09-18T16:05:28Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
-2026-09-18T16:13:21Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-18T17:45:07Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports across study views
-2026-09-18T18:26:59Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components across study views
-2026-09-18T18:41:10Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-18T19:43:39Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions in client store
-2026-09-18T19:55:13Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover in client store
-2026-09-18T20:07:00Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-18T20:28:40Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports in client store
-2026-09-18T20:40:14Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components in client store
-2026-09-18T21:02:28Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-18T21:42:21Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions with keyboard focus support
-2026-09-18T22:18:54Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover with keyboard focus support
-2026-09-18T22:42:43Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-18T23:07:10Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports with keyboard focus support
-2026-09-18T23:12:08Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components with keyboard focus support
-2026-09-18T23:59:01Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-19T00:00:03Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions during review session
-2026-09-19T00:06:53Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover during review session
-2026-09-19T00:06:56Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-19T00:41:34Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports during review session
-2026-09-19T01:20:11Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components during review session
-2026-09-19T01:36:10Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-19T01:50:54Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for static export
-2026-09-19T03:13:15Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for static export
-2026-09-19T04:02:00Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-19T05:02:53Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for static export
-2026-09-19T06:34:39Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for static export
-2026-09-19T07:34:18Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-19T08:06:03Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions
-2026-09-19T09:05:58Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover
-2026-09-19T09:14:41Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-19T09:26:32Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports
-2026-09-19T09:41:57Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components
-2026-09-19T10:51:38Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-19T11:22:45Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions [N5-N1]
-2026-09-19T13:37:22Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover [N5-N1]
-2026-09-19T13:52:12Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-19T13:52:58Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports [N5-N1]
-2026-09-19T14:55:32Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components [N5-N1]
-2026-09-19T16:05:37Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports (loader-skeleton-height)
-2026-09-19T17:28:13Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions for responsive layout
-2026-09-19T17:58:03Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
-2026-09-19T18:10:10Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling (loader-skeleton-height)
-2026-09-19T19:04:24Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
-2026-09-19T19:50:24Z | perf/data-chunk-splitting | Merge branch 'fix/loader-skeleton-height' into perf/data-chunk-splitting
+Ensure Escape key cleanly resets search input.
+2026-09-24T18:38:31Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
+2026-09-24T18:41:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
+2026-09-24T19:51:12Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search for responsive layout
+2026-09-24T20:16:50Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
+2026-09-24T20:17:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
+2026-09-24T20:19:35Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar for responsive layout
+2026-09-24T20:34:24Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-24T21:32:05Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
+2026-09-24T22:03:38Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
+2026-09-24T22:12:10Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
+2026-09-24T22:45:25Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
+2026-09-25T00:23:14Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-25T01:16:33Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
+2026-09-25T01:27:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
+2026-09-25T02:59:50Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-25T03:21:51Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-25T04:08:29Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
+2026-09-25T04:41:14Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-25T05:02:36Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
+2026-09-25T06:21:55Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
+2026-09-25T07:10:58Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-25T07:16:07Z | feat/global-search-command-palette | feat(search): remember last five searched study items across study views
+2026-09-25T07:36:08Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query across study views
+2026-09-25T07:40:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-25T08:39:13Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
+2026-09-25T09:41:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
+2026-09-25T11:33:47Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-25T14:58:49Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
+2026-09-25T15:59:08Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
+2026-09-25T16:51:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-25T19:45:41Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
+2026-09-25T21:50:00Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
+2026-09-25T21:53:03Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-25T22:03:52Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
+2026-09-25T23:04:58Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
+2026-09-25T23:46:25Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-26T00:20:03Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
+2026-09-26T01:32:07Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing during review session
+2026-09-26T02:14:49Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-26T02:47:19Z | feat/global-search-command-palette | feat(search): remember last five searched study items during review session
+2026-09-26T04:57:25Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query during review session
+2026-09-26T05:06:01Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-26T05:13:05Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for static export
+2026-09-26T05:43:24Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for static export
+2026-09-26T05:45:05Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-26T05:58:15Z | feat/global-search-command-palette | feat(search): remember last five searched study items for static export
+2026-09-26T06:54:25Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for static export
+2026-09-26T07:23:55Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-26T07:33:29Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette
+2026-09-26T07:34:06Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing
+2026-09-26T07:41:57Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-26T09:44:07Z | feat/global-search-command-palette | feat(search): remember last five searched study items
+2026-09-26T09:57:09Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query
+2026-09-26T11:08:46Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-26T11:24:55Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette [N5-N1]
+2026-09-26T11:28:51Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing [N5-N1]
+2026-09-26T12:03:46Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-26T12:14:39Z | feat/global-search-command-palette | feat(search): remember last five searched study items [N5-N1]
+2026-09-26T12:55:42Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query [N5-N1]
+2026-09-26T14:18:54Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search (search-debounce)
+2026-09-26T15:37:29Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette for responsive layout
+2026-09-26T16:08:03Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
+2026-09-26T17:04:20Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar (search-debounce)
+2026-09-26T17:53:42Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-26T18:17:45Z | feat/global-search-command-palette | Merge branch 'perf/search-debounce' into feat/global-search-command-palette
 
-Match loader skeleton dimensions to prevent CLS.
-2026-09-19T20:31:18Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover for responsive layout
-2026-09-19T21:36:44Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling for responsive layout
-2026-09-19T21:45:20Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports for responsive layout
-2026-09-19T21:56:11Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components for responsive layout
-2026-09-19T22:34:49Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports across study views
-2026-09-19T22:53:05Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions across study views
-2026-09-19T23:45:12Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover across study views
-2026-09-20T01:54:15Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling across study views
-2026-09-20T02:23:53Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports across study views
-2026-09-20T02:26:52Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components across study views
-2026-09-20T03:37:05Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports in client store
-2026-09-20T04:10:46Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions in client store
-2026-09-20T04:22:06Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover in client store
-2026-09-20T04:46:20Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling in client store
-2026-09-20T05:23:37Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports in client store
-2026-09-20T05:24:26Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components in client store
-2026-09-20T05:46:20Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports with keyboard focus support
-2026-09-20T05:56:28Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions with keyboard focus support
-2026-09-20T06:13:47Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover with keyboard focus support
-2026-09-20T06:43:49Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling with keyboard focus support
-2026-09-20T08:37:43Z | perf/data-chunk-splitting | chore(loader): remove eager top-level data barrel imports with keyboard focus support
-2026-09-20T09:21:11Z | perf/data-chunk-splitting | perf(bundle): trim duplicate utility imports across view components with keyboard focus support
-2026-09-20T10:26:39Z | perf/data-chunk-splitting | perf(loader): split JLPT level modules with dynamic imports during review session
-2026-09-20T11:21:51Z | perf/data-chunk-splitting | fix(loader): display consistent skeleton card dimensions during review session
-2026-09-20T11:34:28Z | perf/data-chunk-splitting | perf(loader): prefetch next JLPT level chunk on hover during review session
-2026-09-20T12:39:41Z | perf/data-chunk-splitting | refactor(loader): centralize async module fallback handling during review session
+Debounce query filtering for large N1 datasets.
+2026-09-26T18:52:30Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing for responsive layout
+2026-09-26T19:42:54Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar for responsive layout
+2026-09-26T20:30:03Z | feat/global-search-command-palette | feat(search): remember last five searched study items for responsive layout
+2026-09-26T20:47:01Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query for responsive layout
+2026-09-26T20:54:04Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search across study views
+2026-09-26T21:17:04Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette across study views
+2026-09-26T21:24:46Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing across study views
+2026-09-26T22:09:20Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar across study views
+2026-09-26T22:19:16Z | feat/global-search-command-palette | feat(search): remember last five searched study items across study views
+2026-09-26T22:21:56Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query across study views
+2026-09-26T22:32:09Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search in client store
+2026-09-26T22:40:56Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette in client store
+2026-09-26T23:10:28Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing in client store
+2026-09-26T23:17:06Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar in client store
+2026-09-26T23:41:47Z | feat/global-search-command-palette | feat(search): remember last five searched study items in client store
+2026-09-27T00:55:07Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query in client store
+2026-09-27T02:34:31Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search with keyboard focus support
+2026-09-27T03:16:58Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette with keyboard focus support
+2026-09-27T04:11:42Z | feat/global-search-command-palette | perf(search): debounce search input by 120ms for smooth typing with keyboard focus support
+2026-09-27T05:04:12Z | feat/global-search-command-palette | style(search): display category pills for kanji, vocab, and grammar with keyboard focus support
+2026-09-27T05:16:02Z | feat/global-search-command-palette | feat(search): remember last five searched study items with keyboard focus support
+2026-09-27T05:54:32Z | feat/global-search-command-palette | fix(search): handle special regex characters safely in query with keyboard focus support
+2026-09-27T06:11:42Z | feat/global-search-command-palette | feat(search): match both romaji and kana queries in global search during review session
+2026-09-27T06:58:49Z | feat/global-search-command-palette | fix(search): restore focus trigger after closing command palette during review session
