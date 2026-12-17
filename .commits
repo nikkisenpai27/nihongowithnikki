@@ -1,124 +1,124 @@
-2026-08-21T04:24:59Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
-2026-08-21T05:47:59Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for static export
-2026-08-21T05:48:22Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for static export
-2026-08-21T06:16:33Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
-2026-08-21T07:20:44Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for static export
-2026-08-21T07:22:59Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for static export
-2026-08-21T07:38:24Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
-2026-08-21T07:50:23Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
-2026-08-21T09:03:01Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
-2026-08-21T10:20:03Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
-2026-08-21T12:33:14Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
-2026-08-21T12:34:44Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut
-2026-08-21T13:29:17Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
-2026-08-21T14:19:52Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends [N5-N1]
-2026-08-21T14:34:08Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view [N5-N1]
-2026-08-21T15:41:25Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
-2026-08-21T16:18:37Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
-2026-08-21T16:42:13Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
-2026-08-21T18:18:43Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
-2026-08-21T18:43:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
-2026-08-21T19:19:09Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
-2026-08-21T19:20:35Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
-2026-08-21T20:43:01Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
-2026-08-21T21:07:34Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
-2026-08-21T21:14:16Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
-2026-08-21T21:17:01Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
-2026-08-21T22:32:32Z | feat/listening-comprehension-player | Merge branch 'fix/audio-cleanup-unmount' into feat/listening-comprehension-player
+2026-08-27T18:21:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-27T18:26:45Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
+2026-08-27T18:48:41Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
+2026-08-27T19:29:44Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
+2026-08-27T21:14:35Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
+2026-08-27T21:41:42Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
+2026-08-28T01:04:21Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-28T02:29:51Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
+2026-08-28T03:09:25Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
+2026-08-28T03:22:45Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
+2026-08-28T04:55:23Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
+2026-08-28T05:17:01Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for static export
+2026-08-28T06:03:46Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-28T06:34:29Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection
+2026-08-28T07:11:44Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules
+2026-08-28T07:13:28Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
+2026-08-28T07:21:58Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
+2026-08-28T07:28:04Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
+2026-08-28T07:39:32Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-28T08:17:03Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
+2026-08-28T11:25:34Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
+2026-08-28T11:42:11Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
+2026-08-28T12:03:09Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
+2026-08-28T12:09:36Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
+2026-08-28T12:54:54Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (sidebar-scroll-lock)
+2026-08-28T13:10:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
+2026-08-28T15:40:02Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
+2026-08-28T16:35:45Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (sidebar-scroll-lock)
+2026-08-28T16:41:17Z | refactor/app-shell-navigation | Merge branch 'fix/sidebar-scroll-lock' into refactor/app-shell-navigation
 
-Cancel active audio playback on route view switch.
-2026-08-21T22:58:03Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
-2026-08-22T00:37:01Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
-2026-08-22T00:55:15Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets for responsive layout
-2026-08-22T01:07:56Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
-2026-08-22T01:29:14Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
-2026-08-22T02:02:32Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook for responsive layout
-2026-08-22T02:09:08Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
-2026-08-22T02:34:21Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
-2026-08-22T03:01:05Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets across study views
-2026-08-22T04:12:46Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T04:33:31Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
-2026-08-22T04:36:14Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
-2026-08-22T04:40:28Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T07:10:40Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
-2026-08-22T07:28:13Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
-2026-08-22T07:46:13Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T08:26:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
-2026-08-22T08:29:58Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view across study views
-2026-08-22T09:25:47Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T10:48:46Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount across study views
-2026-08-22T11:00:26Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut across study views
-2026-08-22T11:58:57Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T12:28:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends in client store
-2026-08-22T12:35:11Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view in client store
-2026-08-22T12:48:34Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T13:27:12Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount in client store
-2026-08-22T14:22:45Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut in client store
-2026-08-22T14:37:30Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T14:56:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
-2026-08-22T18:16:37Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
-2026-08-22T18:41:42Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T18:56:22Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount with keyboard focus support
-2026-08-22T19:23:47Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut with keyboard focus support
-2026-08-22T19:30:19Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T20:42:12Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends during review session
-2026-08-22T21:24:51Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view during review session
-2026-08-22T21:25:09Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T21:44:06Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount during review session
-2026-08-22T21:54:40Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
-2026-08-22T22:07:33Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-22T22:16:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for static export
-2026-08-22T22:27:02Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for static export
-2026-08-22T22:32:22Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-22T22:42:39Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for static export
-2026-08-22T23:53:26Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for static export
-2026-08-23T01:17:30Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-23T03:00:59Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
-2026-08-23T03:03:03Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
-2026-08-23T03:45:55Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-23T03:52:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
-2026-08-23T04:05:20Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut
-2026-08-23T04:13:40Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-23T04:25:43Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends [N5-N1]
-2026-08-23T05:18:09Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view [N5-N1]
-2026-08-23T06:04:42Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-23T07:18:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
-2026-08-23T08:30:39Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
-2026-08-23T08:34:28Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-23T09:51:58Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
-2026-08-23T10:55:42Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
-2026-08-23T12:38:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
-2026-08-23T12:55:31Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
-2026-08-23T14:10:41Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
-2026-08-23T14:53:17Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
-2026-08-23T16:11:49Z | feat/listening-comprehension-player | Merge branch 'style/transcript-spoiler' into feat/listening-comprehension-player
+Prevent background scroll when mobile drawer opens.
+2026-08-28T16:50:53Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
+2026-08-28T17:32:47Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
+2026-08-28T18:08:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for responsive layout
+2026-08-28T18:54:42Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
+2026-08-28T20:24:27Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
+2026-08-28T20:59:56Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for responsive layout
+2026-08-28T21:12:59Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
+2026-08-28T22:59:58Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
+2026-08-28T23:09:41Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-28T23:46:24Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for responsive layout
+2026-08-28T23:56:28Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
+2026-08-29T01:32:15Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T01:47:20Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
+2026-08-29T03:03:44Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
+2026-08-29T04:04:23Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T06:02:19Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection across study views
+2026-08-29T07:12:07Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules across study views
+2026-08-29T07:12:58Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T08:57:23Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view across study views
+2026-08-29T09:27:57Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
+2026-08-29T09:29:32Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T09:33:30Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
+2026-08-29T09:54:39Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
+2026-08-29T10:32:43Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T10:55:38Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
+2026-08-29T11:45:14Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
+2026-08-29T12:14:52Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T12:34:48Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
+2026-08-29T13:04:36Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
+2026-08-29T13:05:23Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T13:20:37Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view with keyboard focus support
+2026-08-29T14:19:26Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports with keyboard focus support
+2026-08-29T14:33:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T14:36:45Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
+2026-08-29T14:43:50Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
+2026-08-29T14:57:44Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T14:59:08Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
+2026-08-29T15:05:55Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
+2026-08-29T15:20:46Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T15:23:08Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
+2026-08-29T16:13:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
+2026-08-29T17:06:03Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T18:18:05Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
+2026-08-29T18:55:41Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for static export
+2026-08-29T19:23:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-29T20:46:12Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection
+2026-08-29T21:08:58Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules
+2026-08-29T22:36:37Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-29T23:41:54Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view
+2026-08-30T01:47:19Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports
+2026-08-30T02:45:13Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-30T03:01:32Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection [N5-N1]
+2026-08-30T03:07:15Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules [N5-N1]
+2026-08-30T04:07:09Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing (icon-map-types)
+2026-08-30T04:23:11Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view [N5-N1]
+2026-08-30T04:25:03Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports [N5-N1]
+2026-08-30T04:31:29Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching (icon-map-types)
+2026-08-30T05:20:15Z | refactor/app-shell-navigation | Merge branch 'refactor/icon-map-types' into refactor/app-shell-navigation
 
-Style collapsible Japanese and English transcripts.
-2026-08-23T17:52:56Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
-2026-08-23T18:29:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook for responsive layout
-2026-08-23T18:52:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
-2026-08-23T19:50:29Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
-2026-08-23T21:00:14Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets across study views
-2026-08-23T21:19:57Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
-2026-08-23T21:25:23Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view across study views
-2026-08-23T21:37:02Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook across study views
-2026-08-23T22:18:07Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount across study views
-2026-08-23T22:47:31Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut across study views
-2026-08-23T22:51:18Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets in client store
-2026-08-23T23:22:46Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends in client store
-2026-08-24T00:44:07Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view in client store
-2026-08-24T00:50:29Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook in client store
-2026-08-24T03:26:45Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount in client store
-2026-08-24T05:06:25Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut in client store
-2026-08-24T05:39:23Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets with keyboard focus support
-2026-08-24T06:04:39Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
-2026-08-24T06:07:24Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
-2026-08-24T06:21:36Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook with keyboard focus support
-2026-08-24T06:53:02Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount with keyboard focus support
-2026-08-24T07:17:09Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut with keyboard focus support
-2026-08-24T07:54:56Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets during review session
-2026-08-24T07:55:34Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends during review session
-2026-08-24T08:08:31Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view during review session
-2026-08-24T08:11:51Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook during review session
-2026-08-24T08:36:13Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount during review session
-2026-08-24T10:03:52Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
+Strongly type icon lookup keys in icon-map.ts.
+2026-08-30T05:39:22Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for responsive layout
+2026-08-30T06:47:36Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for responsive layout
+2026-08-30T07:05:45Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for responsive layout
+2026-08-30T07:49:16Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports for responsive layout
+2026-08-30T08:40:20Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching across study views
+2026-08-30T08:44:19Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection across study views
+2026-08-30T09:52:10Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules across study views
+2026-08-30T11:41:56Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing across study views
+2026-08-30T12:31:32Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view across study views
+2026-08-30T12:50:19Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports across study views
+2026-08-30T13:45:26Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching in client store
+2026-08-30T14:53:04Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection in client store
+2026-08-30T15:02:45Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules in client store
+2026-08-30T15:35:46Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing in client store
+2026-08-30T15:38:21Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view in client store
+2026-08-30T18:06:23Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports in client store
+2026-08-30T18:07:27Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching with keyboard focus support
+2026-08-30T18:59:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection with keyboard focus support
+2026-08-30T20:50:43Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules with keyboard focus support
+2026-08-30T21:10:02Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing with keyboard focus support
+2026-08-30T21:59:19Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view with keyboard focus support
+2026-08-30T23:48:38Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports with keyboard focus support
+2026-08-31T01:05:48Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching during review session
+2026-08-31T01:31:41Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection during review session
+2026-08-31T01:40:22Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules during review session
+2026-08-31T01:42:39Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing during review session
+2026-08-31T01:53:20Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view during review session
+2026-08-31T02:20:37Z | refactor/app-shell-navigation | refactor(nav): narrow icon-map union type for safer imports during review session
+2026-08-31T02:36:00Z | refactor/app-shell-navigation | refactor(nav): simplify sidebar active route matching for static export
+2026-08-31T02:37:27Z | refactor/app-shell-navigation | fix(nav): close mobile navigation sheet after item selection for static export
+2026-08-31T03:15:13Z | refactor/app-shell-navigation | feat(nav): add quick-jump keyboard shortcuts for study modules for static export
+2026-08-31T04:11:02Z | refactor/app-shell-navigation | style(nav): align sidebar icons and collapsed tooltip spacing for static export
+2026-08-31T04:37:32Z | refactor/app-shell-navigation | fix(nav): sync document title with active study view for static export
