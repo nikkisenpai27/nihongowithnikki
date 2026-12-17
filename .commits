@@ -1,124 +1,124 @@
-2026-08-14T00:18:51Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays during review session
-2026-08-14T00:31:39Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-comprehension-qa)
-2026-08-14T02:06:18Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for static export
-2026-08-14T02:50:58Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for static export
-2026-08-14T02:54:36Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-comprehension-qa)
-2026-08-14T03:44:01Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for static export
-2026-08-14T04:34:34Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for static export
-2026-08-14T08:23:17Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-comprehension-qa)
-2026-08-14T10:21:26Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation
-2026-08-14T11:06:44Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height
-2026-08-14T11:43:24Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-comprehension-qa)
-2026-08-14T12:04:51Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list
-2026-08-14T12:21:39Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays
-2026-08-14T13:37:09Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-comprehension-qa)
-2026-08-14T13:57:59Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation [N5-N1]
-2026-08-14T14:27:03Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height [N5-N1]
-2026-08-14T14:57:56Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-comprehension-qa)
-2026-08-14T15:01:43Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list [N5-N1]
-2026-08-14T15:30:49Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
-2026-08-14T15:35:58Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-comprehension-qa)
-2026-08-14T16:29:15Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
-2026-08-14T16:41:33Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
-2026-08-14T17:00:16Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-comprehension-qa)
-2026-08-14T17:23:50Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
-2026-08-14T18:31:23Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
-2026-08-14T19:11:15Z | feat/jlpt-n3-reading-passages | Merge branch 'feat/reading-comprehension-qa' into feat/jlpt-n3-reading-passages
+2026-08-21T04:24:59Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-21T05:47:59Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for static export
+2026-08-21T05:48:22Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for static export
+2026-08-21T06:16:33Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
+2026-08-21T07:20:44Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for static export
+2026-08-21T07:22:59Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for static export
+2026-08-21T07:38:24Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-21T07:50:23Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
+2026-08-21T09:03:01Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
+2026-08-21T10:20:03Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
+2026-08-21T12:33:14Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
+2026-08-21T12:34:44Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut
+2026-08-21T13:29:17Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-21T14:19:52Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends [N5-N1]
+2026-08-21T14:34:08Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view [N5-N1]
+2026-08-21T15:41:25Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
+2026-08-21T16:18:37Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
+2026-08-21T16:42:13Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
+2026-08-21T18:18:43Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-21T18:43:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
+2026-08-21T19:19:09Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
+2026-08-21T19:20:35Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (audio-cleanup-unmount)
+2026-08-21T20:43:01Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
+2026-08-21T21:07:34Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-21T21:14:16Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (audio-cleanup-unmount)
+2026-08-21T21:17:01Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
+2026-08-21T22:32:32Z | feat/listening-comprehension-player | Merge branch 'fix/audio-cleanup-unmount' into feat/listening-comprehension-player
 
-Wire inline comprehension check answers.
-2026-08-14T19:19:57Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list [N5-N1]
-2026-08-14T19:37:48Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
-2026-08-14T20:12:43Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage for responsive layout
-2026-08-14T20:15:44Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
-2026-08-14T20:49:33Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
-2026-08-14T21:13:51Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover for responsive layout
-2026-08-14T21:42:21Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
-2026-08-14T21:51:48Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
-2026-08-14T22:57:18Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage across study views
-2026-08-14T23:13:41Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation across study views
-2026-08-15T00:13:46Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height across study views
-2026-08-15T01:13:39Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover across study views
-2026-08-15T02:34:07Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-15T02:45:14Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for responsive layout
-2026-08-15T03:00:12Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
-2026-08-15T03:21:44Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-15T04:36:52Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
-2026-08-15T06:28:28Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
-2026-08-15T07:04:29Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-15T07:55:19Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation across study views
-2026-08-15T08:15:37Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height across study views
-2026-08-15T08:25:20Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-15T09:46:06Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list across study views
-2026-08-15T09:50:33Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays across study views
-2026-08-15T10:04:23Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-15T10:50:01Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation in client store
-2026-08-15T11:49:47Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height in client store
-2026-08-15T12:16:52Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-15T12:40:02Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list in client store
-2026-08-15T12:58:59Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays in client store
-2026-08-15T14:24:13Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-15T17:30:35Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation with keyboard focus support
-2026-08-15T17:58:17Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height with keyboard focus support
-2026-08-15T18:56:50Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-15T19:01:14Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list with keyboard focus support
-2026-08-15T19:16:59Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays with keyboard focus support
-2026-08-15T22:27:48Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-15T22:36:21Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation during review session
-2026-08-15T23:03:45Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height during review session
-2026-08-15T23:32:16Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-15T23:48:44Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list during review session
-2026-08-16T01:20:04Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays during review session
-2026-08-16T03:52:22Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-16T04:04:53Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for static export
-2026-08-16T04:17:06Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for static export
-2026-08-16T05:03:13Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-16T05:44:40Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for static export
-2026-08-16T06:19:01Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for static export
-2026-08-16T06:20:25Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-16T06:34:09Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation
-2026-08-16T07:01:41Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height
-2026-08-16T07:13:56Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-16T08:14:13Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list
-2026-08-16T10:14:37Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays
-2026-08-16T10:45:48Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage (reading-line-height)
-2026-08-16T12:46:37Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation [N5-N1]
-2026-08-16T13:56:38Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height [N5-N1]
-2026-08-16T14:05:01Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover (reading-line-height)
-2026-08-16T15:26:00Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list [N5-N1]
-2026-08-16T16:20:48Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays [N5-N1]
-2026-08-16T16:21:16Z | feat/jlpt-n3-reading-passages | Merge branch 'style/reading-line-height' into feat/jlpt-n3-reading-passages
+Cancel active audio playback on route view switch.
+2026-08-21T22:58:03Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
+2026-08-22T00:37:01Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
+2026-08-22T00:55:15Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets for responsive layout
+2026-08-22T01:07:56Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
+2026-08-22T01:29:14Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
+2026-08-22T02:02:32Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook for responsive layout
+2026-08-22T02:09:08Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
+2026-08-22T02:34:21Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-22T03:01:05Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets across study views
+2026-08-22T04:12:46Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T04:33:31Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
+2026-08-22T04:36:14Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
+2026-08-22T04:40:28Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T07:10:40Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
+2026-08-22T07:28:13Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-22T07:46:13Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T08:26:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
+2026-08-22T08:29:58Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view across study views
+2026-08-22T09:25:47Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T10:48:46Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount across study views
+2026-08-22T11:00:26Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut across study views
+2026-08-22T11:58:57Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T12:28:26Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends in client store
+2026-08-22T12:35:11Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view in client store
+2026-08-22T12:48:34Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T13:27:12Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount in client store
+2026-08-22T14:22:45Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut in client store
+2026-08-22T14:37:30Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T14:56:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
+2026-08-22T18:16:37Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
+2026-08-22T18:41:42Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T18:56:22Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount with keyboard focus support
+2026-08-22T19:23:47Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut with keyboard focus support
+2026-08-22T19:30:19Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T20:42:12Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends during review session
+2026-08-22T21:24:51Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view during review session
+2026-08-22T21:25:09Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T21:44:06Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount during review session
+2026-08-22T21:54:40Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
+2026-08-22T22:07:33Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-22T22:16:55Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for static export
+2026-08-22T22:27:02Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for static export
+2026-08-22T22:32:22Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-22T22:42:39Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for static export
+2026-08-22T23:53:26Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for static export
+2026-08-23T01:17:30Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-23T03:00:59Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends
+2026-08-23T03:03:03Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view
+2026-08-23T03:45:55Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-23T03:52:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount
+2026-08-23T04:05:20Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut
+2026-08-23T04:13:40Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-23T04:25:43Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends [N5-N1]
+2026-08-23T05:18:09Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view [N5-N1]
+2026-08-23T06:04:42Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-23T07:18:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount [N5-N1]
+2026-08-23T08:30:39Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut [N5-N1]
+2026-08-23T08:34:28Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-23T09:51:58Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends for responsive layout
+2026-08-23T10:55:42Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
+2026-08-23T12:38:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook (transcript-spoiler)
+2026-08-23T12:55:31Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
+2026-08-23T14:10:41Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-23T14:53:17Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets (transcript-spoiler)
+2026-08-23T16:11:49Z | feat/listening-comprehension-player | Merge branch 'style/transcript-spoiler' into feat/listening-comprehension-player
 
-Improve Japanese vertical rhythm and line spacing.
-2026-08-16T16:57:19Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for responsive layout
-2026-08-16T18:50:42Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover for responsive layout
-2026-08-16T19:20:18Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for responsive layout
-2026-08-16T20:07:15Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays for responsive layout
-2026-08-16T20:40:59Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage across study views
-2026-08-16T20:49:54Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation across study views
-2026-08-16T21:11:14Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height across study views
-2026-08-16T21:44:40Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover across study views
-2026-08-16T23:14:04Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list across study views
-2026-08-16T23:47:51Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays across study views
-2026-08-17T00:23:05Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage in client store
-2026-08-17T00:46:51Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation in client store
-2026-08-17T01:04:09Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height in client store
-2026-08-17T01:27:14Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover in client store
-2026-08-17T01:47:06Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list in client store
-2026-08-17T02:37:53Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays in client store
-2026-08-17T03:11:23Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage with keyboard focus support
-2026-08-17T03:33:44Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation with keyboard focus support
-2026-08-17T03:58:28Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height with keyboard focus support
-2026-08-17T04:20:54Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover with keyboard focus support
-2026-08-17T04:40:24Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list with keyboard focus support
-2026-08-17T05:32:51Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays with keyboard focus support
-2026-08-17T07:14:10Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage during review session
-2026-08-17T07:34:28Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation during review session
-2026-08-17T07:45:43Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height during review session
-2026-08-17T07:50:36Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover during review session
-2026-08-17T08:45:55Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list during review session
-2026-08-17T08:54:30Z | feat/jlpt-n3-reading-passages | docs(reading): add cultural context notes for N3 essays during review session
-2026-08-17T09:31:01Z | feat/jlpt-n3-reading-passages | feat(reading): add adjustable furigana toggle per passage for static export
-2026-08-17T10:35:45Z | feat/jlpt-n3-reading-passages | fix(reading): preserve scroll position when revealing translation for static export
-2026-08-17T12:57:38Z | feat/jlpt-n3-reading-passages | style(reading): refine passage card typography and line height for static export
-2026-08-17T13:32:55Z | feat/jlpt-n3-reading-passages | feat(reading): highlight sentence under active vocabulary popover for static export
-2026-08-17T14:44:07Z | feat/jlpt-n3-reading-passages | refactor(reading): extract comprehension question option list for static export
+Style collapsible Japanese and English transcripts.
+2026-08-23T17:52:56Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view for responsive layout
+2026-08-23T18:29:23Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook for responsive layout
+2026-08-23T18:52:29Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount for responsive layout
+2026-08-23T19:50:29Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut for responsive layout
+2026-08-23T21:00:14Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets across study views
+2026-08-23T21:19:57Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends across study views
+2026-08-23T21:25:23Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view across study views
+2026-08-23T21:37:02Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook across study views
+2026-08-23T22:18:07Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount across study views
+2026-08-23T22:47:31Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut across study views
+2026-08-23T22:51:18Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets in client store
+2026-08-23T23:22:46Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends in client store
+2026-08-24T00:44:07Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view in client store
+2026-08-24T00:50:29Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook in client store
+2026-08-24T03:26:45Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount in client store
+2026-08-24T05:06:25Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut in client store
+2026-08-24T05:39:23Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets with keyboard focus support
+2026-08-24T06:04:39Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends with keyboard focus support
+2026-08-24T06:07:24Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view with keyboard focus support
+2026-08-24T06:21:36Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook with keyboard focus support
+2026-08-24T06:53:02Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount with keyboard focus support
+2026-08-24T07:17:09Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut with keyboard focus support
+2026-08-24T07:54:56Z | feat/listening-comprehension-player | feat(listening): add 0.75x and 1.25x playback speed presets during review session
+2026-08-24T07:55:34Z | feat/listening-comprehension-player | fix(listening): reset active transcript line when audio ends during review session
+2026-08-24T08:08:31Z | feat/listening-comprehension-player | style(listening): improve speaker turn badges in dialogue view during review session
+2026-08-24T08:11:51Z | feat/listening-comprehension-player | refactor(listening): unify speech synthesis fallback in audio hook during review session
+2026-08-24T08:36:13Z | feat/listening-comprehension-player | fix(listening): stop pending utterance on component unmount during review session
+2026-08-24T10:03:52Z | feat/listening-comprehension-player | feat(listening): add replay current line keyboard shortcut during review session
