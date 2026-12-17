@@ -1,124 +1,124 @@
-2026-09-30T13:36:52Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
-2026-09-30T13:52:02Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
-2026-09-30T14:07:45Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
-2026-09-30T14:24:38Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
-2026-09-30T14:48:33Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
-2026-09-30T17:32:46Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
-2026-09-30T17:55:41Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
-2026-09-30T20:15:39Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
-2026-09-30T20:33:59Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
-2026-09-30T21:47:04Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
-2026-09-30T22:08:03Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
-2026-09-30T22:41:51Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
-2026-09-30T23:48:46Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
-2026-10-01T01:31:39Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
-2026-10-01T04:01:46Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
-2026-10-01T04:07:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
-2026-10-01T04:12:14Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-reading-badges)
-2026-10-01T04:33:03Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
-2026-10-01T06:12:01Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
-2026-10-01T06:16:30Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-reading-badges)
-2026-10-01T06:23:26Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
-2026-10-01T06:55:02Z | feat/jlpt-n1-kanji-mastery | Merge branch 'fix/n1-reading-badges' into feat/jlpt-n1-kanji-mastery
+2026-10-07T09:19:42Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-07T09:32:05Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
+2026-10-07T10:52:48Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
+2026-10-07T10:54:33Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-07T11:00:58Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers with keyboard focus support
+2026-10-07T11:16:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior with keyboard focus support
+2026-10-07T12:24:36Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-07T14:56:44Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px during review session
+2026-10-07T15:36:23Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports during review session
+2026-10-07T16:35:36Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-07T17:12:06Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers during review session
+2026-10-07T18:51:35Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior during review session
+2026-10-07T19:16:12Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-07T19:29:33Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for static export
+2026-10-07T20:11:16Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
+2026-10-07T20:57:19Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-07T21:10:51Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for static export
+2026-10-07T21:20:33Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for static export
+2026-10-07T22:26:18Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-07T22:51:36Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
+2026-10-08T00:22:14Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
+2026-10-08T01:51:27Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-08T02:04:13Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers
+2026-10-08T02:12:01Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior
+2026-10-08T02:37:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-08T02:54:00Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px [N5-N1]
+2026-10-08T03:55:03Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports [N5-N1]
+2026-10-08T04:32:00Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-08T04:56:59Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
+2026-10-08T05:19:54Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
+2026-10-08T05:36:38Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-08T08:21:57Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
+2026-10-08T08:50:15Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
+2026-10-08T09:16:55Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-popover-width)
+2026-10-08T09:40:45Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
+2026-10-08T10:02:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
+2026-10-08T10:26:26Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-popover-width)
+2026-10-08T10:44:29Z | fix/mobile-touch-writing-canvas | Merge branch 'fix/mobile-popover-width' into fix/mobile-touch-writing-canvas
 
-Distinguish regular vs irregular N1 readings.
-2026-10-01T07:33:18Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
-2026-10-01T07:36:08Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
-2026-10-01T07:59:30Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer for responsive layout
-2026-10-01T08:12:52Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
-2026-10-01T09:17:39Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
-2026-10-01T10:03:15Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for responsive layout
-2026-10-01T10:07:06Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
-2026-10-01T10:32:35Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
-2026-10-01T10:56:22Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer across study views
-2026-10-01T12:56:24Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-01T13:39:07Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for responsive layout
-2026-10-01T13:52:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
-2026-10-01T13:53:23Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-01T14:01:47Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
-2026-10-01T14:54:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
-2026-10-01T14:59:54Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-01T16:17:05Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
-2026-10-01T17:14:33Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
-2026-10-01T17:51:15Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-01T18:06:30Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
-2026-10-01T18:58:58Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
-2026-10-01T19:37:18Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-01T19:40:08Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
-2026-10-01T21:13:00Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
-2026-10-01T21:20:36Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-01T21:33:59Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
-2026-10-01T22:03:22Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
-2026-10-01T22:21:51Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-01T22:32:22Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
-2026-10-02T00:14:21Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
-2026-10-02T01:22:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-02T02:51:04Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
-2026-10-02T04:55:23Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
-2026-10-02T05:52:16Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-02T05:56:56Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
-2026-10-02T06:04:07Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
-2026-10-02T07:34:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-02T07:50:22Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
-2026-10-02T09:10:52Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
-2026-10-02T09:11:40Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-02T09:18:23Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
-2026-10-02T09:59:13Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
-2026-10-02T11:25:35Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-02T11:32:29Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
-2026-10-02T11:52:27Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
-2026-10-02T12:26:20Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-02T12:43:00Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
-2026-10-02T13:04:47Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
-2026-10-02T14:32:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-02T15:26:27Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
-2026-10-02T16:10:54Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
-2026-10-02T16:40:12Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer (n1-mnemonic-notes)
-2026-10-02T16:46:27Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun [N5-N1]
-2026-10-02T16:59:04Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes [N5-N1]
-2026-10-02T18:04:03Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop (n1-mnemonic-notes)
-2026-10-02T18:08:31Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping [N5-N1]
-2026-10-02T18:39:59Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations [N5-N1]
-2026-10-02T19:14:49Z | feat/jlpt-n1-kanji-mastery | Merge branch 'docs/n1-mnemonic-notes' into feat/jlpt-n1-kanji-mastery
+Clamp popover max-width on narrow viewports.
+2026-10-08T11:00:10Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
+2026-10-08T13:45:25Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
+2026-10-08T14:55:12Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing for responsive layout
+2026-10-08T15:23:20Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
+2026-10-08T16:05:53Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
+2026-10-08T17:00:56Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
+2026-10-08T17:15:48Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
+2026-10-08T17:23:39Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
+2026-10-08T18:10:37Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
+2026-10-08T19:14:39Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
+2026-10-08T19:20:04Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
+2026-10-08T19:46:00Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-08T20:22:01Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
+2026-10-08T20:26:59Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
+2026-10-08T20:40:11Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-08T21:08:58Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
+2026-10-08T21:19:23Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
+2026-10-08T21:34:18Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-08T21:56:15Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
+2026-10-09T00:49:09Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
+2026-10-09T00:59:26Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T02:44:35Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
+2026-10-09T02:50:05Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
+2026-10-09T03:13:02Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-09T03:24:27Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
+2026-10-09T04:28:00Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
+2026-10-09T05:32:44Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T06:47:19Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
+2026-10-09T07:35:41Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
+2026-10-09T07:54:54Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-09T08:25:05Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
+2026-10-09T09:21:02Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
+2026-10-09T10:03:09Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T10:24:51Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers with keyboard focus support
+2026-10-09T10:29:40Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior with keyboard focus support
+2026-10-09T11:22:08Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-09T11:23:12Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px during review session
+2026-10-09T12:01:33Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports during review session
+2026-10-09T12:14:04Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T12:58:56Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers during review session
+2026-10-09T14:15:07Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior during review session
+2026-10-09T14:33:58Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-09T14:37:06Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for static export
+2026-10-09T16:53:55Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for static export
+2026-10-09T18:44:39Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T18:53:41Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for static export
+2026-10-09T19:43:24Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for static export
+2026-10-09T19:52:38Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-09T19:57:45Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px
+2026-10-09T20:36:58Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports
+2026-10-09T22:06:38Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-09T23:33:35Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers
+2026-10-10T01:49:45Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior
+2026-10-10T02:09:51Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-10T02:13:32Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px [N5-N1]
+2026-10-10T02:18:57Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports [N5-N1]
+2026-10-10T02:35:01Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar (mobile-bottom-padding)
+2026-10-10T02:50:31Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers [N5-N1]
+2026-10-10T04:54:47Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior [N5-N1]
+2026-10-10T05:21:14Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing (mobile-bottom-padding)
+2026-10-10T06:19:26Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px for responsive layout
+2026-10-10T06:31:32Z | fix/mobile-touch-writing-canvas | Merge branch 'style/mobile-bottom-padding' into fix/mobile-touch-writing-canvas
 
-Standardize concise kanji memory cues.
-2026-10-02T19:43:49Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for responsive layout
-2026-10-02T20:06:25Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for responsive layout
-2026-10-02T20:28:18Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for responsive layout
-2026-10-02T20:34:38Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for responsive layout
-2026-10-02T22:42:37Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer across study views
-2026-10-02T23:16:26Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun across study views
-2026-10-03T00:26:38Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes across study views
-2026-10-03T01:43:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop across study views
-2026-10-03T02:06:42Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping across study views
-2026-10-03T02:07:17Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations across study views
-2026-10-03T02:07:25Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer in client store
-2026-10-03T05:46:59Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun in client store
-2026-10-03T06:52:06Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes in client store
-2026-10-03T07:52:58Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop in client store
-2026-10-03T08:26:47Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping in client store
-2026-10-03T08:42:09Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations in client store
-2026-10-03T09:03:13Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer with keyboard focus support
-2026-10-03T09:05:58Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun with keyboard focus support
-2026-10-03T09:31:13Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes with keyboard focus support
-2026-10-03T10:02:27Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop with keyboard focus support
-2026-10-03T10:30:34Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping with keyboard focus support
-2026-10-03T10:49:18Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations with keyboard focus support
-2026-10-03T12:07:41Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer during review session
-2026-10-03T12:58:04Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun during review session
-2026-10-03T13:26:19Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes during review session
-2026-10-03T13:33:30Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop during review session
-2026-10-03T14:11:17Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping during review session
-2026-10-03T14:56:39Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations during review session
-2026-10-03T15:11:00Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer for static export
-2026-10-03T15:21:35Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun for static export
-2026-10-03T15:39:07Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes for static export
-2026-10-03T16:43:08Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop for static export
-2026-10-03T18:12:58Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping for static export
-2026-10-03T19:55:51Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations for static export
-2026-10-03T20:32:06Z | feat/jlpt-n1-kanji-mastery | feat(kanji): surface common jukugo compounds in N1 detail drawer
-2026-10-03T21:37:47Z | feat/jlpt-n1-kanji-mastery | fix(kanji): flag rare nanori readings separately from standard kun
-2026-10-03T22:35:04Z | feat/jlpt-n1-kanji-mastery | docs(kanji): refine N1 kanji etymology summary notes
-2026-10-04T00:22:53Z | feat/jlpt-n1-kanji-mastery | style(kanji): balance dense N1 reading columns on desktop
-2026-10-04T00:56:02Z | feat/jlpt-n1-kanji-mastery | perf(kanji): memoize N1 stroke count grouping
-2026-10-04T01:18:33Z | feat/jlpt-n1-kanji-mastery | refactor(kanji): deduplicate N1 kanji shard type annotations
+Add safe-area bottom spacing on mobile views.
+2026-10-10T06:35:35Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports for responsive layout
+2026-10-10T07:01:16Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar for responsive layout
+2026-10-10T07:23:36Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers for responsive layout
+2026-10-10T07:31:10Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior for responsive layout
+2026-10-10T07:36:09Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing across study views
+2026-10-10T09:20:08Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px across study views
+2026-10-10T12:15:14Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports across study views
+2026-10-10T12:18:14Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar across study views
+2026-10-10T13:20:28Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers across study views
+2026-10-10T13:49:19Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior across study views
+2026-10-10T14:26:44Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing in client store
+2026-10-10T14:43:23Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px in client store
+2026-10-10T15:23:08Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports in client store
+2026-10-10T15:28:30Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar in client store
+2026-10-10T17:10:07Z | fix/mobile-touch-writing-canvas | refactor(mobile): use shared useIsMobile hook across drawers in client store
+2026-10-10T17:19:46Z | fix/mobile-touch-writing-canvas | style(mobile): improve horizontal chip scroll snap behavior in client store
+2026-10-10T18:28:43Z | fix/mobile-touch-writing-canvas | fix(mobile): prevent accidental page pull-to-refresh while drawing with keyboard focus support
+2026-10-10T18:40:49Z | fix/mobile-touch-writing-canvas | style(mobile): increase quiz option touch target height to 48px with keyboard focus support
+2026-10-10T19:30:43Z | fix/mobile-touch-writing-canvas | fix(mobile): constrain popover width inside 360px viewports with keyboard focus support
+2026-10-10T19:45:58Z | fix/mobile-touch-writing-canvas | fix(mobile): add bottom safe-area inset to floating action bar with keyboard focus support
