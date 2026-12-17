@@ -1,124 +1,124 @@
-2026-07-24T14:29:56Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation during review session
-2026-07-24T15:06:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
-2026-07-24T15:11:31Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for static export
-2026-07-24T15:33:33Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
-2026-07-24T15:33:45Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
-2026-07-24T16:11:50Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for static export
-2026-07-24T17:21:41Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for static export
-2026-07-24T17:46:07Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
-2026-07-24T17:49:00Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
-2026-07-24T17:49:07Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
-2026-07-24T19:28:49Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
-2026-07-24T20:27:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper
-2026-07-24T21:18:17Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation
-2026-07-24T21:25:52Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
-2026-07-24T22:37:36Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
-2026-07-25T00:01:54Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
-2026-07-25T00:46:12Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
-2026-07-25T01:04:36Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
-2026-07-25T01:06:38Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
-2026-07-25T01:42:50Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
-2026-07-25T02:08:39Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
-2026-07-25T03:09:35Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
-2026-07-25T03:25:17Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-dpr-scaling)
-2026-07-25T04:06:01Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-25T04:28:51Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-25T04:29:30Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-dpr-scaling)
-2026-07-25T06:10:45Z | feat/guided-writing-canvas | Merge branch 'fix/canvas-dpr-scaling' into feat/guided-writing-canvas
+2026-07-31T17:08:44Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
+2026-07-31T17:16:26Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T18:12:08Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
+2026-07-31T18:57:51Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
+2026-07-31T19:51:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-07-31T20:04:01Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
+2026-07-31T20:41:29Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
+2026-07-31T21:17:55Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-07-31T21:47:43Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
+2026-07-31T23:00:48Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
+2026-08-01T00:31:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T00:42:28Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
+2026-08-01T00:48:20Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
+2026-08-01T01:45:07Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T01:45:53Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for static export
+2026-08-01T02:32:00Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for static export
+2026-08-01T03:06:43Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T03:07:23Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
+2026-08-01T03:16:39Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
+2026-08-01T05:04:39Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T05:28:29Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
+2026-08-01T06:05:16Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
+2026-08-01T08:02:53Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (vocab-filter-reset)
+2026-08-01T08:04:32Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
+2026-08-01T08:45:54Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
+2026-08-01T09:46:18Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (vocab-filter-reset)
+2026-08-01T11:17:21Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
+2026-08-01T11:54:29Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
+2026-08-01T12:13:23Z | feat/vocab-srs-scheduler | Merge branch 'fix/vocab-filter-reset' into feat/vocab-srs-scheduler
 
-Fix devicePixelRatio scaling on high-DPI displays.
-2026-07-25T06:19:57Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
-2026-07-25T06:38:58Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
-2026-07-25T07:32:03Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths for responsive layout
-2026-07-25T07:51:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
-2026-07-25T08:02:56Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
-2026-07-25T09:08:27Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
-2026-07-25T10:08:07Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-25T11:05:28Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-25T11:27:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
-2026-07-25T11:37:16Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
-2026-07-25T11:51:40Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
-2026-07-25T12:01:52Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-25T14:23:34Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
-2026-07-25T14:28:30Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
-2026-07-25T14:32:01Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-25T18:14:00Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-25T21:23:06Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-25T21:25:13Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-25T22:16:52Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
-2026-07-25T22:19:42Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
-2026-07-25T22:50:11Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-25T23:05:56Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
-2026-07-25T23:13:17Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
-2026-07-26T00:04:55Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-26T03:58:59Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
-2026-07-26T04:09:15Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
-2026-07-26T04:56:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-26T07:34:32Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
-2026-07-26T07:42:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
-2026-07-26T07:46:31Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-26T07:58:29Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
-2026-07-26T10:44:44Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack with keyboard focus support
-2026-07-26T11:09:34Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-26T11:53:52Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
-2026-07-26T12:16:40Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
-2026-07-26T13:25:58Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-26T13:25:59Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
-2026-07-26T13:33:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack during review session
-2026-07-26T13:42:22Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-26T13:51:07Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper during review session
-2026-07-26T14:49:33Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation during review session
-2026-07-26T15:51:33Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-26T16:31:48Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for static export
-2026-07-26T17:30:37Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for static export
-2026-07-26T18:46:12Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-26T18:47:12Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for static export
-2026-07-26T19:30:15Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for static export
-2026-07-26T21:30:04Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-26T23:38:57Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices
-2026-07-26T23:47:45Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack
-2026-07-26T23:54:54Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-27T01:25:57Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper
-2026-07-27T03:39:10Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation
-2026-07-27T03:52:10Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-27T06:03:12Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices [N5-N1]
-2026-07-27T07:16:49Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack [N5-N1]
-2026-07-27T07:43:17Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-27T09:32:56Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper [N5-N1]
-2026-07-27T10:07:16Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation [N5-N1]
-2026-07-27T10:19:17Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-27T11:51:34Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices for responsive layout
-2026-07-27T12:33:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
-2026-07-27T12:54:39Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode (canvas-pointer-batch)
-2026-07-27T14:03:55Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-27T14:18:44Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-27T16:04:42Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths (canvas-pointer-batch)
-2026-07-27T16:28:27Z | feat/guided-writing-canvas | Merge branch 'perf/canvas-pointer-batch' into feat/guided-writing-canvas
+Preserve JLPT level filter when exiting review mode.
+2026-08-01T12:17:19Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
+2026-08-01T12:31:06Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
+2026-08-01T15:04:22Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for responsive layout
+2026-08-01T15:07:34Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
+2026-08-01T15:48:08Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
+2026-08-01T16:23:11Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
+2026-08-01T16:41:01Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
+2026-08-01T16:44:00Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
+2026-08-01T18:38:09Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating across study views
+2026-08-01T18:51:03Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-01T19:06:13Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
+2026-08-01T19:37:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
+2026-08-01T20:12:36Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-01T20:17:50Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
+2026-08-01T20:22:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
+2026-08-01T20:37:06Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-01T20:42:18Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
+2026-08-01T20:55:26Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
+2026-08-01T21:54:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-01T22:37:41Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
+2026-08-01T22:39:58Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
+2026-08-01T23:27:47Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T01:00:13Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
+2026-08-02T01:04:47Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
+2026-08-02T01:20:41Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T01:57:55Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
+2026-08-02T01:59:28Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
+2026-08-02T02:45:14Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T02:48:00Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session with keyboard focus support
+2026-08-02T02:50:13Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
+2026-08-02T04:43:49Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T05:00:22Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
+2026-08-02T05:06:13Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
+2026-08-02T05:44:17Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T06:25:49Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
+2026-08-02T06:26:24Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
+2026-08-02T06:51:28Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T07:31:34Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
+2026-08-02T07:34:35Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
+2026-08-02T07:59:42Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T09:12:18Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
+2026-08-02T11:21:33Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
+2026-08-02T12:05:50Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T12:51:13Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for static export
+2026-08-02T14:14:52Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for static export
+2026-08-02T15:07:56Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T15:38:02Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session
+2026-08-02T17:45:54Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup
+2026-08-02T19:16:12Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T19:16:42Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector
+2026-08-02T19:53:21Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses
+2026-08-02T20:34:19Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T21:00:15Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session [N5-N1]
+2026-08-02T21:01:10Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup [N5-N1]
+2026-08-02T21:03:55Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper (srs-interval-bounds)
+2026-08-02T21:15:53Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector [N5-N1]
+2026-08-02T21:48:20Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses [N5-N1]
+2026-08-02T23:33:30Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating (srs-interval-bounds)
+2026-08-02T23:58:33Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for responsive layout
+2026-08-03T01:23:54Z | feat/vocab-srs-scheduler | Merge branch 'test/srs-interval-bounds' into feat/vocab-srs-scheduler
 
-Batch pointermove redraw frames with requestAnimationFrame.
-2026-07-27T16:44:15Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack for responsive layout
-2026-07-27T17:05:40Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode for responsive layout
-2026-07-27T17:13:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper for responsive layout
-2026-07-27T17:40:42Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation for responsive layout
-2026-07-27T18:52:32Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths across study views
-2026-07-27T19:00:55Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices across study views
-2026-07-27T19:55:13Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack across study views
-2026-07-27T20:33:30Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode across study views
-2026-07-27T20:49:28Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper across study views
-2026-07-27T21:08:37Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation across study views
-2026-07-27T22:41:36Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths in client store
-2026-07-27T22:49:26Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices in client store
-2026-07-28T00:20:59Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack in client store
-2026-07-28T00:28:10Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode in client store
-2026-07-28T01:53:24Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper in client store
-2026-07-28T02:47:15Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation in client store
-2026-07-28T03:25:45Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths with keyboard focus support
-2026-07-28T03:26:14Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices with keyboard focus support
-2026-07-28T04:16:07Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack with keyboard focus support
-2026-07-28T04:47:40Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode with keyboard focus support
-2026-07-28T04:52:49Z | feat/guided-writing-canvas | refactor(writing): isolate canvas coordinate projection helper with keyboard focus support
-2026-07-28T05:01:00Z | feat/guided-writing-canvas | feat(writing): add clear-stroke fade animation with keyboard focus support
-2026-07-28T05:53:39Z | feat/guided-writing-canvas | feat(writing): add quadratic smoothing to kanji stroke paths during review session
-2026-07-28T07:25:53Z | feat/guided-writing-canvas | fix(writing): handle pointercancel events on touch devices during review session
-2026-07-28T07:26:27Z | feat/guided-writing-canvas | perf(writing): throttle canvas state snapshots for undo stack during review session
-2026-07-28T07:40:20Z | feat/guided-writing-canvas | style(writing): soften guideline grid opacity in dark mode during review session
+Verify interval clamping for lapsed review cards.
+2026-08-03T02:15:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for responsive layout
+2026-08-03T02:17:20Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper for responsive layout
+2026-08-03T02:48:09Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector for responsive layout
+2026-08-03T03:26:06Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses for responsive layout
+2026-08-03T04:23:34Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating across study views
+2026-08-03T04:33:57Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session across study views
+2026-08-03T05:44:43Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup across study views
+2026-08-03T07:24:48Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper across study views
+2026-08-03T07:49:30Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector across study views
+2026-08-03T09:14:19Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses across study views
+2026-08-03T09:32:40Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating in client store
+2026-08-03T09:42:20Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session in client store
+2026-08-03T10:01:07Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup in client store
+2026-08-03T10:16:13Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper in client store
+2026-08-03T12:31:36Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector in client store
+2026-08-03T12:36:59Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses in client store
+2026-08-03T14:25:32Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating with keyboard focus support
+2026-08-03T14:45:45Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session with keyboard focus support
+2026-08-03T16:03:04Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup with keyboard focus support
+2026-08-03T17:43:40Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper with keyboard focus support
+2026-08-03T18:41:03Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector with keyboard focus support
+2026-08-03T18:59:07Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses with keyboard focus support
+2026-08-03T19:09:04Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating during review session
+2026-08-03T20:50:03Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session during review session
+2026-08-03T20:54:02Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup during review session
+2026-08-03T21:32:36Z | feat/vocab-srs-scheduler | refactor(vocab): move SRS interval constants into dedicated helper during review session
+2026-08-03T21:41:27Z | feat/vocab-srs-scheduler | style(vocab): display due count badge on deck selector during review session
+2026-08-03T22:50:33Z | feat/vocab-srs-scheduler | test(vocab): check ease factor lower bound after consecutive misses during review session
+2026-08-03T23:41:49Z | feat/vocab-srs-scheduler | feat(vocab): compute next SRS review interval from user rating for static export
+2026-08-03T23:44:44Z | feat/vocab-srs-scheduler | fix(vocab): avoid duplicate due items when resetting session for static export
+2026-08-04T02:23:11Z | feat/vocab-srs-scheduler | perf(vocab): index mastered vocab IDs in Set for O(1) lookup for static export
