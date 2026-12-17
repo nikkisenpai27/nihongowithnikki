@@ -1,124 +1,124 @@
-2026-11-03T16:27:54Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
-2026-11-03T18:21:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
-2026-11-03T18:28:07Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
-2026-11-03T19:57:13Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
-2026-11-03T20:53:34Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
-2026-11-03T20:54:08Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
-2026-11-03T21:02:47Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
-2026-11-03T21:34:19Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
-2026-11-03T21:52:41Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
-2026-11-03T23:15:02Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
-2026-11-03T23:45:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
-2026-11-04T00:28:07Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
-2026-11-04T01:02:42Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
-2026-11-04T01:08:41Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
-2026-11-04T02:00:31Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
-2026-11-04T02:07:14Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
-2026-11-04T02:28:19Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (heatmap-palette)
-2026-11-04T02:33:19Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
-2026-11-04T02:54:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
-2026-11-04T02:56:05Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (heatmap-palette)
-2026-11-04T03:46:33Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
-2026-11-04T04:16:29Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
-2026-11-04T04:33:06Z | style/dashboard-progress-charts | Merge branch 'style/heatmap-palette' into style/dashboard-progress-charts
+2026-11-10T15:55:53Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-10T15:57:38Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging with keyboard focus support
+2026-11-10T15:58:42Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA with keyboard focus support
+2026-11-10T16:44:42Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-10T17:39:56Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully with keyboard focus support
+2026-11-10T18:47:08Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes with keyboard focus support
+2026-11-10T19:39:08Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-10T20:24:25Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging during review session
+2026-11-10T21:31:12Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA during review session
+2026-11-10T23:04:36Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-10T23:17:55Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully during review session
+2026-11-10T23:53:59Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes during review session
+2026-11-11T00:18:39Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-11T01:12:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for static export
+2026-11-11T02:08:09Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for static export
+2026-11-11T02:10:24Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-11T02:24:53Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for static export
+2026-11-11T02:28:50Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for static export
+2026-11-11T03:33:41Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-11T03:48:42Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging
+2026-11-11T04:45:47Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA
+2026-11-11T05:15:58Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-11T05:44:05Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully
+2026-11-11T06:11:45Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes
+2026-11-11T06:46:43Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-11T08:07:26Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging [N5-N1]
+2026-11-11T09:04:15Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA [N5-N1]
+2026-11-11T09:32:52Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-11T10:09:22Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
+2026-11-11T10:11:24Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
+2026-11-11T10:12:10Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-empty-state)
+2026-11-11T10:43:44Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
+2026-11-11T11:49:29Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
+2026-11-11T11:57:18Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-empty-state)
+2026-11-11T13:13:31Z | feat/drive-study-notes-sync | Merge branch 'fix/drive-empty-state' into feat/drive-study-notes-sync
 
-Harmonize streak calendar colors across themes.
-2026-11-04T04:38:11Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
-2026-11-04T04:38:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
-2026-11-04T05:15:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for responsive layout
-2026-11-04T05:17:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
-2026-11-04T05:19:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
-2026-11-04T07:04:48Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
-2026-11-04T07:14:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
-2026-11-04T07:40:27Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
-2026-11-04T08:28:02Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
-2026-11-04T09:04:37Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
-2026-11-04T11:14:28Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-04T11:43:38Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for responsive layout
-2026-11-04T13:20:51Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
-2026-11-04T13:27:01Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-04T15:39:12Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
-2026-11-04T18:31:51Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
-2026-11-04T18:41:04Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-04T18:57:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
-2026-11-04T19:06:58Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
-2026-11-04T19:43:11Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-04T19:47:32Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
-2026-11-04T23:02:42Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
-2026-11-04T23:02:47Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-04T23:17:19Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
-2026-11-05T01:29:04Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
-2026-11-05T01:50:30Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T02:55:59Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
-2026-11-05T02:58:33Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
-2026-11-05T03:53:24Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T04:09:55Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
-2026-11-05T05:33:00Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
-2026-11-05T05:46:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T06:33:30Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
-2026-11-05T07:13:58Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
-2026-11-05T07:33:34Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T07:55:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
-2026-11-05T08:24:33Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
-2026-11-05T08:50:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T09:02:39Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
-2026-11-05T09:24:16Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
-2026-11-05T09:39:20Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T11:53:40Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
-2026-11-05T12:06:48Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
-2026-11-05T12:30:02Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T13:57:14Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
-2026-11-05T15:03:11Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
-2026-11-05T15:21:48Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T15:28:31Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
-2026-11-05T18:09:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
-2026-11-05T18:15:24Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T19:11:20Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame
-2026-11-05T19:37:46Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector
-2026-11-05T20:46:19Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T21:13:46Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips [N5-N1]
-2026-11-05T21:52:03Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses [N5-N1]
-2026-11-05T22:08:59Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars (chart-resize-observer)
-2026-11-05T22:41:23Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame [N5-N1]
-2026-11-05T22:52:53Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector [N5-N1]
-2026-11-05T23:11:30Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut (chart-resize-observer)
-2026-11-05T23:15:37Z | style/dashboard-progress-charts | Merge branch 'fix/chart-resize-observer' into style/dashboard-progress-charts
+Improve empty deck onboarding prompt.
+2026-11-11T14:10:23Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
+2026-11-11T14:20:09Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
+2026-11-11T15:07:38Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON for responsive layout
+2026-11-11T15:11:53Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
+2026-11-11T15:34:43Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
+2026-11-11T16:00:05Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component for responsive layout
+2026-11-11T17:19:14Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for responsive layout
+2026-11-11T17:26:46Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for responsive layout
+2026-11-11T18:28:16Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON across study views
+2026-11-11T18:31:37Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
+2026-11-11T18:34:45Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA across study views
+2026-11-11T18:44:01Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component across study views
+2026-11-11T18:48:11Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-11T19:27:37Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
+2026-11-11T20:13:25Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
+2026-11-11T21:42:20Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-11T21:47:24Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for responsive layout
+2026-11-12T02:00:25Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for responsive layout
+2026-11-12T02:54:20Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T03:34:01Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
+2026-11-12T03:59:30Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA across study views
+2026-11-12T05:18:42Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T05:24:03Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully across study views
+2026-11-12T05:44:04Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes across study views
+2026-11-12T05:48:16Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T05:49:34Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging in client store
+2026-11-12T06:01:14Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA in client store
+2026-11-12T06:26:56Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T07:01:03Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully in client store
+2026-11-12T07:58:51Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes in client store
+2026-11-12T08:02:14Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T08:07:38Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging with keyboard focus support
+2026-11-12T08:42:23Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA with keyboard focus support
+2026-11-12T09:38:31Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T10:07:26Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully with keyboard focus support
+2026-11-12T11:45:55Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes with keyboard focus support
+2026-11-12T11:50:34Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T11:51:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging during review session
+2026-11-12T13:05:56Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA during review session
+2026-11-12T14:18:51Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T15:14:50Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully during review session
+2026-11-12T15:45:56Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes during review session
+2026-11-12T15:49:22Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T16:04:54Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for static export
+2026-11-12T17:09:58Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for static export
+2026-11-12T17:35:41Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T18:02:20Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for static export
+2026-11-12T19:23:35Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for static export
+2026-11-12T19:35:55Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T19:55:01Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging
+2026-11-12T20:55:28Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA
+2026-11-12T20:58:01Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T21:05:39Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully
+2026-11-12T21:22:46Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes
+2026-11-12T21:36:21Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T21:46:59Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging [N5-N1]
+2026-11-12T21:51:45Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA [N5-N1]
+2026-11-12T22:05:07Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component (drive-card-actions)
+2026-11-12T22:19:16Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully [N5-N1]
+2026-11-12T22:52:45Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes [N5-N1]
+2026-11-12T23:07:18Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON (drive-card-actions)
+2026-11-12T23:17:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging for responsive layout
+2026-11-12T23:30:21Z | feat/drive-study-notes-sync | Merge branch 'refactor/drive-card-actions' into feat/drive-study-notes-sync
 
-Prevent Recharts overflow on sidebar toggle.
-2026-11-06T00:03:59Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for responsive layout
-2026-11-06T00:15:22Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for responsive layout
-2026-11-06T05:04:37Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for responsive layout
-2026-11-06T05:56:55Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for responsive layout
-2026-11-06T05:57:13Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut across study views
-2026-11-06T06:13:49Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips across study views
-2026-11-06T06:34:22Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses across study views
-2026-11-06T07:54:31Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars across study views
-2026-11-06T08:23:55Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame across study views
-2026-11-06T08:36:36Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector across study views
-2026-11-06T08:41:07Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut in client store
-2026-11-06T09:10:55Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips in client store
-2026-11-06T09:20:47Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses in client store
-2026-11-06T09:23:15Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars in client store
-2026-11-06T09:27:29Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame in client store
-2026-11-06T09:49:07Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector in client store
-2026-11-06T09:49:14Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut with keyboard focus support
-2026-11-06T09:58:26Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips with keyboard focus support
-2026-11-06T10:11:22Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses with keyboard focus support
-2026-11-06T10:15:28Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars with keyboard focus support
-2026-11-06T12:47:46Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame with keyboard focus support
-2026-11-06T12:52:12Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector with keyboard focus support
-2026-11-06T13:56:52Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut during review session
-2026-11-06T14:13:05Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips during review session
-2026-11-06T15:42:10Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses during review session
-2026-11-06T15:42:50Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars during review session
-2026-11-06T15:44:49Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame during review session
-2026-11-06T15:46:00Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector during review session
-2026-11-06T15:49:42Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut for static export
-2026-11-06T15:55:54Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips for static export
-2026-11-06T17:08:23Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses for static export
-2026-11-06T17:36:06Z | style/dashboard-progress-charts | feat(dashboard): show JLPT N5-N1 mastery breakdown bars for static export
-2026-11-06T18:32:48Z | style/dashboard-progress-charts | style(dashboard): polish greeting card spacing and avatar frame for static export
-2026-11-06T19:59:30Z | style/dashboard-progress-charts | refactor(dashboard): extract streak calculation selector for static export
-2026-11-06T20:03:06Z | style/dashboard-progress-charts | feat(dashboard): add daily XP goal adjustment shortcut
-2026-11-06T20:27:51Z | style/dashboard-progress-charts | style(dashboard): align study streak heatmap cell tooltips
-2026-11-06T21:04:49Z | style/dashboard-progress-charts | fix(dashboard): trigger chart reflow when sidebar collapses
+Extract reusable deck action menu component.
+2026-11-12T23:44:36Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA for responsive layout
+2026-11-12T23:51:22Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component for responsive layout
+2026-11-12T23:52:33Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully for responsive layout
+2026-11-13T02:59:15Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes for responsive layout
+2026-11-13T03:48:36Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON across study views
+2026-11-13T04:15:16Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging across study views
+2026-11-13T04:44:52Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA across study views
+2026-11-13T05:07:50Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component across study views
+2026-11-13T05:16:55Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully across study views
+2026-11-13T06:40:21Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes across study views
+2026-11-13T07:05:16Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON in client store
+2026-11-13T08:13:36Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging in client store
+2026-11-13T08:25:19Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA in client store
+2026-11-13T10:12:03Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component in client store
+2026-11-13T10:13:15Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully in client store
+2026-11-13T11:34:21Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes in client store
+2026-11-13T12:46:35Z | feat/drive-study-notes-sync | feat(drive): export custom study decks as formatted JSON with keyboard focus support
+2026-11-13T13:21:55Z | feat/drive-study-notes-sync | fix(drive): validate imported JSON structure before merging with keyboard focus support
+2026-11-13T15:28:55Z | feat/drive-study-notes-sync | style(drive): polish empty drive state illustration and CTA with keyboard focus support
+2026-11-13T16:38:54Z | feat/drive-study-notes-sync | refactor(drive): extract deck folder item card component with keyboard focus support
+2026-11-13T16:51:35Z | feat/drive-study-notes-sync | fix(drive): handle localStorage quota exceeded gracefully with keyboard focus support
+2026-11-13T16:54:49Z | feat/drive-study-notes-sync | feat(drive): add tag filter chips for custom study notes with keyboard focus support
