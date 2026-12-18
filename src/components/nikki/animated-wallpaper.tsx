@@ -3,23 +3,34 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { useSettings, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
+import { FluidWallpaper } from "@/components/nikki/fluid-wallpaper";
+import { ParticlesWallpaper } from "@/components/nikki/particles-wallpaper";
+import { GridPatternWallpaper } from "@/components/nikki/grid-pattern-wallpaper";
 
 /**
  * Animated wallpapers — full-screen living canvas backgrounds rendered
  * behind the whole app (portal child of <body>, z-index: -1, below the
  * particle effects at z-[5]).
  *
- * Scenes are the vendored `beautiful-backgrounds` web components
- * (src/lib/bb/, MIT). The components self-register <bb-*> custom
- * elements; they own their canvas, DPR handling, resize, IntersectionObserver
- * pausing and tab-visibility pausing, so mounting one here is all it takes.
- *
- * The register module is dynamically imported so Lit + the canvas engines
- * stay out of the initial page bundle.
+ * Two kinds of scenes:
+ *  - React scenes (fluid ink / particles / grid pattern) mount directly.
+ *  - Vendored `beautiful-backgrounds` web components (src/lib/bb/, MIT)
+ *    self-register <bb-*> custom elements; they own their canvas, DPR
+ *    handling, resize, IntersectionObserver pausing and tab-visibility
+ *    pausing, so mounting one here is all it takes. The register module
+ *    is dynamically imported (and only when a bb scene is picked) so
+ *    Lit + the canvas engines stay out of the initial page bundle.
  */
 
-/** Custom element tag for each wallpaper mode. */
-const TAGS: Record<Exclude<AnimatedWallpaperMode, "none">, string> = {
+/** React scene components keyed by wallpaper mode. */
+const SCENES: Partial<Record<Exclude<AnimatedWallpaperMode, "none">, React.ComponentType>> = {
+  "fluid-ink": FluidWallpaper,
+  "particles": ParticlesWallpaper,
+  "grid-pattern": GridPatternWallpaper,
+};
+
+/** Custom element tag for each vendored wallpaper mode. */
+const TAGS: Partial<Record<Exclude<AnimatedWallpaperMode, "none">, string>> = {
   "ambient-ribbon": "bb-ambient-ribbon",
   "contour-flow": "bb-contour-flow",
   "digital-glitch": "bb-digital-glitch",
@@ -45,8 +56,12 @@ export function AnimatedWallpaper() {
   // Portal target only exists after hydration (avoids SSR mismatch)
   useEffect(() => setMounted(true), []);
 
-  // Load the custom element definitions on first use (one-time)
+  // Load the custom element definitions when a vendored scene is picked
+  // (one-time; React scenes skip Lit entirely)
   useEffect(() => {
+    if (!mounted || mode === "none" || SCENES[mode as Exclude<AnimatedWallpaperMode, "none">]) {
+      return;
+    }
     let cancelled = false;
     import("@/lib/bb/register").then(() => {
       if (!cancelled) setRegistered(true);
@@ -54,7 +69,7 @@ export function AnimatedWallpaper() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [mode, mounted]);
 
   // Frosted-glass treatment on cards while a living background is active
   useEffect(() => {
@@ -64,15 +79,23 @@ export function AnimatedWallpaper() {
     };
   }, [mode]);
 
-  if (!mounted || mode === "none" || !registered) return null;
+  if (!mounted || mode === "none") return null;
 
-  const tag = TAGS[mode as Exclude<AnimatedWallpaperMode, "none">];
-  // key={mode} forces a fresh mount (and canvas) when the scene changes
-  const Scene = tag as unknown as React.ComponentType;
+  const ReactScene = SCENES[mode as Exclude<AnimatedWallpaperMode, "none">];
+  const tag = !ReactScene ? TAGS[mode as Exclude<AnimatedWallpaperMode, "none">] : undefined;
+  if (!ReactScene && (!tag || !registered)) return null;
 
   return createPortal(
     <div className="animated-wallpaper" aria-hidden="true">
-      <Scene key={mode} />
+      {ReactScene ? (
+        // key={mode} forces a fresh mount (and canvas) when the scene changes
+        <ReactScene key={mode} />
+      ) : (
+        (() => {
+          const Scene = tag as unknown as React.ComponentType;
+          return <Scene key={mode} />;
+        })()
+      )}
     </div>,
     document.body
   );
