@@ -79,6 +79,8 @@ export type BackgroundPreset =
   | "upload-34-frieren" | "upload-35-pc-girl" | "upload-36-violet-evergarden"
   | "upload-37-yoru" | "upload-38-discord-gg" | "upload-39-dubstepgutter"
   | "upload-40-fubuki-opm" | "upload-41-gojo-jjk" | "upload-42-wallpaperflare"
+  | "upload-43-wp-girl1" | "upload-44-wp-girl2" | "upload-45-ykjsd"
+  | "upload-46-yuki-jjk"
 
 // Self-hosted fonts (loaded via next/font in layout.tsx) use CSS variables.
 // On-demand fonts use their real font-family name — a <link> to Google
@@ -245,7 +247,9 @@ export type EffectMode =
 /**
  * Animated wallpapers — the vendored beautiful-backgrounds canvas scenes
  * (see src/lib/bb/), rendered as full-screen living wallpapers behind the
- * app content. Each id maps to a <bb-{id}> web component.
+ * app content. Each id maps to a <bb-{id}> web component. The last three
+ * ids are React scenes instead: the WebGL fluid simulation, the shader
+ * particles field and the CSS grid pattern.
  */
 export type AnimatedWallpaperMode =
   | "none"
@@ -263,7 +267,10 @@ export type AnimatedWallpaperMode =
   | "neon-rails"
   | "silk-waves"
   | "smoke-ring"
-  | "star-trail";
+  | "star-trail"
+  | "fluid-ink"
+  | "particles"
+  | "grid-pattern";
 
 /** Metadata for each animated wallpaper (used by the picker UIs). */
 export const ANIMATED_WALLPAPERS: {
@@ -289,6 +296,9 @@ export const ANIMATED_WALLPAPERS: {
   { id: "silk-waves", label: "Silk Waves", jp: "絹波", desc: "Ocean silk rippling in slow motion", swatch: "linear-gradient(135deg,#04101c,#005588,#0099cc)" },
   { id: "smoke-ring", label: "Smoke Ring", jp: "煙輪", desc: "A rainbow nebula of smoke breathing in and out", swatch: "linear-gradient(135deg,#070310,#b24c8b,#156aff)" },
   { id: "star-trail", label: "Star Trail", jp: "星痕", desc: "Streaking stars orbiting a glowing vortex", swatch: "linear-gradient(135deg,#0b0805,#f59e0b,#ef4444)" },
+  { id: "fluid-ink", label: "Fluid Ink", jp: "墨流し", desc: "Marbled ink that swirls and follows your pointer", swatch: "linear-gradient(135deg,#101018,#f43f5e,#22d3ee)" },
+  { id: "particles", label: "Particles", jp: "粒子", desc: "Layers of drifting luminous dots with a pointer lens", swatch: "radial-gradient(circle at 30% 35%, #f9a8d4 1.5px, transparent 3px), radial-gradient(circle at 68% 60%, #e4e4e7 1.5px, transparent 3px), linear-gradient(135deg,#0d0d12,#26262e)" },
+  { id: "grid-pattern", label: "Grid Pattern", jp: "格子", desc: "A living grid with a glow that trails your pointer", swatch: "linear-gradient(135deg,#0a0a0c,#3f3f46 40%,#f4f4f5 90%)" },
 ];
 
 interface SettingsState {

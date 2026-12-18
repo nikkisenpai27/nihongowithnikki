@@ -19,6 +19,9 @@ import {
   Wind,
   Sparkles,
   Orbit,
+  Palette,
+  Sparkle,
+  LayoutGrid,
   Check,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -50,6 +53,9 @@ const ICONS: Record<AnimatedWallpaperMode, React.ComponentType<{ className?: str
   "silk-waves": Wind,
   "smoke-ring": Sparkles,
   "star-trail": Orbit,
+  "fluid-ink": Palette,
+  "particles": Sparkle,
+  "grid-pattern": LayoutGrid,
 };
 
 /** Compact header dropdown that picks the animated wallpaper scene. */
@@ -135,7 +141,7 @@ export function WallpaperSwitcher() {
         <DropdownMenuSeparator />
         <p className="px-3 py-2 text-[11px] leading-relaxed text-muted-foreground">
           Living canvas backgrounds behind your study space — ribbons,
-          nebulae, neon rails, silk waves and more.
+          nebulae, neon rails, silk waves, interactive fluid ink and more.
         </p>
       </DropdownMenuContent>
     </DropdownMenu>
