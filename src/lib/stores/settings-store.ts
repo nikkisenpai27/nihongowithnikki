@@ -269,6 +269,8 @@ export type AnimatedWallpaperMode =
   | "smoke-ring"
   | "star-trail"
   | "fluid-ink"
+  | "fluid-swirl"
+  | "fluid-azure"
   | "particles"
   | "grid-pattern";
 
@@ -297,6 +299,8 @@ export const ANIMATED_WALLPAPERS: {
   { id: "smoke-ring", label: "Smoke Ring", jp: "煙輪", desc: "A rainbow nebula of smoke breathing in and out", swatch: "linear-gradient(135deg,#070310,#b24c8b,#156aff)" },
   { id: "star-trail", label: "Star Trail", jp: "星痕", desc: "Streaking stars orbiting a glowing vortex", swatch: "linear-gradient(135deg,#0b0805,#f59e0b,#ef4444)" },
   { id: "fluid-ink", label: "Fluid Ink", jp: "墨流し", desc: "Marbled ink that swirls and follows your pointer", swatch: "linear-gradient(135deg,#101018,#f43f5e,#22d3ee)" },
+  { id: "fluid-swirl", label: "Fluid Swirl", jp: "渦潮", desc: "High-vorticity ink curling into spiral eddies", swatch: "linear-gradient(135deg,#0d0d14,#a855f7,#f43f5e)" },
+  { id: "fluid-azure", label: "Azure Flow", jp: "青流", desc: "Deep-blue ink pooling like liquid glass", swatch: "linear-gradient(135deg,#020610,#0369a1,#38bdf8)" },
   { id: "particles", label: "Particles", jp: "粒子", desc: "Layers of drifting luminous dots with a pointer lens", swatch: "radial-gradient(circle at 30% 35%, #f9a8d4 1.5px, transparent 3px), radial-gradient(circle at 68% 60%, #e4e4e7 1.5px, transparent 3px), linear-gradient(135deg,#0d0d12,#26262e)" },
   { id: "grid-pattern", label: "Grid Pattern", jp: "格子", desc: "A living grid with a glow that trails your pointer", swatch: "linear-gradient(135deg,#0a0a0c,#3f3f46 40%,#f4f4f5 90%)" },
 ];

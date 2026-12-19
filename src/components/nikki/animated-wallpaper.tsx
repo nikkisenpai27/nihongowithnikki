@@ -3,7 +3,11 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { useSettings, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
-import { FluidWallpaper } from "@/components/nikki/fluid-wallpaper";
+import {
+  FluidWallpaper,
+  FluidSwirlWallpaper,
+  FluidAzureWallpaper,
+} from "@/components/nikki/fluid-wallpaper";
 import { ParticlesWallpaper } from "@/components/nikki/particles-wallpaper";
 import { GridPatternWallpaper } from "@/components/nikki/grid-pattern-wallpaper";
 
@@ -25,6 +29,8 @@ import { GridPatternWallpaper } from "@/components/nikki/grid-pattern-wallpaper"
 /** React scene components keyed by wallpaper mode. */
 const SCENES: Partial<Record<Exclude<AnimatedWallpaperMode, "none">, React.ComponentType>> = {
   "fluid-ink": FluidWallpaper,
+  "fluid-swirl": FluidSwirlWallpaper,
+  "fluid-azure": FluidAzureWallpaper,
   "particles": ParticlesWallpaper,
   "grid-pattern": GridPatternWallpaper,
 };
