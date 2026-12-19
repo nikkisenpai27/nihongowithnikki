@@ -3,10 +3,10 @@
 // The composition is seeded purely by (level, paperNo), so:
 //   - GET /paper and POST /submit always rebuild the identical paper,
 //     which means grading needs no server-side session state.
-//   - Each of the 10 papers per level draws a different mix of questions.
+//   - Each of the 40 papers per level draws a different mix of questions.
 
 import { JLPT_TEST_CONFIG, type SectionSpec } from "./config";
-import { LEVEL_BANKS, type BankMCQ, type BankReadingPassage } from "./bank";
+import { LEVEL_BANKS, type BankMCQ } from "./bank";
 import type { JLPTLevel } from "@/lib/types";
 import type {
   Paper, PaperPassage, PaperQuestion, PaperSection,
@@ -93,10 +93,15 @@ function buildSection(
       questions.push(toQuestion(it, "grammar"));
     }
   }
-  if (spec.readingPassages && spec.readingQuestions) {
-    const chosen = pickSlice(bank.reading, spec.readingPassages, `${seed}-reading`) as BankReadingPassage[];
+  if (spec.readingQuestions) {
+    // Draw whole passages from a seeded rotation until the wanted question
+    // count is met — robust regardless of how many questions each passage has.
+    const rand = mulberry32(hashSeed(`${seed}-reading`));
+    const shuffledPassages = seededShuffle(bank.reading, rand);
+    const start = Math.floor(rand() * shuffledPassages.length);
     let wanted = spec.readingQuestions;
-    for (const p of chosen) {
+    for (let i = 0; i < shuffledPassages.length && wanted > 0; i++) {
+      const p = shuffledPassages[(start + i) % shuffledPassages.length];
       const passageRef = passages.length;
       passages.push({ id: p.id, title: p.title, passage: p.passage });
       for (let qi = 0; qi < p.questions.length && wanted > 0; qi++, wanted--) {
@@ -110,7 +115,6 @@ function buildSection(
           passageRef,
         });
       }
-      if (wanted === 0) break;
     }
   }
   if (spec.listeningCount) {

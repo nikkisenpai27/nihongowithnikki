@@ -268,5 +268,311 @@
     "options": ["道路のそばの部屋", "5階の山のそばの部屋", "1階の部屋", "3階の海のそばの部屋"],
     "answer": 1,
     "explanation": "Because she wanted a quiet room, the hotel prepared a room on the 5th floor on the mountain side."
+  },
+  {
+    "id": "n4-l31",
+    "scene": "Making plans with a friend",
+    "script": "男：ゆき、今度の日曜日、いっしょに水族館へ行かない？\n女：いいね。何時にどこで会う？\n男：9時半に駅の前にしようか。チケットは僕がネットで買っておくよ。\n女：ありがとう。じゃ、私はお弁当を作ってくるね。\n男：うん、楽しみにしてるね。じゃ、日曜日に。",
+    "prompt": "二人は何時にどこで会いますか。",
+    "options": ["9時に水族館の前", "10時に駅の前", "9時半に駅の前", "9時半に水族館の前"],
+    "answer": 2,
+    "explanation": "The man suggests meeting at 9:30 in front of the station on Sunday, and the woman agrees."
+  },
+  {
+    "id": "n4-l32",
+    "scene": "At the bakery",
+    "script": "店員：いらっしゃいませ。\n女：すみません、このチョコレートパンを3つください。\n店員：申しわけありません。それは今、売り切れました。クリームパンならまだありますが。\n女：じゃ、クリームパンを3つと、クロワッサンを2つください。\n店員：かしこまりました。あわせて850円です。",
+    "prompt": "女の人は何をいくつ買いますか。",
+    "options": ["クリームパンを3つとクロワッサンを2つ", "チョコレートパンを3つとクロワッサンを2つ", "クリームパンを2つとクロワッサンを3つ", "チョコレートパンを2つとクリームパンを3つ"],
+    "answer": 0,
+    "explanation": "The chocolate buns were sold out, so she bought three cream buns and two croissants."
+  },
+  {
+    "id": "n4-l33",
+    "scene": "After class",
+    "script": "学生：先生、レポートの期限を延ばしていただけませんか。きのうから熱があって、まだ書けないんです。\n先生：そうですか。体のほうは大丈夫ですか。\n学生：薬を飲んでいるので、少しよくなりました。\n先生：じゃ、レポートは来週の金曜日までに出してください。それより、ゆっくり休んでくださいね。\n学生：わかりました。ありがとうございます。",
+    "prompt": "レポートはいつまでに出さなければなりませんか。",
+    "options": ["今日中に", "来週の金曜日までに", "明日の朝までに", "今週の月曜日までに"],
+    "answer": 1,
+    "explanation": "The teacher extends the deadline, so the report must be handed in by Friday next week."
+  },
+  {
+    "id": "n4-l34",
+    "scene": "At a part-time job",
+    "script": "社長：田中さん、来週の金曜日、夜のシフトに入ってもらえますか。\n女：申しわけありません。金曜日は学校で試験があるので、ちょっと…。\n社長：じゃ、土曜日はどうですか。\n女：土曜日なら大丈夫です。朝から入ります。\n社長：わかりました。じゃ、土曜日をお願いします。",
+    "prompt": "女の人はいつ働きますか。",
+    "options": ["金曜日の夜", "金曜日の朝", "日曜日の朝", "土曜日の朝"],
+    "answer": 3,
+    "explanation": "She cannot work on Friday night because of a school exam, so she will work on Saturday morning."
+  },
+  {
+    "id": "n4-l35",
+    "scene": "At the hair salon",
+    "script": "女：すみません、今日、カットをお願いしたいのですが。\n美容師：かしこまりました。今日はどのくらい切りますか。\n女：今は肩につくぐらいありますが、短くしたいんです。首のあたりまでお願いします。\n美容師：わかりました。じゃ、先にシャンプーをしましょう。こちらへどうぞ。\n女：よろしくお願いします。",
+    "prompt": "女の人は髪をどこまで切ってもらいますか。",
+    "options": ["首のあたりまで", "肩につくまで", "耳のあたりまで", "今より長くする"],
+    "answer": 0,
+    "explanation": "Her hair is shoulder-length now, and she asks to have it cut to around her neck."
+  },
+  {
+    "id": "n4-l36",
+    "scene": "Talking about the weather",
+    "script": "男：あした、洗濯物を干そうと思っているんだけど、天気はどうかな。\n女：あしたの午前中はいい天気だそうだよ。午後は雲が出てくるって。\n男：じゃ、朝、早く洗濯すれば、乾くかな。\n女：うん、午後は風も強くなるそうだから、干すのは午前中のほうがいいよ。\n男：わかった。あしたは早く起きて干すよ。",
+    "prompt": "男の人は洗濯物をいつ干しますか。",
+    "options": ["午後", "夜", "午前中", "あしたは干さない"],
+    "answer": 2,
+    "explanation": "The woman says it is better to hang the laundry in the morning, so the man will get up early and do it then."
+  },
+  {
+    "id": "n4-l37",
+    "scene": "At an electronics store",
+    "script": "男：すみません、母への誕生日のプレゼントを探しています。\n店員：ご予算はどのくらいですか。\n男：2万円ぐらいです。母は料理が好きなので、台所で使うものがいいのですが…。\n店員：それでしたら、この新しい電気ポットがおすすめです。お湯がすぐわきますよ。\n男：じゃ、それにします。包んでいただけますか。\n店員：かしこまりました。",
+    "prompt": "男の人は何を買いますか。",
+    "options": ["パソコン", "電子レンジ", "カメラ", "電気ポット"],
+    "answer": 3,
+    "explanation": "Since his mother likes cooking, he chooses the new electric kettle that boils water quickly."
+  },
+  {
+    "id": "n4-l38",
+    "scene": "Lending a book",
+    "script": "女：たけし、「日本の祭り」という本、読みたいって言ってなかった？\n男：あ、うん、読みたいと思ってたんだ。週末に図書館で借りようかな。\n女：うちにあるよ。土曜日、学校の前で会うから、そのとき持ってきてあげる。\n男：ありがとう。じゃ、土曜日、楽しみにしてるね。",
+    "prompt": "女の人は土曜日に何をしますか。",
+    "options": ["図書館で本を借りる", "男の人に本を持っていく", "男の人から本を借りる", "本を読み終わる"],
+    "answer": 1,
+    "explanation": "The woman has the book at home and will bring it to the man when they meet in front of the school on Saturday."
+  },
+  {
+    "id": "n4-l39",
+    "scene": "Choosing a lunch place",
+    "script": "女：お昼、お腹がすいたね。何を食べる？\n男：カレーもいいけど、きのうもカレーだったから、今日はうどんにしようかな。\n女：じゃ、駅前のうどん屋さんへ行こうよ。あそこは安いし、おいしいし。\n男：いいね。でも、あの店、お昼はいつも込んでるんだよね。\n女：じゃ、11時半に行こう。少し早ければ、待たずにすむから。",
+    "prompt": "二人はいつ、どこで昼ごはんを食べますか。",
+    "options": ["11時半にカレー屋", "12時にうどん屋", "11時半にうどん屋", "12時にカレー屋"],
+    "answer": 2,
+    "explanation": "To avoid the lunchtime crowds, they decide to eat udon at 11:30."
+  },
+  {
+    "id": "n4-l40",
+    "scene": "On the phone with a friend",
+    "script": "男：もしもし、ゆき？僕だけど、あしたの旅行のことなんだけど…今、風邪をひいて寝ているんだ。\n女：ああ、大丈夫？熱はあるの？\n男：少し。でも、薬を飲んで早く寝れば、あしたはよくなると思う。\n女：熱があるなら、今日は病院へ行ったほうがいいよ。無理しないでね。\n男：そうだね。あしたのことは、夜、また電話するね。",
+    "prompt": "女の人は男の人に何をしたほうがいいと言っていますか。",
+    "options": ["今日病院へ行くこと", "今夜また電話すること", "あしたの旅行を楽しみにすること", "旅行の計画を立てること"],
+    "answer": 0,
+    "explanation": "The woman advises him to go to the hospital today because he has a fever."
+  },
+  {
+    "id": "n4-l41",
+    "scene": "At the station lost and found",
+    "script": "男：すみません、きのう、この駅で傘を忘れてしまったんですが。\n駅員：どんな傘ですか。\n男：黒い長い傘で、持ち手のところに白い犬のマークがついています。\n駅員：お預かりしたものの中に、黒い長い傘がありますよ。こちらです。この用紙に、お名前を書いてください。\n男：わかりました。ありがとうございます。",
+    "prompt": "男の人の傘はどんな傘ですか。",
+    "options": ["白い長い傘", "赤い折りたたみの傘", "黒い短い傘", "黒い長い傘"],
+    "answer": 3,
+    "explanation": "He describes a long black umbrella with a white dog mark on the handle."
+  },
+  {
+    "id": "n4-l42",
+    "scene": "Planning to see cherry blossoms",
+    "script": "女：来週、花見をしない？桜がきれいだって、佐藤さんが言ってたよ。\n男：いいね。上野公園は有名だけど、人は多いだろうな。\n女：じゃ、会社の近くの川のそばはどう？去年行ったけど、静かできれいだったよ。\n男：じゃ、そこにしよう。僕は飲み物とおかしを買っていくから、君はシートを持ってきて。\n女：わかった。楽しみだね。",
+    "prompt": "女の人は花見のために何を持っていきますか。",
+    "options": ["飲み物とおかし", "シート", "カメラ", "お弁当"],
+    "answer": 1,
+    "explanation": "The man will buy drinks and snacks, so the woman will bring the sheet."
+  },
+  {
+    "id": "n4-l43",
+    "scene": "At a sports gym",
+    "script": "女：すみません、体操のクラスについて聞きたいのですが。\n男：はい。初心者向けのクラスは、火曜日と木曜日の夜7時から8時までです。\n女：お金はいくらですか。\n男：1回1000円です。月に入会すれば、何回でも受けることができます。\n女：じゃ、まず1回だけ受けてみたいです。\n男：わかりました。では、火曜日にお待ちしています。",
+    "prompt": "女の人は何曜日にクラスを受けますか。",
+    "options": ["火曜日", "月曜日", "木曜日", "土曜日"],
+    "answer": 0,
+    "explanation": "She wants to try the class once first, so she will go on Tuesday."
+  },
+  {
+    "id": "n4-l44",
+    "scene": "Calling the dentist",
+    "script": "女：もしもし、さくら歯科医院です。\n男：あの、明日の午後3時に予約している田中ですが、会社の会議が入ってしまったので、別の日に変えたいのですが。\n女：かしこまりました。金曜日の午後はいかがですか。\n男：金曜日は出張なんです。そのあとの月曜日はどうですか。\n女：月曜日の午後2時なら、空いていますよ。\n男：じゃ、それでお願いします。",
+    "prompt": "男の人の予約は、何日の何時になりましたか。",
+    "options": ["明日の午後3時", "金曜日の午後2時", "月曜日の午後2時", "月曜日の午後3時"],
+    "answer": 2,
+    "explanation": "Friday he is on a business trip, so his appointment is moved to Monday at 2 p.m."
+  },
+  {
+    "id": "n4-l45",
+    "scene": "Choosing a club at school",
+    "script": "男：ゆきは、今度、どの部に入るの？僕は写真部に決めたんだ。\n女：私はまだ迷ってるの。テニス部は楽しそうだけど、練習が毎日あって大変そうだから。\n男：英語部はどう？英語は好きなんだよね。\n女：うん、でも、私、英語より数学のほうが好きだから、数学部にしようと思う。\n男：ああ、数学部なら、水曜日と金曜日だけだから、楽そうだね。\n女：うん、そうなんだ。じゃ、決めた！",
+    "prompt": "女の人はどの部に入りますか。",
+    "options": ["テニス部", "数学部", "写真部", "英語部"],
+    "answer": 1,
+    "explanation": "She likes math more than English, so she has decided to join the math club."
+  },
+  {
+    "id": "n4-l46",
+    "scene": "Helping a friend move",
+    "script": "男：あさっての引っ越し、手伝いに行くよ。何時ごろがいい？\n女：ありがたい。トラックが10時に来るから、9時に来てくれる？\n男：わかった。荷造りはもう終わった？\n女：ほとんど終わったけど、本がまだ多いの。お昼は私が用意するから、何も持ってこないでね。\n男：じゃ、ドリンクだけ持っていくよ。働いたら、のどが渇くからね。",
+    "prompt": "男の人はあさって何をしますか。",
+    "options": ["本を箱に入れる", "お昼を作る", "トラックを運転する", "9時に手伝いに行く"],
+    "answer": 3,
+    "explanation": "The truck comes at 10, so the man agrees to come and help at 9."
+  },
+  {
+    "id": "n4-l47",
+    "scene": "Talking about a new job",
+    "script": "女：たけし、新しいアルバイト、どう？\n男：先週始めたんだ。コンビニの夜の仕事なんだけど、最初は覚えることが多くて、大変だったよ。\n女：そうなんだ。レジの操作は難しくない？\n男：今はだいぶ慣れたし、店長も親切だし、いい仕事だと思う。\n女：よかったね。私も、今度働いてみようかな。",
+    "prompt": "男の人は新しいアルバイトについてどう思っていますか。",
+    "options": ["いい仕事だと思う", "やめたいと思っている", "お金が少なすぎると思う", "店長はきびしいと思う"],
+    "answer": 0,
+    "explanation": "He says he has got used to the work, the manager is kind, and he thinks it is a good job."
+  },
+  {
+    "id": "n4-l48",
+    "scene": "At the hotel front desk",
+    "script": "男：すみません、あしたの朝、6時にモーニングコールをお願いできますか。\n女：かしこまりました。6時でよろしいですね。\n男：はい。それから、朝ごはんを部屋に持ってきてもらえますか。子どもが起きるのが遅くて、レストランへ行けないんです。\n女：はい、7時にお部屋までお持ちいたします。\n男：ありがとう。助かります。",
+    "prompt": "男の人は朝ごはんをどうしてもらいますか。",
+    "options": ["レストランで食べる", "部屋に持ってきてもらう", "食べない", "子どもが持ってくる"],
+    "answer": 1,
+    "explanation": "Because his child wakes up late, breakfast will be brought to the room at 7."
+  },
+  {
+    "id": "n4-l49",
+    "scene": "Talking about exam results",
+    "script": "女：試験の結果、もう出た？私、数学はだめだったんだ。\n男：残念だったね。僕は数学は大丈夫だったけど、英語がだめだった。もう一度受けなければならないよ。\n女：そうなんだ。でも、あと1回受けられるから、がんばれば大丈夫だよ。\n男：うん、今度は毎日少しずつ勉強するつもりだ。ゆきも、いっしょに図書館で勉強しない？\n女：いいね。じゃ、来週の月曜日にしよう。",
+    "prompt": "男の人はどの試験に合格しませんでしたか。",
+    "options": ["数学", "日本語", "化学", "英語"],
+    "answer": 3,
+    "explanation": "He passed math but failed English, so he has to take the English exam again."
+  },
+  {
+    "id": "n4-l50",
+    "scene": "Shopping for clothes",
+    "script": "女：このジャケット、どうかな。青い色はすてきだと思うけど、少し大きい気がする。\n男：小さいサイズもあるんじゃない？店員さんに聞いてみたら？\n女：そうするね。すみません、このジャケットのSサイズはありますか。\n店員：はい、こちらです。この形は少しゆったりしているので、Sでちょうどいいと思いますよ。\n女：わあ、いい感じ。じゃ、これにします。",
+    "prompt": "女の人はどのジャケットを買いましたか。",
+    "options": ["青いLサイズ", "白いSサイズ", "青いSサイズ", "黒いMサイズ"],
+    "answer": 2,
+    "explanation": "The shop assistant says the jacket is a loose fit, so she buys the blue one in size S."
+  },
+  {
+    "id": "n4-l51",
+    "scene": "On the phone with a friend",
+    "script": "女：もしもし、たけし？\n男：あ、ゆき。どうしたの？\n女：この前、あなたに貸した音楽のCD、もう聞き終わった？\n男：ごめん、まだなの。今週は忙しくて。\n女：そっか。じゃ、金曜日、学校で会ったときに返してくれる？ほかの人に貸したいの。\n男：わかった。忘れないようにメモしておくね。",
+    "prompt": "女の人は男の人に何を頼みましたか。",
+    "options": ["CDを金曜日に返すこと", "CDをもう一度聞くこと", "CDを買うこと", "メモを見せること"],
+    "answer": 0,
+    "explanation": "She wants to lend the CD to someone else, so she asks him to return it on Friday."
+  },
+  {
+    "id": "n4-l52",
+    "scene": "Talking about souvenirs",
+    "script": "女：北海道のお土産、ありがとう。このチョコレート、本当においしいね。\n男：よかった。空港の店で選んだんだ。でも、妹にはまだ何を買えばいいか決まっていないんだ。妹は甘いものがあまり好きじゃないんだ。\n女：じゃ、マフラーはどう？北海道はまだ寒いでしょ。かわいいものが好きそうだよ。\n男：いい考えだね。あとで、もう一度店へ行ってみるよ。",
+    "prompt": "男の人はこれから何を買いますか。",
+    "options": ["チョコレート", "ケーキ", "本", "マフラー"],
+    "answer": 3,
+    "explanation": "The sister does not like sweets, so the man decides to buy her a muffler."
+  },
+  {
+    "id": "n4-l53",
+    "scene": "Club announcement",
+    "script": "部長：テニス部のみなさん、お知らせです。今日の練習は、雨のため中止です。\n部長：明日はいつもどおり、放課後4時からコートで練習を行います。\n部長：ユニフォームを洗って、忘れずに持ってきてください。質問がある人は、私に連絡してください。",
+    "prompt": "明日の練習は何時からですか。",
+    "options": ["2時から", "4時から", "6時から", "5時から"],
+    "answer": 1,
+    "explanation": "Today's practice is canceled because of rain; tomorrow's practice starts at 4 o'clock."
+  },
+  {
+    "id": "n4-l54",
+    "scene": "Talking about driving lessons",
+    "script": "女：運転免許の試験、来週だね。練習はうまくいってる？\n男：うん、きのう初めて高速道路にも入ったよ。最初はこわかったけど、先生がそばにいてくれたから、安心だった。\n女：すごいね。私も教習所に通っているけど、駐車がまだ苦手なの。\n男：僕も駐車はまだだめだ。お互いがんばろう。",
+    "prompt": "女の人は運転の何が苦手ですか。",
+    "options": ["高速道路に入ること", "夜運転すること", "駐車すること", "雨の日に運転すること"],
+    "answer": 2,
+    "explanation": "She says parking is still difficult for her, though he found the highway scary at first."
+  },
+  {
+    "id": "n4-l55",
+    "scene": "At the post office",
+    "script": "女：すみません、この小包を東京へ送りたいのですが。\n郵便局員：かしこまりました。中には何が入っていますか。\n女：本とおかしです。こわれないものです。\n郵便局員：では、この用紙に住所と電話番号を書いてください。早く届けたいですか。\n女：いいえ、2、3日かかっても大丈夫です。いちばん安い方法でお願いします。\n郵便局員：わかりました。850円になります。",
+    "prompt": "女の人は小包をどう送りますか。",
+    "options": ["自分で東京まで持っていく", "いちばん安い方法で送る", "明日届く速い方法で送る", "送らないことにする"],
+    "answer": 1,
+    "explanation": "It does not need to arrive quickly, so she asks for the cheapest way to send the parcel."
+  },
+  {
+    "id": "n4-l56",
+    "scene": "Talking about pets",
+    "script": "男：うちで犬を飼おうと思ってるんだけど、どう思う？\n女：いいんじゃない？毎日散歩しなければならないから、運動にもなるし。\n男：うん。でも、うちはアパートだから、ペットを飼っていいか、大家さんに聞かなければならないんだ。\n女：そうだね。小さい犬なら、大丈夫だと思うよ。\n男：わかった。まず大家さんに聞いてみるよ。",
+    "prompt": "男の人はまず何をしますか。",
+    "options": ["大家さんに聞く", "犬を買う", "散歩に行く", "引っ越しをする"],
+    "answer": 0,
+    "explanation": "He lives in an apartment, so first he must ask the landlord whether pets are allowed."
+  },
+  {
+    "id": "n4-l57",
+    "scene": "Inviting a friend to a concert",
+    "script": "女：たけし、今度の土曜日、コンサートの切符が2枚あるの。いっしょに行かない？\n男：いいね。何時から？\n女：夕方6時からなの。でも、私は6時まで仕事だから、少し遅れてもいい？\n男：うん、大丈夫だよ。僕が先に入って、席を取っておくから。\n女：ありがとう。じゃ、6時半ごろに会場で会おう。",
+    "prompt": "男の人はコンサートが始まる前に何をしますか。",
+    "options": ["仕事をする", "切符を買う", "家で待つ", "先に入って席を取る"],
+    "answer": 3,
+    "explanation": "She has to work until 6, so the man says he will go in first and keep the seats."
+  },
+  {
+    "id": "n4-l58",
+    "scene": "Talking about a birthday present",
+    "script": "姉：あした、母の誕生日だよね。プレゼントはどうする？\n弟：僕は花を買おうと思ってる。母は花を見るのが好きだから。\n姉：いいね。じゃ、私は母の好きな紅茶を買ってくるわ。\n弟：ケーキは父が予約してくれたそうだよ。じゃ、あしたの夜、みんなで母にお祝いをしよう。\n姉：うん、楽しみだね。",
+    "prompt": "姉は母に何をあげますか。",
+    "options": ["花", "ケーキ", "紅茶", "手袋"],
+    "answer": 2,
+    "explanation": "The brother buys flowers, the father ordered the cake, and the sister will give her mother tea."
+  },
+  {
+    "id": "n4-l59",
+    "scene": "At the shoe store",
+    "script": "女：すみません、このスニーカーをはいてみてもいいですか。\n店員：はい、どうぞ。23.5センチですね。\n女：…はいてみます。あ、少し大きい気がします。22.5センチはありますか。\n店員：はい、少しお待ちください。……お待たせしました。こちらです。\n女：これなら、ちょうどいいです。これをください。",
+    "prompt": "女の人はどのサイズを買いますか。",
+    "options": ["22.5センチ", "23.5センチ", "24.5センチ", "21.5センチ"],
+    "answer": 0,
+    "explanation": "The 23.5 cm sneakers felt too big, so she takes the 22.5 cm ones, which fit well."
+  },
+  {
+    "id": "n4-l60",
+    "scene": "Planning to see fireworks",
+    "script": "女：あしたの花火大会、行く？\n男：うん、行くつもり。でも、人がたくさん来るから、早めにいい場所を取らなければならないね。\n女：じゃ、私は4時ごろに川のそばへ行って、シートを広げておくわ。\n男：ありがとう。僕は屋台で焼きそばとかき氷を買ってから行くよ。\n女：じゃ、5時に川のそばで会おう。",
+    "prompt": "女の人は花火大会のために何をしますか。",
+    "options": ["屋台で焼きそばを買う", "早めに行って場所を取る", "家で待つ", "かき氷を作る"],
+    "answer": 1,
+    "explanation": "Because many people come, the woman will go around 4 and spread out the sheet to keep a place."
+  },
+  {
+    "id": "n4-l61",
+    "scene": "Asking about a bus route",
+    "script": "男：すみません、このバスは植物園へ行きますか。\n運転手：いいえ、このバスは動物園までです。植物園へは、次の停留所で降りて、反対側のバスに乗り換えてください。\n男：わかりました。植物園までは、あと何分ぐらいかかりますか。\n運転手：乗り換えて、15分ぐらいですよ。\n男：ありがとうございます。",
+    "prompt": "男の人はどうやって植物園へ行きますか。",
+    "options": ["このバスでそのまま行く", "タクシーで行く", "歩いて行く", "次の停留所で降りて、乗り換える"],
+    "answer": 3,
+    "explanation": "This bus only goes to the zoo, so he must get off at the next stop and change buses."
+  },
+  {
+    "id": "n4-l62",
+    "scene": "Family conversation at home",
+    "script": "母：今日の夕ごはんは、カレーライスよ。\n子：やった！でも、兄は今晩、塾から8時に帰ってくるそうだよ。\n母：じゃ、8時までカレーを温めておくわ。あなたは、お風呂の準備をお願いね。\n子：うん、いいよ。宿題を済ませてから、お風呂の準備をする。\n母：ありがとう。手伝ってくれると助かるわ。",
+    "prompt": "男の子はお風呂に入る前に何をしますか。",
+    "options": ["お風呂の準備をします", "カレーを温めます", "宿題を済ませます", "兄を迎えに行きます"],
+    "answer": 2,
+    "explanation": "The boy says he will finish his homework first and then prepare the bath."
+  },
+  {
+    "id": "n4-l63",
+    "scene": "Talking about a club trip",
+    "script": "部長：来月の合宿のことですが、海と山、どちらに行きたいですか。金曜日までに、紙に書いて出してください。人数の多いほうに決めます。\n女：私は海がいいな。泳ぎたいし、バーベキューもできるし。\n男：僕は山がいいな。涼しいし、川で魚も釣れるし。\n女：どうなるか、楽しみだね。",
+    "prompt": "男の人はどこに行きたいと言っていますか。",
+    "options": ["海", "川", "決めていない", "山"],
+    "answer": 3,
+    "explanation": "The man says he wants the mountains because it is cool there and he can catch fish."
+  },
+  {
+    "id": "n4-l64",
+    "scene": "At the cake shop",
+    "script": "女：すみません、母の誕生日のケーキを予約したいのですが。\n店員：かしこまりました。何日のご予約ですか。\n女：今度の日曜日です。いちごのケーキを4人分お願いします。\n店員：では、こちらに、お名前とお電話番号を書いてください。\n女：はい。ありがとうございます。",
+    "prompt": "女の人は何を予約しますか。",
+    "options": ["日曜日のいちごのケーキ", "土曜日のチョコレートのケーキ", "日曜日のチョコレートのケーキ", "月曜日のいちごのケーキ"],
+    "answer": 0,
+    "explanation": "She books a strawberry cake for four people for this Sunday."
   }
 ]
