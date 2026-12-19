@@ -262,5 +262,255 @@
         "explanation": "Guided explanations are given three times: at 10 a.m., 1 p.m., and 3 p.m."
       }
     ]
+  },
+  {
+    "id": "n4-r13",
+    "title": "運動会のお知らせ",
+    "passage": "2年生の皆さんへ\n\n運動会は、来月10日の日曜日、午前9時から始まります。場所は学校の運動場です。当日は、保護者の方も見ることができます。\n\n生徒は、白いシャツと赤い帽子を着て来てください。水筒は各自で持ってきてください。お弁当は学校で用意しますので、持ってくる必要はありません。\n\n雨が降ったら、運動会は次の土曜日に行います。中止かどうかは、当日の朝7時に学校のホームページで見てください。\n\n2年生の担任",
+    "questions": [
+      {
+        "prompt": "生徒は、飲み物をどうしなければなりませんか。",
+        "options": ["学校でもらう", "自分で持ってくる", "買ってはいけない", "持ってこなくていい"],
+        "answer": 1,
+        "explanation": "The notice says each student must bring his or her own water bottle."
+      },
+      {
+        "prompt": "雨が降ったとき、運動会はどうなりますか。",
+        "options": ["中止になって、行われない", "教室の中で行われる", "次の土曜日に行われる", "9時から始まる"],
+        "answer": 2,
+        "explanation": "If it rains, the sports day is postponed to the following Saturday."
+      },
+      {
+        "prompt": "保護者について、文章と合っているものはどれですか。",
+        "options": ["見ることができる", "来てはいけない", "お弁当を作らなければならない", "運動会を手伝わなければならない"],
+        "answer": 0,
+        "explanation": "The notice says parents can also watch on the day of the event."
+      }
+    ]
+  },
+  {
+    "id": "n4-r14",
+    "title": "ジョギングを始めました",
+    "passage": "先月から、体の調子をよくするために、毎朝、近所の公園でジョギングを始めました。始めたごろは、10分も走るとすぐ疲れていましたが、今は30分走れるようになりました。\n\n朝の公園は空気がきれいで、鳥の声も聞こえます。走った後は気持ちがよくて、一日中元気です。\n\n来月、市のマラソン大会があります。私は5キロのコースに出るつもりです。時間はかかってもいいので、途中で止まらないことが目標です。",
+    "questions": [
+      {
+        "prompt": "筆者はどうしてジョギングを始めましたか。",
+        "options": ["やせたかったから", "友だちに誘われたから", "公園がきれいだから", "体の調子をよくしたいから"],
+        "answer": 3,
+        "explanation": "The writer started jogging to improve his or her physical condition."
+      },
+      {
+        "prompt": "筆者は今、どのくらい走ることができますか。",
+        "options": ["30分", "10分", "1時間", "5分"],
+        "answer": 0,
+        "explanation": "At first ten minutes was hard, but now the writer can run for thirty minutes."
+      },
+      {
+        "prompt": "マラソン大会での筆者の目標は何ですか。",
+        "options": ["1位になること", "短い時間で走ること", "途中で止まらないこと", "大会に出ないこと"],
+        "answer": 2,
+        "explanation": "The writer's goal is not to stop during the race, even if it takes a long time."
+      }
+    ]
+  },
+  {
+    "id": "n4-r15",
+    "title": "市民プールのご利用について",
+    "passage": "市民プールを利用する前に、次のことをお読みください。\n\nプールは、午前10時から午後6時まで開いています。月曜日は掃除の日なので、お休みです。入場料は、大人500円です。中学生以下の子どもは無料です。\n\nプールに入る前に、シャワーを浴びてください。プールのそばでは、けがをするので、走らないでください。食べ物や飲み物は、休憩室で食べてください。\n\n12歳以下の子どもは、大人といっしょに入ってください。",
+    "questions": [
+      {
+        "prompt": "プールはいつ開いていますか。",
+        "options": ["毎日", "月曜日以外の日", "月曜日だけ", "土曜日と日曜日だけ"],
+        "answer": 1,
+        "explanation": "The pool is closed on Mondays for cleaning, so it opens on the other days."
+      },
+      {
+        "prompt": "中学生以下の子どもの入場料はいくらですか。",
+        "options": ["500円", "1000円", "250円", "無料"],
+        "answer": 3,
+        "explanation": "Children of middle-school age and younger can enter the pool for free."
+      },
+      {
+        "prompt": "プールに入る前に、何をしなければなりませんか。",
+        "options": ["シャワーを浴びる", "帽子を買う", "走って体を温める", "休憩室で食べる"],
+        "answer": 0,
+        "explanation": "You must take a shower before entering the pool."
+      }
+    ]
+  },
+  {
+    "id": "n4-r16",
+    "title": "先生へのメール",
+    "passage": "田中先生へ\n\n先週、風邪で学校を休んだ李です。まだ少し咳が出ますが、熱はもう下がりました。来週から、また学校へ行けると思います。\n\nきのう、数学の小テストがあったと、山田さんが教えてくれました。私はテストを受けられなかったのですが、どうしたらいいですか。あとで教室へ行ってもいいですか。\n\n返事をお待ちしています。先生も、お体に気をつけてください。\n\n李",
+    "questions": [
+      {
+        "prompt": "李さんはどうして学校を休みましたか。",
+        "options": ["けがをしたから", "用事があったから", "風邪をひいたから", "旅行に行ったから"],
+        "answer": 2,
+        "explanation": "The student writes that he or she was absent because of a cold."
+      },
+      {
+        "prompt": "李さんは今、どうですか。",
+        "options": ["まだ熱がある", "熱はもう下がった", "まだ学校へ行けない", "咳がもっとひどくなった"],
+        "answer": 1,
+        "explanation": "The fever has already gone down, though the student still coughs a little."
+      },
+      {
+        "prompt": "李さんは先生に何について聞いていますか。",
+        "options": ["宿題の内容", "山田さんのけが", "来週の予定", "小テストのあとのこと"],
+        "answer": 3,
+        "explanation": "The student asks what to do about the math test that could not be taken, and whether it is all right to come to the classroom later."
+      }
+    ]
+  },
+  {
+    "id": "n4-r17",
+    "title": "花見の日記",
+    "passage": "日曜日、友だちと川のそばの公園へ、花見に行きました。天気はあまりよくなかったですが、桜はとてもきれいでした。\n\n公園には人がたくさん来ていて、いい場所を探すのが大変でした。私たちはシートを広げて、お弁当を食べながら、長い時間話しました。\n\n隣にいた家族が、おかしを分けてくれて、とても親切でした。来週は、桜の花が散ってしまうかもしれません。来年も、また来たいと思います。",
+    "questions": [
+      {
+        "prompt": "筆者は日曜日にどこへ行きましたか。",
+        "options": ["川のそばの公園", "山の上の公園", "学校の運動場", "街の中心の広場"],
+        "answer": 0,
+        "explanation": "The writer went to a park by the river with friends."
+      },
+      {
+        "prompt": "花見をしたとき、いちばん大変だったことは何ですか。",
+        "options": ["お弁当を作ること", "雨にぬれたこと", "いい場所を探すこと", "友だちとけんかをしたこと"],
+        "answer": 2,
+        "explanation": "There were many people in the park, so finding a good place was the hardest part."
+      },
+      {
+        "prompt": "文章の内容と合っているものはどれですか。",
+        "options": ["花見は初めてだった", "筆者は来年も行きたいと思っている", "筆者は家族におかしをあげた", "筆者は一人で行った"],
+        "answer": 1,
+        "explanation": "The writer wants to come again next year to see the cherry blossoms."
+      }
+    ]
+  },
+  {
+    "id": "n4-r18",
+    "title": "自転車の点検をしよう",
+    "passage": "自転車を安全に使うために、月に一度、点検をしましょう。\n\nまず、ブレーキを調べます。ブレーキをかけても自転車が止まらないときは、自分で直さないで、自転車屋さんに見てもらいましょう。\n\n次に、タイヤの空気を調べます。空気が少ないと、ペダルが重くなって、遠くへ行くのが大変になります。空気入れは、駅の前やコンビニのそばでも使えます。\n\n最後に、夜に乗る人は、ライトとベルが使えるかどうかも調べてください。点検を続ければ、事故が少なくなります。",
+    "questions": [
+      {
+        "prompt": "自転車の点検は、どのくらいの間隔ですると書いてありますか。",
+        "options": ["毎日", "一週間に一度", "半年に一度", "月に一度"],
+        "answer": 3,
+        "explanation": "The article says to check the bicycle once a month."
+      },
+      {
+        "prompt": "ブレーキをかけても自転車が止まらないときは、どうしたらいいですか。",
+        "options": ["自分で直す", "自転車屋さんに見てもらう", "新しい自転車を買う", "タイヤの空気を入れる"],
+        "answer": 1,
+        "explanation": "If the brakes do not work, do not fix it yourself; have a bicycle shop look at it."
+      },
+      {
+        "prompt": "タイヤの空気が少ないと、どうなりますか。",
+        "options": ["ペダルが重くなる", "自転車が速くなる", "事故がなくなる", "ライトが明るくなる"],
+        "answer": 0,
+        "explanation": "When the tires lack air, the pedals become heavy and it is hard to go far."
+      }
+    ]
+  },
+  {
+    "id": "n4-r19",
+    "title": "温泉旅行",
+    "passage": "先週の土曜日、家族と温泉へ行きました。バスで2時間ぐらいかかりましたが、山の中にある、静かな温泉でした。\n\nお湯は少し熱かったですが、入った後は体がぽかぽかして、とても気持ちがよかったです。宿で食べた昼ごはんもおいしくて、特に山の魚の料理がおいしかったです。\n\n午後は、温泉のそばを散歩しました。紅葉が始まっていて、写真をたくさん撮りました。帰る前に、温泉たまごを買って帰りました。今度は、一泊してゆっくりしたいと思います。",
+    "questions": [
+      {
+        "prompt": "筆者たちは温泉へどうやって行きましたか。",
+        "options": ["車で", "電車で", "バスで", "自転車で"],
+        "answer": 2,
+        "explanation": "The family went to the hot spring by bus, which took about two hours."
+      },
+      {
+        "prompt": "温泉に入った後、筆者はどうでしたか。",
+        "options": ["とても気持ちがよかった", "お湯が熱すぎて入れなかった", "頭が痛くなった", "さむくなった"],
+        "answer": 0,
+        "explanation": "Although the water was a little hot, the writer felt warm and comfortable after the bath."
+      },
+      {
+        "prompt": "筆者はこれからどうしたいと思っていますか。",
+        "options": ["写真を売りたい", "魚をとりたい", "宿を変えたい", "一泊してゆっくりしたい"],
+        "answer": 3,
+        "explanation": "Next time the writer wants to stay overnight and take it easy."
+      }
+    ]
+  },
+  {
+    "id": "n4-r20",
+    "title": "朝ごはんは大切です",
+    "passage": "私は子どものころ、朝ごはんを食べないで学校へ行くことがよくありました。朝は時間がもったいないと思っていたからです。\n\nしかし、最近は、毎朝必ず食べるようにしています。朝ごはんを食べると、午前中の授業に集中できることがわかったからです。昼まで何も食べないと、お腹がすいて、先生の話を聞くのがつらくなります。\n\n忙しいときは、バナナ1本でもいいので、何か食べてから出かけるのがおすすめです。",
+    "questions": [
+      {
+        "prompt": "筆者は子どものころ、どうして朝ごはんを食べませんでしたか。",
+        "options": ["お腹が痛かったから", "時間がもったいないと思っていたから", "食べ物が好きじゃなかったから", "朝ごはんを作る人がいなかったから"],
+        "answer": 1,
+        "explanation": "As a child the writer thought breakfast was a waste of time in the morning."
+      },
+      {
+        "prompt": "筆者は今、どうして毎朝食べるようにしていますか。",
+        "options": ["やせたいから", "朝、時間があるから", "母が作ってくれるから", "授業に集中できるから"],
+        "answer": 3,
+        "explanation": "The writer now eats breakfast every morning because it makes concentrating in morning classes possible."
+      },
+      {
+        "prompt": "忙しい朝、筆者はどうするのがいいと言っていますか。",
+        "options": ["学校へ行かない", "昼まで待つ", "バナナなど、何か食べる", "早く起きて作る"],
+        "answer": 2,
+        "explanation": "When busy, the writer recommends eating something, even just one banana, before going out."
+      }
+    ]
+  },
+  {
+    "id": "n4-r21",
+    "title": "引っ越した友だちからの手紙",
+    "passage": "お元気ですか。先月、大阪へ引っ越した恵子です。\n\n大阪の町は、東京より少し静かで、住みやすいです。新しい家は、駅から歩いて5分で、近くにスーパーマーケットもあるので、買い物がとても便利です。\n\n仕事は、前と同じ会社で続けています。でも、通勤の電車は込んでいて、毎朝40分もかかります。少し疲れます。\n\n12月に、東京へ行く予定です。そのときに会いたいです。おいしいたこ焼きも持って行きます。楽しみにしていてください。",
+    "questions": [
+      {
+        "prompt": "恵子さんは新しい家についてどう思っていますか。",
+        "options": ["住みやすい", "狭い", "家賃が高い", "駅から遠い"],
+        "answer": 0,
+        "explanation": "Keiko says her new town is a little quieter than Tokyo and easy to live in."
+      },
+      {
+        "prompt": "恵子さんが今、困っていることは何ですか。",
+        "options": ["仕事が見つからないこと", "通勤の電車が込んでいること", "スーパーマーケットが遠いこと", "家族と会えないこと"],
+        "answer": 1,
+        "explanation": "The commuter train is crowded and takes forty minutes every morning, which tires her."
+      },
+      {
+        "prompt": "12月に恵子さんがする予定のことはどれですか。",
+        "options": ["大阪へ引っ越すこと", "仕事をやめること", "東京へ行くこと", "家を替えること"],
+        "answer": 2,
+        "explanation": "In December she plans to go to Tokyo and meet her friend there."
+      }
+    ]
+  },
+  {
+    "id": "n4-r22",
+    "title": "お知らせ（水道工事）",
+    "passage": "桜荘の住民の皆さんへ\n\n10月15日（水）の午前9時から正午まで、水道の工事を行います。その間、建物の中で水が使えません。\n\n工事の前に、水筒やなべなどに、水を入れておいてください。トイレは、水をためてあるので、使うことができます。\n\n工事は12時ごろに終わる予定ですが、遅くなることもあります。工事の後、最初の水は、色が少し赤いことがあります。そのときは、2、3分水を出してから使ってください。\n\nご迷惑をおかけしますが、よろしくお願いします。質問がある方は、管理人の部屋までお越しください。\n\n桜荘 管理人",
+    "questions": [
+      {
+        "prompt": "水が使えないのは、いつからいつまでですか。",
+        "options": ["9時から午後3時まで", "12時から午後5時まで", "一日中", "午前9時から正午まで"],
+        "answer": 3,
+        "explanation": "The water will be unavailable from 9 a.m. until noon on October 15."
+      },
+      {
+        "prompt": "工事の前に、住民は何をしておかなければなりませんか。",
+        "options": ["トイレを洗うこと", "管理人に電話すること", "容器に水を入れておくこと", "赤い水を出すこと"],
+        "answer": 2,
+        "explanation": "Residents must put water into bottles or pots before the construction starts."
+      },
+      {
+        "prompt": "水の色が赤かったら、どうすればいいですか。",
+        "options": ["管理人を呼ぶ", "2、3分水を出す", "その水を飲む", "工事を止める"],
+        "answer": 1,
+        "explanation": "If the first water looks red, let it run for two or three minutes before using it."
+      }
+    ]
   }
 ]

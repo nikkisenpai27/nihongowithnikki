@@ -129,5 +129,125 @@
       { "prompt": "筆者はアルバイトについてどう考えているか。", "options": ["勉強の邪魔になるのでやめるべきだ", "レストランのアルバイトは大変すぎる", "教室では学べないことを学べる経験だ", "お金を稼ぐためだけのものだ"], "answer": 2, "explanation": "The author agrees with the view that part-time jobs are valuable experiences teaching things classrooms cannot." },
       { "prompt": "筆者によると、アルバイトで一番大切なことは何か。", "options": ["できるだけ長く働くこと", "お金をたくさん稼ぐこと", "授業を休まないこと", "時間の使い方を自分で考えること"], "answer": 3, "explanation": "The author says the key is deciding for yourself how to use your time so study and work can coexist." }
     ]
+  },
+  {
+    "id": "n3-r15",
+    "title": "効果的な暗記のしかた",
+    "passage": "試験勉強で一番大切なのは、暗記のしかただと思う。多くの人は、一夜漬けで大量のページを読むが、これは効率が悪い。人間の記憶は、一度覚えたものを数日後に思い出すことで、強くなると言われている。\n\nそこでおすすめしたいのが、覚える日をずらして復習する方法だ。例えば、月曜日に覚えたことは、水曜日と土曜日にもう一度テストしてみる。答えを思い出すのに苦労するほど、記憶に残りやすいので、テスト形式の練習が効果的だ。\n\nまた、寝る前に軽く復習すると、眠っている間に記憶が整理されるそうだ。夜更かしして長く勉強するより、睡眠時間をしっかり取るほうが、成績につながるという調査結果もある。試験まで時間がないときこそ、勉強の工夫が必要だ。",
+    "questions": [
+      { "prompt": "文章によると、一夜漬けはなぜ効率が悪いのか。", "options": ["覚えたことを数日後に思い出す機会がないから", "眠れなくなって体が疲れるから", "ページの量が少なすぎるから", "勉強の時間が短すぎるから"], "answer": 0, "explanation": "Memory becomes stronger when you recall what you learned days later, which all-night cramming does not allow." },
+      { "prompt": "「覚える日をずらして復習する方法」の例として書かれているのはどれか。", "options": ["毎日同じページを読むこと", "月曜に覚えたことを水曜と土曜にもう一度テストすること", "寝る前に新しいことを覚えること", "友達と一緒に勉強すること"], "answer": 1, "explanation": "The example given is testing yourself again on Wednesday and Saturday over what you learned on Monday." },
+      { "prompt": "この文章の内容と合っているものはどれか。", "options": ["夜更かしして勉強するほうが成績が上がる", "答えを簡単に思い出せるほど記憶に残る", "試験の前には復習をしないほうがいい", "睡眠時間をしっかり取るほうが成績につながる"], "answer": 3, "explanation": "The article cites research that securing sleep time leads to better results; struggling to recall actually helps memory." }
+    ]
+  },
+  {
+    "id": "n3-r16",
+    "title": "駅までの移動手段の調査",
+    "passage": "ある市は、市民三百人を対象に、駅までの移動手段について調査を行った。\n\nその結果、自転車を使う人が最も多く、四割を占めた。次いで徒歩が三割、バスが二割で、残りの一割は家族の車で送ってもらうという回答だった。年代別に見ると、二十代と三十代では自転車の利用が多いのに対し、六十代以上では徒歩の割合が高かった。\n\n自転車利用者に理由を尋ねると、「速い」「買い物の荷物を運べる」という答えが多かった。一方、バスを使わない理由としては、「本数が少ない」「待ち時間が長い」という意見が目立った。市はこの結果をもとに、朝の時間帯のバスの本数を増やすことを検討している。",
+    "questions": [
+      { "prompt": "調査で、最も多かった移動手段はどれか。", "options": ["徒歩", "バス", "自転車", "家族の車"], "answer": 2, "explanation": "Bicycles were the most common means at forty percent, followed by walking and the bus." },
+      { "prompt": "年代別の結果と合っているものはどれか。", "options": ["若い人ほど徒歩が多い", "六十代以上は自転車をよく使う", "年代によって違いはない", "六十代以上は徒歩の割合が高い"], "answer": 3, "explanation": "People in their sixties and older walk more often, while people in their twenties and thirties use bicycles more." },
+      { "prompt": "市はこれから何をすることを考えているか。", "options": ["バスの運賃を安くする", "朝のバスの本数を増やす", "駅前に自転車置き場を作る", "バスの路線を減らす"], "answer": 1, "explanation": "Based on the survey results, the city is considering adding more morning buses." }
+    ]
+  },
+  {
+    "id": "n3-r17",
+    "title": "折り紙をもう一度",
+    "passage": "折り紙は、一枚の紙を折って、動物や花の形を作る日本の伝統的な遊びだ。特別な道具がいらないので、どこでも気軽に楽しめる。\n\n子供のころは、鶴や飛行機のような簡単なものを作っただけだったが、大人になってから、もう一度折り紙を始めた。最近は、本や動画で複雑な作品の折り方を学ぶことができる。難しい作品を完成させたときの達成感は、何にも代えがたい。\n\nまた、折り紙には心を静める効果もあるという。折っている間は、仕事のことを忘れて、手と目だけに集中できる。疲れた日に、机の上で一枚の紙を折る。それだけで、少し気持ちが軽くなる気がする。",
+    "questions": [
+      { "prompt": "折り紙について、この文章と合っているものはどれか。", "options": ["特別な道具が必要だ", "どこでも気軽に楽しむことができる", "海外では知られていない", "大人向けの遊びだ"], "answer": 1, "explanation": "Origami needs no special tools and can be enjoyed casually anywhere." },
+      { "prompt": "筆者が大人になって感じていることは何か。", "options": ["難しい作品を作ると達成感がある", "折り方の教室に通っている", "動画を見る時間がもったいない", "簡単なものしか作れない"], "answer": 0, "explanation": "The writer says completing a difficult work gives a sense of achievement that nothing else can replace." },
+      { "prompt": "折り紙にはどんな効果があると言っているか。", "options": ["体力がつく", "目が良くなる", "心が静まる", "睡眠が深くなる"], "answer": 2, "explanation": "The writer mentions that folding calms the mind and lets you concentrate only on your hands and eyes." }
+    ]
+  },
+  {
+    "id": "n3-r18",
+    "title": "引っ越しの報告（メール）",
+    "passage": "差出人：佐藤\n宛先：高山\n\n高山さん\n\nお久しぶりです。佐藤です。お元気ですか。\n\n実は、今月の十日に、会社に近い町へ引っ越しました。今までのアパートは駅から遠くて、毎日の通勤が大変でしたが、今度の場所は駅から徒歩五分なので、朝はゆっくり起きられるようになりました。部屋は少し古いのですが、南向きで日当たりがよく、気に入っています。\n\n今度の日曜、時間があればぜひ遊びに来てください。お昼ご飯を用意してお待ちしています。場所は、明日までに別のメールでお知らせします。\n\n佐藤\n\n（返信）\n高山です。お引っ越しおめでとうございます。駅から五分はいいですね。\n\n日曜の午後なら、お伺いできます。当日、手伝えることがあれば、事前に教えてください。お昼ご飯、楽しみにしています。\n\nでは、日曜に。",
+    "questions": [
+      { "prompt": "佐藤さんが今度住んでいる場所について、正しいものはどれか。", "options": ["駅から遠い", "新しい部屋は北向きだ", "駅から歩いて五分だ", "通勤が以前より大変だ"], "answer": 2, "explanation": "The new place is only a five-minute walk from the station, which is why mornings are easier now." },
+      { "prompt": "高山さんはいつ佐藤さんの家に行く予定か。", "options": ["土曜日の午後", "日曜日の午後", "土曜日の朝", "まだ決まっていない"], "answer": 1, "explanation": "Takayama replies that he can visit on Sunday afternoon." },
+      { "prompt": "このメールの内容と合っているものはどれか。", "options": ["佐藤さんは新しい部屋が気に入っている", "高山さんは引っ越しを手伝うために来る", "二人はまだ会ったことがない", "高山さんは食事を持って行く"], "answer": 0, "explanation": "Sato likes the room because it faces south with good sunlight; Takayama only offers to help if needed." }
+    ]
+  },
+  {
+    "id": "n3-r19",
+    "title": "朝ご飯と仕事の効率",
+    "passage": "「朝ご飯を抜くと太る」とよく言われるが、じつはそうではないとする調査もある。太るかどうかは、一日に食べる量と動く量のバランスで決まるからだ。\n\nしかし、朝ご飯を食べることには、ほかの効果がある。研究によると、朝に体を動かす仕事をする人は、朝ご飯を食べたほうが、集中力が長く続くという。また、朝食を取る習慣のある子どものほうが、午前中の授業の成績がいいという報告もある。\n\n私自身も、朝ご飯を食べ始めてから、午前中におなかが鳴らなくなった。ただし、食べすぎには注意したい。朝から満腹になると、体が重く感じられて、かえって仕事がはかどらないからだ。量は、腹八分目くらいがちょうどいいようだ。",
+    "questions": [
+      { "prompt": "「朝ご飯を抜くと太る」について、この文章はどう言っているか。", "options": ["そうではないとする調査もある", "絶対に正しい考えだ", "朝ご飯を食べればやせる", "子どもは必ず太る"], "answer": 0, "explanation": "The column says some surveys show this common belief is not true, since weight depends on the balance of eating and moving." },
+      { "prompt": "朝ご飯を食べることの効果として、文章に書かれているものはどれか。", "options": ["体が軽くなる", "夜よく眠れる", "集中力が長く続く", "お金がかからない"], "answer": 2, "explanation": "Research shows that people who eat breakfast can concentrate longer during the morning." },
+      { "prompt": "筆者は朝ご飯について、どう注意しているか。", "options": ["毎日必ず食べること", "和食だけ食べること", "コーヒーと一緒に飲むこと", "食べすぎないこと"], "answer": 3, "explanation": "The writer warns against overeating, since a full stomach feels heavy and slows down work; about eight parts full is ideal." }
+    ]
+  },
+  {
+    "id": "n3-r20",
+    "title": "フリーマーケット参加者募集",
+    "passage": "秋のフリーマーケット参加者募集！\n\n日時：十一月三日（祝日）午前九時から午後三時まで\n場所：中央公園の広場\n\n家で使わなくなった品物、古着、本、おもちゃなどを売りませんか。一区画（テーブル一つ分）の参加費は千円です。売り上げの一部は、町の児童館に寄付いたします。\n\nご注意：\n・食べ物と生き物の販売はできません。\n・電気を使う商品は、事前の連絡が必要です。\n・雨天の場合は、体育館の中で行います。\n\n申し込みは、区役所の窓口または、町のホームページからどうぞ。定員は五十区画で、先着順です。",
+    "questions": [
+      { "prompt": "何を売る場合、前もって連絡しなければならないか。", "options": ["古着", "本", "電気を使う商品", "おもちゃ"], "answer": 2, "explanation": "Only products that use electricity require contacting the organizers in advance." },
+      { "prompt": "雨が降った日、フリーマーケットはどうなりますか。", "options": ["中止になる", "体育館の中で行われる", "次の週に延期になる", "時間が短くなる"], "answer": 1, "explanation": "If it rains, the market will be held inside the gym, not canceled or postponed." },
+      { "prompt": "参加について、このお知らせと合っているものはどれか。", "options": ["参加費は千円で、定員は五十区画だ", "食べ物も売ることができる", "売り上げは全部、参加者のものになる", "申し込みは当日、会場でする"], "answer": 0, "explanation": "The fee is 1,000 yen per table space and the limit is fifty spaces; food cannot be sold, part of the proceeds is donated, and applications are made in advance." }
+    ]
+  },
+  {
+    "id": "n3-r21",
+    "title": "会議の変更について（メール）",
+    "passage": "差出人：部長 山本\n宛先：田口\n\n田口さん\n\n明日午後三時の、新商品の会議について連絡します。\n\n急に商談が入ってしまったため、会議を明日の午後五時に変更したい。会議室は同じ四階の部屋を予約し直しておく。もし五時が無理なら、明後日の午前中でも構わない。どちらがいいか、今日中に返事をください。\n\nなお、会議の資料は、印刷したものを会議室に置いておくので、各自で持ってくる必要はない。\n\n山本\n\n（返信）\n田口です。\n\n五時は、別の打ち合わせがあるため、難しいです。明後日の午前中をお願いできますか。\n\n資料の件、承知しました。\n\n田口",
+    "questions": [
+      { "prompt": "会議は結局、いつ行われることになったか。", "options": ["明日の午後三時", "明日の午後五時", "明後日の午前中", "来週の午前中"], "answer": 2, "explanation": "Taguchi cannot attend at 5 p.m. tomorrow, so the meeting will be held the day after tomorrow in the morning." },
+      { "prompt": "部長は何を予約し直すと言っていますか。", "options": ["商談", "会議室", "印刷機", "ホテル"], "answer": 1, "explanation": "The manager will rebook the same meeting room on the fourth floor." },
+      { "prompt": "このメールの内容と合っているものはどれか。", "options": ["資料を各自で印刷して持っていく", "田口さんは明日五時の会議に出られる", "返事は明日まででいい", "会議室は四階の部屋だ"], "answer": 3, "explanation": "The meeting room is on the fourth floor; printed materials will be provided, Taguchi cannot make 5 p.m., and the reply was requested by today." }
+    ]
+  },
+  {
+    "id": "n3-r22",
+    "title": "昔の生活博物館のご案内",
+    "passage": "昔の生活博物館では、昭和三十年代の町の暮らしを紹介しています。\n\n一階では、昔の台所やお風呂を見ることができます。実際に使われていた道具に触れるコーナーもあり、子どもたちに人気です。二階では、昔の遊びを体験できます。コマやけん玉の貸し出しも行っておりますので、お気軽にお試しください。\n\n開館時間は、午前九時から午後五時までです。月曜日は休館です。入館料は、大人五百円、高校生以下は無料です。\n\nなお、毎月第二日曜日の午後二時からは、昔の暮らしを経験した方のお話を聞く会が開かれます。参加には、入館料のほかに百円が必要ですが、事前の申し込みはいりません。",
+    "questions": [
+      { "prompt": "この博物館について、案内と合っているものはどれか。", "options": ["月曜日も開いている", "入館料は全員五百円だ", "開館時間は午後六時までだ", "昔の道具に触れることができる"], "answer": 3, "explanation": "Visitors can touch tools that were actually used; the museum closes on Mondays, is free for high school students and under, and closes at 5 p.m." },
+      { "prompt": "「昔の暮らしを経験した方のお話を聞く会」について、正しいものはどれか。", "options": ["百円の参加費がかかる", "毎週日曜日にある", "事前に申し込む必要がある", "入館料だけ払えば参加できる"], "answer": 0, "explanation": "The talk event requires 100 yen in addition to the admission fee; it is held once a month and needs no reservation." },
+      { "prompt": "二階では何ができますか。", "options": ["昔の台所を見ること", "入館料を払うこと", "昔の暮らしの話を聞くこと", "コマやけん玉を借りること"], "answer": 3, "explanation": "On the second floor visitors can experience old games and borrow tops and cup-and-ball toys." }
+    ]
+  },
+  {
+    "id": "n3-r23",
+    "title": "動物園の新しい説明",
+    "passage": "市の動物園では、今年から、動物たちの説明の仕方を変えている。これまでは、動物の名前や住んでいる地域だけが書かれていたが、今は、その動物がどんな風に生きているかを、短い文で書いている。\n\n例えば、レッサーパンダの前には、「木の上で眠ることが多い」と書いてある。訪れた人は、「眠っていても、それが自然の姿だと分かれば、がっかりしない」と言う。実際、動物が見えないことで文句を言う人は、昨年より三割減ったという。\n\n動物園の担当者は、「動物を無理に動かすより、待つ楽しさを伝えたい」と話している。忙しい毎日の中で、生き物の時間の流れを感じるのは、いい経験かもしれない。",
+    "questions": [
+      { "prompt": "動物園は、今年から何を変えましたか。", "options": ["動物の数", "動物の説明の仕方", "入園料", "営業時間"], "answer": 1, "explanation": "The zoo changed how the animals are described, adding short texts about how each animal lives." },
+      { "prompt": "昨年と比べて、何が変わったと言っていますか。", "options": ["動物が見えないと文句を言う人が減った", "来園者が三割減った", "レッサーパンダが増えた", "説明を読む人が減った"], "answer": 0, "explanation": "Complaints about not being able to see animals dropped by thirty percent compared with last year." },
+      { "prompt": "動物園の担当者は何を伝えたいと言っていますか。", "options": ["入園料を安くすること", "動物を無理に動かすこと", "新しい動物を増やすこと", "動物を待つ楽しさ"], "answer": 3, "explanation": "The zoo staff want to convey the pleasure of waiting for animals rather than forcing them to move." }
+    ]
+  },
+  {
+    "id": "n3-r24",
+    "title": "相談室：仕事と勉強の両立",
+    "passage": "相談者（二十九歳・会社員）：三年後の資格試験に向けて、勉強を始めました。しかし、仕事が終わると疲れてしまって、机に向かっても五分で眠ってしまいます。週末は用事が多くて、まとまった時間も取れません。これでは無理だと思うと、やる気が出ません…。\n\n回答者：まとまった時間がないなら、十五分でもいいので、毎日続けることをおすすめします。人間は、勉強を始めるまでが一番つらいものです。まずは「教科書を開く」という小さな目標から始めてみてください。十五分やったあと、「もう少しだから」と続けたくなることが多いものですよ。\n\nまた、眠いのに無理をして覚えても、内容は頭に残りません。その日はさっさと寝て、朝三十分早く起きて勉強するほうが、効率がいいでしょう。週末にまとめて勉強するより、毎日少しずつのほうが、記憶に残りやすいと言われています。",
+    "questions": [
+      { "prompt": "相談者の悩みは何か。", "options": ["勉強の時間が取れず、続けられないこと", "仕事が忙しくて疲れていること", "資格試験に合格できなかったこと", "朝早く起きられないこと"], "answer": 0, "explanation": "The writer cannot secure study time and cannot keep studying after tired workdays." },
+      { "prompt": "回答者は、何から始めるようにと言っていますか。", "options": ["週末にまとめて勉強すること", "資格試験の申し込みをすること", "「教科書を開く」という小さな目標から始めること", "朝早く起きること"], "answer": 2, "explanation": "The advisor suggests starting from the small goal of just opening the textbook for fifteen minutes every day." },
+      { "prompt": "回答者は、眠いときはどうすると言っていますか。", "options": ["コーヒーを飲む", "そのまま寝て、翌朝勉強する", "十五分だけ勉強する", "軽い運動をする"], "answer": 1, "explanation": "Studying while sleepy does not stick, so go to bed and study after waking thirty minutes earlier." }
+    ]
+  },
+  {
+    "id": "n3-r25",
+    "title": "遠足のお知らせ",
+    "passage": "保護者の皆様へ\n\n来月十日（火）に、二年生の遠足を行います。行き先は市の科学館で、学校のバスで往復します。当日は、午前八時四十分までに校門に集合してください。バスは九時に出発します。\n\n持ち物は、お弁当、水筒、雨具、それと記録用のノートです。科学館では、スタッフの方の説明を聞きながら、ノートにメモを取る予定です。お菓子は一つまで持参してもかまいませんが、お金は持たせないでください。\n\nなお、当日、お子様の体調が悪い場合は、必ず学校までご連絡ください。連絡がない場合、連絡網でご家庭にお電話いたします。帰校予定時刻は午後三時三十分です。",
+    "questions": [
+      { "prompt": "子どもたちは何時にどこに集合しなければなりませんか。", "options": ["八時四十分に科学館で", "九時に校門で", "八時四十分に校門で", "九時に科学館で"], "answer": 2, "explanation": "Children must gather at the school gate by 8:40; the bus leaves at 9." },
+      { "prompt": "持って行ってはいけないものはどれか。", "options": ["お弁当", "雨具", "ノート", "お金"], "answer": 3, "explanation": "Money must not be brought; lunch, rain gear and a notebook are required items." },
+      { "prompt": "このお知らせと合っているものはどれか。", "options": ["遠足は電車で行く", "お菓子は持って行けない", "帰るのは午後三時三十分ごろだ", "欠席しても連絡しなくていい"], "answer": 2, "explanation": "The planned return time is 3:30 p.m.; the trip is by school bus, one snack is allowed, and absences require contacting the school." }
+    ]
+  },
+  {
+    "id": "n3-r26",
+    "title": "ベランダ菜園の喜び",
+    "passage": "半年前から、ベランダでトマトとピーマンを育てている。始めたきっかけは、野菜の値段の高さだが、今ではお金のためにやっているとは言えない。\n\n野菜作りは思ったより難しい。水のやりすぎで、一度トマトを全部枯らしてしまった。その後、本を読んだり、経験のある近所の人に聞いたりして、少しずつコツがつかめてきた。それでも、虫に食べられたり、台風の日に鉢が倒れたりして、心が折れそうになったこともある。\n\nそれでも続けているのは、収穫の瞬間が特別だからだ。自分で育てた野菜を、夕食のサラダに入れる。その一皿の価値は、店で買った野菜とは比べものにならない。値段では測れないものが、ベランダにはある。",
+    "questions": [
+      { "prompt": "筆者はどうして野菜を育て始めたのか。", "options": ["野菜の値段が高かったから", "近所の人に誘われたから", "健康のために運動したかったから", "本の研究のためだったから"], "answer": 0, "explanation": "The writer began growing vegetables because prices were high, though that is no longer the reason." },
+      { "prompt": "野菜作りについて、この文章と合っているものはどれか。", "options": ["お金を節約するためのものだ", "始めたころから順調だった", "台風の日も心配はなかった", "トマトを一度全部枯らしたことがある"], "answer": 3, "explanation": "Overwatering once killed all the tomatoes; growing has had troubles, and a typhoon knocked the pots over." },
+      { "prompt": "筆者が野菜作りを続けている理由は何か。", "options": ["安く野菜を買えるから", "収穫の瞬間が特別だから", "体の運動になるから", "近所の人と話せるから"], "answer": 1, "explanation": "The writer keeps going because the moment of harvest feels special; the value cannot be measured in money." }
+    ]
   }
 ]

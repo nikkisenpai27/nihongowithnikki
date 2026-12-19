@@ -128,7 +128,7 @@ export function JlptTestView() {
             <Trophy className="h-4 w-4 text-yellow-500" /> Pass: N5 80 ・ N4 90 ・ N3 90 ・ N2 95 ・ N1 100
           </span>
           <span className="flex items-center gap-1.5 text-foreground/80">
-            <CheckCircle2 className="h-4 w-4 text-green-500" /> Each section needs at least 19 marks
+            <CheckCircle2 className="h-4 w-4 text-green-500" /> Section minimums: 19 marks (38 for the N2/N1 combined section)
           </span>
         </div>
       </div>
@@ -192,16 +192,16 @@ export function JlptTestView() {
           );
         })}
 
-        {/* 10 papers info card */}
+        {/* 40 papers info card */}
         <Card className="border-dashed py-0">
           <CardContent className="flex h-full flex-col justify-center gap-2 p-4">
             <div className="flex items-center gap-2 text-sm font-semibold">
-              <FileText className="h-4 w-4 text-primary" /> 10 sample papers per level
+              <FileText className="h-4 w-4 text-primary" /> 40 sample papers per level
             </div>
             <p className="text-xs text-muted-foreground">
-              50 full papers in total — each composed from a large question bank covering vocabulary,
-              grammar, kanji, reading passages and listening dialogues. Every attempt is graded with
-              an instant report card.
+              200 full papers in total — each composed from a large question bank covering vocabulary,
+              grammar, kanji, reading passages and listening dialogues, with the official question
+              mix for each level. Every attempt is graded with an instant report card.
             </p>
           </CardContent>
         </Card>
@@ -298,7 +298,7 @@ function PaperPicker({
         <div className="flex flex-wrap items-center gap-3">
           <span className={cn("rounded-lg px-3 py-1.5 text-xl font-bold text-white shadow", accent.bg)}>{level}</span>
           <div>
-            <div className="text-lg font-bold">{level} Practice — 10 sample papers</div>
+            <div className="text-lg font-bold">{level} Practice — 40 sample papers</div>
             <div className="text-xs text-muted-foreground">
               {cfg.totalMinutes} minutes ・ {totalQuestions} questions ・ pass {cfg.passMarks}/180 ・ each section ≥ {cfg.sections[0].minMarks} marks
             </div>
@@ -329,7 +329,7 @@ function PaperPicker({
                       s.vocabCount && `${s.vocabCount} vocab`,
                       s.kanjiCount && `${s.kanjiCount} kanji`,
                       s.grammarCount && `${s.grammarCount} grammar`,
-                      s.readingPassages && `${s.readingPassages} passages (${s.readingQuestions} q)`,
+                      s.readingQuestions && `${s.readingQuestions} reading`,
                       s.listeningCount && `${s.listeningCount} listening`,
                     ].filter(Boolean).join("・")}
                   </td>
@@ -343,7 +343,7 @@ function PaperPicker({
       <h3 className="mb-3 flex items-center gap-2 text-base font-bold">
         <ListChecks className="h-4 w-4 text-primary" /> Choose a paper
       </h3>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+      <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-8">
         {Array.from({ length: cfg.papers }, (_, i) => i + 1).map((p) => {
           const best = bestByPaper.get(p);
           return (

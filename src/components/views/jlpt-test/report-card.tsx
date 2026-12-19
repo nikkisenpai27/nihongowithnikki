@@ -14,7 +14,7 @@ import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
 import { cn } from "@/lib/utils";
-import { formatClock, LEVEL_ACCENT } from "@/lib/jlpt/config";
+import { formatClock, LEVEL_ACCENT, JLPT_TEST_CONFIG } from "@/lib/jlpt/config";
 import { FuriganaText } from "@/components/nikki/furigana";
 import type { QuestionReview, TestReport } from "@/lib/jlpt/types";
 
@@ -168,7 +168,7 @@ export function ReportCard({
           <RotateCcw className="h-4 w-4" /> Retry paper {report.paperNo}
         </Button>
         <Button onClick={onNextPaper}>
-          Paper {(report.paperNo % 10) + 1} <ArrowRight className="h-4 w-4" />
+          Paper {(report.paperNo % JLPT_TEST_CONFIG[report.level].papers) + 1} <ArrowRight className="h-4 w-4" />
         </Button>
       </div>
 
