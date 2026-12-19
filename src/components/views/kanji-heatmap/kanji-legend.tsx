@@ -4,6 +4,7 @@ import {
   FREQ_SOURCES,
   type FreqSourceId,
   FREQ_BG,
+  JLPT_BG,
   JLPT_DOT,
   JLPT_LABELS,
   gradeBorder,
@@ -51,6 +52,17 @@ function BgSwatch({ category }: { category: 0 | 1 | 2 | 3 | 4 }) {
     <span
       className="inline-block h-4 w-6 rounded-md border border-border/60"
       style={{ backgroundColor: FREQ_BG[category] }}
+      aria-hidden
+    />
+  );
+}
+
+/** Swatch for an arbitrary CSS color (used for the JLPT level fills). */
+function BgSwatchCustom({ color }: { color: string }) {
+  return (
+    <span
+      className="inline-block h-4 w-6 rounded-md border border-border/60"
+      style={{ backgroundColor: color }}
       aria-hidden
     />
   );
@@ -128,6 +140,12 @@ export function KanjiLegend({
               </>
             )}
           </div>
+          {borderMode === "jlpt" && (
+            <p className="mt-1.5 text-[10px] leading-relaxed text-muted-foreground">
+              N5 = blue, N4 = green, N3 = yellow, N2 = orange, N1 = red — each box is
+              tinted and badged with its level color.
+            </p>
+          )}
         </div>
 
         {/* Background color meaning */}
@@ -135,19 +153,38 @@ export function KanjiLegend({
           <p className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">
             Background Color Meaning
           </p>
-          <div className="flex items-center gap-1.5">
-            <span className="text-[10px] text-muted-foreground">Less</span>
-            <BgSwatch category={0} />
-            <BgSwatch category={1} />
-            <BgSwatch category={2} />
-            <BgSwatch category={3} />
-            <BgSwatch category={4} />
-            <span className="text-[10px] text-muted-foreground">More</span>
-          </div>
-          <p className="mt-1.5 text-[10px] leading-relaxed text-muted-foreground">
-            How often the kanji appears — ranked by the selected frequency data
-            source (1 = most common).
-          </p>
+          {borderMode === "jlpt" ? (
+            <>
+              <div className="flex flex-wrap gap-x-3 gap-y-1.5">
+                {ALL_J.map((j) => (
+                  <span key={j} className="inline-flex items-center gap-1.5 text-xs">
+                    <BgSwatchCustom color={JLPT_BG[j]} /> {JLPT_LABELS[j]}
+                  </span>
+                ))}
+              </div>
+              <p className="mt-1.5 text-[10px] leading-relaxed text-muted-foreground">
+                In JLPT mode every box is filled with its level color (blue N5 → red
+                N1). Switch to Grade or Mastery color mode to see the frequency heat
+                map instead.
+              </p>
+            </>
+          ) : (
+            <>
+              <div className="flex items-center gap-1.5">
+                <span className="text-[10px] text-muted-foreground">Less</span>
+                <BgSwatch category={0} />
+                <BgSwatch category={1} />
+                <BgSwatch category={2} />
+                <BgSwatch category={3} />
+                <BgSwatch category={4} />
+                <span className="text-[10px] text-muted-foreground">More</span>
+              </div>
+              <p className="mt-1.5 text-[10px] leading-relaxed text-muted-foreground">
+                How often the kanji appears — ranked by the selected frequency data
+                source (1 = most common).
+              </p>
+            </>
+          )}
         </div>
 
         {/* Frequency data source */}

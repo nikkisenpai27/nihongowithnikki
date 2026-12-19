@@ -51,24 +51,52 @@ export const JLPT_LABELS: Record<KanjiWebEntry["j"], string> = {
   0: "Not in JLPT",
 };
 
-/** Border colors per JLPT level (kanji-heatmap palette). */
+/**
+ * Level palette: N5 = blue, N4 = green, N3 = yellow, N2 = orange, N1 = red.
+ * Used for tile borders, dots, badges and shortcut chips so every element
+ * that encodes a JLPT level speaks the same color language.
+ */
 export const JLPT_BORDER: Record<KanjiWebEntry["j"], string> = {
-  1: "border-red-400",
-  2: "border-pink-400",
-  3: "border-blue-400",
-  4: "border-yellow-400",
-  5: "border-green-500",
+  1: "border-red-500",
+  2: "border-orange-500",
+  3: "border-yellow-400",
+  4: "border-green-500",
+  5: "border-blue-500",
   0: "border-gray-400",
 };
 
 /** Badge dot colors per JLPT level. */
 export const JLPT_DOT: Record<KanjiWebEntry["j"], string> = {
-  1: "bg-red-400",
-  2: "bg-pink-400",
-  3: "bg-blue-400",
-  4: "bg-yellow-400",
-  5: "bg-green-500",
+  1: "bg-red-500",
+  2: "bg-orange-500",
+  3: "bg-yellow-400",
+  4: "bg-green-500",
+  5: "bg-blue-500",
   0: "bg-gray-400",
+};
+
+/** Solid chip/badge style per JLPT level (contrast-safe text included). */
+export const JLPT_CHIP: Record<KanjiWebEntry["j"], string> = {
+  1: "bg-red-500 text-white",
+  2: "bg-orange-500 text-white",
+  3: "bg-yellow-400 text-black",
+  4: "bg-green-500 text-white",
+  5: "bg-blue-500 text-white",
+  0: "bg-gray-400 text-white",
+};
+
+/**
+ * Tile background per JLPT level — a clear level-color wash over the card
+ * color, so boxes read as blue (N5) … red (N1) at a glance. Yellow gets a
+ * slightly stronger mix because it is the lightest hue.
+ */
+export const JLPT_BG: Record<KanjiWebEntry["j"], string> = {
+  1: "color-mix(in srgb, #ef4444 16%, var(--card))",
+  2: "color-mix(in srgb, #f97316 16%, var(--card))",
+  3: "color-mix(in srgb, #facc15 24%, var(--card))",
+  4: "color-mix(in srgb, #22c55e 16%, var(--card))",
+  5: "color-mix(in srgb, #3b82f6 16%, var(--card))",
+  0: "var(--card)",
 };
 
 /** Border colors per jouyou grade (kanji-heatmap palette). */
@@ -91,6 +119,29 @@ export function gradeLabel(g: number): string {
   if (g === 8) return "Secondary (Jinmeiyo)";
   if (g === 9) return "Names (Jinmeiyo)";
   return "Not in Jouyou";
+}
+
+// ---------------------------------------------------------------------------
+// Compact reading display helpers (used inside the heatmap tiles)
+// ---------------------------------------------------------------------------
+
+/** Hiragana → katakana (on'yomi are conventionally shown in katakana). */
+export function toKatakana(s: string): string {
+  return s.replace(/[\u3041-\u3096]/g, (c) =>
+    String.fromCharCode(c.charCodeAt(0) + 0x60)
+  );
+}
+
+/** First on'yomi in katakana, ready for compact tile display ("" when none). */
+export function onDisplay(entry: KanjiWebEntry): string {
+  const first = entry.on.split(",")[0]?.trim() ?? "";
+  return first ? toKatakana(first) : "";
+}
+
+/** First kun'yomi with okurigana dots / prefix dashes stripped ("" when none). */
+export function kunDisplay(entry: KanjiWebEntry): string {
+  const first = entry.kun.split(",")[0]?.trim() ?? "";
+  return first.replace(/[.\-]/g, "");
 }
 
 // ---------------------------------------------------------------------------

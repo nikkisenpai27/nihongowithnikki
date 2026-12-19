@@ -9,7 +9,12 @@ import {
   FREQ_BG,
   FREQ_TEXT,
   JLPT_BORDER,
+  JLPT_BG,
+  JLPT_CHIP,
+  JLPT_LABELS,
   gradeBorder,
+  onDisplay,
+  kunDisplay,
 } from "@/lib/kanji-web/kanji-web";
 import { cn } from "@/lib/utils";
 
@@ -35,8 +40,9 @@ interface KanjiTileProps {
 }
 
 /**
- * One heatmap tile: frequency fill + JLPT/grade/mastery border, in the
- * compact single-kanji style of the kanji-heatmap project. Memoized —
+ * One heatmap tile, sized up for readability: frequency fill + JLPT/grade/
+ * mastery border, with the on/kun yomi readings shown right in the box and a
+ * solid JLPT badge + level tint when the JLPT mode is active. Memoized —
  * every prop is stable across renders unless the data or mode changes.
  */
 export const KanjiTile = memo(function KanjiTile({
@@ -58,28 +64,73 @@ export const KanjiTile = memo(function KanjiTile({
         ? gradeBorder(entry.g)
         : masteryBorder(masteryState);
 
+  const on = onDisplay(entry);
+  const kun = kunDisplay(entry);
+  // j is the direct N-number (5 = N5 … 1 = N1, 0 = not in JLPT).
+  const jlptLabel = entry.j > 0 ? JLPT_LABELS[entry.j] : null;
+
   return (
     <button
       type="button"
       tabIndex={-1}
-      aria-label={`${kanji}, ${entry.kw}, ${entry.j ? `JLPT N${6 - entry.j}` : "not in JLPT"}`}
+      aria-label={`${kanji}, ${entry.kw}, ${entry.j ? `JLPT ${JLPT_LABELS[entry.j]}` : "not in JLPT"}, on ${entry.on || "none"}, kun ${entry.kun || "none"}`}
       onMouseEnter={(e) => onHover(kanji, e.currentTarget)}
       onMouseLeave={onLeave}
       onFocus={(e) => onHover(kanji, e.currentTarget)}
       onBlur={onLeave}
       onClick={() => onOpen(kanji)}
       className={cn(
-        "jp group relative flex aspect-square select-none flex-col items-center justify-center overflow-hidden rounded-xl border-4 transition-all duration-150",
-        "hover:z-10 hover:scale-[1.12] hover:shadow-lg hover:shadow-black/20 focus-visible:outline-none",
+        "jp group relative flex aspect-square select-none flex-col items-center justify-center overflow-hidden rounded-xl border-[3px] transition-all duration-150",
+        "hover:z-10 hover:scale-[1.1] hover:shadow-lg hover:shadow-black/20 focus-visible:outline-none",
         border
       )}
-      style={{ backgroundColor: FREQ_BG[category], color: FREQ_TEXT[category] }}
+      style={{
+        backgroundColor:
+          borderMode === "jlpt" ? JLPT_BG[entry.j] : FREQ_BG[category],
+        // Level tints are light (16% wash over card) — dark text in JLPT
+        // mode; the strong heat fill in grade/mastery modes keeps its own
+        // readable text color (white once the fill is near-solid).
+        color: borderMode === "jlpt" ? "var(--foreground)" : FREQ_TEXT[category],
+      }}
     >
-      <span className="text-[min(4.2vw,2rem)] leading-none md:text-[1.7rem]">
-        {kanji}
-      </span>
+      {/* Solid JLPT badge in the corner */}
+      {borderMode === "jlpt" && jlptLabel && (
+        <span
+          className={cn(
+            "absolute left-1 top-1 rounded px-1 py-px text-[9px] font-bold leading-tight",
+            JLPT_CHIP[entry.j]
+          )}
+        >
+          {jlptLabel}
+        </span>
+      )}
+
+      <span className="relative text-[2.1rem] leading-none">{kanji}</span>
+
+      {/* On / kun yomi readings inside the box */}
+      {(on || kun) && (
+        <span className="relative mt-1 flex w-full flex-col gap-px px-1">
+          {on && (
+            <span className="flex items-baseline gap-1 text-center">
+              <span className="shrink-0 text-[7px] font-bold uppercase tracking-wider opacity-50">
+                on
+              </span>
+              <span className="truncate text-[10px] leading-tight opacity-90">{on}</span>
+            </span>
+          )}
+          {kun && (
+            <span className="flex items-baseline gap-1 text-center">
+              <span className="shrink-0 text-[7px] font-bold uppercase tracking-wider opacity-50">
+                kun
+              </span>
+              <span className="truncate text-[10px] leading-tight opacity-90">{kun}</span>
+            </span>
+          )}
+        </span>
+      )}
+
       {showKeyword && (
-        <span className="w-full truncate px-0.5 pt-0.5 text-center text-[9px] font-semibold leading-tight opacity-80">
+        <span className="relative w-full truncate px-1 pt-0.5 text-center text-[9px] font-semibold leading-tight opacity-80">
           {entry.kw}
         </span>
       )}
