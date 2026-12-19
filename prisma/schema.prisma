@@ -31,3 +31,20 @@ model UserProgress {
 
   @@unique([userId, key, itemId])
 }
+
+// One JLPT practice-test attempt (graded server-side, report shown at the end)
+model JlptAttempt {
+  id          String   @id @default(cuid())
+  userId      String
+  level       String   // "N5" | "N4" | "N3" | "N2" | "N1"
+  paperNo     Int      // 1..10
+  totalScore  Float    // out of 180
+  passed      Boolean
+  sections    String   // JSON: [{ key, label, score, max, rawCorrect, rawTotal, minMarks, minOk }]
+  subscores   String   // JSON: { vocab: {correct,total}, grammar: {...}, kanji: {...}, reading: {...}, listening: {...} }
+  details     String   // JSON: per-question review [{ id, section, chosen, correct, ok }]
+  timeUsedSec Int
+  createdAt   DateTime @default(now())
+
+  @@index([userId, level])
+}
