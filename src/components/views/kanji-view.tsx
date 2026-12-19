@@ -17,7 +17,7 @@ import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
 import { SectionHeader, EmptyState } from "../nikki/shared";
-import { KanjiDetail } from "./kanji-detail";
+import type { KanjiData } from "@/lib/types";
 import {
   loadKanjiWeb,
   type KanjiWebData,
@@ -35,7 +35,7 @@ import {
   type SortKey,
 } from "./kanji-heatmap/kanji-filter-dialog";
 import { KanjiLegend } from "./kanji-heatmap/kanji-legend";
-import { KanjiWebDetail } from "./kanji-heatmap/kanji-web-detail";
+import { KanjiDetailSheet } from "./kanji-heatmap/kanji-detail-sheet";
 
 type J = KanjiWebEntry["j"];
 const ALL_J: J[] = [5, 4, 3, 2, 1, 0];
@@ -66,7 +66,6 @@ function sortValue(
 
 export function KanjiView() {
   const selectedId = useNav((s) => s.selectedKanji);
-  const openKanji = useNav((s) => s.openKanji);
   const back = useNav((s) => s.back);
   const globalSearch = useNav((s) => s.search);
 
@@ -87,13 +86,16 @@ export function KanjiView() {
     };
   }, []);
 
-  // -- Nikki kanji index: char → { id, level } (first match wins) --
+  // -- Nikki kanji index: char → curated entry (first match wins) --
   const nikkiByChar = useMemo(() => {
-    const map = new Map<string, { id: string; mastery: "new" | "learning" | "mastered" }>();
+    const map = new Map<
+      string,
+      { data: KanjiData; mastery: "new" | "learning" | "mastered" }
+    >();
     for (const k of kanjiData) {
       if (!map.has(k.char)) {
         map.set(k.char, {
-          id: k.id,
+          data: k,
           mastery: mastery[k.id] ?? "new",
         });
       }
@@ -121,10 +123,12 @@ export function KanjiView() {
   const isTouch =
     typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches;
 
-  // -- web-only detail dialog --
-  const [webDetail, setWebDetail] = useState<{ kanji: string; entry: KanjiWebEntry } | null>(
-    null
-  );
+  // -- unified detail sheet (Nikki kanji + heatmap-only kanji) --
+  const [detail, setDetail] = useState<{
+    kanji: string;
+    nikki: KanjiData | null;
+    entry: KanjiWebEntry | null;
+  } | null>(null);
 
   const entries = useMemo(
     () => (data ? (Object.entries(data) as [string, KanjiWebEntry][]) : []),
@@ -196,13 +200,22 @@ export function KanjiView() {
   // -- tile interactions --
   const openTile = (kanji: string) => {
     setHover(null);
-    const nikki = nikkiByChar.get(kanji);
-    if (nikki) {
-      openKanji(nikki.id);
-    } else if (data) {
-      setWebDetail({ kanji, entry: data[kanji] });
-    }
+    const nikki = nikkiByChar.get(kanji) ?? null;
+    setDetail({
+      kanji,
+      nikki: nikki?.data ?? null,
+      entry: data ? data[kanji] ?? null : null,
+    });
   };
+
+  // A kanji opened from the global search (or another view) opens the sheet too.
+  useEffect(() => {
+    if (!selectedId || !data) return;
+    const k = kanjiData.find((x) => x.id === selectedId);
+    if (k) {
+      setDetail({ kanji: k.char, nikki: k, entry: data[k.char] ?? null });
+    }
+  }, [selectedId, data]);
 
   const handleHover = (kanji: string, el: HTMLElement) => {
     if (isTouch || !data) return;
@@ -227,19 +240,6 @@ export function KanjiView() {
     },
     []
   );
-
-  // -- existing detail view (Nikki kanji) --
-  const selected = selectedId ? kanjiData.find((k) => k.id === selectedId) : null;
-  if (selected) {
-    return (
-      <div>
-        <Button variant="ghost" size="sm" onClick={back} className="mb-3 hidden lg:inline-flex">
-          Back to heatmap
-        </Button>
-        <KanjiDetail kanji={selected} onClose={back} />
-      </div>
-    );
-  }
 
   // -- loading / error --
   if (loadError) {
@@ -403,16 +403,20 @@ export function KanjiView() {
         }}
       />
 
-      {/* Detail for kanji outside Nikki's curated set */}
-      {webDetail && (
-        <KanjiWebDetail
-          kanji={webDetail.kanji}
-          entry={webDetail.entry}
-          source={freqSource}
-          open
-          onOpenChange={(v) => !v && setWebDetail(null)}
-        />
-      )}
+      {/* Unified kanji detail sheet (kanji-heatmap drawer design) */}
+      <KanjiDetailSheet
+        open={detail !== null}
+        onOpenChange={(v) => {
+          if (!v) {
+            setDetail(null);
+            if (selectedId) back();
+          }
+        }}
+        kanji={detail?.kanji ?? ""}
+        nikki={detail?.nikki ?? null}
+        entry={detail?.entry ?? null}
+        source={freqSource}
+      />
     </div>
   );
 }
