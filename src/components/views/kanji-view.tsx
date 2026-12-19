@@ -8,10 +8,12 @@ import {
   SlidersHorizontal,
   Loader2,
   AlertTriangle,
+  LayoutGrid,
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
 import { kanjiData } from "@/lib/data/kanji";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
@@ -24,6 +26,9 @@ import {
   type KanjiWebEntry,
   type FreqSourceId,
   freqRank,
+  JLPT_CHIP,
+  JLPT_DOT,
+  JLPT_LABELS,
 } from "@/lib/kanji-web/kanji-web";
 import {
   KanjiTile,
@@ -39,6 +44,8 @@ import { KanjiDetailSheet } from "./kanji-heatmap/kanji-detail-sheet";
 
 type J = KanjiWebEntry["j"];
 const ALL_J: J[] = [5, 4, 3, 2, 1, 0];
+/** Shortcut chip order: easiest level first. */
+const LEVEL_CHIPS: J[] = [5, 4, 3, 2, 1];
 
 const FULL_STROKES: [number, number] = [1, 30];
 const FULL_FREQ: [number, number] = [1, 2500];
@@ -197,6 +204,24 @@ export function KanjiView() {
     });
   }, [filtered, sortPrimary, sortSecondary, freqSource]);
 
+  // -- kanji count per JLPT level (for the shortcut chips) --
+  const levelCounts = useMemo(() => {
+    const c: Record<J, number> = { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0, 0: 0 };
+    for (const [, e] of entries) c[e.j]++;
+    return c;
+  }, [entries]);
+
+  const activeLevel: J | "all" | null =
+    jlptSet.size === ALL_J.length
+      ? "all"
+      : jlptSet.size === 1
+        ? ([...jlptSet][0] as J)
+        : null;
+
+  const setLevelFilter = (j: J | "all") => {
+    setJlptSet(j === "all" ? new Set(ALL_J) : new Set([j]));
+  };
+
   // -- tile interactions --
   const openTile = (kanji: string) => {
     setHover(null);
@@ -275,7 +300,7 @@ export function KanjiView() {
         title="Kanji"
         jp="漢字"
         icon={Languages}
-        description="A heatmap of 2,426 kanji. Background = how common the kanji is, border = JLPT level. Hover for a quick card, click to study."
+        description="A heatmap of 2,426 kanji. Big tiles show the on/kun readings — color means JLPT level (blue N5, green N4, yellow N3, orange N2, red N1) and background = how common the kanji is. Hover for a quick card, click to study."
         action={
           <div className="flex items-center gap-2">
             <KanjiLegend
@@ -318,6 +343,54 @@ export function KanjiView() {
         )}
       </div>
 
+      {/* Level shortcut buttons */}
+      <div
+        className="mb-3 flex flex-wrap items-center gap-1.5"
+        role="group"
+        aria-label="Quick filter by JLPT level"
+      >
+        <span className="mr-1 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+          Level
+        </span>
+        <button
+          type="button"
+          onClick={() => setLevelFilter("all")}
+          aria-pressed={activeLevel === "all"}
+          className={cn(
+            "inline-flex items-center gap-1.5 rounded-full border-2 px-3 py-1.5 text-xs font-bold transition-all",
+            activeLevel === "all"
+              ? "border-primary bg-primary text-primary-foreground shadow-sm"
+              : "border-border bg-card text-muted-foreground hover:bg-muted hover:text-foreground"
+          )}
+        >
+          <LayoutGrid className="h-3 w-3" aria-hidden />
+          All
+        </button>
+        {LEVEL_CHIPS.map((j) => {
+          const active = activeLevel === j;
+          return (
+            <button
+              key={j}
+              type="button"
+              onClick={() => setLevelFilter(j)}
+              aria-pressed={active}
+              className={cn(
+                "inline-flex items-center gap-1.5 rounded-full border-2 px-3 py-1.5 text-xs font-bold tabular-nums transition-all",
+                active
+                  ? cn(JLPT_CHIP[j], "border-transparent shadow-sm")
+                  : "border-border bg-card text-foreground/80 hover:bg-muted"
+              )}
+            >
+              <span className={cn("h-2.5 w-2.5 rounded-full", JLPT_DOT[j])} aria-hidden />
+              {JLPT_LABELS[j]}
+              <span className="text-[10px] font-semibold opacity-60">
+                {levelCounts[j].toLocaleString()}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
       {/* Heatmap grid */}
       {sorted.length === 0 ? (
         <EmptyState
@@ -327,8 +400,8 @@ export function KanjiView() {
         />
       ) : (
         <div
-          className="grid gap-1.5"
-          style={{ gridTemplateColumns: "repeat(auto-fill, minmax(58px, 1fr))" }}
+          className="grid gap-2"
+          style={{ gridTemplateColumns: "repeat(auto-fill, minmax(92px, 1fr))" }}
         >
           {sorted.map(([kanji, entry]) => (
             <KanjiTile
