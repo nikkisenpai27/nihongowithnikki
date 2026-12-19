@@ -1,0 +1,354 @@
+[
+  {
+    "id": "n4-g001",
+    "kind": "particle",
+    "prompt": "毎晩、寝る前に本＿＿読みます。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["が", "を", "に", "で"],
+    "answer": 1,
+    "explanation": "を marks the direct object of the verb: 本を読みます (read a book)."
+  },
+  {
+    "id": "n4-g002",
+    "kind": "particle",
+    "prompt": "これは私＿＿作ったケーキです。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["が", "を", "に", "で"],
+    "answer": 0,
+    "explanation": "In a relative clause the subject is marked with が: 私が作ったケーキ (the cake I made)."
+  },
+  {
+    "id": "n4-g003",
+    "kind": "particle",
+    "prompt": "先生、この漢字の読み方＿＿教えてください。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["に", "が", "で", "を"],
+    "answer": 3,
+    "explanation": "を marks what is being taught: 読み方を教えてください (please teach me the reading)."
+  },
+  {
+    "id": "n4-g004",
+    "kind": "particle",
+    "prompt": "病気の人＿＿差し入れを持って行きました。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["を", "が", "に", "と"],
+    "answer": 2,
+    "explanation": "に marks the recipient: 病気の人に (to the sick person)."
+  },
+  {
+    "id": "n4-g005",
+    "kind": "particle",
+    "prompt": "音楽＿＿聞きながら、勉強しています。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["が", "で", "を", "に"],
+    "answer": 2,
+    "explanation": "を marks the object of 聞く: 音楽を聞きながら (while listening to music)."
+  },
+  {
+    "id": "n4-g006",
+    "kind": "particle",
+    "prompt": "来週のパーティー、誰＿＿来ますか。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["を", "に", "は", "が"],
+    "answer": 3,
+    "explanation": "With question words like 誰 as the subject, が is used: 誰が来ますか."
+  },
+  {
+    "id": "n4-g007",
+    "kind": "particle",
+    "prompt": "今月から日本語の勉強＿＿始めました。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["に", "を", "が", "で"],
+    "answer": 1,
+    "explanation": "を marks the object of 始める: 勉強を始めました (started studying)."
+  },
+  {
+    "id": "n4-g008",
+    "kind": "particle",
+    "prompt": "兄は私＿＿宿題を手伝ってくれました。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["に", "を", "が", "で"],
+    "answer": 0,
+    "explanation": "With てくれる, the person helped is marked with に: 私に手伝ってくれました."
+  },
+  {
+    "id": "n4-g009",
+    "kind": "particle",
+    "prompt": "教室＿＿出るとき、電気を消してください。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["を", "に", "で", "が"],
+    "answer": 0,
+    "explanation": "Verbs of leaving take を for the place left behind: 教室を出る (leave the classroom)."
+  },
+  {
+    "id": "n4-g010",
+    "kind": "particle",
+    "prompt": "この道＿＿まっすぐ行くと、駅があります。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["に", "で", "を", "へ"],
+    "answer": 2,
+    "explanation": "を marks the route of movement: 道をまっすぐ行く (go straight along the road)."
+  },
+  {
+    "id": "n4-g011",
+    "kind": "particle",
+    "prompt": "風邪＿＿ひいたので、学校を休みました。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["が", "に", "で", "を"],
+    "answer": 3,
+    "explanation": "風邪をひく is a fixed expression meaning 'to catch a cold'."
+  },
+  {
+    "id": "n4-g012",
+    "kind": "particle",
+    "prompt": "友だち＿＿いっしょに映画を見に行きました。",
+    "subPrompt": "Choose the particle that fits the blank",
+    "options": ["を", "と", "が", "に"],
+    "answer": 1,
+    "explanation": "と marks the person you do something together with: 友だちといっしょに."
+  },
+  {
+    "id": "n4-g013",
+    "kind": "form",
+    "prompt": "時間があれ＿＿、もう一度見たいです。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["れば", "ので", "たら", "ば"],
+    "answer": 3,
+    "explanation": "The ba-form of ある is あれば, so after あれ you add ば: 時間があれば (if there is time)."
+  },
+  {
+    "id": "n4-g014",
+    "kind": "form",
+    "prompt": "いくら薬を飲ん＿＿、風邪が治りません。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["も", "でも", "は", "が"],
+    "answer": 1,
+    "explanation": "いくら〜ても means 'no matter how much you do': 飲む → 飲んでも."
+  },
+  {
+    "id": "n4-g015",
+    "kind": "form",
+    "prompt": "妹は音楽を聞き＿＿勉強しています。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["たら", "ように", "ながら", "そうに"],
+    "answer": 2,
+    "explanation": "ながら attaches to the verb stem: 聞きながら = 'while listening'."
+  },
+  {
+    "id": "n4-g016",
+    "kind": "form",
+    "prompt": "この漢字は難しくて、読み＿＿です。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["にくい", "やすい", "たい", "がたい"],
+    "answer": 0,
+    "explanation": "stem + にくい means 'hard to do'. Since the kanji is difficult, it is 読みにくい (hard to read)."
+  },
+  {
+    "id": "n4-g017",
+    "kind": "form",
+    "prompt": "忘れ物をしない＿＿、前の晩にかばんを用意します。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["ことに", "ように", "そうに", "みたいに"],
+    "answer": 1,
+    "explanation": "〜ないように (する) expresses trying to make sure something does not happen."
+  },
+  {
+    "id": "n4-g018",
+    "kind": "form",
+    "prompt": "疲れたので、部長は社員を＿＿。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["帰られました", "帰りました", "帰わせました", "帰らせました"],
+    "answer": 3,
+    "explanation": "Causative: the manager makes the employees go home. 帰る → 帰らせる → 帰らせました."
+  },
+  {
+    "id": "n4-g019",
+    "kind": "form",
+    "prompt": "妹は先生にほめ＿＿、うれしかったです。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["られて", "させて", "られても", "られては"],
+    "answer": 0,
+    "explanation": "Passive られて: ほめられて、うれしかったです (she was happy to be praised)."
+  },
+  {
+    "id": "n4-g020",
+    "kind": "form",
+    "prompt": "練習して、泳げる＿＿になりました。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["はず", "ため", "よう", "そう"],
+    "answer": 2,
+    "explanation": "potential form + ようになりました means 'came to be able to do'."
+  },
+  {
+    "id": "n4-g021",
+    "kind": "form",
+    "prompt": "出かける前に、電気を消して＿＿ね。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["しまって", "いって", "おいて", "あって"],
+    "answer": 2,
+    "explanation": "〜ておく means to do something in advance as preparation: 消しておいてね."
+  },
+  {
+    "id": "n4-g022",
+    "kind": "form",
+    "prompt": "悪いことをして、先生にしかられて＿＿。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["しまいました", "あげました", "くれました", "ありました"],
+    "answer": 0,
+    "explanation": "〜てしまう here expresses regret about something that happened: しかられてしまいました."
+  },
+  {
+    "id": "n4-g023",
+    "kind": "form",
+    "prompt": "わからないときは、先生に聞いて＿＿。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["みでください", "みてください", "みたいです", "みてます"],
+    "answer": 1,
+    "explanation": "〜てみる means 'to try doing': 聞いてみてください (try asking the teacher)."
+  },
+  {
+    "id": "n4-g024",
+    "kind": "form",
+    "prompt": "健康の＿＿、毎朝ジョギングをしています。",
+    "subPrompt": "Choose the correct form or pattern to complete the sentence",
+    "options": ["ように", "そうに", "ながら", "ために"],
+    "answer": 3,
+    "explanation": "名詞 + のために means 'for the sake of': 健康のために (for health)."
+  },
+  {
+    "id": "n4-g025",
+    "kind": "order",
+    "prompt": "姉は ＿ ＿ ＿ リビングで テレビを ✽。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["見ました", "夕ごはんを", "食べて", "から"],
+    "answer": 0,
+    "explanation": "The sentence is 姉は夕ごはんを食べてからリビングでテレビを見ました。見ました (watched) is the final verb and only fits the ✽ slot."
+  },
+  {
+    "id": "n4-g026",
+    "kind": "order",
+    "prompt": "妹は 動物園で ＿ ✽ ＿ ＿。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["パンダを", "見て", "写真を", "撮りました"],
+    "answer": 1,
+    "explanation": "The sentence is 妹は動物園でパンダを見て写真を撮りました。The て-form 見て connects seeing the pandas with taking photos."
+  },
+  {
+    "id": "n4-g027",
+    "kind": "order",
+    "prompt": "駅に ＿ 友だちが ＿ ✽ ＿ 予定です。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["着いたら", "迎えに", "来て", "くれる"],
+    "answer": 3,
+    "explanation": "The sentence is 駅に着いたら友だちが迎えに来てくれる予定です。来て + くれる (come and do for me) fits the ✽ slot."
+  },
+  {
+    "id": "n4-g028",
+    "kind": "order",
+    "prompt": "私は ＿ ✽ ＿ ＿ します。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["テニスを", "して", "から", "宿題を"],
+    "answer": 1,
+    "explanation": "The sentence is 私はテニスをしてから宿題をします。The て-form して plus から means 'after playing tennis'."
+  },
+  {
+    "id": "n4-g029",
+    "kind": "order",
+    "prompt": "週末は 家族と ✽ ＿ ＿ ＿ 行きます。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["公園へ", "散歩を", "しに", "近くの"],
+    "answer": 3,
+    "explanation": "The sentence is 週末は家族と近くの公園へ散歩をしに行きます。Only the adjective 近くの can modify 公園 at the ✽ slot."
+  },
+  {
+    "id": "n4-g030",
+    "kind": "order",
+    "prompt": "＿ 中に ＿ ✽ ＿ 。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["かばんの", "教科書と", "辞書が", "入っています"],
+    "answer": 2,
+    "explanation": "The sentence is かばんの中に教科書と辞書が入っています。Only the subject marker 辞書が fits right before the verb 入っています."
+  },
+  {
+    "id": "n4-g031",
+    "kind": "order",
+    "prompt": "＿ ＿ ときは ＿ ✽ 連絡して ください。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["忘れ物を", "した", "担任の", "先生に"],
+    "answer": 0,
+    "explanation": "The sentence is 忘れ物をしたときは担任の先生に連絡してください。先生に (to the teacher) marks who to contact."
+  },
+  {
+    "id": "n4-g032",
+    "kind": "order",
+    "prompt": "この 店は ＿ ＿ ＿ ✽ いいです。",
+    "subPrompt": "Choose the fragment that fits the ✽ position",
+    "options": ["値段が", "サービスも", "安い", "し"],
+    "answer": 1,
+    "explanation": "The sentence is この店は値段が安いし、サービスもいいです。サービスも (the service, too) parallels the earlier し."
+  },
+  {
+    "id": "n4-g033",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["日本へ来るから、三年たちました。", "日本へ来てから、三年たちました。", "日本へ来て、三年をたちました。", "日本へ来たので、三年にたちました。"],
+    "answer": 1,
+    "explanation": "〜てから means 'since doing'. Also 経つ (time passes) takes が/zero particle, not を: 来てから、三年たちました."
+  },
+  {
+    "id": "n4-g034",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["この漢字は読むにくいです。", "この漢字は読みにくいなです。", "この漢字は読みにくいです。", "この漢字は読む難しいです。"],
+    "answer": 2,
+    "explanation": "stem + にくい forms an adjective: 読み + にくい = 読みにくい (hard to read)."
+  },
+  {
+    "id": "n4-g035",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["母は私に手紙を書わせました。", "母は私が手紙を書かせました。", "母は私に手紙を書かさりました。", "母は私に手紙を書かせました。"],
+    "answer": 3,
+    "explanation": "Causative of 書く is 書かせる: 母は私に手紙を書かせました (Mother made me write a letter). The causee is marked with に."
+  },
+  {
+    "id": "n4-g036",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["電気を消しておきました。", "電気を消しおきました。", "電気をお消しました。", "電気を消しておいきました。"],
+    "answer": 0,
+    "explanation": "〜ておく is used after the て-form: 消しておきました (turned it off in advance)."
+  },
+  {
+    "id": "n4-g037",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["雨が降ってもに、試合は行われます。", "雨が降っても、試合を行われます。", "雨が降っても、試合は行われます。", "雨が降るでも、試合は行われます。"],
+    "answer": 2,
+    "explanation": "〜ても = 'even if'. 雨が降っても、試合は行われます (even if it rains, the game will be held)."
+  },
+  {
+    "id": "n4-g038",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["日本語が話せるようになりました。", "日本語が話せることにしました。", "日本語が話せるようにいました。", "日本語が話せるようでしました。"],
+    "answer": 0,
+    "explanation": "potential + ようになりました means 'came to be able to speak Japanese'."
+  },
+  {
+    "id": "n4-g039",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["この本は子供でも読めります。", "この本は子供でも読むことができです。", "この本は子供でも読んできます。", "この本は子供でも読めます。"],
+    "answer": 3,
+    "explanation": "The potential form of 読む is 読める: 読めます (can read). 読めります has a wrong conjugation."
+  },
+  {
+    "id": "n4-g040",
+    "kind": "sentence",
+    "prompt": "Which sentence is grammatically correct?",
+    "options": ["カメラを持って行くこと忘れました。", "カメラを持って行くのを忘れました。", "カメラを持って行くのが忘れました。", "カメラを持って行くので忘れました。"],
+    "answer": 1,
+    "explanation": "忘れる is transitive, so the nominalized clause takes を: 〜のを忘れました (forgot to take the camera)."
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "n4-k001",
+    "kind": "reading",
+    "prompt": "駅の前で友だちを待ちました。",
+    "subPrompt": "How is the kanji word in 【駅】 read?",
+    "options": ["えき", "いき", "てき", "えい"],
+    "answer": 0,
+    "explanation": "駅 (station) is read えき."
+  },
+  {
+    "id": "n4-k002",
+    "kind": "reading",
+    "prompt": "京都の【旅館】に泊まりました。",
+    "subPrompt": "How is the kanji word in 【旅館】 read?",
+    "options": ["たびかん", "りょうかん", "りょかん", "りょくかん"],
+    "answer": 2,
+    "explanation": "旅館 (Japanese-style inn) is read りょかん, with the small ょ."
+  },
+  {
+    "id": "n4-k003",
+    "kind": "reading",
+    "prompt": "【郵便局】で手紙を出しました。",
+    "subPrompt": "How is the kanji word in 【郵便局】 read?",
+    "options": ["ゆうびんきよく", "ゆうびんきょく", "ゆうびんこう", "ゆうびんきょか"],
+    "answer": 1,
+    "explanation": "郵便局 (post office) is read ゆうびんきょく."
+  },
+  {
+    "id": "n4-k004",
+    "kind": "reading",
+    "prompt": "【銀行】でお金をおろしました。",
+    "subPrompt": "How is the kanji word in 【銀行】 read?",
+    "options": ["ぎんこ", "ぎんぎょう", "きんこう", "ぎんこう"],
+    "answer": 3,
+    "explanation": "銀行 (bank) is read ぎんこう."
+  },
+  {
+    "id": "n4-k005",
+    "kind": "reading",
+    "prompt": "【野菜】をたくさん食べるようにしています。",
+    "subPrompt": "How is the kanji word in 【野菜】 read?",
+    "options": ["のさい", "やぐさ", "やさく", "やさい"],
+    "answer": 3,
+    "explanation": "野菜 (vegetables) is read やさい."
+  },
+  {
+    "id": "n4-k006",
+    "kind": "reading",
+    "prompt": "【動物】園でパンダを見ました。",
+    "subPrompt": "How is the kanji word in 【動物】 read?",
+    "options": ["うごぶつ", "どうぶつ", "しんぶつ", "どうもつ"],
+    "answer": 1,
+    "explanation": "動物 (animal) is read どうぶつ."
+  },
+  {
+    "id": "n4-k007",
+    "kind": "reading",
+    "prompt": "質問の【答え】がわかりません。",
+    "subPrompt": "How is the kanji word in 【答え】 read?",
+    "options": ["こたえ", "こたる", "とたえ", "こたん"],
+    "answer": 0,
+    "explanation": "答え (answer) is read こたえ."
+  },
+  {
+    "id": "n4-k008",
+    "kind": "reading",
+    "prompt": "手を【洗う】てから、ごはんを食べます。",
+    "subPrompt": "How is the kanji word in 【洗う】 read?",
+    "options": ["ならう", "あらん", "あらう", "そうう"],
+    "answer": 2,
+    "explanation": "洗う (to wash) is read あらう."
+  },
+  {
+    "id": "n4-k009",
+    "kind": "reading",
+    "prompt": "父は会社で【働く】いています。",
+    "subPrompt": "How is the kanji word in 【働く】 read?",
+    "options": ["うごく", "はたらく", "はたぶく", "どうく"],
+    "answer": 1,
+    "explanation": "働く (to work) is read はたらく."
+  },
+  {
+    "id": "n4-k010",
+    "kind": "reading",
+    "prompt": "友だちに写真を【送る】りました。",
+    "subPrompt": "How is the kanji word in 【送る】 read?",
+    "options": ["おこる", "そうする", "おくろ", "おくる"],
+    "answer": 3,
+    "explanation": "送る (to send) is read おくる."
+  },
+  {
+    "id": "n4-k011",
+    "kind": "reading",
+    "prompt": "きのうの夜、空にきれいな【星】が見えました。",
+    "subPrompt": "How is the kanji word in 【星】 read?",
+    "options": ["ほし", "ほっし", "せい", "ほしん"],
+    "answer": 2,
+    "explanation": "星 (star) alone is read ほし. せい is only used inside compounds like 星座."
+  },
+  {
+    "id": "n4-k012",
+    "kind": "reading",
+    "prompt": "夏休みの計画を【考える】えています。",
+    "subPrompt": "How is the kanji word in 【考える】 read?",
+    "options": ["かんがえる", "かんがみる", "こうえる", "かためる"],
+    "answer": 0,
+    "explanation": "考える (to think / consider) is read かんがえる."
+  },
+  {
+    "id": "n4-k013",
+    "kind": "reading",
+    "prompt": "わからないことは、先生に【質問】してください。",
+    "subPrompt": "How is the kanji word in 【質問】 read?",
+    "options": ["しつぼん", "しちもん", "しつもん", "じつもん"],
+    "answer": 2,
+    "explanation": "質問 (question) is read しつもん."
+  },
+  {
+    "id": "n4-k014",
+    "kind": "reading",
+    "prompt": "温泉のあるホテルに【泊まる】まる予定です。",
+    "subPrompt": "How is the kanji word in 【泊まる】 read?",
+    "options": ["とまる", "とめる", "はかる", "たまる"],
+    "answer": 0,
+    "explanation": "泊まる (to stay overnight) is read とまる."
+  },
+  {
+    "id": "n4-k015",
+    "kind": "reading",
+    "prompt": "電車が【遅れる】れて、会社に遅刻しました。",
+    "subPrompt": "How is the kanji word in 【遅れる】 read?",
+    "options": ["おくれる", "おこる", "ちる", "こくれる"],
+    "answer": 3,
+    "explanation": "遅れる (to be late) is read おくれる."
+  },
+  {
+    "id": "n4-k016",
+    "kind": "orthography",
+    "prompt": "あしたは友だちと会う【よてい】です。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["余程", "予定", "世帯", "予談"],
+    "answer": 1,
+    "explanation": "よてい (plan / schedule) is written 予定."
+  },
+  {
+    "id": "n4-k017",
+    "kind": "orthography",
+    "prompt": "【やくそく】の時間に遅れてはいけません。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["訳足", "約束", "約足", "訳束"],
+    "answer": 1,
+    "explanation": "やくそく (promise) is written 約束."
+  },
+  {
+    "id": "n4-k018",
+    "kind": "orthography",
+    "prompt": "スキーの【けいけん】があります。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["径験", "経験", "経検", "兄験"],
+    "answer": 1,
+    "explanation": "けいけん (experience) is written 経験."
+  },
+  {
+    "id": "n4-k019",
+    "kind": "orthography",
+    "prompt": "9時に駅前に【しゅうごう】してください。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["拾合", "集会", "衆合", "集合"],
+    "answer": 3,
+    "explanation": "しゅうごう (gathering / assembly) is written 集合."
+  },
+  {
+    "id": "n4-k020",
+    "kind": "orthography",
+    "prompt": "予約した時間を【かくにん】してください。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["各任", "革認", "確認", "確任"],
+    "answer": 2,
+    "explanation": "かくにん (confirmation) is written 確認."
+  },
+  {
+    "id": "n4-k021",
+    "kind": "orthography",
+    "prompt": "先生が漢字の【せつめい】をしました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["設定", "説法", "折明", "説明"],
+    "answer": 3,
+    "explanation": "せつめい (explanation) is written 説明."
+  },
+  {
+    "id": "n4-k022",
+    "kind": "orthography",
+    "prompt": "遅刻した【りゆう】を先生に言いました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["理友", "理雄", "理由", "里友"],
+    "answer": 2,
+    "explanation": "りゆう (reason) is written 理由."
+  },
+  {
+    "id": "n4-k023",
+    "kind": "orthography",
+    "prompt": "きのう、大きい【じしん】がありました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["地震", "地振", "地身", "地真"],
+    "answer": 0,
+    "explanation": "じしん (earthquake) is written 地震."
+  },
+  {
+    "id": "n4-k024",
+    "kind": "orthography",
+    "prompt": "会議で自分の【いけん】を言いました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["衣見", "意見", "意検", "井見"],
+    "answer": 1,
+    "explanation": "いけん (opinion) is written 意見."
+  },
+  {
+    "id": "n4-k025",
+    "kind": "orthography",
+    "prompt": "この店の人はとても【しんせつ】です。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["新説", "信接", "親切", "進説"],
+    "answer": 2,
+    "explanation": "しんせつ (kind) is written 親切."
+  },
+  {
+    "id": "n4-k026",
+    "kind": "orthography",
+    "prompt": "父は会社ではたらいています。",
+    "subPrompt": "Choose the correct kanji word for the word in 【はたらく】",
+    "options": ["動く", "勤く", "働ぐ", "働く"],
+    "answer": 3,
+    "explanation": "はたらく (to work) is written 働く. 動く is read うごく, and 働ぐ has the wrong ending."
+  },
+  {
+    "id": "n4-k027",
+    "kind": "orthography",
+    "prompt": "時間を【たしかめる】てから、出かけます。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["確める", "確かめる", "確からめる", "確めかす"],
+    "answer": 1,
+    "explanation": "たしかめる (to make sure / check) is written 確かめる."
+  },
+  {
+    "id": "n4-k028",
+    "kind": "orthography",
+    "prompt": "パーティーの食べ物を【ようい】しました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["用意", "容意", "洋衣", "用胃"],
+    "answer": 0,
+    "explanation": "ようい (preparation) is written 用意."
+  },
+  {
+    "id": "n4-k029",
+    "kind": "orthography",
+    "prompt": "母の家事を【てつだう】いました。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["手転う", "手伝う", "手電う", "出伝う"],
+    "answer": 1,
+    "explanation": "てつだう (to help) is written 手伝う."
+  },
+  {
+    "id": "n4-k030",
+    "kind": "orthography",
+    "prompt": "あさ、公園へ【でかける】つもりです。",
+    "subPrompt": "Choose the correct kanji word for the word in 【 】",
+    "options": ["出かける", "出駆ける", "出かむる", "出ける"],
+    "answer": 0,
+    "explanation": "でかける (to go out) is written 出かける."
+  },
+  {
+    "id": "n4-k031",
+    "kind": "meaning",
+    "prompt": "約束",
+    "subPrompt": "What does this mean?",
+    "options": ["a plan", "a present", "a promise", "a mistake"],
+    "answer": 2,
+    "explanation": "約束 means 'a promise'."
+  },
+  {
+    "id": "n4-k032",
+    "kind": "meaning",
+    "prompt": "都合",
+    "subPrompt": "What does this mean?",
+    "options": ["an errand", "a promise", "a plan", "convenience of time or circumstances"],
+    "answer": 3,
+    "explanation": "都合 means convenience or circumstances, often whether a time is suitable."
+  },
+  {
+    "id": "n4-k033",
+    "kind": "meaning",
+    "prompt": "質問",
+    "subPrompt": "What does this mean?",
+    "options": ["a question", "a visit", "a problem", "an answer"],
+    "answer": 0,
+    "explanation": "質問 means 'a question'."
+  },
+  {
+    "id": "n4-k034",
+    "kind": "meaning",
+    "prompt": "形",
+    "subPrompt": "What does this mean?",
+    "options": ["a sound", "a color", "a taste", "a shape"],
+    "answer": 3,
+    "explanation": "形 means 'shape / form'."
+  },
+  {
+    "id": "n4-k035",
+    "kind": "meaning",
+    "prompt": "雲",
+    "subPrompt": "What does this mean?",
+    "options": ["rain", "a cloud", "a star", "wind"],
+    "answer": 1,
+    "explanation": "雲 means 'a cloud'."
+  },
+  {
+    "id": "n4-k036",
+    "kind": "meaning",
+    "prompt": "親切",
+    "subPrompt": "What does this mean?",
+    "options": ["a parent", "a relative", "kindness", "rudeness"],
+    "answer": 2,
+    "explanation": "親切 means 'kindness' or 'being kind'."
+  },
+  {
+    "id": "n4-k037",
+    "kind": "meaning",
+    "prompt": "立つ",
+    "subPrompt": "What does this mean?",
+    "options": ["to buy", "to sit", "to stand", "to walk"],
+    "answer": 2,
+    "explanation": "立つ means 'to stand'."
+  },
+  {
+    "id": "n4-k038",
+    "kind": "meaning",
+    "prompt": "待つ",
+    "subPrompt": "What does this mean?",
+    "options": ["to work", "to wait", "to stand", "to carry"],
+    "answer": 1,
+    "explanation": "待つ means 'to wait'."
+  },
+  {
+    "id": "n4-k039",
+    "kind": "meaning",
+    "prompt": "使う",
+    "subPrompt": "What does this mean?",
+    "options": ["to use", "to throw away", "to borrow", "to lend"],
+    "answer": 0,
+    "explanation": "使う means 'to use'."
+  },
+  {
+    "id": "n4-k040",
+    "kind": "meaning",
+    "prompt": "空",
+    "subPrompt": "What does this mean?",
+    "options": ["the ground", "a field", "a road", "the sky"],
+    "answer": 3,
+    "explanation": "空 means 'the sky'."
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "n4-l01",
+    "scene": "At the train station",
+    "script": "男：すみません、次の電車は何時に出ますか。\n女：3時20分です。でも、あの電車は各駅停車なので、少し遅いですよ。\n男：そうですか。急行は何時ですか。\n女：急行は3時50分です。あなたは急行のほうがいいですよ。\n男：わかりました。急行にします。",
+    "prompt": "男の人はどの電車に乗りますか。",
+    "options": ["3時50分の急行", "3時20分の各駅停車", "4時の各駅停車", "3時の特急"],
+    "answer": 0,
+    "explanation": "The man says 急行にします — he decides to take the 3:50 express."
+  },
+  {
+    "id": "n4-l02",
+    "scene": "At the train station",
+    "script": "女：すみません、この切符はどこで買えますか。\n男：あそこの自動販売機で買えますよ。どこまで行きますか。\n女：町田まで行きたいのですが。\n男：じゃ、720円のボタンを押してください。\n女：わかりました。ありがとうございます。",
+    "prompt": "女の人はいくらの切符を買いますか。",
+    "options": ["620円", "820円", "720円", "770円"],
+    "answer": 2,
+    "explanation": "The man tells her to press the 720-yen button for Machida."
+  },
+  {
+    "id": "n4-l03",
+    "scene": "At a restaurant",
+    "script": "店員：いらっしゃいませ。何名様ですか。\n女：3人です。窓のそばの席がいいのですが。\n店員：申しわけありません。窓のそばは、今、いっぱいです。20分ほどお待ちいただけますか。\n女：20分はちょっと…。別の席はありませんか。\n店員：では、入口の近くの席なら、すぐご用意できます。\n女：じゃ、そこをお願いします。",
+    "prompt": "女の人たちはどこに座りますか。",
+    "options": ["窓のそばの席", "入口の近くの席", "2階の席", "バーカウンターの席"],
+    "answer": 1,
+    "explanation": "The window seats are full, so the group takes seats near the entrance."
+  },
+  {
+    "id": "n4-l04",
+    "scene": "At a restaurant",
+    "script": "男：すみません、まだ注文していません。\n店員：はい、どうなさいますか。\n男：ラーメンを一つ、チャーハンを一つください。\n店員：かしこまりました。お飲み物は？\n男：ビールをお願いします。",
+    "prompt": "男の人は何を注文しましたか。",
+    "options": ["ラーメンとビール", "チャーハンとビール", "ラーメンだけ", "ラーメンとチャーハンとビール"],
+    "answer": 3,
+    "explanation": "He ordered one ramen, one fried rice, and a beer."
+  },
+  {
+    "id": "n4-l05",
+    "scene": "In class",
+    "script": "先生：皆さん、来週の遠足について説明します。バスは8時に学校の前を出ます。遅れないように、7時50分までに校門に集まってください。\n学生：先生、お弁当は持って行きますか。\n先生：はい、お弁当は各自で持ってきてください。水筒も忘れないように。\n学生：はい、わかりました。",
+    "prompt": "学生は何時にどこに集まりますか。",
+    "options": ["8時にバスの前", "8時50分に校門", "7時に教室", "7時50分までに校門"],
+    "answer": 3,
+    "explanation": "The teacher says to gather at the school gate by 7:50 so as not to miss the 8:00 bus."
+  },
+  {
+    "id": "n4-l06",
+    "scene": "In class",
+    "script": "先生：明日は図書館の見学に行きます。学校を出るのは9時です。動きやすい服と上ばきを持ってきてください。\n学生：先生、昼ごはんはどうしますか。\n先生：図書館の近くの公園で食べます。お弁当は学校で買うこともできますが、高いので、家から持ってきたほうがいいですよ。",
+    "prompt": "先生は学生に何を持ってくるようにと言っていますか。",
+    "options": ["上ばきと家から持ってきたお弁当", "学校で買うお弁当と水筒", "カメラと上ばき", "図書館カードと服"],
+    "answer": 0,
+    "explanation": "They must bring easy-to-move-in clothes, indoor shoes, and a homemade lunch."
+  },
+  {
+    "id": "n4-l07",
+    "scene": "Talking about travel plans",
+    "script": "男：夏休み、どこかへ旅行に行く？\n女：うん、京都へ行こうと思っているの。2泊3日でね。\n男：いいね。飛行機とホテル、もう予約した？\n女：まだなの。今度の日曜日にインターネットで予約するつもり。\n男：じゃ、僕も調べてみるよ。いっしょに行けるといいね。",
+    "prompt": "女の人はいつ何を予約するつもりですか。",
+    "options": ["今日、飛行機", "来週、ホテルだけ", "日曜日、ホテルと飛行機", "日曜日、お土産"],
+    "answer": 2,
+    "explanation": "She plans to book the hotel and flight on the internet this Sunday."
+  },
+  {
+    "id": "n4-l08",
+    "scene": "Talking about travel plans",
+    "script": "女：北海道の旅行、どうする？電車で行く？飛行機？\n男：飛行機のほうが早いけど、高いんだよね。\n女：そうね。でも、バスだと10時間以上かかるわよ。\n男：うーん。お金は足りないけど、時間はあるから、電車で行こうかな。",
+    "prompt": "男の人はどうやって行きますか。",
+    "options": ["飛行機で行く", "電車で行く", "バスで行く", "行かない"],
+    "answer": 1,
+    "explanation": "He has time but not much money, so he decides to go by train."
+  },
+  {
+    "id": "n4-l09",
+    "scene": "At the doctor",
+    "script": "女：どうしましたか。\n男：きのうから、お腹が痛くて、熱もあるんです。\n女：ちょっと口を開けてください。…のどは赤くないですね。何か悪いものを食べましたか。\n男：きのう、安い寿司をたくさん食べました。\n女：じゃ、それが原因かもしれません。薬を出しますから、今日は早く寝てください。",
+    "prompt": "男の人はどうしたらいいと言われていますか。",
+    "options": ["今日も仕事に行く", "薬を飲んで早く寝る", "もう一度寿司を食べる", "すぐ手術する"],
+    "answer": 1,
+    "explanation": "The doctor will give him medicine and tells him to go to bed early today."
+  },
+  {
+    "id": "n4-l10",
+    "scene": "At the doctor",
+    "script": "女：どうしましたか。\n男：足首をひねってしまったんです。歩くと痛いんです。\n女：じゃ、レントゲンを撮りましょう。骨が折れていないといいですね。\n男：はい、お願いします。\n女：しばらく運動はやめて、ゆっくり休んでくださいね。",
+    "prompt": "男の人は足首をどうしましたか。",
+    "options": ["折った", "切った", "打った", "ひねった"],
+    "answer": 3,
+    "explanation": "He says he twisted his ankle: 足首をひねってしまった."
+  },
+  {
+    "id": "n4-l11",
+    "scene": "Apartment hunting",
+    "script": "男：いい部屋を見つけたんですけど、駅から遠いんです。\n女：駅から歩いて何分ぐらいですか。\n男：バスで15分ぐらいです。でも、家賃が3万円安いんですよ。\n女：じゃ、安さのほうが大事なら、その部屋にしたら？\n男：そうですね。自転車を買って、通うことにします。",
+    "prompt": "男の人はこれからどうしますか。",
+    "options": ["遠い部屋を借りて自転車で通う", "近くの高い部屋を借りる", "歩いて遠い部屋に通う", "部屋を探し続ける"],
+    "answer": 0,
+    "explanation": "He will rent the cheaper room farther from the station and commute by bicycle."
+  },
+  {
+    "id": "n4-l12",
+    "scene": "Apartment hunting",
+    "script": "女：先生、このアパート、日当たりはどうですか。\n男：南向きだから、日当たりはいいですよ。でも、駅から遠いです。\n女：駅から何分ぐらいですか。\n男：歩いて25分ぐらいかかります。\n女：それはちょっと遅いですね。もう少し駅に近い部屋を見たいです。",
+    "prompt": "女の人はこの部屋についてどう思っていますか。",
+    "options": ["日当たりが悪いと思う", "家賃が高いと思う", "駅から遠いと思う", "駅に近いと思う"],
+    "answer": 2,
+    "explanation": "The woman says 25 minutes on foot is too far and wants to see rooms closer to the station."
+  },
+  {
+    "id": "n4-l13",
+    "scene": "Phone reservation",
+    "script": "男：はい、青山ホテルでございます。\n女：あの、今週の土曜日、一泊したいのですが、部屋はありますか。\n男：土曜日は満室です。日曜日なら空いていますが。\n女：じゃ、日曜日にお願いします。ツインの部屋をお願いします。\n男：かしこまりました。お名前をお願いいたします。",
+    "prompt": "女の人はいつ泊まりますか。",
+    "options": ["土曜日", "月曜日", "日曜日", "火曜日"],
+    "answer": 2,
+    "explanation": "Saturday is fully booked, so she books Sunday instead."
+  },
+  {
+    "id": "n4-l14",
+    "scene": "Phone reservation",
+    "script": "男：もしもし、レストラン桜です。\n女：金曜日の夜7時に、5人の席を予約したいのですが。\n男：金曜日の7時ですね。申しわけありませんが、7時はいっぱいです。8時なら、まだ空いています。\n女：じゃ、8時でお願いします。",
+    "prompt": "女の人は何時の予約をしましたか。",
+    "options": ["7時", "8時", "9時", "6時"],
+    "answer": 1,
+    "explanation": "7 p.m. was full, so the reservation was made for 8 p.m."
+  },
+  {
+    "id": "n4-l15",
+    "scene": "Asking a favor at work",
+    "script": "男：田中さん、悪いけど、この書類、コピーしておいてもらえる？急いでいるんだ。\n女：今、お客さんが来る準備をしているんですが…。1時まで待ってもらえますか。\n男：1時？それならなんとかなるよ。お願いします。\n女：はい、1時に持っていきますね。",
+    "prompt": "女の人はいつコピーした書類を持っていきますか。",
+    "options": ["今すぐ", "明日", "コピーしないで、断る", "1時に"],
+    "answer": 3,
+    "explanation": "She is busy until 1:00, so she will bring the copies at 1:00."
+  },
+  {
+    "id": "n4-l16",
+    "scene": "Asking a favor",
+    "script": "女：李さん、すみませんが、この荷物、あちらの部屋に運んでいただけませんか。\n男：はい、わかりました。持っていきますね。\n女：ありがとう。後で、お茶を用意しますね。",
+    "prompt": "女の人は男の人に何をお願いしましたか。",
+    "options": ["荷物を運ぶこと", "お茶を買うこと", "部屋を掃除すること", "電話をすること"],
+    "answer": 0,
+    "explanation": "She asked him to carry the luggage to the other room."
+  },
+  {
+    "id": "n4-l17",
+    "scene": "Giving directions",
+    "script": "女：すみません、郵便局へ行きたいのですが、どこですか。\n男：この道をまっすぐ行って、2つ目の信号を右に曲がってください。郵便局はその角にありますよ。\n女：右ですね。わかりました。ありがとうございます。\n男：歩いて5分ぐらいですから、近いですよ。",
+    "prompt": "郵便局へはどう行けばいいですか。",
+    "options": ["この道をまっすぐ行って、2つ目の信号を右に曲がる", "2つ目の信号を左に曲がる", "1つ目の信号を左に曲がる", "駅まで戻る"],
+    "answer": 0,
+    "explanation": "Go straight and turn right at the second traffic light; the post office is on that corner."
+  },
+  {
+    "id": "n4-l18",
+    "scene": "Giving directions",
+    "script": "男：すみません、美術館はここから遠いですか。\n女：美術館ですか。歩くと20分ぐらいかかります。バスに乗ったほうが早いですよ。\n男：バスはどこで乗れますか。\n女：駅の前のバス停から、12番のバスに乗ってください。美術館前で降りてください。",
+    "prompt": "男の人はどうやって美術館へ行けばいいですか。",
+    "options": ["歩いて行く", "2番のバスに乗る", "タクシーに乗る", "12番のバスに乗る"],
+    "answer": 3,
+    "explanation": "He should take bus number 12 from in front of the station and get off at Bijutsukan-mae."
+  },
+  {
+    "id": "n4-l19",
+    "scene": "Returning goods at a shop",
+    "script": "女：すみません、この靴を返したいのですが。サイズが小さくて。\n男：申しわけありません。レシートはお持ちですか。\n女：はい、これです。\n男：かしこまりました。ただいまお返ししますので、少しお待ちください。",
+    "prompt": "女の人はどうして靴を返しますか。",
+    "options": ["こわれたから", "サイズが合わないから", "色が気に入らないから", "高すぎるから"],
+    "answer": 1,
+    "explanation": "The shoes are too small, so she wants to return them."
+  },
+  {
+    "id": "n4-l20",
+    "scene": "Returning goods at a shop",
+    "script": "男：すみません、このカメラ、動かないんですが、交換できますか。\n女：かしこまりました。レシートはお持ちですか。\n男：持っていません。妹に買ってもらったので…。\n女：レシートがないと、交換できません。妹さんにレシートを探してもらって、また来てください。",
+    "prompt": "男の人はこれから何をしなければなりませんか。",
+    "options": ["カメラを修理に出す", "新しいカメラを買う", "レシートを探してまた来る", "妹にカメラを返す"],
+    "answer": 2,
+    "explanation": "Without the receipt it cannot be exchanged, so he must find it and come back."
+  },
+  {
+    "id": "n4-l21",
+    "scene": "Planning a weekend hike",
+    "script": "男：今度の日曜日、山へ行くんだけど、いっしょにどう？\n女：いいですね。何時にどこで会いますか。\n男：朝7時に駅前に集合しましょう。山までは電車で1時間ぐらいです。\n女：わかりました。お弁当は各自で持ってきてくださいね。",
+    "prompt": "男の人と女の人は日曜日に何をしますか。",
+    "options": ["海へ泳ぎに行く", "神社だけで過ごす", "山へ行く", "家で勉強する"],
+    "answer": 2,
+    "explanation": "They will go hiking in the mountains on Sunday, meeting at the station at 7 a.m."
+  },
+  {
+    "id": "n4-l22",
+    "scene": "Planning a weekend hike",
+    "script": "女：日曜日の山登り、雨が降ったらどうしますか。\n男：小雨なら行くけど、大雨なら中止にしよう。\n女：そうですね。あさ、天気を見てから決めましょう。\n男：じゃ、日曜日の朝、電話で連絡します。",
+    "prompt": "いつ天気を見て決めますか。",
+    "options": ["日曜日の朝", "土曜日の夜", "土曜日の朝", "日曜日の夜"],
+    "answer": 0,
+    "explanation": "They will check the weather on Sunday morning and then decide."
+  },
+  {
+    "id": "n4-l23",
+    "scene": "At the library",
+    "script": "男：すみません、この本、2週間借りたいんですが。\n女：はい、貸出カードを書いて、カウンターに出してください。\n男：あ、あと、この雑誌も借りられますか。\n女：申しわけありません。雑誌は館内でしか読めません。\n男：わかりました。じゃ、この本だけお願いします。",
+    "prompt": "男の人は雑誌をどうしますか。",
+    "options": ["2週間借りる", "家に持って帰る", "貸出カードに書く", "館内で読む"],
+    "answer": 3,
+    "explanation": "Magazines cannot be borrowed; they can only be read inside the library."
+  },
+  {
+    "id": "n4-l24",
+    "scene": "At the library",
+    "script": "女：すみません、本を返したいのですが、カウンターに人がたくさん並んでいますね。\n男：あ、返すだけなら、あちらの機械が使えますよ。夜9時まで開いています。\n女：ありがとうございます。じゃ、あちらを使います。",
+    "prompt": "女の人は本をどこに返しますか。",
+    "options": ["カウンター", "機械", "郵便ポスト", "駅"],
+    "answer": 1,
+    "explanation": "For returns only, she can use the return machine, which is open until 9 p.m."
+  },
+  {
+    "id": "n4-l25",
+    "scene": "Planning a birthday party",
+    "script": "男：田中さんの誕生日のパーティー、来週の金曜日だよね。プレゼントは何にする？\n女：花束はどう？田中さん、花が好きそうだから。\n男：いいね。じゃ、僕はケーキを用意するよ。\n女：じゃ、私は花束を買ってくるわ。",
+    "prompt": "女の人はパーティーのために何を用意しますか。",
+    "options": ["ケーキ", "花束", "飲み物", "装飾品"],
+    "answer": 1,
+    "explanation": "The man prepares the cake, and the woman will buy the bouquet."
+  },
+  {
+    "id": "n4-l26",
+    "scene": "Planning a birthday party",
+    "script": "女：木村さんの誕生日パーティー、どこでやる？\n男：家でやろうと思ったけど、狭いから、レストランを借りることにしたよ。\n女：いいね。何人来るの？\n男：8人かな。ケーキと料理はレストランに頼むから、君は飲み物を頼んでくれない？\n女：いいよ。じゃ、お酒とジュースを頼むわ。",
+    "prompt": "飲み物は誰が頼みますか。",
+    "options": ["男の人", "レストラン", "女の人", "木村さん"],
+    "answer": 2,
+    "explanation": "The restaurant handles the cake and food, so the woman will order the drinks."
+  },
+  {
+    "id": "n4-l27",
+    "scene": "Station announcement",
+    "script": "男：お客様にお知らせいたします。本日の午後3時ごろ、この駅の改札口のそばで、旅行かばんが見つかりました。お心当たりのある方は、駅員までお越しください。\n女：あの、すみません。その旅行かばん、私のかもしれません。\n男：では、係のところまでお越しください。お名前と中身を確認いたします。",
+    "prompt": "駅で何が見つかりましたか。",
+    "options": ["旅行かばん", "財布", "子どもの靴", "手袋"],
+    "answer": 0,
+    "explanation": "The announcement says a travel bag was found near the ticket gate."
+  },
+  {
+    "id": "n4-l28",
+    "scene": "Announcement at a hall",
+    "script": "女：お知らせいたします。ただいまから、3階のホールで、日本の昔の映画の上映会を始めます。お気軽にお越しください。\n男：すみません、この上映会は、お金がかかりますか。\n女：いいえ、無料です。どなたでも見られます。",
+    "prompt": "映画はどうやって見られますか。",
+    "options": ["チケットを買わなければならない", "予約が必要だ", "会員だけ見られる", "無料で見られる"],
+    "answer": 3,
+    "explanation": "The woman says admission is free and anyone can watch."
+  },
+  {
+    "id": "n4-l29",
+    "scene": "Hotel check-in",
+    "script": "男：チェックインをお願いします。田中です。予約したものですが。\n女：かしこまりました。田中様ですね。ツインの部屋で、3泊ですね。\n男：はい、そうです。朝ごはんは何時からですか。\n女：7時から9時まで、1階のレストランでございます。",
+    "prompt": "男の人は何泊しますか。",
+    "options": ["1泊", "2泊", "4泊", "3泊"],
+    "answer": 3,
+    "explanation": "His reservation is a twin room for three nights."
+  },
+  {
+    "id": "n4-l30",
+    "scene": "Hotel check-in",
+    "script": "女：チェックインをお願いしたいのですが。名前は佐藤です。\n男：佐藤様ですね。シングルのお部屋で、本日一泊ですね。\n女：あの、もっと静かな部屋はありますか。道路のそばだと、夜、車の音がうるさいので…。\n男：かしこまりました。5階の山のそばのお部屋をご用意いたします。",
+    "prompt": "女の人はどんな部屋を用意してもらいましたか。",
+    "options": ["道路のそばの部屋", "5階の山のそばの部屋", "1階の部屋", "3階の海のそばの部屋"],
+    "answer": 1,
+    "explanation": "Because she wanted a quiet room, the hotel prepared a room on the 5th floor on the mountain side."
+  }
+]

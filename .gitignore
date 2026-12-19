@@ -46,3 +46,4 @@ rebuild_history.sh
 
 # Local asset-pipeline tooling (sprites are committed in public/effects/)
 scripts/
+.cache/

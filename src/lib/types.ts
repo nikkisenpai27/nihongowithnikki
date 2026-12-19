@@ -107,6 +107,7 @@ export type ViewKey =
   | "listening"
   | "stories"
   | "quiz"
+  | "test"
   | "drive"
   | "account"
   | "settings";

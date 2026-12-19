@@ -10,7 +10,7 @@ import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import {
   DashboardView, KanjiView, KanaView, VocabView, GrammarView,
-  ReadingView, ListeningView, StoriesView, QuizView, DriveView, AccountView, SettingsView,
+  ReadingView, ListeningView, StoriesView, QuizView, JlptTestView, DriveView, AccountView, SettingsView,
 } from "@/components/views/loader";
 import { useSettings } from "@/lib/stores/settings-store";
 import { createContext, useContext, type ReactNode } from "react";
@@ -91,6 +91,7 @@ const VIEWS: Record<string, () => React.ReactNode> = {
   listening: () => <ListeningView />,
   stories: () => <StoriesView />,
   quiz: () => <QuizView />,
+  test: () => <JlptTestView />,
   drive: () => <DriveView />,
   account: () => <AccountView />,
   settings: () => <SettingsView />,
