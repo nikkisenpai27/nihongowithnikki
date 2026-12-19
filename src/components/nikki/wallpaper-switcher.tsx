@@ -21,6 +21,8 @@ import {
   Orbit,
   Palette,
   Sparkle,
+  Tornado,
+  Droplet,
   LayoutGrid,
   Check,
 } from "lucide-react";
@@ -54,6 +56,8 @@ const ICONS: Record<AnimatedWallpaperMode, React.ComponentType<{ className?: str
   "smoke-ring": Sparkles,
   "star-trail": Orbit,
   "fluid-ink": Palette,
+  "fluid-swirl": Tornado,
+  "fluid-azure": Droplet,
   "particles": Sparkle,
   "grid-pattern": LayoutGrid,
 };
