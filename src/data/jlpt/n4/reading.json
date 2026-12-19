@@ -1,0 +1,266 @@
+[
+  {
+    "id": "n4-r01",
+    "title": "友だちへのメール",
+    "passage": "ゆきさんへ\n\nお元気ですか。土曜日、いっしょに美術館へ行きませんか。今、江戸時代の絵の展示をしています。私は前に一度行ったことがあるのですが、もう一度見たいと思っています。\n\n電車で10時ごろ、美術館の前で会いませんか。ほかの友だちも誘おうと思っています。行けるなら、金曜日までに連絡してください。\n\nたけし",
+    "questions": [
+      {
+        "prompt": "たけしは、ゆきさんにどうしてほしいですか。",
+        "options": ["美術館の前で友だちに会うこと", "美術館の絵を説明すること", "金曜日までに、行けるかどうか連絡すること", "江戸時代の絵を描くこと"],
+        "answer": 2,
+        "explanation": "Takeshi writes '行けるなら、金曜日までに連絡してください' — he wants Yuko to tell him by Friday whether she can go."
+      },
+      {
+        "prompt": "美術館について、この文章と合っているものはどれですか。",
+        "options": ["たけしは一度も行ったことがない", "入場は無料だ", "ゆきさんは一人で行くつもりだ", "今、江戸時代の絵を見ることができる"],
+        "answer": 3,
+        "explanation": "The email says an exhibition of Edo-period paintings is currently being held, so it is possible to see them now."
+      }
+    ]
+  },
+  {
+    "id": "n4-r02",
+    "title": "茶道部のお知らせ",
+    "passage": "茶道部のみなさんへ\n\n来週の土曜日、学園祭の前の練習を行います。時間は午後1時から4時まで、場所は2年生の教室です。普段使っているお茶室は、学園祭の準備のために今は使えません。\n\n練習では、お客様に茶を出す順番を決めます。全員が来ることが大切なので、行けない人は、木曜日までに部長に連絡してください。道具は学校で用意しますので、何も持って来なくていいです。\n\n茶道部 部長",
+    "questions": [
+      {
+        "prompt": "練習はどこで行われますか。",
+        "options": ["お茶室で", "2年生の教室で", "学園祭の会場で", "部長の家で"],
+        "answer": 1,
+        "explanation": "The notice says the practice will be in the second-year classroom because the usual tea room is unavailable."
+      },
+      {
+        "prompt": "練習に行けない人は、どうしなければなりませんか。",
+        "options": ["木曜日までに部長に連絡する", "学校にお茶の道具を返す", "学園祭の準備を手伝う", "全員で集まる"],
+        "answer": 0,
+        "explanation": "People who cannot attend must contact the club president by Thursday."
+      },
+      {
+        "prompt": "この文章の内容と合っているものはどれですか。",
+        "options": ["参加者は自分のお茶の道具を持って来なければならない", "練習は午前中に行われる", "部長は練習に行けない", "練習は学園祭の前の土曜日に行われる"],
+        "answer": 3,
+        "explanation": "The practice is on Saturday, the week before the school festival, from 1 to 4 p.m. — not in the morning."
+      }
+    ]
+  },
+  {
+    "id": "n4-r03",
+    "title": "市立図書館のご利用について",
+    "passage": "市立図書館を利用する前に、次のことをお読みください。\n\n本を借りたい人は、カードを作らなければなりません。カードを作るときは、住所がわかるものを見せてください。本は一度に5冊まで、2週間借りることができます。雑誌と新聞は貸し出していませんので、館内でお読みください。\n\n本を返すときは、カウンターに出してください。閉館の時間は夜7時ですが、本を返す機械は夜9時まで使えます。図書館が休みの日は、駅の前の返却ポストに入れてください。",
+    "questions": [
+      {
+        "prompt": "本を借りるために、まず何をしなければなりませんか。",
+        "options": ["住所がわかるものを見せる", "新聞を読む", "カウンターに立つ", "夜7時に来る"],
+        "answer": 0,
+        "explanation": "To borrow books you must first make a card, and to make a card you must show something that proves your address."
+      },
+      {
+        "prompt": "閉館の後で本を返すには、どうしたらいいですか。",
+        "options": ["カウンターに出す", "夜9時までに返す機械を使う", "次の日にまた来る", "電話で連絡する"],
+        "answer": 1,
+        "explanation": "The library closes at 7 p.m., but the book-return machine can be used until 9 p.m."
+      },
+      {
+        "prompt": "この図書館でできることはどれですか。",
+        "options": ["雑誌を2週間借りること", "新聞を家に持って帰ること", "休みの日に本を借りること", "一度に5冊まで本を借りること"],
+        "answer": 3,
+        "explanation": "You may borrow up to five books at a time. Magazines and newspapers cannot be taken home."
+      }
+    ]
+  },
+  {
+    "id": "n4-r04",
+    "title": "初めてのパン作り",
+    "passage": "きのう、初めて家でパンを作ってみました。ネットで作り方を調べて、小麦粉とイースト菌を買いました。こねるのが大変で、1時間もかかってしまいました。\n\nできたパンは、思っていたより小さくて、少し硬かったです。でも、焼きたてのいいにおいがして、家族は「お店のパンよりおいしい」と言ってくれました。次はもっとふわふわのパンを作りたいと思います。",
+    "questions": [
+      {
+        "prompt": "パンを作って、筆者がいちばん大変だったことは何ですか。",
+        "options": ["材料を買うこと", "こねること", "パンを焼くこと", "作り方を調べること"],
+        "answer": 1,
+        "explanation": "The writer says kneading was hard and took as long as an hour."
+      },
+      {
+        "prompt": "文章の内容と合っているものはどれですか。",
+        "options": ["パンは作り方どおりにできた", "筆者はもう作らないつもりだ", "パンは硬くて食べられなかった", "家族は筆者のパンをほめた"],
+        "answer": 3,
+        "explanation": "The family said the bread was tastier than shop bread, so they praised it."
+      }
+    ]
+  },
+  {
+    "id": "n4-r05",
+    "title": "ペンフレンドからの手紙",
+    "passage": "元気ですか。こちらはもう紅葉が終わって、毎日寒くなってきました。\n\nこのごろ、大学の近くのレストランでアルバイトを始めました。週に3日、夕方5時から9時まで働いています。仕事は大変ですが、日本語を話すお客様も来るので、いい練習になっています。\n\n来年の夏、初めて日本へ旅行に行くつもりです。2週間ぐらいいる予定なので、あなたに会えるのを楽しみにしています。寒さに気をつけて、元気で過ごしてください。返事を待っています。",
+    "questions": [
+      {
+        "prompt": "筆者は今、どんな仕事をしていますか。",
+        "options": ["大学の食堂で働いている", "レストランで夜働いている", "日本語の先生をしている", "旅行会社で働いている"],
+        "answer": 1,
+        "explanation": "The writer works part-time at a restaurant near the university, in the evenings from 5 to 9."
+      },
+      {
+        "prompt": "アルバイトについて、筆者がいいと思うことは何ですか。",
+        "options": ["週に3日しか働かなくていいこと", "お金がたくさんもらえること", "日本語の練習になること", "仕事がとても簡単なこと"],
+        "answer": 2,
+        "explanation": "The writer says the job is hard but it is good practice because customers who speak Japanese come."
+      },
+      {
+        "prompt": "手紙を書いた人は、日本へ来たら何をしたいと思っていますか。",
+        "options": ["アルバイトを続けること", "2週間ぐらい日本語を勉強すること", "ペンフレンドに会うこと", "紅葉を見ること"],
+        "answer": 2,
+        "explanation": "The writer is looking forward to meeting the pen pal during the two-week summer trip."
+      }
+    ]
+  },
+  {
+    "id": "n4-r06",
+    "title": "初めての面接",
+    "passage": "先週、アルバイトの面接を受けに行きました。緊張して、前の晩はよく寝られませんでした。面接では、「なぜこの仕事をしたいのですか」と聞かれて、用意していた答えを話しました。しかし、緊張しすぎて、声が小さくなってしまったかもしれません。\n\n面接の後、店長が「話し方は練習すればもっとよくなりますよ」と言ってくれました。結果は来週メールで届きます。うまくいくといいのですが。",
+    "questions": [
+      {
+        "prompt": "筆者が面接で困ったことは何ですか。",
+        "options": ["質問の意味がわからなかったこと", "緊張して声が小さくなったこと", "時間に遅れそうだったこと", "仕事が見つからなかったこと"],
+        "answer": 1,
+        "explanation": "The writer was so nervous that their voice may have become too quiet."
+      },
+      {
+        "prompt": "店長は筆者に何と言いましたか。",
+        "options": ["話し方は練習すればもっとよくなると言った", "面接に合格したと言った", "次の面接は来週だと言った", "仕事はやめなさいと言った"],
+        "answer": 0,
+        "explanation": "The manager kindly said that with practice, the way of speaking will get better."
+      }
+    ]
+  },
+  {
+    "id": "n4-r07",
+    "title": "地震の準備をしましょう",
+    "passage": "日本は地震が多い国です。地震が起きる前に、家族で話し合っておくことが大切です。\n\nまず、非常用の品物を用意しておきましょう。水や食べ物、懐中電灯などをかばんに入れて、すぐに持って出られる場所に置いておきます。次に、家族がはなればなれになったときの集合場所を決めておきます。地震の後は、電話がつながらないこともあるので、集合場所で会うと決めておけば安心です。\n\n最後に、家の中の大きな家具は、倒れないように壁に固定してください。準備をしておけば、地震のときも慌てずにすみます。",
+    "questions": [
+      {
+        "prompt": "地震の前に、かばんに入れておくものはどれですか。",
+        "options": ["本や雑誌", "家族の写真", "おもちゃやゲーム", "水や食べ物など"],
+        "answer": 3,
+        "explanation": "The article says to pack water, food, a flashlight and other emergency items in a bag."
+      },
+      {
+        "prompt": "集合場所を決めておくのはなぜですか。",
+        "options": ["電話がつながらないことがあるから", "毎日家族に会いたいから", "家具を倒さないためだから", "水を持って行くためだから"],
+        "answer": 0,
+        "explanation": "After an earthquake, phones may not connect, so deciding on a meeting place in advance is reassuring."
+      },
+      {
+        "prompt": "文章の内容と合っているものはどれですか。",
+        "options": ["地震が起きてから準備をすればいい", "大きな家具は動かしたほうがいい", "家族で集合場所を決めておくと安心だ", "地震のときは慌てて外へ出たほうがいい"],
+        "answer": 2,
+        "explanation": "The article says deciding on a family meeting place in advance gives you peace of mind."
+      }
+    ]
+  },
+  {
+    "id": "n4-r08",
+    "title": "電車が止まっています",
+    "passage": "ただいま、午前7時30分ごろ、この駅で信号の故障が見つかりました。そのため、この駅と次の駅の間で、電車は止まっています。運転の再開の時間は、まだわかりません。\n\nお急ぎの方は、駅の前から出ているバスをご利用ください。バスは10分おきに出ています。運賃は無料です。詳しいことは、駅員にお尋ねください。ご迷惑をおかけして、申しわけありません。",
+    "questions": [
+      {
+        "prompt": "電車が止まっている理由は何ですか。",
+        "options": ["信号がこわれたから", "大雪が降ったから", "電車が多くて込んでいるから", "駅員が病気だから"],
+        "answer": 0,
+        "explanation": "A broken signal (信号の故障) was found, so the trains have stopped."
+      },
+      {
+        "prompt": "バスについて、文章と合っているものはどれですか。",
+        "options": ["運賃を払わなければならない", "1時間に1台出ている", "お金を払わなくていい", "電車より早く着く"],
+        "answer": 2,
+        "explanation": "The buses run every ten minutes and the fare is free, so passengers do not have to pay."
+      }
+    ]
+  },
+  {
+    "id": "n4-r09",
+    "title": "ホームステイの思い出",
+    "passage": "高校2年生の夏、一か月間、オーストラリアの家庭にホームステイしました。初めは言葉が通じなくて、毎日たいへんでした。しかし、家族がゆっくり話してくれるので、だんだん聞き取れるようになりました。\n\nホストファミリーは週末に、よく車で海へ連れて行ってくれました。日本の家庭とは違って、家族がよく「ありがとう」や「ごめんなさい」を言うのに、びっくりしました。帰る日、みんなで空港まで送ってくれて、私は泣いてしまいました。今でも手紙のやりとりを続けています。",
+    "questions": [
+      {
+        "prompt": "ホームステイの初めのころ、筆者はどうでしたか。",
+        "options": ["言葉が通じなくて大変だった", "家族とけんかをした", "海に行きたくてたいへんだった", "泣いてばかりいた"],
+        "answer": 0,
+        "explanation": "At first the writer could not communicate and had a hard time every day."
+      },
+      {
+        "prompt": "筆者がびっくりしたことは何ですか。",
+        "options": ["海がきれいなこと", "家族が車を持っていること", "家族がよくありがとうと言うこと", "日本と食べ物が同じこと"],
+        "answer": 2,
+        "explanation": "Unlike Japanese families, the host family often said 'thank you' and 'sorry', which surprised the writer."
+      }
+    ]
+  },
+  {
+    "id": "n4-r10",
+    "title": "ごみの出し方のお願い",
+    "passage": "山田町では、ごみを正しく分けることにご協力ください。\n\nびんと缶は、月曜日と木曜日に、集合ごみ置き場に出してください。中をきれいに洗ってから出します。紙は水曜日だけです。古新聞や雑誌などは、ひもでしっかりしばって出してください。\n\nプラスチックのごみは、燃えるごみと同じ日に出せます。しかし、中が見えるように、半透明の袋に入れてください。ペットボトルは、ふたを取って、つぶしてから出してください。決められた日以外にごみを出さないでください。",
+    "questions": [
+      {
+        "prompt": "びんと缶は、いつ出せますか。",
+        "options": ["月曜日と木曜日", "水曜日だけ", "毎日", "日曜日以外"],
+        "answer": 0,
+        "explanation": "Bottles and cans are collected on Mondays and Thursdays."
+      },
+      {
+        "prompt": "紙のごみを出すとき、どうしなければなりませんか。",
+        "options": ["中を洗うこと", "ふたを取ること", "半透明の袋に入れること", "ひもでしばること"],
+        "answer": 3,
+        "explanation": "Paper such as old newspapers and magazines must be tied up firmly with string."
+      },
+      {
+        "prompt": "ペットボトルを出す前に、何をしなければなりませんか。",
+        "options": ["ひもでしばる", "ふたを取ってつぶす", "洗って乾かす", "有料の袋に入れる"],
+        "answer": 1,
+        "explanation": "Pet bottles must have their caps removed and be crushed before being put out."
+      }
+    ]
+  },
+  {
+    "id": "n4-r11",
+    "title": "試験の勉強のしかた",
+    "passage": "試験の2、3日前になって、初めて教科書を開く人が多いですが、それはよくありません。新しいことを試験の直前に勉強しても、なかなか覚えられないからです。\n\n試験の2週間前から、毎日少しずつ勉強するようにしましょう。寝る前に、その日に習ったことを読み返すと、よく覚えられます。そして、試験の前の日は、夜遅くまで勉強しないで、早く寝てください。よく寝たほうが、試験のときに頭がはっきり働きます。",
+    "questions": [
+      {
+        "prompt": "試験の2、3日前に初めて勉強を始めるのは、なぜよくないのですか。",
+        "options": ["頭が痛くなるから", "教科書が大きすぎるから", "新しいことはすぐに覚えられないから", "時間がもったいないから"],
+        "answer": 2,
+        "explanation": "New material studied right before the exam is hard to memorize, so starting earlier is better."
+      },
+      {
+        "prompt": "試験の前の日にするべきことはどれですか。",
+        "options": ["夜遅くまで勉強すること", "新しいことを勉強すること", "友だちと遊ぶこと", "早く寝ること"],
+        "answer": 3,
+        "explanation": "The article advises going to bed early the day before the exam so the head works clearly."
+      }
+    ]
+  },
+  {
+    "id": "n4-r12",
+    "title": "歴史博物館へようこそ",
+    "passage": "歴史博物館では、今月、昔の生活の展示を行っています。1階では、昔の台所を見ることができます。2階では、昔の子どものおもちゃが並んでいます。さわって遊べるおもちゃもあるので、お子さんと来るのも楽しいですよ。\n\n展示の説明は、午前10時、午後1時、午後3時の3回行います。説明を聞くのは無料ですが、10人以上の団体は、前の日に予約が必要です。博物館は月曜日が休みです。",
+    "questions": [
+      {
+        "prompt": "2階で見られるものは何ですか。",
+        "options": ["昔の台所", "昔のおもちゃ", "昔の着物", "昔の車"],
+        "answer": 1,
+        "explanation": "Old children's toys are displayed on the second floor."
+      },
+      {
+        "prompt": "団体で見学する人は、何をしなければなりませんか。",
+        "options": ["10時に来ること", "料金を2倍払うこと", "前の日に予約すること", "月曜日に来ること"],
+        "answer": 2,
+        "explanation": "Groups of ten or more must make a reservation the day before."
+      },
+      {
+        "prompt": "展示の説明は、何回行われますか。",
+        "options": ["1回", "2回", "4回", "3回"],
+        "answer": 3,
+        "explanation": "Guided explanations are given three times: at 10 a.m., 1 p.m., and 3 p.m."
+      }
+    ]
+  }
+]

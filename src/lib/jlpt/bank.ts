@@ -1,0 +1,83 @@
+// SERVER-ONLY question-bank loader for the JLPT practice tests.
+// The JSON banks live in src/data/jlpt/<level>/{vocab,kanji,grammar,reading,listening}.json
+// and are NEVER shipped to the client — answers stay on the server.
+
+import n5Vocab from "@/data/jlpt/n5/vocab.json";
+import n5Kanji from "@/data/jlpt/n5/kanji.json";
+import n5Grammar from "@/data/jlpt/n5/grammar.json";
+import n5Reading from "@/data/jlpt/n5/reading.json";
+import n5Listening from "@/data/jlpt/n5/listening.json";
+
+import n4Vocab from "@/data/jlpt/n4/vocab.json";
+import n4Kanji from "@/data/jlpt/n4/kanji.json";
+import n4Grammar from "@/data/jlpt/n4/grammar.json";
+import n4Reading from "@/data/jlpt/n4/reading.json";
+import n4Listening from "@/data/jlpt/n4/listening.json";
+
+import n3Vocab from "@/data/jlpt/n3/vocab.json";
+import n3Kanji from "@/data/jlpt/n3/kanji.json";
+import n3Grammar from "@/data/jlpt/n3/grammar.json";
+import n3Reading from "@/data/jlpt/n3/reading.json";
+import n3Listening from "@/data/jlpt/n3/listening.json";
+
+import n2Vocab from "@/data/jlpt/n2/vocab.json";
+import n2Kanji from "@/data/jlpt/n2/kanji.json";
+import n2Grammar from "@/data/jlpt/n2/grammar.json";
+import n2Reading from "@/data/jlpt/n2/reading.json";
+import n2Listening from "@/data/jlpt/n2/listening.json";
+
+import n1Vocab from "@/data/jlpt/n1/vocab.json";
+import n1Kanji from "@/data/jlpt/n1/kanji.json";
+import n1Grammar from "@/data/jlpt/n1/grammar.json";
+import n1Reading from "@/data/jlpt/n1/reading.json";
+import n1Listening from "@/data/jlpt/n1/listening.json";
+
+import type { JLPTLevel } from "@/lib/types";
+
+export interface BankMCQ {
+  id: string;
+  kind: string;
+  prompt: string;
+  subPrompt?: string;
+  options: string[];
+  answer: number;
+  explanation: string;
+}
+
+export interface BankReadingPassage {
+  id: string;
+  title: string;
+  passage: string;
+  questions: { prompt: string; options: string[]; answer: number; explanation: string }[];
+}
+
+export interface BankListeningItem {
+  id: string;
+  scene: string;
+  script: string;
+  prompt: string;
+  options: string[];
+  answer: number;
+  explanation: string;
+}
+
+export interface LevelBank {
+  vocab: BankMCQ[];
+  kanji: BankMCQ[];
+  grammar: BankMCQ[];
+  reading: BankReadingPassage[];
+  listening: BankListeningItem[];
+}
+
+export const LEVEL_BANKS: Record<JLPTLevel, LevelBank> = {
+  N5: { vocab: n5Vocab, kanji: n5Kanji, grammar: n5Grammar, reading: n5Reading, listening: n5Listening },
+  N4: { vocab: n4Vocab, kanji: n4Kanji, grammar: n4Grammar, reading: n4Reading, listening: n4Listening },
+  N3: { vocab: n3Vocab, kanji: n3Kanji, grammar: n3Grammar, reading: n3Reading, listening: n3Listening },
+  N2: { vocab: n2Vocab, kanji: n2Kanji, grammar: n2Grammar, reading: n2Reading, listening: n2Listening },
+  N1: { vocab: n1Vocab, kanji: n1Kanji, grammar: n1Grammar, reading: n1Reading, listening: n1Listening },
+};
+
+/** Look up one listening item (for the TTS audio route). */
+export function getListeningItem(level: JLPTLevel, itemId: string): BankListeningItem | null {
+  return LEVEL_BANKS[level].listening.find((l) => l.id === itemId) ?? null;
+}

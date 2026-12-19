@@ -1,0 +1,452 @@
+[
+  {
+    "id": "n4-v001",
+    "kind": "meaning",
+    "prompt": "予定",
+    "subPrompt": "What does 「予定」 mean?",
+    "options": ["a promise", "an experience", "a plan", "a reason"],
+    "answer": 2,
+    "explanation": "予定 means 'a plan or schedule' for a future activity."
+  },
+  {
+    "id": "n4-v002",
+    "kind": "meaning",
+    "prompt": "経験",
+    "subPrompt": "What does 「経験」 mean?",
+    "options": ["a plan", "experience", "a promise", "attention"],
+    "answer": 1,
+    "explanation": "経験 means 'experience' — something you have actually done or lived through."
+  },
+  {
+    "id": "n4-v003",
+    "kind": "meaning",
+    "prompt": "成功",
+    "subPrompt": "What does 「成功」 mean?",
+    "options": ["failure", "preparation", "arrival", "success"],
+    "answer": 3,
+    "explanation": "成功 means 'success' — achieving what you tried to do."
+  },
+  {
+    "id": "n4-v004",
+    "kind": "meaning",
+    "prompt": "理由",
+    "subPrompt": "What does 「理由」 mean?",
+    "options": ["a reason", "a promise", "an experience", "a plan"],
+    "answer": 0,
+    "explanation": "理由 means 'a reason' — why something happened."
+  },
+  {
+    "id": "n4-v005",
+    "kind": "meaning",
+    "prompt": "約束",
+    "subPrompt": "What does 「約束」 mean?",
+    "options": ["attention", "a promise", "a reason", "convenience"],
+    "answer": 1,
+    "explanation": "約束 means 'a promise' or an arrangement to meet."
+  },
+  {
+    "id": "n4-v006",
+    "kind": "meaning",
+    "prompt": "用意",
+    "subPrompt": "What does 「用意」 mean?",
+    "options": ["preparation", "a promise", "confirmation", "success"],
+    "answer": 0,
+    "explanation": "用意 means 'preparation' — getting things ready in advance."
+  },
+  {
+    "id": "n4-v007",
+    "kind": "meaning",
+    "prompt": "確認",
+    "subPrompt": "What does 「確認」 mean?",
+    "options": ["preparation", "a meeting", "confirmation", "refusal"],
+    "answer": 2,
+    "explanation": "確認 means 'confirmation' — checking that something is correct."
+  },
+  {
+    "id": "n4-v008",
+    "kind": "meaning",
+    "prompt": "集合",
+    "subPrompt": "What does 「集合」 mean?",
+    "options": ["departure", "returning", "getting lost", "gathering"],
+    "answer": 3,
+    "explanation": "集合 means 'gathering' — people coming together at one time and place."
+  },
+  {
+    "id": "n4-v009",
+    "kind": "meaning",
+    "prompt": "遠慮",
+    "subPrompt": "What does 「遠慮」 mean?",
+    "options": ["holding back or declining politely", "hurrying", "forgetting", "complaining"],
+    "answer": 0,
+    "explanation": "遠慮 means to hold back or politely refrain from doing something."
+  },
+  {
+    "id": "n4-v010",
+    "kind": "meaning",
+    "prompt": "都合",
+    "subPrompt": "What does 「都合」 mean?",
+    "options": ["an errand", "travel", "circumstances or convenience of time", "weather"],
+    "answer": 2,
+    "explanation": "都合 refers to convenience or circumstances, often whether a time is suitable."
+  },
+  {
+    "id": "n4-v011",
+    "kind": "meaning",
+    "prompt": "連絡",
+    "subPrompt": "What does 「連絡」 mean?",
+    "options": ["a present", "contact", "an invitation", "a mistake"],
+    "answer": 1,
+    "explanation": "連絡 means 'contact' — getting in touch with someone."
+  },
+  {
+    "id": "n4-v012",
+    "kind": "meaning",
+    "prompt": "泊まる",
+    "subPrompt": "What does 「泊まる」 mean?",
+    "options": ["to return", "to depart", "to hurry", "to stay overnight"],
+    "answer": 3,
+    "explanation": "泊まる means 'to stay overnight' at a hotel, inn, or someone's home."
+  },
+  {
+    "id": "n4-v013",
+    "kind": "meaning",
+    "prompt": "遅れる",
+    "subPrompt": "What does 「遅れる」 mean?",
+    "options": ["to arrive early", "to wait", "to be late", "to move house"],
+    "answer": 2,
+    "explanation": "遅れる means 'to be late' or fall behind a schedule."
+  },
+  {
+    "id": "n4-v014",
+    "kind": "meaning",
+    "prompt": "できるだけ",
+    "subPrompt": "What does 「できるだけ」 mean?",
+    "options": ["probably", "usually", "suddenly", "as much as possible"],
+    "answer": 3,
+    "explanation": "できるだけ means 'as much as possible / as best one can'."
+  },
+  {
+    "id": "n4-v015",
+    "kind": "meaning",
+    "prompt": "たいてい",
+    "subPrompt": "What does 「たいてい」 mean?",
+    "options": ["usually or mostly", "rarely", "never", "suddenly"],
+    "answer": 0,
+    "explanation": "たいてい means 'usually / mostly'."
+  },
+  {
+    "id": "n4-v016",
+    "kind": "fill",
+    "prompt": "けがをしたので、病院へ＿＿＿。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["泊まりました", "行きました", "集まりました", "使いました"],
+    "answer": 1,
+    "explanation": "病院へ行きました = 'went to the hospital'. Only 行く fits going to a hospital for an injury."
+  },
+  {
+    "id": "n4-v017",
+    "kind": "fill",
+    "prompt": "きのう、友だちの家に＿＿＿。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["売りました", "降りました", "帰りました", "泊まりました"],
+    "answer": 3,
+    "explanation": "泊まる means 'to stay overnight'. Staying at a friend's house fits the context; 帰る implies going back to one's own home."
+  },
+  {
+    "id": "n4-v018",
+    "kind": "fill",
+    "prompt": "空が暗くなって、雨が＿＿＿そうです。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["降って", "降り", "降る", "降りて"],
+    "answer": 1,
+    "explanation": "With そう (looks like / about to), a verb takes its stem: 降り＋そう = 'it looks like it will rain'."
+  },
+  {
+    "id": "n4-v019",
+    "kind": "fill",
+    "prompt": "かぜを＿＿＿ので、学校を休みました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["ひいた", "なおった", "うごいた", "かえた"],
+    "answer": 0,
+    "explanation": "風邪をひく is the fixed expression meaning 'to catch a cold'."
+  },
+  {
+    "id": "n4-v020",
+    "kind": "fill",
+    "prompt": "部屋がきたないので、＿＿＿してください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["出発", "配達", "掃除", "案内"],
+    "answer": 2,
+    "explanation": "掃除 means 'cleaning'. Since the room is dirty, cleaning is needed."
+  },
+  {
+    "id": "n4-v021",
+    "kind": "fill",
+    "prompt": "窓を＿＿＿ください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["開けて", "開いて", "閉まって", "ついて"],
+    "answer": 0,
+    "explanation": "開ける is transitive and takes を: 窓を開けてください. 開く and 閉まる are intransitive."
+  },
+  {
+    "id": "n4-v022",
+    "kind": "fill",
+    "prompt": "暗いので、電気を＿＿＿ください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["ついて", "消えて", "消して", "つけて"],
+    "answer": 3,
+    "explanation": "Because it is dark, you turn the light ON: 電気をつけてください. つく and 消える are intransitive."
+  },
+  {
+    "id": "n4-v023",
+    "kind": "fill",
+    "prompt": "兄はめがねを＿＿＿いました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["はいて", "して", "かけて", "のって"],
+    "answer": 2,
+    "explanation": "The fixed expression for wearing glasses is めがねをかける: めがねをかけていました."
+  },
+  {
+    "id": "n4-v024",
+    "kind": "fill",
+    "prompt": "新しいくつを＿＿＿ました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["かぶった", "はいた", "きた", "のんだ"],
+    "answer": 1,
+    "explanation": "くつをはく means 'to wear shoes'. かぶる is for hats, きる for clothes, のる means 'to ride'."
+  },
+  {
+    "id": "n4-v025",
+    "kind": "fill",
+    "prompt": "財布を家に＿＿＿きたので、学校でお金がありません。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["もって", "わすれて", "もらって", "とって"],
+    "answer": 1,
+    "explanation": "忘れてきた means '(I) left it behind at home'. That is why there is no money at school."
+  },
+  {
+    "id": "n4-v026",
+    "kind": "fill",
+    "prompt": "暑いので、窓を＿＿＿ください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["閉めて", "開いて", "開けて", "消して"],
+    "answer": 2,
+    "explanation": "Because it is hot, you open the window: 窓を開けてください. 開く is intransitive and cannot take を."
+  },
+  {
+    "id": "n4-v027",
+    "kind": "fill",
+    "prompt": "かばんに教科書を＿＿＿ました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["入れて", "出して", "つけて", "消えて"],
+    "answer": 0,
+    "explanation": "〜に入れる means 'to put into'. You put the textbook into the bag."
+  },
+  {
+    "id": "n4-v028",
+    "kind": "fill",
+    "prompt": "手紙に＿＿＿をはりました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["かぎ", "かがみ", "はん", "きって"],
+    "answer": 3,
+    "explanation": "きって (切手) means 'stamp'. You put a stamp on a letter."
+  },
+  {
+    "id": "n4-v029",
+    "kind": "fill",
+    "prompt": "がっこうの帰りに、本屋へ＿＿＿ました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["上りました", "飛びました", "寄りました", "変わりました"],
+    "answer": 2,
+    "explanation": "寄る means 'to stop by'. On the way home, the speaker stopped at the bookstore."
+  },
+  {
+    "id": "n4-v030",
+    "kind": "fill",
+    "prompt": "あした雨が＿＿＿かもしれないので、かさを持って行ってください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["降る", "晴れる", "吹く", "鳴る"],
+    "answer": 0,
+    "explanation": "雨が降る means 'rain falls'. 鳴る goes with 雷 (thunder), not rain."
+  },
+  {
+    "id": "n4-v031",
+    "kind": "fill",
+    "prompt": "＿＿＿まちがえないように、もう一度確認します。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["たいてい", "きっと", "たぶん", "できるだけ"],
+    "answer": 3,
+    "explanation": "できるだけ means 'as much as possible' — trying hard not to make mistakes."
+  },
+  {
+    "id": "n4-v032",
+    "kind": "fill",
+    "prompt": "遅くまで起きていると、体に＿＿＿ですよ。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["やさしい", "よくない", "うれしい", "あまい"],
+    "answer": 1,
+    "explanation": "体によくない means 'not good for your health'."
+  },
+  {
+    "id": "n4-v033",
+    "kind": "fill",
+    "prompt": "けさ電車が来なくて、会社に＿＿＿ました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["まにあって", "とまって", "うごいて", "遅れて"],
+    "answer": 3,
+    "explanation": "Because the train did not come, the speaker was late for work: 会社に遅れた."
+  },
+  {
+    "id": "n4-v034",
+    "kind": "fill",
+    "prompt": "お客様が来るので、お茶を＿＿＿してください。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["用意", "予約", "案内", "確認"],
+    "answer": 0,
+    "explanation": "用意する means 'to prepare'. Preparing tea for guests fits the situation."
+  },
+  {
+    "id": "n4-v035",
+    "kind": "fill",
+    "prompt": "人数がわかったので、レストランを＿＿＿ました。",
+    "subPrompt": "Choose the word that fits the blank",
+    "options": ["確認", "予約", "集合", "用事"],
+    "answer": 1,
+    "explanation": "レストランを予約する means 'to make a reservation at a restaurant'."
+  },
+  {
+    "id": "n4-v036",
+    "kind": "usage",
+    "prompt": "確認",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["雨が確認そうなので、かさを持って行きます。", "確認してみて、窓を閉めてください。", "ホテルの予約を確認しました。", "この本は確認がおもしろいです。"],
+    "answer": 2,
+    "explanation": "確認する means 'to check'. Checking a hotel reservation is the correct usage; the other sentences use the word in impossible ways."
+  },
+  {
+    "id": "n4-v037",
+    "kind": "usage",
+    "prompt": "遠慮",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["遠慮の電車に乗りました。", "おいしそうなケーキですが、遠慮しておきます。", "遠慮が降ってきたので、帰りました。", "このかばんは遠慮に作られています。"],
+    "answer": 1,
+    "explanation": "遠慮する means 'to hold back / politely decline'. Declining cake politely is the correct usage."
+  },
+  {
+    "id": "n4-v038",
+    "kind": "usage",
+    "prompt": "都合",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["都合の天気なので、出かけました。", "先生は都合を教えてくれました。", "窓を都合すると、風が入ります。", "あしたは都合が悪いので、あさって来てください。"],
+    "answer": 3,
+    "explanation": "都合が悪い means 'it is inconvenient (for me)'. Asking to come another day is the correct usage."
+  },
+  {
+    "id": "n4-v039",
+    "kind": "usage",
+    "prompt": "約束",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["約束を降って、試合は中止になりました。", "約束をつけて、手紙を送りました。", "6時に駅で会う約束をしました。", "この字は約束がきれいです。"],
+    "answer": 2,
+    "explanation": "約束をします means 'to make a promise / arrangement'. Promising to meet at the station at 6 is correct."
+  },
+  {
+    "id": "n4-v040",
+    "kind": "usage",
+    "prompt": "集める",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["切手を集めるのが趣味です。", "雨が集めるそうなので、かさを持って行きます。", "バスに集めて、会社へ行きます。", "電気を集めて、部屋を明るくしました。"],
+    "answer": 0,
+    "explanation": "集める means 'to collect'. Collecting stamps as a hobby is the correct usage."
+  },
+  {
+    "id": "n4-v041",
+    "kind": "usage",
+    "prompt": "決める",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["旅行の日取りを決めました。", "車を決めて、まっすぐ行くと駅です。", "果物を決めて食べました。", "決めの音が聞こえました。"],
+    "answer": 0,
+    "explanation": "決める means 'to decide'. Deciding the travel date is the correct usage."
+  },
+  {
+    "id": "n4-v042",
+    "kind": "usage",
+    "prompt": "泊まる",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["パーティーで歌を泊まりました。", "温泉のホテルに一晩泊まりました。", "荷物を泊まって、部屋に入りました。", "医者に泊まって、薬をもらいました。"],
+    "answer": 1,
+    "explanation": "泊まる means 'to stay overnight'. Staying one night at a hot-spring hotel is correct."
+  },
+  {
+    "id": "n4-v043",
+    "kind": "usage",
+    "prompt": "開ける",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["自動ドアが開けて、人が出てきました。", "冷蔵庫を開けると、牛乳が開けました。", "店は朝9時に開ける予定です。", "箱を開けて、中を見ました。"],
+    "answer": 3,
+    "explanation": "開ける is transitive: 箱を開ける 'open the box'. Intransitive things like automatic doors use 開く."
+  },
+  {
+    "id": "n4-v044",
+    "kind": "usage",
+    "prompt": "注意",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["注意の電車が来ました。", "夜、注意が鳴りました。", "先生は遅刻しないようにと注意しました。", "注意を食べて、お腹がいっぱいになりました。"],
+    "answer": 2,
+    "explanation": "注意する means 'to warn / caution'. The teacher warned the student not to be late."
+  },
+  {
+    "id": "n4-v045",
+    "kind": "usage",
+    "prompt": "成功",
+    "subPrompt": "Which sentence uses this word correctly?",
+    "options": ["実験は成功を続いています。", "成功に乗って、会社へ行きます。", "問題が成功に立ちました。", "長い研究が成功して、新しい薬ができました。"],
+    "answer": 3,
+    "explanation": "成功する means 'to succeed'. The long research succeeded and a new medicine was made."
+  },
+  {
+    "id": "n4-v046",
+    "kind": "replace",
+    "prompt": "友だちに会う前に、時間を【確認】しました。",
+    "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+    "options": ["あきらめる", "かたづける", "たしかめる", "まちがえる"],
+    "answer": 2,
+    "explanation": "確認する means 'to check / verify', which is closest to たしかめる."
+  },
+  {
+    "id": "n4-v047",
+    "kind": "replace",
+    "prompt": "あした9時に駅に【集合】します。",
+    "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+    "options": ["泊まる", "集まる", "間に合う", "遅れる"],
+    "answer": 1,
+    "explanation": "集合する means 'to gather / assemble', closest to 集まる."
+  },
+  {
+    "id": "n4-v048",
+    "kind": "replace",
+    "prompt": "遅れた【理由】を話してください。",
+    "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+    "options": ["わけ", "時間", "方法", "約束"],
+    "answer": 0,
+    "explanation": "理由 (reason) is closest in meaning to わけ."
+  },
+  {
+    "id": "n4-v049",
+    "kind": "replace",
+    "prompt": "【できるだけ】早く来てください。",
+    "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+    "options": ["きっと", "たぶん", "なるべく", "やはり"],
+    "answer": 2,
+    "explanation": "できるだけ means 'as much as possible', closest to なるべく."
+  },
+  {
+    "id": "n4-v050",
+    "kind": "replace",
+    "prompt": "【たいてい】バスで学校へ行きます。",
+    "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+    "options": ["きのう", "ふだん", "これから", "ちょうど"],
+    "answer": 1,
+    "explanation": "たいてい means 'usually', closest to ふだん."
+  }
+]

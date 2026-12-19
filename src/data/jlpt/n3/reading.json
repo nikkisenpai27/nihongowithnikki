@@ -1,0 +1,133 @@
+[
+  {
+    "id": "n3-r01",
+    "title": "よく眠るために",
+    "passage": "最近、眠りについて悩む人が増えている。ある調査によると、日本人の三人に一人は、寝つきが悪い、または途中で目が覚める経験をしているそうだ。睡眠が足りないと、仕事や勉強の能率が下がるだけでなく、病気になりやすくなることも分かっている。\n\nでは、よく眠るためにはどうすればいいのだろうか。専門家は、まず寝る前のスマートフォンの使用を減らすことを勧めている。画面の光が脳を刺激して、眠りを浅くするからだ。また、風呂は寝る直前ではなく、一時間ほど前に入るほうがいいという。湯船に浸かったあと、体が少し冷え始めるころに眠気を感じやすいからだ。\n\n「睡眠は時間より質だ」と言う専門家も多い。長く寝ても、深く眠れなければ意味がないということだ。",
+    "questions": [
+      { "prompt": "この記事によると、寝る前にスマートフォンを使わないほうがいいのはなぜか。", "options": ["画面の光が眠りを浅くするから", "スマートフォンを見ると時間がわからなくなるから", "寝る前に考えることが増えるから", "スマートフォンは目に悪いから"], "answer": 0, "explanation": "The article says the light from the screen stimulates the brain and makes sleep shallow." },
+      { "prompt": "この記事の内容と合っているものはどれか。", "options": ["睡眠は長ければ長いほどいい", "風呂は寝る直前に入るのが理想的だ", "日本人はほとんど眠れていない", "睡眠は時間より質が大切だ"], "answer": 3, "explanation": "The last paragraph says experts emphasize quality over length of sleep; the other statements contradict the article." }
+    ]
+  },
+  {
+    "id": "n3-r02",
+    "title": "営業時間変更のお知らせ",
+    "passage": "お客様各位\n\nいつも当店をご利用いただき、誠にありがとうございます。\n\nさて、七月一日より九月三十日までの間、当店の営業時間を下記のとおり変更させていただきます。\n\n変更前：午前十時から午後八時まで\n変更後：午前九時から午後六時まで\n\nなお、毎週水曜日は、これまでどおり定休日です。また、八月十四日から十六日の三日間は、夏季休業とさせていただきます。\n\nお客様にはご不便をおかけいたしますが、何卒ご理解のほどよろしくお願い申し上げます。",
+    "questions": [
+      { "prompt": "変更後、お店は何時に開きますか。", "options": ["午前九時", "午前十時", "午後六時", "午後八時"], "answer": 0, "explanation": "The new hours are 9 a.m. to 6 p.m." },
+      { "prompt": "八月十五日にこの店に行くと、どうなりますか。", "options": ["営業時間がいつもより三十分短い", "水曜日なので入れない", "普段どおり利用できる", "店は閉まっている"], "answer": 3, "explanation": "August 15 falls within the summer closure of August 14-16, so the shop is closed." },
+      { "prompt": "このお知らせの内容と合っているものはどれか。", "options": ["営業時間の変更は九月一日から始まる", "夏季休業は三日間だ", "水曜日も営業する", "定休日はこれから日曜日になる"], "answer": 1, "explanation": "The summer closure lasts three days (14-16). The change starts July 1, Wednesdays remain holidays, and no change of closing day is mentioned." }
+    ]
+  },
+  {
+    "id": "n3-r03",
+    "title": "スマートフォンとの付き合い方",
+    "passage": "電車に乗ると、ほとんどの人がスマートフォンを見ている。私も例外ではなく、暇さえあればニュースや動画をチェックしている。便利な道具だが、使いすぎると問題も起こる。\n\n先日、テレビで面白い調査を見た。スマートフォンの使用時間が長い中学生ほど、睡眠時間が短いというのだ。寝る前の使用が特に悪いらしい。中学生のころは睡眠が大切な時期だから、これは深刻な問題だと思う。\n\n私はスマートフォンが悪いとは思わない。問題は使い方だ。例えば、寝る前の三十分は使わない、食事のときは置く、といった簡単なルールを作るだけでも、ずいぶん違うはずだ。便利さを保ちながら、上手に付き合っていきたいものだ。",
+    "questions": [
+      { "prompt": "筆者によると、どんな問題が指摘されているか。", "options": ["使用時間が長い中学生ほど、睡眠時間が短い", "スマートフォンは勉強の邪魔になる", "電車の中で使うのは危険だ", "中学生のほうが大人より長く使う"], "answer": 0, "explanation": "The survey mentioned in the essay shows that middle schoolers who use smartphones longer sleep less." },
+      { "prompt": "筆者の考えはどれか。", "options": ["スマートフォンは中学生に持たせるべきではない", "食事のときは絶対に使ってはいけない", "簡単なルールを作れば、便利さを保ちながら使える", "テレビの調査はあまり役に立たない"], "answer": 2, "explanation": "The author thinks the problem is how you use it and that simple rules allow sensible use." }
+    ]
+  },
+  {
+    "id": "n3-r04",
+    "title": "町内会からのお知らせ",
+    "passage": "町内会の皆さんへ\n\n秋の祭りの準備の日についてお知らせします。\n\n日時：十月十二日、午前九時から正午まで\n場所：町内会館の前の広場\n内容：広場の掃除と、祭りで使う飾りの作成\n\n近年は参加する人が少なくなっているため、今年は子どもも参加できる企画を用意しました。小学生以上のお子さんは、飾り作りを手伝うことができます。ただし、作業中はけがをしないよう、大人の方がそばにいてください。\n\nまた、当日は雨が降る場合も考えて、会館の中でも作業ができるように部屋を予約してあります。汚れてもいい服で来てください。事前の申し込みは必要ありません。",
+    "questions": [
+      { "prompt": "このお知らせによると、子どもについてどう書かれているか。", "options": ["大人がそばにいる必要がある", "子どもは祭りの当日だけ参加できる", "申し込んでから参加する", "雨の日は参加できない"], "answer": 0, "explanation": "Children can help make decorations, but an adult must stay beside them during the work." },
+      { "prompt": "十月十二日に雨が降ったらどうなるか。", "options": ["祭りは中止になる", "広場での作業だけをしない", "会館の中で作業ができる", "当日、連絡が来る"], "answer": 2, "explanation": "A room in the hall has been booked so the work can continue indoors if it rains." }
+    ]
+  },
+  {
+    "id": "n3-r05",
+    "title": "水の町・柳川を訪れて",
+    "passage": "水の郷として知られる柳川は、九州でも人気の観光地だ。この町の一番の楽しみは、川を下る屋形船の旅だろう。船頭さんが歌を歌いながら、ゆっくりと船を漕いでくれる。揺れる船の上から見る古い町並みは、歩いて見るのとはまるで違う。\n\n昼ごろに船旅をしたあとは、ぜひ名物のうなぎを食べてほしい。町の中には、うなぎを売る店が数えきれないほどある。値段は少し高いが、この町でしか味わえない味だ。\n\n泊まるなら、川のそばの旅館をおすすめしたい。夜、窓を開けると水の音だけが聞こえてきて、都会の忙しさを忘れさせてくれる。ただし、人気の旅館はすぐに満室になるので、二、三か月前には予約したほうがいい。",
+    "questions": [
+      { "prompt": "屋形船の旅の魅力は何だと言っているか。", "options": ["船頭さんが作る料理がおいしい", "揺れる船の上から、歩くときと違う町並みが見られる", "歌を歌う練習ができる", "安くて長い時間楽しめる"], "answer": 1, "explanation": "The view of the old townscape from the swaying boat is completely different from seeing it on foot." },
+      { "prompt": "うなぎについて、記事の内容と合っているものはどれか。", "options": ["柳川でしか味わえない味だ", "値段はとても安い", "店は少ないので探すのが大変だ", "昼より夜のほうがおいしい"], "answer": 0, "explanation": "The article says it is a taste you can only enjoy in this town, though the price is a little high." },
+      { "prompt": "宿泊についてどうアドバイスしているか。", "options": ["泊まるならうなぎの店の近くがいい", "都会のホテルのほうが静かだ", "窓の開かない部屋を選んだほうがいい", "人気の旅館は早めに予約したほうがいい"], "answer": 3, "explanation": "Popular inns fill up quickly, so you should book two or three months ahead." }
+    ]
+  },
+  {
+    "id": "n3-r06",
+    "title": "若者の買い物に関する調査",
+    "passage": "ある研究所は、二十代の男女五百人を対象に、買い物の習慣について調査を行った。\n\nその結果、服や食べ物を買うとき、まずインターネットで値段を調べるという人が約七割を占めた。店で商品を手に取ってから、後でネットで買うという人も三割近くいた。逆に、店で見つけた商品はできるだけその場で買うべきだという意見は、一割にも満たなかった。\n\n「店で商品を確認してからネットで買う」という方法は、値段が安くなるというメリットがある。しかし店側からすれば、売り場はただ商品を見せる場所になるだけだという指摘もある。店とネット、どちらが便利かは人によって違うが、両方をうまく使い分ける時代になったと言えるだろう。",
+    "questions": [
+      { "prompt": "調査結果と合っているものはどれか。", "options": ["店で商品を買う人は、ネットを使わない", "服や食べ物を買うとき、まずネットで値段を調べる人は約七割だ", "一割以上の人が、その場で買うべきだと思っている", "半分以上の人がネットでしか買わない"], "answer": 1, "explanation": "About seventy percent first check prices online before buying clothes or food; fewer than ten percent think you should buy on the spot." },
+      { "prompt": "店側から見ると、どんな問題があると言っているか。", "options": ["店で売る商品が少なくなる", "店で商品を買う人が増えすぎる", "売り場は商品を見せる場所になるだけだ", "ネットの値段のほうが高くなる"], "answer": 2, "explanation": "From the shops' point of view, their sales floor becomes merely a place to display products." }
+    ]
+  },
+  {
+    "id": "n3-r07",
+    "title": "陶芸教室についての問い合わせ",
+    "passage": "桜ヶ丘文化センターご担当者様\n\n突然のご連絡、失礼いたします。市内に住む会社員の山田と申します。\n\n貴センターのウェブサイトで、秋から始まる陶芸教室の案内を見ました。以前から陶芸に興味があり、ぜひ参加したいと考えています。そこで、二つほど教えていただきたいことがあり、ご連絡いたしました。\n\nまず、案内には「初心者歓迎」とありましたが、まったく経験のない者でも安心して参加できますでしょうか。また、料金に粘土代は含まれていますか。お忙しいところ恐れ入りますが、ご返信をお待ちしております。",
+    "questions": [
+      { "prompt": "山田さんが知りたいことは何か。", "options": ["陶芸教室の料金が高いかどうか", "経験がなくても参加できるかどうか", "ウェブサイトの作り方", "文化センターの場所"], "answer": 1, "explanation": "His first question is whether someone with no experience at all can participate with confidence." },
+      { "prompt": "この手紙を書いた目的は何か。", "options": ["陶芸教室への申し込みをするため", "文化センターで仕事を紹介してもらうため", "教室の案内をウェブサイトで見るため", "陶芸教室について質問するため"], "answer": 3, "explanation": "He wrote to ask two questions before joining; he has not applied yet." },
+      { "prompt": "この手紙の内容と合っているものはどれか。", "options": ["山田さんは陶芸の経験が豊富だ", "料金の質問は書かれていない", "山田さんはまだ教室に申し込んでいない", "返事は電話でほしいと言っている"], "answer": 2, "explanation": "He says he wants to participate but only inquires; no application has been made, and he asks for a written reply." }
+    ]
+  },
+  {
+    "id": "n3-r08",
+    "title": "新製品『スイフトR-2』のご紹介",
+    "passage": "通勤に便利な軽量自転車「スイフトR-2」が新しくなりました。\n\n従来のモデルと比べて、車体の重さが二キロ減り、女性でも楽に持ち上げられるようになりました。また、変速ギアが八段になり、坂道でも楽に走ることができます。前かごと後ろかごも標準で付いています。\n\n安全面にも工夫しました。夜道で光る反射材を車体の四隅に付け、ブレーキの効きも従来より二割よくなっています。雨の日でも滑りにくいタイヤを使用しています。\n\n価格は六万九千八百円です。九月三十日までにご購入の方には、防犯登録を無料で行います。詳しくは、全国の販売店までお問い合わせください。",
+    "questions": [
+      { "prompt": "『スイフトR-2』について、この文章と合っているものはどれか。", "options": ["前かごは別売りだ", "ブレーキの効きは従来より二割悪い", "車体の重さは変わらない", "従来より二キロ軽くなった"], "answer": 3, "explanation": "The new model is two kilograms lighter. The baskets are standard, and the brakes improved by twenty percent." },
+      { "prompt": "九月三十日までに買うと、どんなメリットがあるか。", "options": ["変速ギアが四段になる", "防犯登録が無料になる", "自転車の重さが二キロ増える", "タイヤが滑りやすくなる"], "answer": 1, "explanation": "Customers who buy by September 30 get free crime-prevention registration." }
+    ]
+  },
+  {
+    "id": "n3-r09",
+    "title": "悩み相談：母の心配が多すぎて",
+    "passage": "相談者（二十一歳・女子大学生）：母は私のことを心配しすぎて、困っています。夜十時を過ぎると必ず電話がかかってきて、帰っていないと何度も連絡してきます。友達と旅行に行くときは、行き先やホテルまで聞かれます。大学生なんだから、もう少し自由にしてほしいのですが…。\n\n回答者：お母さんにとって、あなたは初めての子どもですか。もしそうなら、心配しすぎるのは自然なことかもしれません。まずは、感謝の気持ちを伝えてみてはどうでしょうか。「心配してくれてありがとう」と言われると、親はうれしいものです。そのうえで、「友達との旅行は自分で計画したい」など、自分の考えをやさしく話してみてください。一度の話で変わらないかもしれませんが、続けることで、少しずつお互いが楽になりますよ。",
+    "questions": [
+      { "prompt": "相談者の悩みは何か。", "options": ["母が電話に出てくれないこと", "旅行に行けないこと", "友達とケンカをしたこと", "母の心配が多すぎること"], "answer": 3, "explanation": "The writer is troubled that her mother worries too much about her." },
+      { "prompt": "回答者はまず何をすることを勧めているか。", "options": ["母と一緒に旅行に行くこと", "まず感謝の気持ちを伝えること", "電話に出ないようにすること", "家を出たいと話すこと"], "answer": 1, "explanation": "The advisor first suggests expressing gratitude to the mother, then gently sharing her own wishes." }
+    ]
+  },
+  {
+    "id": "n3-r10",
+    "title": "食品のごみを減らす工夫",
+    "passage": "一年間に捨てられるごみの量は、十年前と比べると減っているが、まだ多くの課題が残っている。特に食品のごみは深刻だ。まだ食べられるのに捨てられる食べ物は、毎年膨大な量になる。\n\nあるスーパーでは、賞味期限が近い商品を安く売る取り組みを始めた。その結果、捨てられる食品の量が三割減ったそうだ。値引きのしすぎが利益を減らすという心配もあったが、買い物に来る客の数はむしろ増えたという。\n\n消費者にもできることはある。買うときは、本当に必要な量だけを買うことだ。安いからといって、使い切れないほど買うと、結局は捨てることになる。ごみを減らすためには、店と消費者の両方の工夫が必要なのだ。",
+    "questions": [
+      { "prompt": "あるスーパーの取り組みの結果はどうだったか。", "options": ["捨てられる食品が三割増えた", "買い物に来る客の数は減った", "捨てられる食品の量が三割減った", "利益がゼロになった"], "answer": 2, "explanation": "Selling near-expiry products cheaply cut discarded food by thirty percent, and customers actually increased." },
+      { "prompt": "筆者は買い物客にどうすることを勧めているか。", "options": ["本当に必要な量だけ買うこと", "安いからといってたくさん買うこと", "食品はネットで買うこと", "賞味期限が近い商品だけ買うこと"], "answer": 0, "explanation": "Consumers should buy only the amount they really need." },
+      { "prompt": "この文章で筆者が一番言いたいことは何か。", "options": ["食品のごみは十年前より増えている", "値引きは利益を減らすのでやめるべきだ", "スーパーはもっと安く売るべきだ", "ごみを減らすには店と消費者の両方の工夫が必要だ"], "answer": 3, "explanation": "The final sentence states that effort from both shops and consumers is needed to reduce waste." }
+    ]
+  },
+  {
+    "id": "n3-r11",
+    "title": "おせち料理の意味",
+    "passage": "正月に食べるおせち料理には、長い歴史がある。おせちの中身は、黒豆や海老など、めでたい意味を持つ食べ物が多い。例えば黒豆には、「まめに働けるように」という願いが込められている。また、海老の曲がった姿は、お年寄りの背中のように見えることから、長生きの象徴とされている。\n\nおせちは昔、家庭で作るものだったが、最近は買う家庭も増えている。デパートでは、十二月の終わりになると、おせちを売るコーナーがにぎわう。作る時間がない現代人には助かる仕組みだが、「手作りの味が恋しい」という声も聞かれる。\n\n食べ物の意味を知って食べると、同じ料理でも違って感じられる。今年の正月は、家族とおせちの話をしながら食べるのもいいかもしれない。",
+    "questions": [
+      { "prompt": "黒豆にはどんな意味が込められているか。", "options": ["長生きできるように", "まめに働けるように", "家族が健康でいられるように", "正月がにぎやかになるように"], "answer": 1, "explanation": "Black beans carry the wish to work diligently (まめに働けるように); the shrimp symbolizes long life." },
+      { "prompt": "最近のおせちについて、筆者はどう言っているか。", "options": ["おせちを買う家庭が減っている", "手作りだけが良いと筆者は考えている", "デパートのおせちはおいしくない", "買うおせちは助かるが、手作りの味を思う人もいる"], "answer": 3, "explanation": "The author notes bought osechi helps busy people, but some people miss the taste of homemade food." }
+    ]
+  },
+  {
+    "id": "n3-r12",
+    "title": "歴史研究ゼミの紹介",
+    "passage": "このゼミでは、江戸時代の町の人々の生活を、昔の文書や地図を読みながら研究します。\n\n毎週、担当の学生が発表を行い、それをもとに議論するのが主な形式です。年の前半は文献の読み方を学び、後半は各自がテーマを決めて調査します。図書館にある昔の記録を読むのは大変ですが、教科書には書いていない発見ができるのが、この研究の一番の楽しみだ。\n\n二年次の秋には、近くの郷土資料館を見学する予定もあります。実際に文書を見る機会は少ないので、貴重な経験になるでしょう。\n\nゼミは少人数制で、十人までです。興味のある学生は、まず研究室のウェブサイトを確認してから、直接来てください。",
+    "questions": [
+      { "prompt": "このゼミで、年の前半に行われることは何か。", "options": ["各自のテーマでの調査", "郷土資料館の見学", "文献の読み方の学習", "発表会の準備"], "answer": 2, "explanation": "In the first half of the year students learn how to read historical documents; research on individual themes comes in the second half." },
+      { "prompt": "郷土資料館の見学について、文章と合っているものはどれか。", "options": ["実際に昔の文書を見られる貴重な機会だ", "毎月行われる", "教科書に書いてあることしか学べない", "ゼミが終わってから個別に行く"], "answer": 0, "explanation": "Since chances to see actual documents are rare, the visit will be a valuable experience." },
+      { "prompt": "このゼミに参加したい学生は、まず何をしなければならないか。", "options": ["教授に電話する", "発表の準備をする", "研究室のウェブサイトを確認する", "郷土資料館を予約する"], "answer": 2, "explanation": "Interested students should first check the lab's website, then come in person." }
+    ]
+  },
+  {
+    "id": "n3-r13",
+    "title": "バスケットボール部の報告",
+    "passage": "バスケットボール部の今月の活動を報告します。\n\n先月から始めた朝の練習は、週三日から五日間に増えました。その結果、メンバーの体力がつき、試合の後半でも動きが落ちなくなりました。県の大会では、二年連続で負けていた強豪校に、初めて勝つことができました。これはメンバー全員の努力の結果です。\n\nただし、課題もあります。フリースローの成功率がまだ低く、接戦になったときに点を伸ばせませんでした。来月からは、練習の最後にフリースローの練習を必ず入れる予定です。\n\n応援してくださっている皆さん、本当にありがとうございます。次の大会では、さらにいい結果を出せるよう頑張ります。",
+    "questions": [
+      { "prompt": "朝の練習を増やした結果、どうなったか。", "options": ["試合の後半でも動きが落ちなくなった", "練習の回数が減った", "大会に出られなくなった", "フリースローの成功率が上がった"], "answer": 0, "explanation": "Increased stamina means their performance no longer drops in the second half of games." },
+      { "prompt": "この部の今の課題は何か。", "options": ["メンバーの体力が足りないこと", "フリースローの成功率が低いこと", "朝の練習に来る人が少ないこと", "強豪校に勝てないこと"], "answer": 1, "explanation": "The remaining problem is the low free-throw success rate in close games." }
+    ]
+  },
+  {
+    "id": "n3-r14",
+    "title": "アルバイトから学ぶこと",
+    "passage": "大学生のアルバイトについては、勉強の邪魔になるという意見と、いい経験になるという意見がある。私は後者に賛成だ。\n\n私自身、レストランで二年間アルバイトをした。最初は、注文を取るだけで精一杯だったが、だんだんと客の話を聞くコツが分かってきた。忙しいときに、いくつもの仕事を同時にこなす力や、仲間と協力する大切さも学んだ。これらは教室では教えてくれないものだ。\n\nもちろん、勉強との両立が難しくなるほど働くのはよくない。授業を休んでまでアルバイトをすれば、本末転倒だからだ。大切なのは、時間の使い方を自分で考えることだ。その意味で、アルバイトは学生にとってよい練習の場だと言えるだろう。",
+    "questions": [
+      { "prompt": "筆者はアルバイトについてどう考えているか。", "options": ["勉強の邪魔になるのでやめるべきだ", "レストランのアルバイトは大変すぎる", "教室では学べないことを学べる経験だ", "お金を稼ぐためだけのものだ"], "answer": 2, "explanation": "The author agrees with the view that part-time jobs are valuable experiences teaching things classrooms cannot." },
+      { "prompt": "筆者によると、アルバイトで一番大切なことは何か。", "options": ["できるだけ長く働くこと", "お金をたくさん稼ぐこと", "授業を休まないこと", "時間の使い方を自分で考えること"], "answer": 3, "explanation": "The author says the key is deciding for yourself how to use your time so study and work can coexist." }
+    ]
+  }
+]
