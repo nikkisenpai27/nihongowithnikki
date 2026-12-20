@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n5-lvl-r01",
+    "kind": "reading",
+    "prompt": "【毎日】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "えん",
+      "ねん",
+      "まいにち",
+      "まえに"
+    ],
+    "answer": 2,
+    "explanation": "毎日 is read まいにち (every day)."
+  },
+  {
+    "id": "n5-lvl-r02",
+    "kind": "reading",
+    "prompt": "【出す】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "あたらしい",
+      "だす",
+      "にがつ",
+      "にほん"
+    ],
+    "answer": 1,
+    "explanation": "出す is read だす (to take out, to put out)."
+  },
+  {
+    "id": "n5-lvl-r03",
+    "kind": "reading",
+    "prompt": "【読む】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "よむ",
+      "じ",
+      "しゅうかん",
+      "なに"
+    ],
+    "answer": 0,
+    "explanation": "読む is read よむ (to read)."
+  },
+  {
+    "id": "n5-lvl-r04",
+    "kind": "reading",
+    "prompt": "【先に】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "どくしょ",
+      "うしろ",
+      "さきに",
+      "あし"
+    ],
+    "answer": 2,
+    "explanation": "先に is read さきに (first, before)."
+  },
+  {
+    "id": "n5-lvl-r05",
+    "kind": "reading",
+    "prompt": "【父】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "あう",
+      "すこし",
+      "ふん",
+      "ちち"
+    ],
+    "answer": 3,
+    "explanation": "父 is read ちち ((my) father)."
+  },
+  {
+    "id": "n5-lvl-r06",
+    "kind": "reading",
+    "prompt": "【前】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "まえ",
+      "いきます",
+      "かく",
+      "おかあさん"
+    ],
+    "answer": 0,
+    "explanation": "前 is read まえ (front)."
+  },
+  {
+    "id": "n5-lvl-r07",
+    "kind": "reading",
+    "prompt": "【書きます】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "なか",
+      "まん",
+      "かきます",
+      "ときどき"
+    ],
+    "answer": 2,
+    "explanation": "書きます is read かきます (to write)."
+  },
+  {
+    "id": "n5-lvl-r08",
+    "kind": "reading",
+    "prompt": "【年】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ねん",
+      "がくせい",
+      "のみます",
+      "みます"
+    ],
+    "answer": 0,
+    "explanation": "年 is read ねん (~ years (counter))."
+  },
+  {
+    "id": "n5-lvl-r09",
+    "kind": "reading",
+    "prompt": "【円】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "しちがつ",
+      "えん",
+      "はは",
+      "きく"
+    ],
+    "answer": 1,
+    "explanation": "円 is read えん (yen (Japanese currency))."
+  },
+  {
+    "id": "n5-lvl-r10",
+    "kind": "reading",
+    "prompt": "【前に】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "みせ",
+      "せんせい",
+      "いれる",
+      "まえに"
+    ],
+    "answer": 3,
+    "explanation": "前に is read まえに (before)."
+  },
+  {
+    "id": "n5-lvl-r11",
+    "kind": "reading",
+    "prompt": "【出る】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "じかん",
+      "でる",
+      "せんしゅう",
+      "〜かげつ"
+    ],
+    "answer": 1,
+    "explanation": "出る is read でる (to leave, to go out)."
+  },
+  {
+    "id": "n5-lvl-r12",
+    "kind": "reading",
+    "prompt": "【来月】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "みぎ",
+      "らいげつ",
+      "せんげつ",
+      "アメリカじん"
+    ],
+    "answer": 1,
+    "explanation": "来月 is read らいげつ (next month)."
+  },
+  {
+    "id": "n5-lvl-r13",
+    "kind": "reading",
+    "prompt": "【来ます】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "いちがつ",
+      "きます",
+      "した",
+      "はいる"
+    ],
+    "answer": 1,
+    "explanation": "来ます is read きます (to come)."
+  },
+  {
+    "id": "n5-lvl-r14",
+    "kind": "reading",
+    "prompt": "【見つかる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "なにで",
+      "たべます",
+      "みつかる",
+      "ふるい"
+    ],
+    "answer": 2,
+    "explanation": "見つかる is read みつかる (to be found)."
+  },
+  {
+    "id": "n5-lvl-r15",
+    "kind": "reading",
+    "prompt": "【新しい】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "あたらしい",
+      "さんがつ",
+      "しろい",
+      "カナダじん"
+    ],
+    "answer": 0,
+    "explanation": "新しい is read あたらしい (new)."
+  },
+  {
+    "id": "n5-lvl-m01",
+    "kind": "meaning",
+    "prompt": "二月",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "next month",
+      "February",
+      "to come",
+      "to be found"
+    ],
+    "answer": 1,
+    "explanation": "二月 (にがつ) — February."
+  },
+  {
+    "id": "n5-lvl-m02",
+    "kind": "meaning",
+    "prompt": "日本",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "bad at",
+      "~ weeks (counter)",
+      "what",
+      "Japan"
+    ],
+    "answer": 3,
+    "explanation": "日本 (にほん) — Japan."
+  },
+  {
+    "id": "n5-lvl-m03",
+    "kind": "meaning",
+    "prompt": "入学",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to say",
+      "telephone",
+      "school entrance, enrollment",
+      "a little"
+    ],
+    "answer": 2,
+    "explanation": "入学 (にゅうがく) — school entrance, enrollment."
+  },
+  {
+    "id": "n5-lvl-m04",
+    "kind": "meaning",
+    "prompt": "休み",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "rest",
+      "mother (someone else's)",
+      "Japanese person",
+      "one thousand"
+    ],
+    "answer": 0,
+    "explanation": "休み (やすみ) — rest."
+  },
+  {
+    "id": "n5-lvl-m05",
+    "kind": "meaning",
+    "prompt": "食べる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to eat",
+      "long",
+      "student",
+      "to drink"
+    ],
+    "answer": 0,
+    "explanation": "食べる (たべる) — to eat."
+  },
+  {
+    "id": "n5-lvl-m06",
+    "kind": "meaning",
+    "prompt": "〜週間",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "August",
+      "to buy",
+      "counter for weeks",
+      "left"
+    ],
+    "answer": 2,
+    "explanation": "〜週間 (〜しゅうかん) — counter for weeks."
+  },
+  {
+    "id": "n5-lvl-m07",
+    "kind": "meaning",
+    "prompt": "時",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "o'clock (counter)",
+      "time",
+      "last week",
+      "counter for months"
+    ],
+    "answer": 0,
+    "explanation": "時 (じ) — o'clock (counter)."
+  },
+  {
+    "id": "n5-lvl-m08",
+    "kind": "meaning",
+    "prompt": "週間",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "next year",
+      "what time",
+      "~ weeks (counter)",
+      "~ months (counter)"
+    ],
+    "answer": 2,
+    "explanation": "週間 (しゅうかん) — ~ weeks (counter)."
+  },
+  {
+    "id": "n5-lvl-m09",
+    "kind": "meaning",
+    "prompt": "何",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "what",
+      "by what means",
+      "old (things)",
+      "to drink"
+    ],
+    "answer": 0,
+    "explanation": "何 (なに) — what."
+  },
+  {
+    "id": "n5-lvl-m10",
+    "kind": "meaning",
+    "prompt": "下手",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "bad at",
+      "this year",
+      "to buy",
+      "expensive"
+    ],
+    "answer": 0,
+    "explanation": "下手 (へた) — bad at."
+  },
+  {
+    "id": "n5-lvl-m11",
+    "kind": "meaning",
+    "prompt": "半",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to write",
+      "(my) father",
+      "front",
+      "half"
+    ],
+    "answer": 3,
+    "explanation": "半 (はん) — half."
+  },
+  {
+    "id": "n5-lvl-m12",
+    "kind": "meaning",
+    "prompt": "目",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "Japan",
+      "February",
+      "eye",
+      "school entrance, enrollment"
+    ],
+    "answer": 2,
+    "explanation": "目 (め) — eye."
+  },
+  {
+    "id": "n5-lvl-m13",
+    "kind": "meaning",
+    "prompt": "外",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "outside",
+      "eye",
+      "back/behind",
+      "reading books"
+    ],
+    "answer": 0,
+    "explanation": "外 (そと) — outside."
+  },
+  {
+    "id": "n5-lvl-m14",
+    "kind": "meaning",
+    "prompt": "後",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to meet, to see (a person)",
+      "back/behind",
+      "to see, to watch",
+      "road, way"
+    ],
+    "answer": 1,
+    "explanation": "後 (うしろ) — back/behind."
+  },
+  {
+    "id": "n5-lvl-m15",
+    "kind": "meaning",
+    "prompt": "読書",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "reading books",
+      "station",
+      "ten thousand",
+      "inside"
+    ],
+    "answer": 0,
+    "explanation": "読書 (どくしょ) — reading books."
+  }
+]
