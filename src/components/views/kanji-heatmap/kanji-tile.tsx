@@ -15,6 +15,7 @@ import {
   gradeBorder,
   onDisplay,
   kunDisplay,
+  hiraganaDisplay,
 } from "@/lib/kanji-web/kanji-web";
 import { cn } from "@/lib/utils";
 
@@ -69,6 +70,8 @@ export const KanjiTile = memo(function KanjiTile({
 
   const on = onDisplay(entry);
   const kun = kunDisplay(entry);
+  // Furigana-style hiragana reading rendered on top of the glyph.
+  const yomi = hiraganaDisplay(entry);
   // j is the direct N-number (5 = N5 … 1 = N1, 0 = not in JLPT).
   const jlptLabel = entry.j > 0 ? JLPT_LABELS[entry.j] : null;
 
@@ -112,19 +115,36 @@ export const KanjiTile = memo(function KanjiTile({
         </span>
       )}
 
-      <span className={cn("relative leading-none", compact ? "text-[1.5rem]" : "text-[3rem]")}>
+      {/* Furigana-style hiragana reading above the kanji */}
+      {yomi && (
+        <span
+          className={cn(
+            "relative w-full truncate px-1 text-center leading-none opacity-70",
+            compact ? "text-[8px]" : "text-[11px]"
+          )}
+        >
+          {yomi}
+        </span>
+      )}
+
+      <span
+        className={cn(
+          "relative leading-none",
+          compact ? (yomi ? "mt-px text-[1.5rem]" : "text-[1.5rem]") : yomi ? "mt-0.5 text-[3rem]" : "text-[3rem]"
+        )}
+      >
         {kanji}
       </span>
 
       {/* On / kun yomi readings inside the box (expanded tiles only) */}
       {!compact && (on || kun) && (
-        <span className="relative mt-1.5 flex w-full flex-col gap-0.5 px-1.5">
+        <span className="relative mt-1 flex w-full flex-col gap-0.5 px-1.5">
           {on && (
             <span className="flex items-baseline gap-1 text-center">
               <span className="shrink-0 text-[8px] font-bold uppercase tracking-wider opacity-50">
                 on
               </span>
-              <span className="truncate text-[12px] leading-tight opacity-90">{on}</span>
+              <span className="truncate text-[11px] leading-tight opacity-90">{on}</span>
             </span>
           )}
           {kun && (
@@ -132,7 +152,7 @@ export const KanjiTile = memo(function KanjiTile({
               <span className="shrink-0 text-[8px] font-bold uppercase tracking-wider opacity-50">
                 kun
               </span>
-              <span className="truncate text-[12px] leading-tight opacity-90">{kun}</span>
+              <span className="truncate text-[11px] leading-tight opacity-90">{kun}</span>
             </span>
           )}
         </span>
