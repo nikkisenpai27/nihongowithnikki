@@ -40,11 +40,22 @@ import n1Listening from "@/data/jlpt/n1/listening.json";
 import n1Extra from "@/data/jlpt/n1/extra-40.json";
 
 import kanjiJlptLevels from "@/data/kanji-jlpt-levels.json";
+import KANA_LEVEL_DATA from "@/data/jlpt/kana-level-data.json";
 import n5KanjiLevel from "@/data/jlpt/n5/kanji-level.json";
 import n4KanjiLevel from "@/data/jlpt/n4/kanji-level.json";
 import n3KanjiLevel from "@/data/jlpt/n3/kanji-level.json";
 import n2KanjiLevel from "@/data/jlpt/n2/kanji-level.json";
 import n1KanjiLevel from "@/data/jlpt/n1/kanji-level.json";
+
+import {
+  makeKanaContext,
+  transformVocabItem,
+  transformKanjiItem,
+  transformGrammarItem,
+  transformReadingPassage,
+  transformListeningItem,
+  type KanaizeContext,
+} from "./kanaize";
 
 import type { JLPTLevel } from "@/lib/types";
 
@@ -166,16 +177,50 @@ function kanjiQuestionInLevel(q: BankMCQ, level: JLPTLevel): boolean {
 }
 
 /** Merge + top up + enforce level-correct kanji for one level. */
+
+// Per-level kana contexts for the level-purity transforms (cached — the
+// banks are built once at module load). See scripts/build-jlpt-kana-dict.ts.
+const kanaContexts: Partial<Record<JLPTLevel, KanaizeContext>> = {};
+function kanaCtx(level: JLPTLevel): KanaizeContext {
+  let ctx = kanaContexts[level];
+  if (!ctx) {
+    const curriculum =
+      (KANA_LEVEL_DATA.curriculum as Record<string, string[]>)[level] ?? [];
+    ctx = makeKanaContext(
+      level,
+      curriculum,
+      KANA_LEVEL_DATA.readings as Record<string, string>,
+      kanjiJlptLevels as Record<string, number>,
+    );
+    kanaContexts[level] = ctx;
+  }
+  return ctx;
+}
+
 function levelBank(
   level: JLPTLevel,
   bank: LevelBank,
   extra: LevelExtraBank,
 ): LevelBank {
   const m = merged(bank, extra);
-  const kanji = [...m.kanji, ...KANJI_LEVEL_PACKS[level]].filter((q) =>
-    kanjiQuestionInLevel(q, level),
-  );
-  return { ...m, kanji };
+  const ctx = kanaCtx(level);
+  const kanji = [...m.kanji, ...KANJI_LEVEL_PACKS[level]]
+    .filter((q) => kanjiQuestionInLevel(q, level))
+    .map((q) => transformKanjiItem(q, ctx))
+    .filter((q): q is BankMCQ => q !== null);
+  const vocab = m.vocab
+    .map((q) => transformVocabItem(q, ctx))
+    .filter((q): q is BankMCQ => q !== null);
+  const grammar = m.grammar
+    .map((q) => transformGrammarItem(q, ctx))
+    .filter((q): q is BankMCQ => q !== null);
+  const reading = m.reading
+    .map((p) => transformReadingPassage(p, ctx))
+    .filter((p): p is BankReadingPassage => p !== null);
+  const listening = m.listening
+    .map((l) => transformListeningItem(l, ctx))
+    .filter((l): l is BankListeningItem => l !== null);
+  return { vocab, kanji, grammar, reading, listening };
 }
 
 export const LEVEL_BANKS: Record<JLPTLevel, LevelBank> = {
