@@ -33,8 +33,12 @@ export interface LevelConfig {
   level: JLPTLevel;
   totalMinutes: number;
   passMarks: number;
+  /** Number of full-length sample papers for this level. */
   papers: number;
   sections: SectionSpec[];
+  /** Quick test — a single 40-question paper with proportionally scaled
+   *  sections, worth the same 180 marks. paperNo 0 composes from this spec. */
+  quick: { totalMinutes: number; sections: SectionSpec[] };
   /** TTS speaking speed for this level's listening audio (0.5–2.0). */
   audioSpeed: number;
 }
@@ -44,7 +48,7 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
     level: "N5",
     totalMinutes: 90,
     passMarks: 80,
-    papers: 40,
+    papers: 10,
     audioSpeed: 0.85,
     sections: [
       {
@@ -63,12 +67,32 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
         listeningCount: 24,
       },
     ],
+    quick: {
+      totalMinutes: 55,
+      sections: [
+        {
+          key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
+          minutes: 12, maxMarks: 60, minMarks: 19,
+          vocabCount: 7, kanjiCount: 5,
+        },
+        {
+          key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
+          minutes: 24, maxMarks: 60, minMarks: 19,
+          grammarCount: 7, readingQuestions: 6,
+        },
+        {
+          key: "listening", label: "Listening", jpLabel: "聴解",
+          minutes: 19, maxMarks: 60, minMarks: 19,
+          listeningCount: 15,
+        },
+      ],
+    },
   },
   N4: {
     level: "N4",
     totalMinutes: 115,
     passMarks: 90,
-    papers: 40,
+    papers: 10,
     audioSpeed: 0.9,
     sections: [
       {
@@ -87,12 +111,32 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
         listeningCount: 28,
       },
     ],
+    quick: {
+      totalMinutes: 55,
+      sections: [
+        {
+          key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
+          minutes: 12, maxMarks: 60, minMarks: 19,
+          vocabCount: 7, kanjiCount: 6,
+        },
+        {
+          key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
+          minutes: 27, maxMarks: 60, minMarks: 19,
+          grammarCount: 6, readingQuestions: 8,
+        },
+        {
+          key: "listening", label: "Listening", jpLabel: "聴解",
+          minutes: 16, maxMarks: 60, minMarks: 19,
+          listeningCount: 13,
+        },
+      ],
+    },
   },
   N3: {
     level: "N3",
     totalMinutes: 140,
     passMarks: 90,
-    papers: 40,
+    papers: 10,
     audioSpeed: 0.95,
     sections: [
       {
@@ -111,12 +155,32 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
         listeningCount: 28,
       },
     ],
+    quick: {
+      totalMinutes: 56,
+      sections: [
+        {
+          key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
+          minutes: 12, maxMarks: 60, minMarks: 19,
+          vocabCount: 8, kanjiCount: 6,
+        },
+        {
+          key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
+          minutes: 28, maxMarks: 60, minMarks: 19,
+          grammarCount: 7, readingQuestions: 8,
+        },
+        {
+          key: "listening", label: "Listening", jpLabel: "聴解",
+          minutes: 16, maxMarks: 60, minMarks: 19,
+          listeningCount: 11,
+        },
+      ],
+    },
   },
   N2: {
     level: "N2",
     totalMinutes: 155,
     passMarks: 95,
-    papers: 40,
+    papers: 10,
     audioSpeed: 1.0,
     sections: [
       {
@@ -130,12 +194,27 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
         listeningCount: 31,
       },
     ],
+    quick: {
+      totalMinutes: 60,
+      sections: [
+        {
+          key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
+          minutes: 40, maxMarks: 120, minMarks: 38,
+          vocabCount: 6, kanjiCount: 5, grammarCount: 9, readingQuestions: 8,
+        },
+        {
+          key: "listening", label: "Listening", jpLabel: "聴解",
+          minutes: 20, maxMarks: 60, minMarks: 19,
+          listeningCount: 12,
+        },
+      ],
+    },
   },
   N1: {
     level: "N1",
     totalMinutes: 165,
     passMarks: 100,
-    papers: 40,
+    papers: 10,
     audioSpeed: 1.05,
     sections: [
       {
@@ -149,6 +228,21 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
         listeningCount: 32,
       },
     ],
+    quick: {
+      totalMinutes: 67,
+      sections: [
+        {
+          key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
+          minutes: 45, maxMarks: 120, minMarks: 38,
+          vocabCount: 5, kanjiCount: 5, grammarCount: 9, readingQuestions: 8,
+        },
+        {
+          key: "listening", label: "Listening", jpLabel: "聴解",
+          minutes: 22, maxMarks: 60, minMarks: 19,
+          listeningCount: 13,
+        },
+      ],
+    },
   },
 };
 
@@ -162,6 +256,15 @@ export const LEVEL_ACCENT: Record<JLPTLevel, { bg: string; text: string; dot: st
 };
 
 export const LEVEL_ORDER: JLPTLevel[] = ["N5", "N4", "N3", "N2", "N1"];
+
+/** paperNo 0 is the quick 40-question test; 1..papers are full papers. */
+export function paperLabel(paperNo: number): string {
+  return paperNo === 0 ? "Quick Test" : `Paper ${paperNo}`;
+}
+
+export function paperJpLabel(paperNo: number): string {
+  return paperNo === 0 ? "クイック 40問" : `第${paperNo}回`;
+}
 
 export function formatClock(totalSec: number): string {
   const s = Math.max(0, Math.floor(totalSec));

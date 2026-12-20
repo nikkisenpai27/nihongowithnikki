@@ -1,5 +1,6 @@
 // Client-safe types for the JLPT practice-test feature.
-// Questions are delivered WITHOUT answers; grading happens server-side.
+// The app is a static export, so papers are composed and graded in the
+// browser from the same deterministic banks — no server round-trip.
 
 import type { JLPTLevel } from "@/lib/types";
 import type { SectionKey } from "./config";
@@ -18,6 +19,9 @@ export interface PaperQuestion {
   passageRef?: number;
   /** For listening questions — the bank item id used to fetch audio. */
   audioRef?: string;
+  /** For listening questions — speaker prefixes already stripped. Used for
+   *  the Web Speech fallback and the review screen. */
+  scriptText?: string;
 }
 
 export interface PaperPassage {

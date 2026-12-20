@@ -1,6 +1,8 @@
-// SERVER-ONLY question-bank loader for the JLPT practice tests.
+// Question-bank loader for the JLPT practice tests.
 // The JSON banks live in src/data/jlpt/<level>/{vocab,kanji,grammar,reading,listening}.json
-// and are NEVER shipped to the client — answers stay on the server.
+// and are imported here once. The app is a static export (no exam server), so
+// banks are bundled into the lazily-loaded test view chunk — papers are
+// composed and graded deterministically in the browser.
 
 import n5Vocab from "@/data/jlpt/n5/vocab.json";
 import n5Kanji from "@/data/jlpt/n5/kanji.json";
