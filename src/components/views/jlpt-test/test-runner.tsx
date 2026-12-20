@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft, ArrowRight, BookOpenText, Headphones, Languages, Hourglass,
-  Flag, X, Play, Pause, Volume2, AlertTriangle, Loader2, SpellCheck, Type,
+  Flag, X, Play, Pause, Volume2, Loader2, SpellCheck, Type, ChevronDown,
 } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
@@ -15,10 +15,9 @@ import {
 } from "@/components/ui/alert-dialog";
 import { cn } from "@/lib/utils";
 import type { JLPTLevel } from "@/lib/types";
-import { LEVEL_ACCENT, formatClock } from "@/lib/jlpt/config";
+import { LEVEL_ACCENT, formatClock, paperLabel, paperJpLabel } from "@/lib/jlpt/config";
 import { FuriganaText } from "@/components/nikki/furigana";
 import { composePaper, gradePaper } from "@/lib/jlpt/paper";
-import { getListeningItem } from "@/lib/jlpt/bank";
 import { useSettings } from "@/lib/stores/settings-store";
 import type { Paper, PaperQuestion, TestReport } from "@/lib/jlpt/types";
 
@@ -34,6 +33,11 @@ const CATEGORY_META: Record<PaperQuestion["category"], { label: string; icon: Re
 
 const LETTERS = ["A", "B", "C", "D"];
 
+/** Web Speech rate per level (browser ja-JP voice). */
+const JLPT_SPEED: Record<JLPTLevel, number> = {
+  N5: 0.85, N4: 0.9, N3: 0.95, N2: 1.0, N1: 1.05,
+};
+
 export function TestRunner({
   level, paperNo, onFinish, onQuit,
 }: {
@@ -44,6 +48,8 @@ export function TestRunner({
 }) {
   // Papers are composed deterministically in the browser — the same code that
   // grades the paper at the end, so no server round-trip is needed.
+  // (The app is a static export; there is no exam server.) paperNo 0 is the
+  // quick 40-question test.
   const paper = useMemo(() => composePaper(level, paperNo), [level, paperNo]);
 
   const [phase, setPhase] = useState<Phase>("briefing");
@@ -131,7 +137,7 @@ export function TestRunner({
         <div className="mb-4 flex items-center gap-3">
           <span className={cn("rounded-lg px-3 py-1.5 text-lg font-bold text-white", accent.bg)}>{level}</span>
           <div>
-            <div className="text-lg font-bold">Paper {paperNo} — ready?</div>
+            <div className="text-lg font-bold">{paperLabel(paperNo)} — ready? <span className="jp text-sm font-normal text-muted-foreground">{paperJpLabel(paperNo)}</span></div>
             <div className="text-xs text-muted-foreground">
               {paper.totalMinutes} min ・ {paper.sections.reduce((n, s) => n + s.questions.length, 0)} questions ・ pass {paper.passMarks}/180
             </div>
@@ -190,7 +196,7 @@ export function TestRunner({
       <div className="mx-auto max-w-xl">
         <div className="mb-4 flex items-center justify-between">
           <Badge variant="outline" className="text-xs">Section {sectionIdx + 1} of {paper.sections.length}</Badge>
-          <span className={cn("rounded-lg px-2.5 py-1 text-sm font-bold text-white", accent.bg)}>{level} ・ Paper {paperNo}</span>
+          <span className={cn("rounded-lg px-2.5 py-1 text-sm font-bold text-white", accent.bg)}>{level} ・ {paperLabel(paperNo)}</span>
         </div>
         <Card>
           <CardContent className="p-6 text-center">
@@ -241,7 +247,7 @@ export function TestRunner({
       <div className="sticky top-0 z-20 -mx-3 mb-4 border-b border-border bg-card/95 px-3 py-2.5 backdrop-blur-md sm:-mx-5 sm:px-5">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 sm:gap-3">
           <span className={cn("rounded px-2 py-0.5 text-xs font-bold text-white", accent.bg)}>{level}</span>
-          <span className="text-xs font-medium text-muted-foreground">Paper {paperNo}</span>
+          <span className="text-xs font-medium text-muted-foreground">{paperLabel(paperNo)}</span>
           <Badge variant="outline" className="text-[11px]">
             Section {sectionIdx + 1}/{paper.sections.length} ・ {section.label}
           </Badge>
@@ -323,7 +329,7 @@ export function TestRunner({
                 </div>
 
                 {q.category === "listening" && (
-                  <ListeningAudioPlayer level={level} itemId={q.id} />
+                  <ListeningAudioPlayer level={level} question={q} />
                 )}
 
                 <p className="jp text-lg font-semibold leading-relaxed">
@@ -389,25 +395,16 @@ export function TestRunner({
 }
 
 // ---------- listening audio (Web Speech — same engine as the Listening view) ----------
+//
+// The app is a static export, so there is no audio server. Speech is produced
+// by the browser's own ja-JP voice; if the device has no Japanese voice the
+// script can be revealed instead, so listening questions are always answerable.
 
-/** Strip speaker prefixes like "男：" — they are script metadata, not spoken. */
-function spokenScript(script: string): string {
-  return script
-    .split("\n")
-    .map((line) => line.replace(/^[^：]{1,8}：/, "").trim())
-    .filter(Boolean)
-    .join("\n");
-}
-
-function ListeningAudioPlayer({ level, itemId }: { level: JLPTLevel; itemId: string }) {
+function ListeningAudioPlayer({ level, question }: { level: JLPTLevel; question: PaperQuestion }) {
   const [playing, setPlaying] = useState(false);
   const [plays, setPlays] = useState(0);
+  const [showScript, setShowScript] = useState(false);
   const soundEnabled = useSettings((s) => s.soundEnabled);
-
-  const script = useMemo(() => {
-    const item = getListeningItem(level, itemId);
-    return item ? spokenScript(item.script) : "";
-  }, [level, itemId]);
 
   // stop speech when the question changes or the player unmounts
   useEffect(() => {
@@ -416,7 +413,7 @@ function ListeningAudioPlayer({ level, itemId }: { level: JLPTLevel; itemId: str
         window.speechSynthesis.cancel();
       }
     };
-  }, [itemId]);
+  }, [question.id]);
 
   function pickJaVoice(): SpeechSynthesisVoice | undefined {
     return window.speechSynthesis.getVoices().find((v) => v.lang.startsWith("ja"));
@@ -429,7 +426,7 @@ function ListeningAudioPlayer({ level, itemId }: { level: JLPTLevel; itemId: str
 
   function toggle() {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-      toast.error("Audio is not supported in this browser");
+      toast.error("Audio is not supported in this browser — use “Script” to read the conversation");
       return;
     }
     if (playing) {
@@ -441,7 +438,7 @@ function ListeningAudioPlayer({ level, itemId }: { level: JLPTLevel; itemId: str
       return;
     }
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(script);
+    const u = new SpeechSynthesisUtterance(question.scriptText ?? "");
     u.lang = "ja-JP";
     u.rate = JLPT_SPEED[level];
     const v = pickJaVoice();
@@ -469,16 +466,24 @@ function ListeningAudioPlayer({ level, itemId }: { level: JLPTLevel; itemId: str
             <Volume2 className="h-4 w-4 text-amber-500" /> Listening audio
             {plays > 0 && <span className="text-[10px] font-normal text-muted-foreground">({plays} play{plays > 1 ? "s" : ""})</span>}
           </div>
-          <p className="text-[11px] text-muted-foreground">Listen carefully, then choose the best answer. Replay as you practise.</p>
+          <p className="text-[11px] text-muted-foreground">Listen carefully, then choose the best answer.</p>
         </div>
+        <button
+          onClick={() => setShowScript((s) => !s)}
+          className="flex shrink-0 items-center gap-1 text-xs font-semibold text-primary"
+          aria-expanded={showScript}
+        >
+          Script <ChevronDown className={cn("h-3.5 w-3.5 transition-transform", showScript && "rotate-180")} />
+        </button>
       </div>
+      {showScript && (
+        <div className="mt-2 rounded-lg border border-border bg-muted/30 p-2 text-xs leading-6 jp whitespace-pre-wrap">
+          {question.scriptText}
+        </div>
+      )}
     </div>
   );
 }
-
-const JLPT_SPEED: Record<JLPTLevel, number> = {
-  N5: 0.85, N4: 0.9, N3: 0.95, N2: 1.0, N1: 1.05,
-};
 
 // ---------- quit button ----------
 

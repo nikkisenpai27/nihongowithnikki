@@ -1,9 +1,11 @@
 // Deterministic paper composition + grading for the JLPT practice tests.
 //
-// The composition is seeded purely by (level, paperNo), so:
-//   - GET /paper and POST /submit always rebuild the identical paper,
-//     which means grading needs no server-side session state.
-//   - Each of the 40 papers per level draws a different mix of questions.
+// The app is a static export, so composition and grading both run in the
+// browser from the same banks. The composition is seeded purely by
+// (level, paperNo), so:
+//   - The paper you take and the paper that is graded are always identical.
+//   - paperNo 0 composes the quick 40-question paper; 1..N are full papers.
+//   - Each paper draws a different mix of questions.
 
 import { JLPT_TEST_CONFIG, type SectionSpec } from "./config";
 import { LEVEL_BANKS, type BankMCQ } from "./bank";
@@ -56,6 +58,15 @@ function pickSlice<T>(bank: readonly T[], count: number, seedKey: string): T[] {
 }
 
 // ---------- composition ----------
+
+/** Strip speaker prefixes like "男：" — they are script metadata, not spoken. */
+function spokenScript(script: string): string {
+  return script
+    .split("\n")
+    .map((line) => line.replace(/^[^：]{1,8}：/, "").trim())
+    .filter(Boolean)
+    .join("\n");
+}
 
 function toQuestion(item: BankMCQ, category: QuestionCategory): PaperQuestion {
   return {
@@ -126,6 +137,7 @@ function buildSection(
         prompt: it.prompt,
         options: it.options,
         audioRef: it.id,
+        scriptText: spokenScript(it.script),
       });
     }
   }
@@ -141,15 +153,18 @@ function buildSection(
   };
 }
 
-/** Rebuild the exact same paper for a (level, paperNo) pair — pure function. */
+/** Rebuild the exact same paper for a (level, paperNo) pair — pure function.
+ *  paperNo 0 composes the quick 40-question paper. */
 export function composePaper(level: JLPTLevel, paperNo: number): Paper {
   const cfg = JLPT_TEST_CONFIG[level];
+  const quick = paperNo === 0;
+  const specs = quick ? cfg.quick.sections : cfg.sections;
   const passages: PaperPassage[] = [];
-  const sections = cfg.sections.map((spec) => buildSection(level, paperNo, spec, passages));
+  const sections = specs.map((spec) => buildSection(level, paperNo, spec, passages));
   return {
     level,
     paperNo,
-    totalMinutes: cfg.totalMinutes,
+    totalMinutes: quick ? cfg.quick.totalMinutes : cfg.totalMinutes,
     passMarks: cfg.passMarks,
     sections,
     passages,

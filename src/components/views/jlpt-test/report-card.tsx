@@ -14,7 +14,7 @@ import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
 import { cn } from "@/lib/utils";
-import { formatClock, LEVEL_ACCENT, JLPT_TEST_CONFIG } from "@/lib/jlpt/config";
+import { formatClock, LEVEL_ACCENT, JLPT_TEST_CONFIG, paperLabel } from "@/lib/jlpt/config";
 import { FuriganaText } from "@/components/nikki/furigana";
 import type { QuestionReview, TestReport } from "@/lib/jlpt/types";
 
@@ -38,7 +38,7 @@ export function ReportCard({
 }) {
   const accent = LEVEL_ACCENT[report.level];
   const pct = Math.round((report.totalScore / 180) * 100);
-  const timePct = report.timeUsedSec > 0 ? report.timeUsedSec : 1;
+  const nextPaperNo = (report.paperNo % JLPT_TEST_CONFIG[report.level].papers) + 1;
 
   const reviewBySection = useMemo(() => {
     // split review list back into sections using the original section layout
@@ -77,7 +77,7 @@ export function ReportCard({
                 <span className="text-4xl font-black tabular-nums sm:text-5xl">{report.totalScore}</span>
                 <span className="text-lg font-semibold opacity-90">/ 180</span>
                 <span className={cn("ml-2 rounded px-2 py-0.5 text-xs font-bold", accent.bg)}>{report.level}</span>
-                <span className="text-xs opacity-90">Paper {report.paperNo}</span>
+                <span className="text-xs opacity-90">{paperLabel(report.paperNo)}</span>
               </div>
               <div className="mt-1 text-sm font-semibold">
                 {report.passed ? "合格 — Congratulations, you passed!" : "不合格 — Not passed this time"}
@@ -165,10 +165,10 @@ export function ReportCard({
           <Home className="h-4 w-4" /> All tests
         </Button>
         <Button variant="outline" onClick={onRetry}>
-          <RotateCcw className="h-4 w-4" /> Retry paper {report.paperNo}
+          <RotateCcw className="h-4 w-4" /> Retry {paperLabel(report.paperNo)}
         </Button>
         <Button onClick={onNextPaper}>
-          Paper {(report.paperNo % JLPT_TEST_CONFIG[report.level].papers) + 1} <ArrowRight className="h-4 w-4" />
+          Next: {paperLabel(nextPaperNo)} <ArrowRight className="h-4 w-4" />
         </Button>
       </div>
 

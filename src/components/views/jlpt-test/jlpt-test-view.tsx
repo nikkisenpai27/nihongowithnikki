@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import {
   ClipboardCheck, Clock, Target, ListChecks, Layers, ArrowLeft, Play,
-  History as HistoryIcon, Trophy, XCircle, CheckCircle2, FileText, Timer,
+  History as HistoryIcon, Trophy, XCircle, CheckCircle2, FileText, Timer, Zap,
 } from "lucide-react";
 import { SectionHeader } from "@/components/nikki/shared";
 import { Button } from "@/components/ui/button";
@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 import type { JLPTLevel } from "@/lib/types";
-import { JLPT_TEST_CONFIG, LEVEL_ACCENT, LEVEL_ORDER, formatClock } from "@/lib/jlpt/config";
+import { JLPT_TEST_CONFIG, LEVEL_ACCENT, LEVEL_ORDER, formatClock, paperLabel } from "@/lib/jlpt/config";
 import type { TestReport } from "@/lib/jlpt/types";
 import { useJlptHistory } from "@/lib/stores/jlpt-history-store";
 import { TestRunner } from "./test-runner";
@@ -164,7 +164,8 @@ export function JlptTestView() {
                 </div>
 
                 <div className="mt-3 space-y-1.5 text-xs text-foreground/80">
-                  <div className="flex items-center gap-1.5"><Timer className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.totalMinutes} min total ・ {cfg.sections.length} sections</div>
+                  <div className="flex items-center gap-1.5"><Timer className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.totalMinutes} min full test ・ {cfg.sections.length} sections</div>
+                  <div className="flex items-center gap-1.5"><Zap className="h-3.5 w-3.5 text-muted-foreground" /> Quick test: 40 questions ・ {cfg.quick.totalMinutes} min</div>
                   <div className="flex items-center gap-1.5"><Target className="h-3.5 w-3.5 text-muted-foreground" /> Pass mark {cfg.passMarks} / 180</div>
                   <div className="flex items-center gap-1.5"><Layers className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.sections.map((s) => s.jpLabel).join("・")}</div>
                 </div>
@@ -192,14 +193,14 @@ export function JlptTestView() {
           );
         })}
 
-        {/* 40 papers info card */}
+        {/* Papers info card */}
         <Card className="border-dashed py-0">
           <CardContent className="flex h-full flex-col justify-center gap-2 p-4">
             <div className="flex items-center gap-2 text-sm font-semibold">
-              <FileText className="h-4 w-4 text-primary" /> 40 sample papers per level
+              <FileText className="h-4 w-4 text-primary" /> 10 full papers + 1 quick test per level
             </div>
             <p className="text-xs text-muted-foreground">
-              200 full papers in total — each composed from a large question bank covering vocabulary,
+              55 papers in total — each composed from a large question bank covering vocabulary,
               grammar, kanji, reading passages and listening dialogues, with the official question
               mix for each level. Every attempt is graded with an instant report card.
             </p>
@@ -225,7 +226,7 @@ export function JlptTestView() {
                 return (
                   <li key={a.id} className="flex items-center gap-3 px-4 py-2.5 text-sm">
                     <span className={cn("w-10 rounded px-1.5 py-0.5 text-center text-xs font-bold text-white", accent.bg)}>{a.level}</span>
-                    <span className="text-xs text-muted-foreground">Paper {a.paperNo}</span>
+                    <span className="text-xs text-muted-foreground">{paperLabel(a.paperNo)}</span>
                     <span className="ml-auto flex items-center gap-1.5 text-xs text-muted-foreground">
                       <Clock className="h-3 w-3" /> {formatClock(a.timeUsedSec)}
                     </span>
@@ -286,6 +287,8 @@ function PaperPicker({
     return sum + n;
   }, 0);
 
+  const quickBest = bestByPaper.get(0);
+
   return (
     <div>
       <Button variant="ghost" size="sm" onClick={onBack} className="mb-3 -ml-2">
@@ -298,9 +301,9 @@ function PaperPicker({
         <div className="flex flex-wrap items-center gap-3">
           <span className={cn("rounded-lg px-3 py-1.5 text-xl font-bold text-white shadow", accent.bg)}>{level}</span>
           <div>
-            <div className="text-lg font-bold">{level} Practice — 40 sample papers</div>
+            <div className="text-lg font-bold">{level} Practice — 10 papers + quick test</div>
             <div className="text-xs text-muted-foreground">
-              {cfg.totalMinutes} minutes ・ {totalQuestions} questions ・ pass {cfg.passMarks}/180 ・ each section ≥ {cfg.sections[0].minMarks} marks
+              Full test: {cfg.totalMinutes} minutes ・ {totalQuestions} questions ・ pass {cfg.passMarks}/180 ・ each section ≥ {cfg.sections[0].minMarks} marks
             </div>
           </div>
         </div>
@@ -340,8 +343,47 @@ function PaperPicker({
         </div>
       </div>
 
+      {/* Quick test — 40 questions */}
+      <div className="mb-5">
+        <button
+          onClick={() => onStart(0)}
+          className={cn(
+            "group flex w-full items-center gap-4 rounded-2xl border-2 border-primary/40 bg-primary/5 p-4 text-left transition-all",
+            "hover:-translate-y-0.5 hover:border-primary hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+          )}
+          aria-label={`Start the 40-question quick test for ${level}`}
+        >
+          <span className={cn("flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white shadow-sm", accent.bg)}>
+            <Zap className="h-5 w-5" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-sm font-bold">Quick Test — 40 questions</span>
+              <span className="jp text-xs text-muted-foreground">クイック 40問</span>
+              {quickBest ? (
+                <Badge
+                  variant="outline"
+                  className={cn(
+                    "text-[10px]",
+                    quickBest.passed ? "border-green-500/40 text-green-600 dark:text-green-400" : "border-orange-500/40 text-orange-600 dark:text-orange-400",
+                  )}
+                >
+                  best {quickBest.totalScore}/180
+                </Badge>
+              ) : null}
+            </div>
+            <div className="mt-0.5 text-xs text-muted-foreground">
+              {cfg.quick.totalMinutes} min ・ same sections &amp; scoring as the full test, scaled down — perfect for a focused practice session.
+            </div>
+          </div>
+          <span className="flex shrink-0 items-center gap-1 text-xs font-semibold text-primary">
+            <Play className="h-3.5 w-3.5" /> Start
+          </span>
+        </button>
+      </div>
+
       <h3 className="mb-3 flex items-center gap-2 text-base font-bold">
-        <ListChecks className="h-4 w-4 text-primary" /> Choose a paper
+        <ListChecks className="h-4 w-4 text-primary" /> Full-length papers
       </h3>
       <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-8">
         {Array.from({ length: cfg.papers }, (_, i) => i + 1).map((p) => {
@@ -385,7 +427,7 @@ function PaperPicker({
           <li>Each question you answer correctly contributes to its section&apos;s raw score, which is scaled to the section&apos;s mark value.</li>
           <li>You pass if your total reaches the pass mark <strong>and</strong> every section clears its minimum ({cfg.sections.map((s) => `≥${s.minMarks}`).join(", ")}).</li>
           <li>Sections are timed individually — when a section&apos;s timer runs out it moves on automatically, so pace yourself.</li>
-          <li>Listening audio is generated by Nikki&apos;s voice; you can replay each clip while practising.</li>
+          <li>Listening questions play generated audio; if audio is unavailable you can reveal the script instead.</li>
         </ul>
       </div>
     </div>
