@@ -146,6 +146,25 @@ export function kunDisplay(entry: KanjiWebEntry): string {
   return first.replace(/[.\-]/g, "");
 }
 
+/** Katakana → hiragana (furigana-style readings are shown in hiragana). */
+export function toHiragana(s: string): string {
+  return s.replace(/[\u30A1-\u30F6]/g, (c) =>
+    String.fromCharCode(c.charCodeAt(0) - 0x60)
+  );
+}
+
+/**
+ * Primary reading in hiragana for the tile-top furigana line: kun'yomi first
+ * (always hiragana), else on'yomi converted to hiragana. "" when the kanji
+ * has no readings at all.
+ */
+export function hiraganaDisplay(entry: KanjiWebEntry): string {
+  const kun = kunDisplay(entry);
+  if (kun) return kun;
+  const first = entry.on.split(",")[0]?.trim() ?? "";
+  return first ? toHiragana(first) : "";
+}
+
 // ---------------------------------------------------------------------------
 // Frequency sources (order matches the `f` array in the generated JSON)
 // ---------------------------------------------------------------------------
