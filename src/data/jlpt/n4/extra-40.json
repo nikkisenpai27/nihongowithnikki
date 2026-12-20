@@ -1,0 +1,361 @@
+{
+  "vocab": [
+    {
+      "id": "n4-v051",
+      "kind": "meaning",
+      "prompt": "見学",
+      "subPrompt": "What does 「見学」 mean?",
+      "options": ["a plan", "a visit to observe and learn", "an experience", "a promise"],
+      "answer": 1,
+      "explanation": "見学 means 'a visit to observe' — going somewhere like a factory or school to watch and learn how things are done."
+    },
+    {
+      "id": "n4-v052",
+      "kind": "meaning",
+      "prompt": "頼む",
+      "subPrompt": "What does 「頼む」 mean?",
+      "options": ["to lend something", "to return something", "to ask someone to do something", "to say goodbye"],
+      "answer": 2,
+      "explanation": "頼む means 'to ask / request someone to do something', e.g. 友だちに仕事を頼む (ask a friend to do a task)."
+    },
+    {
+      "id": "n4-v053",
+      "kind": "fill",
+      "prompt": "あしたまでに、この本を図書館に＿＿＿つもりです。",
+      "subPrompt": "Choose the word that fits the blank",
+      "options": ["なおす", "かえす", "かす", "かりる"],
+      "answer": 1,
+      "explanation": "返す means 'to return (something)'. The book must be returned to the library by tomorrow. かす is 'to lend', かりる 'to borrow'."
+    },
+    {
+      "id": "n4-v054",
+      "kind": "fill",
+      "prompt": "3時間も待って、＿＿＿バスが来ました。",
+      "subPrompt": "Choose the word that fits the blank",
+      "options": ["すぐに", "ちゃんと", "ゆっくり", "やっと"],
+      "answer": 3,
+      "explanation": "やっと means 'finally / at last'. After waiting three hours, the bus finally came. すぐに (immediately) would contradict the long wait."
+    },
+    {
+      "id": "n4-v055",
+      "kind": "usage",
+      "prompt": "案内",
+      "subPrompt": "Which sentence uses this word correctly?",
+      "options": ["案内の電車が遅れています。", "冷蔵庫の中に案内が入っています。", "友だちを駅まで案内しました。", "あさ、案内が鳴りました。"],
+      "answer": 2,
+      "explanation": "案内する means 'to guide / show someone the way'. Guiding a friend to the station is the correct usage; the other sentences use the word in impossible ways."
+    },
+    {
+      "id": "n4-v056",
+      "kind": "replace",
+      "prompt": "出かける時に、【急に】雨が降ってきました。",
+      "subPrompt": "Choose the word closest in meaning to the word in 【 】",
+      "options": ["とつぜん", "やはり", "だんだん", "たぶん"],
+      "answer": 0,
+      "explanation": "急に means 'suddenly', closest to とつぜん. だんだん means 'gradually' — the opposite."
+    }
+  ],
+  "kanji": [
+    {
+      "id": "n4-k041",
+      "kind": "reading",
+      "prompt": "家族のみんなで【写真】を撮りました。",
+      "subPrompt": "How is the kanji word in 【写真】 read?",
+      "options": ["さつしん", "しゃしん", "しゃじん", "さっしん"],
+      "answer": 1,
+      "explanation": "写真 (photo) is read しゃしん, with しゃ, not さ."
+    },
+    {
+      "id": "n4-k042",
+      "kind": "reading",
+      "prompt": "お金がなかったので、友だちに1,000円を【借りました】。",
+      "subPrompt": "How is the kanji word in 【借りました】 read?",
+      "options": ["かりました", "かしました", "きりました", "かえりました"],
+      "answer": 0,
+      "explanation": "借りました (borrowed) is read かりました. かしました would be 貸しました (lent)."
+    },
+    {
+      "id": "n4-k043",
+      "kind": "reading",
+      "prompt": "町の【図書館】で、静かに本を読みました。",
+      "subPrompt": "How is the kanji word in 【図書館】 read?",
+      "options": ["としょこう", "としょかん", "どしょかん", "としょくかん"],
+      "answer": 1,
+      "explanation": "図書館 (library) is read としょかん. 図 is read と (or ず) in words."
+    },
+    {
+      "id": "n4-k044",
+      "kind": "orthography",
+      "prompt": "あしたの朝、歯医者さんを【よやく】しました。",
+      "subPrompt": "Choose the correct kanji word for the word in 【 】",
+      "options": ["余約", "夜約", "予約", "予談"],
+      "answer": 2,
+      "explanation": "よやく (reservation) is written 予約. 余 is used in 余程 and 夜 is 'night'."
+    },
+    {
+      "id": "n4-k045",
+      "kind": "orthography",
+      "prompt": "弟はおもちゃを妹に【かして】あげました。",
+      "subPrompt": "Choose the correct kanji word for the word in 【 】",
+      "options": ["貸いて", "貨して", "催して", "貸して"],
+      "answer": 3,
+      "explanation": "かして (lending) is written 貸して. 貸いて has the wrong て-form ending, and 貨 (cargo) / 催 (to hold an event) are different kanji."
+    },
+    {
+      "id": "n4-k046",
+      "kind": "meaning",
+      "prompt": "事故",
+      "subPrompt": "What does this mean?",
+      "options": ["an event", "an accident", "a present", "a schedule"],
+      "answer": 1,
+      "explanation": "事故 means 'an accident', e.g. 交通事故 (traffic accident)."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "n4-g041",
+      "kind": "particle",
+      "prompt": "日本語の漢字＿＿読めるようになりました。",
+      "subPrompt": "Choose the particle that fits the blank",
+      "options": ["を", "が", "で", "に"],
+      "answer": 1,
+      "explanation": "With potential forms (読める), the object is marked with が: 漢字が読める (can read kanji)."
+    },
+    {
+      "id": "n4-g042",
+      "kind": "particle",
+      "prompt": "このケーキは、小麦粉と卵＿＿作りました。",
+      "subPrompt": "Choose the particle that fits the blank",
+      "options": ["が", "に", "を", "で"],
+      "answer": 3,
+      "explanation": "で marks the material or ingredients used: 小麦粉と卵で作りました (made with flour and eggs)."
+    },
+    {
+      "id": "n4-g043",
+      "kind": "form",
+      "prompt": "あの店は、10時に開く＿＿です。でも、まだ閉まっています。",
+      "subPrompt": "Choose the correct form or pattern to complete the sentence",
+      "options": ["ため", "ように", "はず", "ながら"],
+      "answer": 2,
+      "explanation": "はずです expresses expectation based on information: 開くはずです (it should open at ten)."
+    },
+    {
+      "id": "n4-g044",
+      "kind": "form",
+      "prompt": "この店のパンは、おいし＿＿。",
+      "subPrompt": "Choose the correct form or pattern to complete the sentence",
+      "options": ["そうな", "そう", "そうで", "そうに"],
+      "answer": 1,
+      "explanation": "With い-adjectives, drop い and add そう: おいし＋そう = おいしそう (looks delicious)."
+    },
+    {
+      "id": "n4-g045",
+      "kind": "order",
+      "prompt": "妹は 写真を ＿ ＿ ✽ ＿ 。",
+      "subPrompt": "Choose the fragment that fits the ✽ position",
+      "options": ["撮って", "送りました", "友だちに", "から"],
+      "answer": 2,
+      "explanation": "The sentence is 妹は写真を撮ってから友だちに送りました。友だちに (to her friend) marks the recipient and fits right before the final verb 送りました."
+    },
+    {
+      "id": "n4-g046",
+      "kind": "sentence",
+      "prompt": "Which sentence is grammatically correct?",
+      "options": ["富士山へ登ってことがあります。", "富士山へ登ったことがあります。", "富士山へ登ることがあります。", "富士山へ登ったことをあります。"],
+      "answer": 1,
+      "explanation": "〜たことがある means 'have the experience of doing': 登ったことがあります (I have climbed Mt. Fuji before). It takes こと + が, not を."
+    }
+  ],
+  "reading": [
+    {
+      "id": "n4-r23",
+      "title": "かぜ薬を飲むときの注意",
+      "passage": "かぜ薬を飲むとき、次のことを守ってください。\n\nこの薬は、1日3回、あさ、昼、晩のごはんを食べてから30分以内に飲んでください。必ずコップ1杯の水といっしょに飲んでください。お茶やジュースといっしょに飲むと、薬の働きが悪くなります。\n\n6歳以下の子どもに、この薬を飲ませてはいけません。のどが痛いだけなど、症状が軽いときは、1日2回にしてください。\n\n3日間飲んでも熱が下がらないときは、薬を飲むのをやめて、医者に見てもらってください。",
+      "questions": [
+        {
+          "prompt": "この薬は、いつ飲みますか。",
+          "options": ["ごはんを食べる前に", "ごはんを食べてから30分以内に", "お茶といっしょに", "寝る前に"],
+          "answer": 1,
+          "explanation": "The notice says to take the medicine within 30 minutes after meals, three times a day — not before meals."
+        },
+        {
+          "prompt": "薬を飲むとき、必ず何といっしょに飲まなければなりませんか。",
+          "options": ["お茶", "ジュース", "コップ1杯の水", "牛乳"],
+          "answer": 2,
+          "explanation": "The medicine must always be taken with a glass of water; tea and juice make the medicine work less well."
+        },
+        {
+          "prompt": "この薬について、文章と合っているものはどれですか。",
+          "options": ["症状が軽いときは、1日2回にする", "6歳以下の子どもも飲むことができる", "熱が下がらないときは、もっと多く飲む", "3日間飲んでも、薬を飲み続ける"],
+          "answer": 0,
+          "explanation": "When symptoms are mild, take it only twice a day. Children under 6 must not take it, and if the fever stays you should stop and see a doctor."
+        },
+        {
+          "prompt": "3日間飲んでも熱が下がらないときは、どうすればいいですか。",
+          "options": ["薬の量を増やす", "お茶を飲む", "別の薬を買う", "医者に見てもらう"],
+          "answer": 3,
+          "explanation": "The notice says to stop taking the medicine and have a doctor examine you if the fever does not go down after three days."
+        }
+      ]
+    },
+    {
+      "id": "n4-r24",
+      "title": "喫茶店のお知らせ",
+      "passage": "喫茶店「あおば」のお客様へ\n\nいつもご利用いただき、ありがとうございます。あおばは、3月31日をもって閉店します。20年間、この町の皆さんに支えられて、本当にありがとうございました。\n\nポイントカードをお持ちのお客様は、3月25日までにご使用ください。閉店の後は、使うことができません。\n\nなお、あおばの焼きたてパンは、4月から向かいのパン屋「こむぎ」で買うことができます。詳しいことは、店内のお知らせをご覧ください。\n\n喫茶店 あおば",
+      "questions": [
+        {
+          "prompt": "喫茶店「あおば」は、いつ閉まりますか。",
+          "options": ["3月25日", "3月31日", "4月1日", "20年後"],
+          "answer": 1,
+          "explanation": "The notice says the café will close on March 31. March 25 is the last day for point cards."
+        },
+        {
+          "prompt": "ポイントカードは、いつまで使えますか。",
+          "options": ["3月25日まで", "3月31日まで", "4月まで", "来年まで"],
+          "answer": 0,
+          "explanation": "Point cards can be used only until March 25; after the shop closes they cannot be used."
+        },
+        {
+          "prompt": "このお知らせと合っているものはどれですか。",
+          "options": ["10年続いた店だ", "20年間、この町の人に支えられてきた", "来年も同じ場所で続く", "ポイントカードは4月まで使える"],
+          "answer": 1,
+          "explanation": "The café thanks the townspeople for supporting it for 20 years. It closes this year, and the cards expire on March 25."
+        },
+        {
+          "prompt": "4月から、あおばのパンはどこで買うことができますか。",
+          "options": ["喫茶店「あおば」で", "向かいのパン屋「こむぎ」で", "駅の前の店で", "市役所で"],
+          "answer": 1,
+          "explanation": "From April, the café's fresh bread will be sold at the bakery 'Komugi' across the street."
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "n4-l65",
+      "scene": "Train delay announcement",
+      "script": "案内の人：お待たせしております。この電車は、あさの事故のため、15分ほど遅れて走っております。ご了承ください。\n男：あの、この電車はどのくらい遅れていますか。\n女：15分ぐらいだそうですよ。\n男：そうですか。もう乗ってしまったから、このまま行こう。\n女：そうですね。遅れても、乗ってしまったほうが早いですよ。",
+      "prompt": "電車は今どうなっていますか。",
+      "options": ["時間どおりに走っています", "15分ぐらい遅れています", "30分ぐらい遅れています", "事故で止まっています"],
+      "answer": 1,
+      "explanation": "The announcement says the train is running about 15 minutes late because of a morning accident. It is moving, not stopped."
+    },
+    {
+      "id": "n4-l66",
+      "scene": "At the airport",
+      "script": "係の人：お預けになるかばんを、こちらの機械に置いてください。\n女：はい。この青いかばんと、緑のかばんです。\n係の人：青いかばんは20キロです。緑のかばんは25キロで、5キロ超えています。\n女：あの、どうしたらいいですか。\n係の人：超えたぶんは、1キロ500円です。こちらで2,500円をお支払いいただけます。\n女：わかりました。お願いします。",
+      "prompt": "女の人は今、何をしなければなりませんか。",
+      "options": ["2,500円を払う", "青いかばんを返す", "かばんを1つ家へ送る", "次の飛行機に乗りかえる"],
+      "answer": 0,
+      "explanation": "The green bag is 5 kilos overweight at 500 yen per kilo, so she must pay 2,500 yen."
+    },
+    {
+      "id": "n4-l67",
+      "scene": "Ordering pizza by phone",
+      "script": "店員：はい、ピザハウスでございます。\n客：マルゲリータを1枚、届けてほしいのですが。\n店員：かしこまりました。サラダや飲み物もいかがですか。\n客：じゃ、サラダもお願いします。\n店員：全部で1,800円になります。40分ぐらいで届きます。\n客：わかりました。よろしくお願いします。",
+      "prompt": "客の人はいくら払いますか。",
+      "options": ["1,300円", "800円", "2,100円", "1,800円"],
+      "answer": 3,
+      "explanation": "One pizza plus a salad comes to 1,800 yen, delivered in about 40 minutes."
+    },
+    {
+      "id": "n4-l68",
+      "scene": "Buying a commuter pass",
+      "script": "男：東京駅までの通勤定期券を買いたいのですが。\n駅員：1か月ですか。3か月ですか。\n男：1か月のをください。\n駅員：では、この用紙に会社の名前を書いて、会社の証明書を見せてください。\n男：あ、証明書は家に忘れてきました。あしたまた来てもいいですか。\n駅員：はい、あした持ってきてください。",
+      "prompt": "男の人はこれからどうしますか。",
+      "options": ["あした、証明書を持ってくる", "会社に電話をかける", "3か月の定期券を買う", "用紙を家に持って帰る"],
+      "answer": 0,
+      "explanation": "He forgot the company certificate at home, so he must come back tomorrow with it to buy the one-month pass."
+    },
+    {
+      "id": "n4-l69",
+      "scene": "Family conversation: an errand",
+      "script": "母：ゆうた、今からお使いに行ってくれる？郵便局で切手を買ってきて。\n息子：えー、今から友だちとサッカーをする約束があるのに。\n母：じゃ、サッカーのあと、帰りに買ってきて。お金はこの中にあるわ。\n息子：はーい。100円切手を5枚でいいんだね。\n母：そうよ。それと、帰ったら部屋をかたづけるのを忘れないでね。\n息子：わかったよ。",
+      "prompt": "男の子はサッカーのあと、何をしますか。",
+      "options": ["部屋をかたづけてから切手を買う", "切手を買って、部屋をかたづける", "友だちと郵便局へ行く", "母と買い物に行く"],
+      "answer": 1,
+      "explanation": "After soccer, on the way home he will buy the stamps, and then clean up his room."
+    },
+    {
+      "id": "n4-l70",
+      "scene": "Visiting a friend in hospital",
+      "script": "男：田中さんが入院したって、知っていましたか。\n女：はい。きのう、お見舞いに行ってきました。\n男：どんなようすでしたか。\n女：顔色はよくて、元気でしたよ。果物なら食べられると言っていました。\n男：じゃ、あした行くとき、りんごと本を持って行きます。\n女：いいですね。喜ぶと思いますよ。",
+      "prompt": "男の人はあした、何を持って行きますか。",
+      "options": ["りんごと本", "りんごだけ", "本とおかし", "花だけ"],
+      "answer": 0,
+      "explanation": "He decides to bring apples and a book when he visits Tanaka in hospital tomorrow."
+    },
+    {
+      "id": "n4-l71",
+      "scene": "At a museum",
+      "script": "案内の人：皆様、この部屋の絵は、写真を撮ることができません。ご了承ください。\n客：あの、隣の部屋の絵は大丈夫ですか。\n案内の人：隣の部屋は、フラッシュを使わなければ、撮っていただけます。\n客：わかりました。ありがとうございます。\n案内の人：どうぞ、ごゆっくりご覧ください。",
+      "prompt": "隣の部屋で、客の人は何ができますか。",
+      "options": ["フラッシュを使って写真を撮ること", "絵にさわること", "フラッシュを使わないで写真を撮ること", "部屋の絵を買うこと"],
+      "answer": 2,
+      "explanation": "In the next room photos are allowed as long as no flash is used."
+    },
+    {
+      "id": "n4-l72",
+      "scene": "Choosing a retirement present",
+      "script": "女：来週、山田先生の送別会ね。プレゼントは何にする？\n男：先生はお茶が好きだから、いい茶わんはどうかな。\n女：あの先生、茶わんをたくさん持っているって言ってたよ。\n男：じゃ、お茶の葉は？\n女：先生は、花を育てるのが趣味なんですって。鉢植えの花はどう？\n男：それはいい考えだね。じゃ、それにしよう。",
+      "prompt": "二人は先生に何をあげることにしましたか。",
+      "options": ["お茶の葉", "茶わん", "鉢植えの花", "本"],
+      "answer": 2,
+      "explanation": "They decide on a potted flower because the teacher enjoys growing flowers."
+    },
+    {
+      "id": "n4-l73",
+      "scene": "Asking the boss for time off",
+      "script": "男：部長、あしたの午後、2時から4時まで、休ませていただけませんか。\n上司：あしたは3時から会議がありますが…。\n男：会議の前に帰って、4時にまた会社に戻ります。子どもの学校で保護者会があるのです。\n上司：わかりました。じゃ、4時には戻れるようにしてください。\n男：はい。ありがとうございます。",
+      "prompt": "男の人はあした、どうしますか。",
+      "options": ["一日会社を休む", "4時に会社へ戻る", "3時の会議に出る", "子どもを会社へ連れてくる"],
+      "answer": 1,
+      "explanation": "He takes two hours off for the parents' meeting and returns to the office at 4 p.m. He will miss the 3 o'clock meeting, not attend it."
+    },
+    {
+      "id": "n4-l74",
+      "scene": "Talking about a hot spring trip",
+      "script": "女：今度の連休、温泉へ行かない？\n男：いいね。でも、連休の間は、ホテルが高そうだな。\n女：じゃ、1日遅らせて、火曜日から行けば、少し安いって、パンフレットに書いてあったわ。\n男：火曜日からだったら、僕は大丈夫だよ。\n女：じゃ、今週中に予約しようと思うわ。\n男：うん、お願いするね。",
+      "prompt": "二人はいつ温泉へ行くことにしましたか。",
+      "options": ["連休の初めの日", "火曜日から", "今週中", "連休の最後の日"],
+      "answer": 1,
+      "explanation": "They postpone the trip by one day to Tuesday so the hotel is cheaper. 今週中 is when they will book, not travel."
+    },
+    {
+      "id": "n4-l75",
+      "scene": "Talking about exercise",
+      "script": "女：最近、階段を上がっただけで、息切れがするんです。\n男：運動が足りないのではないですか。\n女：そうかもしれません。でも、ジムへ行く時間がないんです。\n男：じゃ、通勤のとき、一つ手前の駅で降りて、会社まで歩くのはどうですか。\n女：それならできそうです。あさ、10分早く起きますね。\n男：体にいいですよ。私も昔、していました。",
+      "prompt": "女の人はこれから何をしますか。",
+      "options": ["ジムに入る", "バスで会社へ行く", "駅から会社まで歩く", "階段を使わない"],
+      "answer": 2,
+      "explanation": "She decides to get off one station early and walk to the office every morning; she has no time for the gym."
+    },
+    {
+      "id": "n4-l76",
+      "scene": "Announcement at a pool",
+      "script": "案内の人：お知らせいたします。本日は、午後2時から3時まで、プールのそうじのため、水を抜きます。その間、プールに入ることはできません。シャワーと売り店はご利用いただけます。\n客：あの、3時からは、また泳げますか。\n案内の人：はい、3時からまた入っていただけます。\n客：わかりました。じゃ、その間、シャワーを浴びます。",
+      "prompt": "午後2時から3時の間、客の人は何ができますか。",
+      "options": ["プールで泳ぐこと", "シャワーを浴びること", "売り店をそうじすること", "水を抜くこと"],
+      "answer": 1,
+      "explanation": "During cleaning the pool is closed, but the showers and the shop can still be used. Swimming is possible again at 3."
+    },
+    {
+      "id": "n4-l77",
+      "scene": "Talking about test results",
+      "script": "父：ゆき、今度のテストの結果はどうだった？\n娘：数学は80点だったの。でも、英語は70点で…。\n父：英語は前よりよくなったんじゃないか。\n娘：うん、前は60点だったから、10点上がったの。\n父：じゃ、よくがんばったね。週末、おいしいものを食べに行こう。\n娘：やった！ありがとう、お父さん。",
+      "prompt": "英語のテストは、前と比べてどうでしたか。",
+      "options": ["80点になった", "10点下がった", "70点から変わらない", "10点上がった"],
+      "answer": 3,
+      "explanation": "English went from 60 to 70 points — ten points higher than before. The 80 points were for math."
+    },
+    {
+      "id": "n4-l78",
+      "scene": "At the flower shop",
+      "script": "店員：いらっしゃいませ。花束をお探しですか。\n女：はい、友だちの誕生日のプレゼントです。\n店員：バラの花束が人気ですが、今日は明るい色のひまわりも入りましたよ。\n女：友だちは明るい色が好きなんです。じゃ、ひまわりの花束をお願いします。\n店員：かしこまりました。包みは無料ですので、色をお選びください。\n女：じゃ、水色のをお願いします。",
+      "prompt": "女の人はどんな花束を買いますか。",
+      "options": ["ひまわりの、水色の包みの花束", "バラの、水色の包みの花束", "ひまわりの、赤い包みの花束", "バラの、赤い包みの花束"],
+      "answer": 0,
+      "explanation": "She chooses sunflowers wrapped in light blue because her friend likes bright colors; roses were only mentioned as popular."
+    }
+  ]
+}
