@@ -9,6 +9,7 @@ import {
   Loader2,
   AlertTriangle,
   LayoutGrid,
+  RefreshCw,
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -82,16 +83,18 @@ export function KanjiView() {
   // -- dataset --
   const [data, setData] = useState<KanjiWebData | null>(null);
   const [loadError, setLoadError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let alive = true;
+    setLoadError(false);
     loadKanjiWeb()
       .then((d) => alive && setData(d))
       .catch(() => alive && setLoadError(true));
     return () => {
       alive = false;
     };
-  }, []);
+  }, [attempt]);
 
   // -- Nikki kanji index: char → curated entry (first match wins) --
   const nikkiByChar = useMemo(() => {
@@ -274,8 +277,13 @@ export function KanjiView() {
         <EmptyState
           icon={AlertTriangle}
           title="Couldn't load the kanji dataset"
-          description="Please refresh the page and try again."
+          description="Check your connection and try again."
         />
+        <div className="mt-4 flex justify-center">
+          <Button onClick={() => setAttempt((n) => n + 1)} aria-label="Retry loading the kanji dataset">
+            <RefreshCw className="h-4 w-4" /> Try again
+          </Button>
+        </div>
       </div>
     );
   }
