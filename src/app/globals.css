@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-/* recompile: stronger transparency + backdrop */
+/* recompile: kanji grid density toggle */
 
 @custom-variant dark (&:is(.dark *));
 

@@ -14,6 +14,9 @@ export type ColorTheme =
   | "lavender"
   | "rainbow";
 export type Mode = "light" | "dark" | "auto";
+
+/** Kanji sheet box density: compact grid or expanded (readable) tiles. */
+export type KanjiTileMode = "compact" | "expanded";
 export type JpFont = "notojp" | "rounded" | "klee" | "mincho" | "gothic" | "yuji" | "hina" | "dot";
 
 /** Background mode controls whether a wallpaper is shown and where it comes from. */
@@ -311,6 +314,8 @@ interface SettingsState {
   jpFont: JpFont;
   showFurigana: boolean;
   showRomaji: boolean;
+  // Kanji sheet tile density (compact grid vs expanded readable boxes)
+  kanjiTileMode: KanjiTileMode;
   studyMode: boolean;
   soundEnabled: boolean;
   onboarded: boolean;
@@ -380,6 +385,7 @@ export const useSettings = create<SettingsState>()(
       jpFont: "notojp",
       showFurigana: true,
       showRomaji: true,
+      kanjiTileMode: "expanded",
       studyMode: false,
       soundEnabled: true,
       onboarded: false,
@@ -413,6 +419,7 @@ export const useSettings = create<SettingsState>()(
         jpFont: s.jpFont,
         showFurigana: s.showFurigana,
         showRomaji: s.showRomaji,
+        kanjiTileMode: s.kanjiTileMode,
         studyMode: s.studyMode,
         soundEnabled: s.soundEnabled,
         onboarded: s.onboarded,
