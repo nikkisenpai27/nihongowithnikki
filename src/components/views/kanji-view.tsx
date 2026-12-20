@@ -407,10 +407,7 @@ export function KanjiView() {
           description="Try widening the stroke or frequency range, or clearing the search."
         />
       ) : (
-        <div
-          className="grid gap-2"
-          style={{ gridTemplateColumns: "repeat(auto-fill, minmax(92px, 1fr))" }}
-        >
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(120px,1fr))] gap-2.5 sm:grid-cols-[repeat(auto-fill,minmax(138px,1fr))] xl:grid-cols-[repeat(auto-fill,minmax(150px,1fr))]">
           {sorted.map(([kanji, entry]) => (
             <KanjiTile
               key={kanji}
