@@ -32,6 +32,7 @@ interface KanjiTileProps {
   entry: KanjiWebEntry;
   source: FreqSourceId;
   borderMode: BorderMode;
+  tileMode: "compact" | "expanded";
   masteryState: "new" | "learning" | "mastered";
   showKeyword: boolean;
   onHover: (kanji: string, el: HTMLElement) => void;
@@ -50,12 +51,14 @@ export const KanjiTile = memo(function KanjiTile({
   entry,
   source,
   borderMode,
+  tileMode,
   masteryState,
   showKeyword,
   onHover,
   onLeave,
   onOpen,
 }: KanjiTileProps) {
+  const compact = tileMode === "compact";
   const category = getFreqCategory(freqRank(entry, source));
   const border =
     borderMode === "jlpt"
@@ -80,8 +83,11 @@ export const KanjiTile = memo(function KanjiTile({
       onBlur={onLeave}
       onClick={() => onOpen(kanji)}
       className={cn(
-        "jp group relative flex aspect-square select-none flex-col items-center justify-center overflow-hidden rounded-xl border-[3px] transition-all duration-150",
-        "hover:z-10 hover:scale-[1.1] hover:shadow-lg hover:shadow-black/20 focus-visible:outline-none",
+        "jp group relative flex aspect-square select-none flex-col items-center justify-center overflow-hidden transition-all duration-150",
+        compact
+          ? "rounded-lg border-2 hover:z-10 hover:scale-[1.15] hover:shadow-md hover:shadow-black/20"
+          : "rounded-xl border-[3px] hover:z-10 hover:scale-[1.1] hover:shadow-lg hover:shadow-black/20",
+        "focus-visible:outline-none",
         border
       )}
       style={{
@@ -97,7 +103,8 @@ export const KanjiTile = memo(function KanjiTile({
       {borderMode === "jlpt" && jlptLabel && (
         <span
           className={cn(
-            "absolute left-1.5 top-1.5 rounded px-1 py-px text-[10px] font-bold leading-tight",
+            "absolute rounded px-1 py-px font-bold leading-tight",
+            compact ? "left-0.5 top-0.5 text-[8px]" : "left-1.5 top-1.5 text-[10px]",
             JLPT_CHIP[entry.j]
           )}
         >
@@ -105,10 +112,12 @@ export const KanjiTile = memo(function KanjiTile({
         </span>
       )}
 
-      <span className="relative text-[3rem] leading-none">{kanji}</span>
+      <span className={cn("relative leading-none", compact ? "text-[1.5rem]" : "text-[3rem]")}>
+        {kanji}
+      </span>
 
-      {/* On / kun yomi readings inside the box */}
-      {(on || kun) && (
+      {/* On / kun yomi readings inside the box (expanded tiles only) */}
+      {!compact && (on || kun) && (
         <span className="relative mt-1.5 flex w-full flex-col gap-0.5 px-1.5">
           {on && (
             <span className="flex items-baseline gap-1 text-center">
@@ -129,7 +138,7 @@ export const KanjiTile = memo(function KanjiTile({
         </span>
       )}
 
-      {showKeyword && (
+      {showKeyword && !compact && (
         <span className="relative w-full truncate px-1.5 pt-1 text-center text-[11px] font-semibold leading-tight opacity-80">
           {entry.kw}
         </span>

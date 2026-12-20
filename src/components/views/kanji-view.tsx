@@ -10,6 +10,8 @@ import {
   AlertTriangle,
   LayoutGrid,
   RefreshCw,
+  Maximize2,
+  Minimize2,
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -79,6 +81,9 @@ export function KanjiView() {
 
   const mastery = useProgress((s) => s.kanji);
   const showFurigana = useSettings((s) => s.showFurigana);
+  const kanjiTileMode = useSettings((s) => s.kanjiTileMode);
+  const setSetting = useSettings((s) => s.set);
+  const compactTiles = kanjiTileMode === "compact";
 
   // -- dataset --
   const [data, setData] = useState<KanjiWebData | null>(null);
@@ -317,6 +322,26 @@ export function KanjiView() {
               freqSource={freqSource}
               onFreqSourceChange={setFreqSource}
             />
+            <Button
+              variant="outline"
+              size="sm"
+              className="h-9 gap-1.5"
+              onClick={() =>
+                setSetting("kanjiTileMode", compactTiles ? "expanded" : "compact")
+              }
+              aria-pressed={compactTiles}
+              aria-label={compactTiles ? "Expand kanji boxes" : "Compact kanji boxes"}
+              title={compactTiles ? "Expand kanji boxes" : "Compact kanji boxes"}
+            >
+              {compactTiles ? (
+                <Maximize2 className="h-3.5 w-3.5" />
+              ) : (
+                <Minimize2 className="h-3.5 w-3.5" />
+              )}
+              <span className="hidden sm:inline">
+                {compactTiles ? "Expand" : "Compact"}
+              </span>
+            </Button>
             <Button variant="outline" size="sm" className="h-9 gap-1.5" onClick={() => setFilterOpen(true)}>
               <SlidersHorizontal className="h-3.5 w-3.5" /> Sort & Filter
             </Button>
@@ -407,7 +432,13 @@ export function KanjiView() {
           description="Try widening the stroke or frequency range, or clearing the search."
         />
       ) : (
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(120px,1fr))] gap-2.5 sm:grid-cols-[repeat(auto-fill,minmax(138px,1fr))] xl:grid-cols-[repeat(auto-fill,minmax(150px,1fr))]">
+        <div
+          className={
+            compactTiles
+              ? "grid grid-cols-[repeat(auto-fill,minmax(64px,1fr))] gap-1.5 sm:grid-cols-[repeat(auto-fill,minmax(72px,1fr))] xl:grid-cols-[repeat(auto-fill,minmax(84px,1fr))]"
+              : "grid grid-cols-[repeat(auto-fill,minmax(120px,1fr))] gap-2.5 sm:grid-cols-[repeat(auto-fill,minmax(138px,1fr))] xl:grid-cols-[repeat(auto-fill,minmax(150px,1fr))]"
+          }
+        >
           {sorted.map(([kanji, entry]) => (
             <KanjiTile
               key={kanji}
@@ -415,6 +446,7 @@ export function KanjiView() {
               entry={entry}
               source={freqSource}
               borderMode={borderMode}
+              tileMode={kanjiTileMode}
               masteryState={nikkiByChar.get(kanji)?.mastery ?? "new"}
               showKeyword={showFurigana}
               onHover={handleHover}
