@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n3-lvl-r01",
+    "kind": "reading",
+    "prompt": "【受け流す】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "しんごう",
+      "けいば",
+      "うけながす",
+      "おまもり"
+    ],
+    "answer": 2,
+    "explanation": "受け流す is read うけながす (to parry, brush off)."
+  },
+  {
+    "id": "n3-lvl-r02",
+    "kind": "reading",
+    "prompt": "【歴史】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "うけつける",
+      "れきし",
+      "かんさつ",
+      "あらためる"
+    ],
+    "answer": 1,
+    "explanation": "歴史 is read れきし (history)."
+  },
+  {
+    "id": "n3-lvl-r03",
+    "kind": "reading",
+    "prompt": "【欠点】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ひろう",
+      "けってん",
+      "ごくろうさま",
+      "ひつよう"
+    ],
+    "answer": 1,
+    "explanation": "欠点 is read けってん (weak point)."
+  },
+  {
+    "id": "n3-lvl-r04",
+    "kind": "reading",
+    "prompt": "【栄養】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "えいよう",
+      "けっか",
+      "とりのこす",
+      "せいこう"
+    ],
+    "answer": 0,
+    "explanation": "栄養 is read えいよう (nutrition)."
+  },
+  {
+    "id": "n3-lvl-r05",
+    "kind": "reading",
+    "prompt": "【感覚】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おいかける",
+      "かんかく",
+      "ねつ",
+      "おとす"
+    ],
+    "answer": 1,
+    "explanation": "感覚 is read かんかく (sense)."
+  },
+  {
+    "id": "n3-lvl-r06",
+    "kind": "reading",
+    "prompt": "【調整する】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ちょうせいする",
+      "たいしょう",
+      "よろこび",
+      "ついかする"
+    ],
+    "answer": 0,
+    "explanation": "調整する is read ちょうせいする (to adjust)."
+  },
+  {
+    "id": "n3-lvl-r07",
+    "kind": "reading",
+    "prompt": "【季節】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "きせつ",
+      "いわう",
+      "きょうぎする",
+      "じっぴ"
+    ],
+    "answer": 0,
+    "explanation": "季節 is read きせつ (season)."
+  },
+  {
+    "id": "n3-lvl-r08",
+    "kind": "reading",
+    "prompt": "【競馬】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "けいば",
+      "はしら",
+      "たんちょう",
+      "つづける"
+    ],
+    "answer": 0,
+    "explanation": "競馬 is read けいば (horse racing)."
+  },
+  {
+    "id": "n3-lvl-r09",
+    "kind": "reading",
+    "prompt": "【信号】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ふかい",
+      "もとめる",
+      "なおる",
+      "しんごう"
+    ],
+    "answer": 3,
+    "explanation": "信号 is read しんごう (traffic signal)."
+  },
+  {
+    "id": "n3-lvl-r10",
+    "kind": "reading",
+    "prompt": "【お守り】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "てらす",
+      "とりつける",
+      "ただちに",
+      "おまもり"
+    ],
+    "answer": 3,
+    "explanation": "お守り is read おまもり (amulet, charm)."
+  },
+  {
+    "id": "n3-lvl-r11",
+    "kind": "reading",
+    "prompt": "【曲げる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "むすぶ",
+      "まげる",
+      "はんせいする",
+      "つもる"
+    ],
+    "answer": 1,
+    "explanation": "曲げる is read まげる (to bend)."
+  },
+  {
+    "id": "n3-lvl-r12",
+    "kind": "reading",
+    "prompt": "【予定】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "うちかつ",
+      "ととのえる",
+      "ぐんたい",
+      "よてい"
+    ],
+    "answer": 3,
+    "explanation": "予定 is read よてい (schedule, plan)."
+  },
+  {
+    "id": "n3-lvl-r13",
+    "kind": "reading",
+    "prompt": "【予算】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ぬるい",
+      "さます",
+      "かんせいする",
+      "よさん"
+    ],
+    "answer": 3,
+    "explanation": "予算 is read よさん (budget)."
+  },
+  {
+    "id": "n3-lvl-r14",
+    "kind": "reading",
+    "prompt": "【全然】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "うちけす",
+      "りてん",
+      "とりくむ",
+      "ぜんぜん"
+    ],
+    "answer": 3,
+    "explanation": "全然 is read ぜんぜん (not at all (with negative))."
+  },
+  {
+    "id": "n3-lvl-r15",
+    "kind": "reading",
+    "prompt": "【受け付ける】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "とりけす",
+      "うけつける",
+      "まいる",
+      "ほそい"
+    ],
+    "answer": 1,
+    "explanation": "受け付ける is read うけつける (to accept)."
+  },
+  {
+    "id": "n3-lvl-m01",
+    "kind": "meaning",
+    "prompt": "観察",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "schedule, plan",
+      "observation",
+      "budget",
+      "not at all (with negative)"
+    ],
+    "answer": 1,
+    "explanation": "観察 (かんさつ) — observation."
+  },
+  {
+    "id": "n3-lvl-m02",
+    "kind": "meaning",
+    "prompt": "改める",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to reform",
+      "necessary",
+      "happy, blessed",
+      "relation"
+    ],
+    "answer": 0,
+    "explanation": "改める (あらためる) — to reform."
+  },
+  {
+    "id": "n3-lvl-m03",
+    "kind": "meaning",
+    "prompt": "次第に",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "yarn, wool",
+      "gradually",
+      "never (with negative)",
+      "to chase"
+    ],
+    "answer": 1,
+    "explanation": "次第に (しだいに) — gradually."
+  },
+  {
+    "id": "n3-lvl-m04",
+    "kind": "meaning",
+    "prompt": "印象",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to add",
+      "impression",
+      "point of view",
+      "police box"
+    ],
+    "answer": 1,
+    "explanation": "印象 (いんしょう) — impression."
+  },
+  {
+    "id": "n3-lvl-m05",
+    "kind": "meaning",
+    "prompt": "達成する",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to designate, to specify",
+      "to achieve",
+      "pillar, post",
+      "monotonous"
+    ],
+    "answer": 1,
+    "explanation": "達成する (たっせいする) — to achieve."
+  },
+  {
+    "id": "n3-lvl-m06",
+    "kind": "meaning",
+    "prompt": "調べる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "failure",
+      "to investigate, look up",
+      "less than, under",
+      "participation"
+    ],
+    "answer": 1,
+    "explanation": "調べる (しらべる) — to investigate, look up."
+  },
+  {
+    "id": "n3-lvl-m07",
+    "kind": "meaning",
+    "prompt": "拾う",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to pick up",
+      "to tie",
+      "to reflect on oneself",
+      "to pile up, to accumulate"
+    ],
+    "answer": 0,
+    "explanation": "拾う (ひろう) — to pick up."
+  },
+  {
+    "id": "n3-lvl-m08",
+    "kind": "meaning",
+    "prompt": "ご苦労様",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to be able to take, to come off",
+      "relation, relationship",
+      "to memorize, to learn",
+      "thanks for your trouble (superior to subordinate)"
+    ],
+    "answer": 3,
+    "explanation": "ご苦労様 (ごくろうさま) — thanks for your trouble (superior to subordinate)."
+  },
+  {
+    "id": "n3-lvl-m09",
+    "kind": "meaning",
+    "prompt": "必要",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to deny",
+      "to tackle",
+      "necessary",
+      "to be concerned with"
+    ],
+    "answer": 2,
+    "explanation": "必要 (ひつよう) — necessary."
+  },
+  {
+    "id": "n3-lvl-m10",
+    "kind": "meaning",
+    "prompt": "幸福",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to fix",
+      "happy, blessed",
+      "to memorize, to learn",
+      "hope"
+    ],
+    "answer": 1,
+    "explanation": "幸福 (こうふく) — happy, blessed."
+  },
+  {
+    "id": "n3-lvl-m11",
+    "kind": "meaning",
+    "prompt": "関連",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "relation",
+      "detailed, fine",
+      "surroundings",
+      "harmonious"
+    ],
+    "answer": 0,
+    "explanation": "関連 (かんれん) — relation."
+  },
+  {
+    "id": "n3-lvl-m12",
+    "kind": "meaning",
+    "prompt": "辞める",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "suffering",
+      "to quit",
+      "result",
+      "after all"
+    ],
+    "answer": 1,
+    "explanation": "辞める (やめる) — to quit."
+  },
+  {
+    "id": "n3-lvl-m13",
+    "kind": "meaning",
+    "prompt": "鳴らす",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "target, subject",
+      "to ring, to sound",
+      "to reach",
+      "to write down, to note"
+    ],
+    "answer": 1,
+    "explanation": "鳴らす (ならす) — to ring, to sound."
+  },
+  {
+    "id": "n3-lvl-m14",
+    "kind": "meaning",
+    "prompt": "結果",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "consumption",
+      "result",
+      "to be decided",
+      "love"
+    ],
+    "answer": 1,
+    "explanation": "結果 (けっか) — result."
+  },
+  {
+    "id": "n3-lvl-m15",
+    "kind": "meaning",
+    "prompt": "取り残す",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "various",
+      "association,联想",
+      "rescue",
+      "to leave behind"
+    ],
+    "answer": 3,
+    "explanation": "取り残す (とりのこす) — to leave behind."
+  }
+]

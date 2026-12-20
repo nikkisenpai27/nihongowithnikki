@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n4-lvl-r01",
+    "kind": "reading",
+    "prompt": "【着られる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おまちする",
+      "ばあい",
+      "おかえりになる",
+      "きられる"
+    ],
+    "answer": 3,
+    "explanation": "着られる is read きられる (can wear (upper body))."
+  },
+  {
+    "id": "n4-lvl-r02",
+    "kind": "reading",
+    "prompt": "【作れる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "さむい",
+      "はたらかせる",
+      "ごせつめい",
+      "つくれる"
+    ],
+    "answer": 3,
+    "explanation": "作れる is read つくれる (can make)."
+  },
+  {
+    "id": "n4-lvl-r03",
+    "kind": "reading",
+    "prompt": "【服】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "つかいやすい",
+      "おしえられる",
+      "ふく",
+      "またせる"
+    ],
+    "answer": 2,
+    "explanation": "服 is read ふく (clothes)."
+  },
+  {
+    "id": "n4-lvl-r04",
+    "kind": "reading",
+    "prompt": "【運動しようと思う】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はやくおきようとおもう",
+      "おまちしております",
+      "うんどうしようとおもう",
+      "おつかいになる"
+    ],
+    "answer": 2,
+    "explanation": "運動しようと思う is read うんどうしようとおもう (thinking of exercising)."
+  },
+  {
+    "id": "n4-lvl-r05",
+    "kind": "reading",
+    "prompt": "【意味】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "すかれる",
+      "いみ",
+      "おしらせする",
+      "もてる"
+    ],
+    "answer": 1,
+    "explanation": "意味 is read いみ (meaning)."
+  },
+  {
+    "id": "n4-lvl-r06",
+    "kind": "reading",
+    "prompt": "【お持ちする】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おもわれる",
+      "おもちする",
+      "おかりする",
+      "あつくても"
+    ],
+    "answer": 1,
+    "explanation": "お持ちする is read おもちする (to bring / carry (humble))."
+  },
+  {
+    "id": "n4-lvl-r07",
+    "kind": "reading",
+    "prompt": "【走れる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はしれる",
+      "おまたせしました",
+      "おおくりする",
+      "あるく"
+    ],
+    "answer": 0,
+    "explanation": "走れる is read はしれる (can run)."
+  },
+  {
+    "id": "n4-lvl-r08",
+    "kind": "reading",
+    "prompt": "【場合】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "つかいにくい",
+      "ばあい",
+      "おまちになる",
+      "しらせる"
+    ],
+    "answer": 1,
+    "explanation": "場合 is read ばあい (case, situation)."
+  },
+  {
+    "id": "n4-lvl-r09",
+    "kind": "reading",
+    "prompt": "【お帰りになる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おかえりになる",
+      "けいかくする",
+      "べんきょう",
+      "はしる"
+    ],
+    "answer": 0,
+    "explanation": "お帰りになる is read おかえりになる (to return home (honorific))."
+  },
+  {
+    "id": "n4-lvl-r10",
+    "kind": "reading",
+    "prompt": "【早く起きるようになる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はやくおきるようになる",
+      "うんどうしようとおもう",
+      "おかえりになる",
+      "やめようとおもう"
+    ],
+    "answer": 0,
+    "explanation": "早く起きるようになる is read はやくおきるようになる (come to wake up early)."
+  },
+  {
+    "id": "n4-lvl-r11",
+    "kind": "reading",
+    "prompt": "【お待ちする】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おまちする",
+      "おもちする",
+      "はしれる",
+      "ばあい"
+    ],
+    "answer": 0,
+    "explanation": "お待ちする is read おまちする (to wait (humble))."
+  },
+  {
+    "id": "n4-lvl-r12",
+    "kind": "reading",
+    "prompt": "【帰らせる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はたらかせる",
+      "やめようとおもう",
+      "おおしえする",
+      "かえらせる"
+    ],
+    "answer": 3,
+    "explanation": "帰らせる is read かえらせる (to make/let (someone) go home)."
+  },
+  {
+    "id": "n4-lvl-r13",
+    "kind": "reading",
+    "prompt": "【やめようと思う】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "しようとおもう",
+      "やめようとおもう",
+      "だいえっとしようとおもう",
+      "おしえられる"
+    ],
+    "answer": 1,
+    "explanation": "やめようと思う is read やめようとおもう (thinking of quitting)."
+  },
+  {
+    "id": "n4-lvl-r14",
+    "kind": "reading",
+    "prompt": "【お教えする】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "べんきょうするつもり",
+      "おもえる",
+      "おおしえする",
+      "ふとりやすい"
+    ],
+    "answer": 2,
+    "explanation": "お教えする is read おおしえする (to teach / tell (humble))."
+  },
+  {
+    "id": "n4-lvl-r15",
+    "kind": "reading",
+    "prompt": "【働かせる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おまちしております",
+      "うんてんする",
+      "ようとおもう",
+      "はたらかせる"
+    ],
+    "answer": 3,
+    "explanation": "働かせる is read はたらかせる (to make (someone) work)."
+  },
+  {
+    "id": "n4-lvl-m01",
+    "kind": "meaning",
+    "prompt": "朝早く起きることがある",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to teach / tell (humble)",
+      "to make/let (someone) go home",
+      "thinking of quitting",
+      "sometimes I wake up early"
+    ],
+    "answer": 3,
+    "explanation": "朝早く起きることがある (あさはやくおきることがある) — sometimes I wake up early."
+  },
+  {
+    "id": "n4-lvl-m02",
+    "kind": "meaning",
+    "prompt": "ご説明",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "easy to use",
+      "explanation (honorific)",
+      "to make (someone) wait",
+      "hot (weather)"
+    ],
+    "answer": 1,
+    "explanation": "ご説明 (ごせつめい) — explanation (honorific)."
+  },
+  {
+    "id": "n4-lvl-m03",
+    "kind": "meaning",
+    "prompt": "寒い",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to drive",
+      "cold (weather)",
+      "thinking of doing",
+      "I am waiting for you (humble)"
+    ],
+    "answer": 1,
+    "explanation": "寒い (さむい) — cold (weather)."
+  },
+  {
+    "id": "n4-lvl-m04",
+    "kind": "meaning",
+    "prompt": "風",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "wind",
+      "even if hot",
+      "music",
+      "to use (honorific)"
+    ],
+    "answer": 0,
+    "explanation": "風 (かぜ) — wind."
+  },
+  {
+    "id": "n4-lvl-m05",
+    "kind": "meaning",
+    "prompt": "しようと思う",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "thinking of doing",
+      "can sing",
+      "hard to use",
+      "to wait (honorific)"
+    ],
+    "answer": 0,
+    "explanation": "しようと思う (しようとおもう) — thinking of doing."
+  },
+  {
+    "id": "n4-lvl-m06",
+    "kind": "meaning",
+    "prompt": "ダイエットしようと思う",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "preparation, ready",
+      "thinking of dieting",
+      "thinking of studying more",
+      "fun, enjoyable"
+    ],
+    "answer": 1,
+    "explanation": "ダイエットしようと思う (だいえっとしようとおもう) — thinking of dieting."
+  },
+  {
+    "id": "n4-lvl-m07",
+    "kind": "meaning",
+    "prompt": "教えられる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to bring / carry (humble)",
+      "can teach",
+      "can run",
+      "case, situation"
+    ],
+    "answer": 1,
+    "explanation": "教えられる (おしえられる) — can teach."
+  },
+  {
+    "id": "n4-lvl-m08",
+    "kind": "meaning",
+    "prompt": "使いやすい",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "easy to use",
+      "explanation (honorific)",
+      "cold (weather)",
+      "wind"
+    ],
+    "answer": 0,
+    "explanation": "使いやすい (つかいやすい) — easy to use."
+  },
+  {
+    "id": "n4-lvl-m09",
+    "kind": "meaning",
+    "prompt": "待たせる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "easy to gain weight",
+      "intend to study",
+      "to make (someone) wait",
+      "work, job (honorific)"
+    ],
+    "answer": 2,
+    "explanation": "待たせる (またせる) — to make (someone) wait."
+  },
+  {
+    "id": "n4-lvl-m10",
+    "kind": "meaning",
+    "prompt": "暑い",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to inform (humble)",
+      "hot (weather)",
+      "can hold, can carry",
+      "to be known"
+    ],
+    "answer": 1,
+    "explanation": "暑い (あつい) — hot (weather)."
+  },
+  {
+    "id": "n4-lvl-m11",
+    "kind": "meaning",
+    "prompt": "帰れる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "can go home",
+      "sorry to keep you waiting",
+      "to send (humble)",
+      "to walk"
+    ],
+    "answer": 0,
+    "explanation": "帰れる (かえれる) — can go home."
+  },
+  {
+    "id": "n4-lvl-m12",
+    "kind": "meaning",
+    "prompt": "思える",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to wake up early",
+      "can think, can imagine",
+      "can get up",
+      "study!"
+    ],
+    "answer": 1,
+    "explanation": "思える (おもえる) — can think, can imagine."
+  },
+  {
+    "id": "n4-lvl-m13",
+    "kind": "meaning",
+    "prompt": "勉強するつもり",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "can wear (upper body)",
+      "even at night",
+      "family (honorific)",
+      "intend to study"
+    ],
+    "answer": 3,
+    "explanation": "勉強するつもり (べんきょうするつもり) — intend to study."
+  },
+  {
+    "id": "n4-lvl-m14",
+    "kind": "meaning",
+    "prompt": "太りやすい",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to make/let (someone) go home",
+      "to wait (humble)",
+      "easy to gain weight",
+      "thinking of quitting"
+    ],
+    "answer": 2,
+    "explanation": "太りやすい (ふとりやすい) — easy to gain weight."
+  },
+  {
+    "id": "n4-lvl-m15",
+    "kind": "meaning",
+    "prompt": "お仕事",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "can teach",
+      "work, job (honorific)",
+      "easy to use",
+      "to make (someone) wait"
+    ],
+    "answer": 1,
+    "explanation": "お仕事 (おしごと) — work, job (honorific)."
+  }
+]

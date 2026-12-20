@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n1-lvl-r01",
+    "kind": "reading",
+    "prompt": "【魂魄】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "こんぱく",
+      "すこぶる",
+      "なえる",
+      "はいかい"
+    ],
+    "answer": 0,
+    "explanation": "魂魄 is read こんぱく (Soul, spirit)."
+  },
+  {
+    "id": "n1-lvl-r02",
+    "kind": "reading",
+    "prompt": "【邂逅】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おごそか",
+      "たんれいな",
+      "ほうむる",
+      "かいこう"
+    ],
+    "answer": 3,
+    "explanation": "邂逅 is read かいこう (chance encounter)."
+  },
+  {
+    "id": "n1-lvl-r03",
+    "kind": "reading",
+    "prompt": "【拠る】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "だっする",
+      "にともなって",
+      "たまわる",
+      "よる"
+    ],
+    "answer": 3,
+    "explanation": "拠る is read よる (to depend on)."
+  },
+  {
+    "id": "n1-lvl-r04",
+    "kind": "reading",
+    "prompt": "【暫し】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "たえる",
+      "ぼだい",
+      "はなはだしい",
+      "しばし"
+    ],
+    "answer": 3,
+    "explanation": "暫し is read しばし (for a short while)."
+  },
+  {
+    "id": "n1-lvl-r05",
+    "kind": "reading",
+    "prompt": "【怠惰する】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ごらんになる",
+      "いげん",
+      "しきりと",
+      "たいだする"
+    ],
+    "answer": 3,
+    "explanation": "怠惰する is read たいだする (to be idle)."
+  },
+  {
+    "id": "n1-lvl-r06",
+    "kind": "reading",
+    "prompt": "【巧む】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "たくむ",
+      "だまる",
+      "きえん",
+      "いみきらう"
+    ],
+    "answer": 0,
+    "explanation": "巧む is read たくむ (to devise skillfully)."
+  },
+  {
+    "id": "n1-lvl-r07",
+    "kind": "reading",
+    "prompt": "【陰翳】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "こらえる",
+      "いんえい",
+      "もはん",
+      "ふんふんごうごう"
+    ],
+    "answer": 1,
+    "explanation": "陰翳 is read いんえい (subtle shadow)."
+  },
+  {
+    "id": "n1-lvl-r08",
+    "kind": "reading",
+    "prompt": "【頗る】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "さんたんたる",
+      "さしょうする",
+      "すこぶる",
+      "こと"
+    ],
+    "answer": 2,
+    "explanation": "頗る is read すこぶる (very)."
+  },
+  {
+    "id": "n1-lvl-r09",
+    "kind": "reading",
+    "prompt": "【萎える】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "なえる",
+      "ゆれる",
+      "おんみつ",
+      "いきどおる"
+    ],
+    "answer": 0,
+    "explanation": "萎える is read なえる (to wilt)."
+  },
+  {
+    "id": "n1-lvl-r10",
+    "kind": "reading",
+    "prompt": "【俳諧】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はいかい",
+      "はんらん",
+      "めつれつ",
+      "とんに"
+    ],
+    "answer": 0,
+    "explanation": "俳諧 is read はいかい (comic linked verse)."
+  },
+  {
+    "id": "n1-lvl-r11",
+    "kind": "reading",
+    "prompt": "【請う】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "せきりょう",
+      "ゆるす",
+      "はんちゅう",
+      "こう"
+    ],
+    "answer": 3,
+    "explanation": "請う is read こう (to request)."
+  },
+  {
+    "id": "n1-lvl-r12",
+    "kind": "reading",
+    "prompt": "【稟する】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "りんする",
+      "さする",
+      "せきつい",
+      "つるひざ"
+    ],
+    "answer": 0,
+    "explanation": "稟する is read りんする (to receive (orders))."
+  },
+  {
+    "id": "n1-lvl-r13",
+    "kind": "reading",
+    "prompt": "【伎倆】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ぎりょう",
+      "しゃく",
+      "せいさんな",
+      "けごんしゅう"
+    ],
+    "answer": 0,
+    "explanation": "伎倆 is read ぎりょう (skill)."
+  },
+  {
+    "id": "n1-lvl-r14",
+    "kind": "reading",
+    "prompt": "【拗らせる】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "こじらせる",
+      "いんにん",
+      "おとしいれる",
+      "そうぐうする"
+    ],
+    "answer": 0,
+    "explanation": "拗らせる is read こじらせる (to aggravate)."
+  },
+  {
+    "id": "n1-lvl-r15",
+    "kind": "reading",
+    "prompt": "【端麗な】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ちゅうちょ",
+      "くすぐる",
+      "たんれいな",
+      "きべん"
+    ],
+    "answer": 2,
+    "explanation": "端麗な is read たんれいな (graceful)."
+  },
+  {
+    "id": "n1-lvl-m01",
+    "kind": "meaning",
+    "prompt": "葬る",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to receive (orders)",
+      "to bury",
+      "skill",
+      "to aggravate"
+    ],
+    "answer": 1,
+    "explanation": "葬る (ほうむる) — to bury."
+  },
+  {
+    "id": "n1-lvl-m02",
+    "kind": "meaning",
+    "prompt": "厳か",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "solemn",
+      "to receive (humble)",
+      "to escape",
+      "sun and moon"
+    ],
+    "answer": 0,
+    "explanation": "厳か (おごそか) — solemn."
+  },
+  {
+    "id": "n1-lvl-m03",
+    "kind": "meaning",
+    "prompt": "傲慢な",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "arrogant",
+      "to denounce",
+      "bribe",
+      "dignity"
+    ],
+    "answer": 0,
+    "explanation": "傲慢な (ごうまんな) — arrogant."
+  },
+  {
+    "id": "n1-lvl-m04",
+    "kind": "meaning",
+    "prompt": "怠惰な",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to abhor",
+      "lazy",
+      "in detail",
+      "haiku (5-7-5 poem)"
+    ],
+    "answer": 1,
+    "explanation": "怠惰な (たいだな) — lazy."
+  },
+  {
+    "id": "n1-lvl-m05",
+    "kind": "meaning",
+    "prompt": "隠匿",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "with... approaching",
+      "Concealment, hiding",
+      "to falsely claim",
+      "disastrous"
+    ],
+    "answer": 1,
+    "explanation": "隠匿 (いんとく) — Concealment, hiding."
+  },
+  {
+    "id": "n1-lvl-m06",
+    "kind": "meaning",
+    "prompt": "紛れる",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to be distracted",
+      "moreover",
+      "to be hazy",
+      "noisy"
+    ],
+    "answer": 0,
+    "explanation": "紛れる (まぎれる) — to be distracted."
+  },
+  {
+    "id": "n1-lvl-m07",
+    "kind": "meaning",
+    "prompt": "〜に伴って",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to commission",
+      "to forgive",
+      "along with",
+      "category"
+    ],
+    "answer": 2,
+    "explanation": "〜に伴って (にともなって) — along with."
+  },
+  {
+    "id": "n1-lvl-m08",
+    "kind": "meaning",
+    "prompt": "賜る",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "groping",
+      "disappearance",
+      "inflammation",
+      "to receive (humble)"
+    ],
+    "answer": 3,
+    "explanation": "賜る (たまわる) — to receive (humble)."
+  },
+  {
+    "id": "n1-lvl-m09",
+    "kind": "meaning",
+    "prompt": "脱する",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "record of a game (shogi/go)",
+      "to entrap",
+      "to encounter",
+      "to escape"
+    ],
+    "answer": 3,
+    "explanation": "脱する (だっする) — to escape."
+  },
+  {
+    "id": "n1-lvl-m10",
+    "kind": "meaning",
+    "prompt": "烏兔",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to heap",
+      "to conceal",
+      "sun and moon",
+      "cormorant"
+    ],
+    "answer": 2,
+    "explanation": "烏兔 (うと) — sun and moon."
+  },
+  {
+    "id": "n1-lvl-m11",
+    "kind": "meaning",
+    "prompt": "幽玄な",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to cover",
+      "main road, highway",
+      "profoundly mysterious (aesthetic)",
+      "Subtle, delicate"
+    ],
+    "answer": 2,
+    "explanation": "幽玄な (ゆうげんな) — profoundly mysterious (aesthetic)."
+  },
+  {
+    "id": "n1-lvl-m12",
+    "kind": "meaning",
+    "prompt": "敏い",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "openly",
+      "perceptive",
+      "frequently",
+      "foolish"
+    ],
+    "answer": 1,
+    "explanation": "敏い (さとい) — perceptive."
+  },
+  {
+    "id": "n1-lvl-m13",
+    "kind": "meaning",
+    "prompt": "旱魃",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "kept silent",
+      "drought",
+      "to whisper",
+      "Hemp, Flax"
+    ],
+    "answer": 1,
+    "explanation": "旱魃 (かんばつ) — drought."
+  },
+  {
+    "id": "n1-lvl-m14",
+    "kind": "meaning",
+    "prompt": "菩提",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "stare",
+      "enlightenment",
+      "up to",
+      "or"
+    ],
+    "answer": 1,
+    "explanation": "菩提 (ぼだい) — enlightenment."
+  },
+  {
+    "id": "n1-lvl-m15",
+    "kind": "meaning",
+    "prompt": "甚だしい",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to rest",
+      "gorgeous",
+      "to make a pretext of",
+      "considerable, great, terrible"
+    ],
+    "answer": 3,
+    "explanation": "甚だしい (はなはだしい) — considerable, great, terrible."
+  }
+]

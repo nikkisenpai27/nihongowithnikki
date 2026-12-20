@@ -1,0 +1,422 @@
+[
+  {
+    "id": "n2-lvl-r01",
+    "kind": "reading",
+    "prompt": "【検査】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "けんさ",
+      "ろんぴょう",
+      "こうえん",
+      "けいざい"
+    ],
+    "answer": 0,
+    "explanation": "検査 is read けんさ (inspection)."
+  },
+  {
+    "id": "n2-lvl-r02",
+    "kind": "reading",
+    "prompt": "【財務】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ふくざつ",
+      "ざいむ",
+      "ろんぱ",
+      "かぎる"
+    ],
+    "answer": 1,
+    "explanation": "財務 is read ざいむ (finance, corporate finance)."
+  },
+  {
+    "id": "n2-lvl-r03",
+    "kind": "reading",
+    "prompt": "【職務】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "けんげん",
+      "たよりない",
+      "しょくむ",
+      "じょうほう"
+    ],
+    "answer": 2,
+    "explanation": "職務 is read しょくむ (duties)."
+  },
+  {
+    "id": "n2-lvl-r04",
+    "kind": "reading",
+    "prompt": "【禁断】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "こころよい",
+      "うすい",
+      "てきかく",
+      "きんだん"
+    ],
+    "answer": 3,
+    "explanation": "禁断 is read きんだん (prohibition)."
+  },
+  {
+    "id": "n2-lvl-r05",
+    "kind": "reading",
+    "prompt": "【退職する】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "たいしょくする",
+      "こいしい",
+      "あたえる",
+      "せまい"
+    ],
+    "answer": 0,
+    "explanation": "退職する is read たいしょくする (to retire from work)."
+  },
+  {
+    "id": "n2-lvl-r06",
+    "kind": "reading",
+    "prompt": "【濃い】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "はずかしい",
+      "こい",
+      "にんしき",
+      "かくりつ"
+    ],
+    "answer": 1,
+    "explanation": "濃い is read こい (thick)."
+  },
+  {
+    "id": "n2-lvl-r07",
+    "kind": "reading",
+    "prompt": "【防御】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "こうのう",
+      "ぼうぎょ",
+      "のがす",
+      "ごかい"
+    ],
+    "answer": 1,
+    "explanation": "防御 is read ぼうぎょ (defense)."
+  },
+  {
+    "id": "n2-lvl-r08",
+    "kind": "reading",
+    "prompt": "【論評】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "よとう",
+      "とだえる",
+      "ろんぴょう",
+      "ゆえに"
+    ],
+    "answer": 2,
+    "explanation": "論評 is read ろんぴょう (review, commentary)."
+  },
+  {
+    "id": "n2-lvl-r09",
+    "kind": "reading",
+    "prompt": "【講演】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "じゅうなん",
+      "けいび",
+      "こうえん",
+      "かかえる"
+    ],
+    "answer": 2,
+    "explanation": "講演 is read こうえん (lecture, talk)."
+  },
+  {
+    "id": "n2-lvl-r10",
+    "kind": "reading",
+    "prompt": "【経済】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "かたい",
+      "せいのう",
+      "りゅうほ",
+      "けいざい"
+    ],
+    "answer": 3,
+    "explanation": "経済 is read けいざい (economy)."
+  },
+  {
+    "id": "n2-lvl-r11",
+    "kind": "reading",
+    "prompt": "【許可】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "きょか",
+      "やぶる",
+      "じょうきょう",
+      "ねむい"
+    ],
+    "answer": 0,
+    "explanation": "許可 is read きょか (permission)."
+  },
+  {
+    "id": "n2-lvl-r12",
+    "kind": "reading",
+    "prompt": "【基準】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "おそれる",
+      "そうじて",
+      "きじゅん",
+      "けわしい"
+    ],
+    "answer": 2,
+    "explanation": "基準 is read きじゅん (criterion)."
+  },
+  {
+    "id": "n2-lvl-r13",
+    "kind": "reading",
+    "prompt": "【占める】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "きょかする",
+      "ろんじゅつ",
+      "めずらしい",
+      "しめる"
+    ],
+    "answer": 3,
+    "explanation": "占める is read しめる (to occupy)."
+  },
+  {
+    "id": "n2-lvl-r14",
+    "kind": "reading",
+    "prompt": "【厚かましい】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "にんむ",
+      "おうぼする",
+      "にがす",
+      "あつかましい"
+    ],
+    "answer": 3,
+    "explanation": "厚かましい is read あつかましい (shameless)."
+  },
+  {
+    "id": "n2-lvl-r15",
+    "kind": "reading",
+    "prompt": "【複雑】",
+    "subPrompt": "How is the kanji word in 【 】 read?",
+    "options": [
+      "ふくざつ",
+      "おぎなう",
+      "やぶれる",
+      "てんじ"
+    ],
+    "answer": 0,
+    "explanation": "複雑 is read ふくざつ (complex)."
+  },
+  {
+    "id": "n2-lvl-m01",
+    "kind": "meaning",
+    "prompt": "論破",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to occupy",
+      "criterion",
+      "refutation",
+      "shameless"
+    ],
+    "answer": 2,
+    "explanation": "論破 (ろんぱ) — refutation."
+  },
+  {
+    "id": "n2-lvl-m02",
+    "kind": "meaning",
+    "prompt": "限る",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "authority",
+      "to limit",
+      "information",
+      "existence"
+    ],
+    "answer": 1,
+    "explanation": "限る (かぎる) — to limit."
+  },
+  {
+    "id": "n2-lvl-m03",
+    "kind": "meaning",
+    "prompt": "判断",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to invite",
+      "to support",
+      "judgment",
+      "yearning"
+    ],
+    "answer": 2,
+    "explanation": "判断 (はんだん) — judgment."
+  },
+  {
+    "id": "n2-lvl-m04",
+    "kind": "meaning",
+    "prompt": "腹を割る",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to be frank",
+      "probability",
+      "mistake",
+      "alarm"
+    ],
+    "answer": 0,
+    "explanation": "腹を割る (はらをわる) — to be frank."
+  },
+  {
+    "id": "n2-lvl-m05",
+    "kind": "meaning",
+    "prompt": "現状",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "current state of affairs",
+      "extension",
+      "to be interrupted",
+      "ruling party"
+    ],
+    "answer": 0,
+    "explanation": "現状 (げんじょう) — current state of affairs."
+  },
+  {
+    "id": "n2-lvl-m06",
+    "kind": "meaning",
+    "prompt": "に限って",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to finish",
+      "value",
+      "limited to",
+      "abundant"
+    ],
+    "answer": 2,
+    "explanation": "に限って (にかぎって) — limited to."
+  },
+  {
+    "id": "n2-lvl-m07",
+    "kind": "meaning",
+    "prompt": "頼りない",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "situation",
+      "to break",
+      "unreliable",
+      "sleepy"
+    ],
+    "answer": 2,
+    "explanation": "頼りない (たよりない) — unreliable."
+  },
+  {
+    "id": "n2-lvl-m08",
+    "kind": "meaning",
+    "prompt": "権限",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "condition",
+      "rough",
+      "dangerous",
+      "authority"
+    ],
+    "answer": 3,
+    "explanation": "権限 (けんげん) — authority."
+  },
+  {
+    "id": "n2-lvl-m09",
+    "kind": "meaning",
+    "prompt": "情報",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "information",
+      "to let escape",
+      "mission",
+      "suspicious"
+    ],
+    "answer": 0,
+    "explanation": "情報 (じょうほう) — information."
+  },
+  {
+    "id": "n2-lvl-m10",
+    "kind": "meaning",
+    "prompt": "存在",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "insurance",
+      "responsibility, duty",
+      "existence",
+      "evaluation"
+    ],
+    "answer": 2,
+    "explanation": "存在 (そんざい) — existence."
+  },
+  {
+    "id": "n2-lvl-m11",
+    "kind": "meaning",
+    "prompt": "突破",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "confusion",
+      "current",
+      "breakthrough",
+      "comfortable"
+    ],
+    "answer": 2,
+    "explanation": "突破 (とっぱ) — breakthrough."
+  },
+  {
+    "id": "n2-lvl-m12",
+    "kind": "meaning",
+    "prompt": "途絶",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "to guide",
+      "suspension, interruption",
+      "structure",
+      "to visit"
+    ],
+    "answer": 1,
+    "explanation": "途絶 (とぜつ) — suspension, interruption."
+  },
+  {
+    "id": "n2-lvl-m13",
+    "kind": "meaning",
+    "prompt": "偉い",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "territory",
+      "great",
+      "hypothetically",
+      "certain"
+    ],
+    "answer": 1,
+    "explanation": "偉い (えらい) — great."
+  },
+  {
+    "id": "n2-lvl-m14",
+    "kind": "meaning",
+    "prompt": "薄い",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "thin",
+      "aptitude",
+      "and",
+      "to study"
+    ],
+    "answer": 0,
+    "explanation": "薄い (うすい) — thin."
+  },
+  {
+    "id": "n2-lvl-m15",
+    "kind": "meaning",
+    "prompt": "適格",
+    "subPrompt": "What does this mean?",
+    "options": [
+      "possibility, potential",
+      "present",
+      "to grow accustomed",
+      "qualified"
+    ],
+    "answer": 3,
+    "explanation": "適格 (てきかく) — qualified."
+  }
+]
