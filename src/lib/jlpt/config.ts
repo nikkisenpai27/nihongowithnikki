@@ -43,33 +43,42 @@ export interface LevelConfig {
   audioSpeed: number;
 }
 
-// Full papers carry 40 MORE questions than the original 10-paper release
-// (user request): the +40 is distributed across the five categories roughly
-// in proportion to the official mix, and the banks were expanded with a
-// matching 40-question expansion pack per level (extra-40.json).
+// Full papers follow the OFFICIAL JLPT structure supplied by the user:
+//
+//   Level | Vocabulary      | Grammar & Reading | Listening | Total | Time
+//   N5    | ~21 (20 min)    | ~22 (40 min)      | ~24 (30 min) | ~67  | 90 min
+//   N4    | ~28 (25 min)    | ~29 (55 min)      | ~28 (35 min) | ~85  | 115 min
+//   N3    | ~35 (30 min)    | ~38 (70 min)      | ~28 (40 min) | ~101 | 140 min
+//   N2    | vocab ~30–32 + grammar & reading ~42–45, one COMBINED session (105 min) | ~30–32 (50 min) | ~105 | 155 min
+//   N1    | vocab ~25 + grammar & reading ~41, one COMBINED session (110 min)       | ~30–35 (55 min) | ~96–101 | 165 min
+//
+// Kanji questions are folded into the Vocabulary block, as in the real exam.
+// Each level now ships 30 full sample papers (user request); the question
+// banks keep their +40 expansion packs so 30 papers still draw varied,
+// mostly-disjoint sets. Quick tests stay at 40 questions.
 
 export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
   N5: {
     level: "N5",
     totalMinutes: 90,
     passMarks: 80,
-    papers: 10,
+    papers: 30,
     audioSpeed: 0.85,
     sections: [
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 20, maxMarks: 60, minMarks: 19,
-        vocabCount: 20, kanjiCount: 14,
+        vocabCount: 13, kanjiCount: 8,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 40, maxMarks: 60, minMarks: 19,
-        grammarCount: 19, readingQuestions: 16,
+        grammarCount: 12, readingQuestions: 10,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 30, maxMarks: 60, minMarks: 19,
-        listeningCount: 38,
+        listeningCount: 24,
       },
     ],
     quick: {
@@ -97,23 +106,23 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
     level: "N4",
     totalMinutes: 115,
     passMarks: 90,
-    papers: 10,
+    papers: 30,
     audioSpeed: 0.9,
     sections: [
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 25, maxMarks: 60, minMarks: 19,
-        vocabCount: 24, kanjiCount: 18,
+        vocabCount: 17, kanjiCount: 11,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 55, maxMarks: 60, minMarks: 19,
-        grammarCount: 18, readingQuestions: 24,
+        grammarCount: 16, readingQuestions: 13,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 35, maxMarks: 60, minMarks: 19,
-        listeningCount: 41,
+        listeningCount: 28,
       },
     ],
     quick: {
@@ -141,23 +150,23 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
     level: "N3",
     totalMinutes: 140,
     passMarks: 90,
-    papers: 10,
+    papers: 30,
     audioSpeed: 0.95,
     sections: [
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 30, maxMarks: 60, minMarks: 19,
-        vocabCount: 28, kanjiCount: 21,
+        vocabCount: 21, kanjiCount: 14,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 70, maxMarks: 60, minMarks: 19,
-        grammarCount: 25, readingQuestions: 28,
+        grammarCount: 20, readingQuestions: 18,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 40, maxMarks: 60, minMarks: 19,
-        listeningCount: 39,
+        listeningCount: 28,
       },
     ],
     quick: {
@@ -185,18 +194,18 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
     level: "N2",
     totalMinutes: 155,
     passMarks: 95,
-    papers: 10,
+    papers: 30,
     audioSpeed: 1.0,
     sections: [
       {
         key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
         minutes: 105, maxMarks: 120, minMarks: 38,
-        vocabCount: 22, kanjiCount: 19, grammarCount: 33, readingQuestions: 28,
+        vocabCount: 20, kanjiCount: 11, grammarCount: 20, readingQuestions: 24,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 50, maxMarks: 60, minMarks: 19,
-        listeningCount: 43,
+        listeningCount: 30,
       },
     ],
     quick: {
@@ -219,18 +228,18 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
     level: "N1",
     totalMinutes: 165,
     passMarks: 100,
-    papers: 10,
+    papers: 30,
     audioSpeed: 1.05,
     sections: [
       {
         key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
         minutes: 110, maxMarks: 120, minMarks: 38,
-        vocabCount: 18, kanjiCount: 17, grammarCount: 31, readingQuestions: 27,
+        vocabCount: 15, kanjiCount: 10, grammarCount: 19, readingQuestions: 22,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 55, maxMarks: 60, minMarks: 19,
-        listeningCount: 45,
+        listeningCount: 32,
       },
     ],
     quick: {
@@ -261,6 +270,17 @@ export const LEVEL_ACCENT: Record<JLPTLevel, { bg: string; text: string; dot: st
 };
 
 export const LEVEL_ORDER: JLPTLevel[] = ["N5", "N4", "N3", "N2", "N1"];
+
+/** Number of questions a section spec composes into. */
+export function sectionQuestionCount(s: SectionSpec): number {
+  return (
+    (s.vocabCount ?? 0) +
+    (s.kanjiCount ?? 0) +
+    (s.grammarCount ?? 0) +
+    (s.readingQuestions ?? 0) +
+    (s.listeningCount ?? 0)
+  );
+}
 
 /** paperNo 0 is the quick 40-question test; 1..papers are full papers. */
 export function paperLabel(paperNo: number): string {
