@@ -43,6 +43,11 @@ export interface LevelConfig {
   audioSpeed: number;
 }
 
+// Full papers carry 40 MORE questions than the original 10-paper release
+// (user request): the +40 is distributed across the five categories roughly
+// in proportion to the official mix, and the banks were expanded with a
+// matching 40-question expansion pack per level (extra-40.json).
+
 export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
   N5: {
     level: "N5",
@@ -54,17 +59,17 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 20, maxMarks: 60, minMarks: 19,
-        vocabCount: 12, kanjiCount: 9,
+        vocabCount: 20, kanjiCount: 14,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 40, maxMarks: 60, minMarks: 19,
-        grammarCount: 12, readingQuestions: 10,
+        grammarCount: 19, readingQuestions: 16,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 30, maxMarks: 60, minMarks: 19,
-        listeningCount: 24,
+        listeningCount: 38,
       },
     ],
     quick: {
@@ -98,17 +103,17 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 25, maxMarks: 60, minMarks: 19,
-        vocabCount: 16, kanjiCount: 12,
+        vocabCount: 24, kanjiCount: 18,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 55, maxMarks: 60, minMarks: 19,
-        grammarCount: 13, readingQuestions: 16,
+        grammarCount: 18, readingQuestions: 24,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 35, maxMarks: 60, minMarks: 19,
-        listeningCount: 28,
+        listeningCount: 41,
       },
     ],
     quick: {
@@ -142,17 +147,17 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
       {
         key: "vocabKanji", label: "Language Knowledge — Vocabulary & Kanji", jpLabel: "言語知識・漢字",
         minutes: 30, maxMarks: 60, minMarks: 19,
-        vocabCount: 20, kanjiCount: 15,
+        vocabCount: 28, kanjiCount: 21,
       },
       {
         key: "grammarReading", label: "Grammar & Reading", jpLabel: "文法・読解",
         minutes: 70, maxMarks: 60, minMarks: 19,
-        grammarCount: 18, readingQuestions: 20,
+        grammarCount: 25, readingQuestions: 28,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 40, maxMarks: 60, minMarks: 19,
-        listeningCount: 28,
+        listeningCount: 39,
       },
     ],
     quick: {
@@ -186,12 +191,12 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
       {
         key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
         minutes: 105, maxMarks: 120, minMarks: 38,
-        vocabCount: 16, kanjiCount: 14, grammarCount: 24, readingQuestions: 20,
+        vocabCount: 22, kanjiCount: 19, grammarCount: 33, readingQuestions: 28,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 50, maxMarks: 60, minMarks: 19,
-        listeningCount: 31,
+        listeningCount: 43,
       },
     ],
     quick: {
@@ -220,12 +225,12 @@ export const JLPT_TEST_CONFIG: Record<JLPTLevel, LevelConfig> = {
       {
         key: "langReading", label: "Language Knowledge & Reading", jpLabel: "言語知識・読解",
         minutes: 110, maxMarks: 120, minMarks: 38,
-        vocabCount: 13, kanjiCount: 12, grammarCount: 22, readingQuestions: 19,
+        vocabCount: 18, kanjiCount: 17, grammarCount: 31, readingQuestions: 27,
       },
       {
         key: "listening", label: "Listening", jpLabel: "聴解",
         minutes: 55, maxMarks: 60, minMarks: 19,
-        listeningCount: 32,
+        listeningCount: 45,
       },
     ],
     quick: {
