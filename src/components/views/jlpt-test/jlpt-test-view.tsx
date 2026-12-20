@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import {
   ClipboardCheck, Clock, Target, ListChecks, Layers, ArrowLeft, Play,
-  History as HistoryIcon, Trophy, XCircle, CheckCircle2, FileText, Timer, Zap,
+  History as HistoryIcon, Trophy, XCircle, CheckCircle2, FileText, Timer, Zap, Table2,
 } from "lucide-react";
 import { SectionHeader } from "@/components/nikki/shared";
 import { Button } from "@/components/ui/button";
@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 import type { JLPTLevel } from "@/lib/types";
-import { JLPT_TEST_CONFIG, LEVEL_ACCENT, LEVEL_ORDER, formatClock, paperLabel } from "@/lib/jlpt/config";
+import { JLPT_TEST_CONFIG, LEVEL_ACCENT, LEVEL_ORDER, formatClock, paperLabel, sectionQuestionCount } from "@/lib/jlpt/config";
 import type { TestReport } from "@/lib/jlpt/types";
 import { useJlptHistory } from "@/lib/stores/jlpt-history-store";
 import { TestRunner } from "./test-runner";
@@ -119,7 +119,7 @@ export function JlptTestView() {
       />
 
       {/* Scoring rules banner */}
-      <div className="mb-5 rounded-2xl border border-primary/20 bg-primary/5 p-4 text-sm">
+      <div className="mb-3 rounded-2xl border border-primary/20 bg-primary/5 p-4 text-sm">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           <span className="flex items-center gap-1.5 font-semibold">
             <Target className="h-4 w-4 text-primary" /> Every paper: 180 marks
@@ -132,6 +132,9 @@ export function JlptTestView() {
           </span>
         </div>
       </div>
+
+      {/* Official question-count & timing structure (user spec) */}
+      <OfficialStructureTable />
 
       {/* Level cards */}
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -164,7 +167,7 @@ export function JlptTestView() {
                 </div>
 
                 <div className="mt-3 space-y-1.5 text-xs text-foreground/80">
-                  <div className="flex items-center gap-1.5"><Timer className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.totalMinutes} min full test ・ {cfg.sections.length} sections</div>
+                  <div className="flex items-center gap-1.5"><Timer className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.totalMinutes} min full test ・ {cfg.sections.reduce((n, s) => n + sectionQuestionCount(s), 0)} questions</div>
                   <div className="flex items-center gap-1.5"><Zap className="h-3.5 w-3.5 text-muted-foreground" /> Quick test: 40 questions ・ {cfg.quick.totalMinutes} min</div>
                   <div className="flex items-center gap-1.5"><Target className="h-3.5 w-3.5 text-muted-foreground" /> Pass mark {cfg.passMarks} / 180</div>
                   <div className="flex items-center gap-1.5"><Layers className="h-3.5 w-3.5 text-muted-foreground" /> {cfg.sections.map((s) => s.jpLabel).join("・")}</div>
@@ -197,12 +200,12 @@ export function JlptTestView() {
         <Card className="border-dashed py-0">
           <CardContent className="flex h-full flex-col justify-center gap-2 p-4">
             <div className="flex items-center gap-2 text-sm font-semibold">
-              <FileText className="h-4 w-4 text-primary" /> 10 full papers + 1 quick test per level
+              <FileText className="h-4 w-4 text-primary" /> 30 full papers + 1 quick test per level
             </div>
             <p className="text-xs text-muted-foreground">
-              55 papers in total — each composed from a large question bank covering vocabulary,
+              155 papers in total — each composed from a large question bank covering vocabulary,
               grammar, kanji, reading passages and listening dialogues, with the official question
-              mix for each level. Every attempt is graded with an instant report card.
+              mix and section timings for each level. Every attempt is graded with an instant report card.
             </p>
           </CardContent>
         </Card>
@@ -254,6 +257,76 @@ export function JlptTestView() {
   );
 }
 
+// ---------- Official structure table ----------
+
+/** The official per-level question-count & timing structure (user spec),
+ *  rendered from the same config the papers are composed from. */
+function OfficialStructureTable() {
+  const rows = LEVEL_ORDER.map((lv) => {
+    const cfg = JLPT_TEST_CONFIG[lv];
+    const combined = cfg.sections.length === 2; // N2 / N1
+    const listen = cfg.sections[cfg.sections.length - 1];
+    // Vocab + kanji always live in the vocabulary block; grammar + reading in
+    // the grammar & reading block (same section for the combined N2/N1 format).
+    const vocabN = cfg.sections.reduce((n, s) => n + (s.vocabCount ?? 0) + (s.kanjiCount ?? 0), 0);
+    const grammarN = cfg.sections.reduce((n, s) => n + (s.grammarCount ?? 0) + (s.readingQuestions ?? 0), 0);
+    const listenN = listen.listeningCount ?? 0;
+    const totalQ = cfg.sections.reduce((n, s) => n + sectionQuestionCount(s), 0);
+    return { lv, cfg, combined, vocabN, grammarN, listenN, listenMin: listen.minutes, totalQ };
+  });
+
+  return (
+    <div className="mb-5 overflow-hidden rounded-2xl border border-border">
+      <div className="flex flex-wrap items-center gap-2 border-b border-border bg-muted/40 px-4 py-2.5">
+        <Table2 className="h-4 w-4 text-primary" />
+        <span className="text-sm font-bold">Official structure — question counts &amp; section timings</span>
+        <span className="jp text-xs text-muted-foreground">公式構成・時間配分</span>
+      </div>
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[680px] text-left text-xs">
+          <thead>
+            <tr className="border-b border-border text-muted-foreground">
+              <th className="px-4 py-2 font-semibold">Level</th>
+              <th className="px-3 py-2 font-semibold">Vocabulary</th>
+              <th className="px-3 py-2 font-semibold">Grammar &amp; Reading</th>
+              <th className="px-3 py-2 font-semibold">Listening</th>
+              <th className="px-3 py-2 font-semibold">Total Questions</th>
+              <th className="px-4 py-2 font-semibold">Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ lv, cfg, combined, vocabN, grammarN, listenN, listenMin, totalQ }) => (
+              <tr key={lv} className="border-b border-border/50 last:border-0">
+                <td className="px-4 py-2.5">
+                  <span className={cn("inline-block rounded px-2 py-0.5 text-xs font-bold text-white", LEVEL_ACCENT[lv].bg)}>{lv}</span>
+                </td>
+                <td className="px-3 py-2.5">
+                  ~{vocabN} <span className="text-muted-foreground">({cfg.sections[0].minutes} min{combined ? " combined" : ""})</span>
+                </td>
+                <td className="px-3 py-2.5">
+                  ~{grammarN}{" "}
+                  {combined
+                    ? <span className="text-muted-foreground">(same session)</span>
+                    : <span className="text-muted-foreground">({cfg.sections[1].minutes} min)</span>}
+                </td>
+                <td className="px-3 py-2.5">
+                  ~{listenN} <span className="text-muted-foreground">({listenMin} min)</span>
+                </td>
+                <td className="px-3 py-2.5 font-semibold">{totalQ}</td>
+                <td className="px-4 py-2.5 font-semibold">{cfg.totalMinutes} min</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="border-t border-border bg-muted/30 px-4 py-2 text-[11px] text-muted-foreground">
+        For N2 and N1, Vocabulary and Grammar &amp; Reading are tested together in one combined session.
+        Kanji questions count inside the Vocabulary block, as in the real exam. All questions are multiple-choice.
+      </p>
+    </div>
+  );
+}
+
 // ---------- Paper picker ----------
 
 function PaperPicker({
@@ -277,15 +350,7 @@ function PaperPicker({
     return map;
   }, [attempts, level]);
 
-  const totalQuestions = cfg.sections.reduce((sum, s) => {
-    let n = 0;
-    if (s.vocabCount) n += s.vocabCount;
-    if (s.kanjiCount) n += s.kanjiCount;
-    if (s.grammarCount) n += s.grammarCount;
-    if (s.readingQuestions) n += s.readingQuestions;
-    if (s.listeningCount) n += s.listeningCount;
-    return sum + n;
-  }, 0);
+  const totalQuestions = cfg.sections.reduce((sum, s) => sum + sectionQuestionCount(s), 0);
 
   const quickBest = bestByPaper.get(0);
 
@@ -301,7 +366,7 @@ function PaperPicker({
         <div className="flex flex-wrap items-center gap-3">
           <span className={cn("rounded-lg px-3 py-1.5 text-xl font-bold text-white shadow", accent.bg)}>{level}</span>
           <div>
-            <div className="text-lg font-bold">{level} Practice — 10 papers + quick test</div>
+            <div className="text-lg font-bold">{level} Practice — 30 papers + quick test</div>
             <div className="text-xs text-muted-foreground">
               Full test: {cfg.totalMinutes} minutes ・ {totalQuestions} questions ・ pass {cfg.passMarks}/180 ・ each section ≥ {cfg.sections[0].minMarks} marks
             </div>
