@@ -97,7 +97,7 @@ export const KanjiTile = memo(function KanjiTile({
       {borderMode === "jlpt" && jlptLabel && (
         <span
           className={cn(
-            "absolute left-1 top-1 rounded px-1 py-px text-[9px] font-bold leading-tight",
+            "absolute left-1.5 top-1.5 rounded px-1 py-px text-[10px] font-bold leading-tight",
             JLPT_CHIP[entry.j]
           )}
         >
@@ -105,32 +105,32 @@ export const KanjiTile = memo(function KanjiTile({
         </span>
       )}
 
-      <span className="relative text-[2.1rem] leading-none">{kanji}</span>
+      <span className="relative text-[3rem] leading-none">{kanji}</span>
 
       {/* On / kun yomi readings inside the box */}
       {(on || kun) && (
-        <span className="relative mt-1 flex w-full flex-col gap-px px-1">
+        <span className="relative mt-1.5 flex w-full flex-col gap-0.5 px-1.5">
           {on && (
             <span className="flex items-baseline gap-1 text-center">
-              <span className="shrink-0 text-[7px] font-bold uppercase tracking-wider opacity-50">
+              <span className="shrink-0 text-[8px] font-bold uppercase tracking-wider opacity-50">
                 on
               </span>
-              <span className="truncate text-[10px] leading-tight opacity-90">{on}</span>
+              <span className="truncate text-[12px] leading-tight opacity-90">{on}</span>
             </span>
           )}
           {kun && (
             <span className="flex items-baseline gap-1 text-center">
-              <span className="shrink-0 text-[7px] font-bold uppercase tracking-wider opacity-50">
+              <span className="shrink-0 text-[8px] font-bold uppercase tracking-wider opacity-50">
                 kun
               </span>
-              <span className="truncate text-[10px] leading-tight opacity-90">{kun}</span>
+              <span className="truncate text-[12px] leading-tight opacity-90">{kun}</span>
             </span>
           )}
         </span>
       )}
 
       {showKeyword && (
-        <span className="relative w-full truncate px-1 pt-0.5 text-center text-[9px] font-semibold leading-tight opacity-80">
+        <span className="relative w-full truncate px-1.5 pt-1 text-center text-[11px] font-semibold leading-tight opacity-80">
           {entry.kw}
         </span>
       )}
