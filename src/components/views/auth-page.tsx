@@ -17,8 +17,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
+import { KanaGalaxy } from "../auth/kana-galaxy";
 import { cn } from "@/lib/utils";
-import { assetUrl } from "@/lib/asset";
 
 interface AuthPageProps {
   onAuth: (user: { id: string; email: string; name: string }) => void;
@@ -44,23 +44,6 @@ export function AuthPage({ onAuth }: AuthPageProps) {
   useEffect(() => {
     const t = setTimeout(() => setMounted(true), 100);
     return () => clearTimeout(t);
-  }, []);
-
-  // Particle styles — generated once after mount (client-only) so that
-  // server pre-render and client hydration both produce identical markup
-  // (no particles) and the random values only exist post-hydration.
-  const [particles, setParticles] = useState<Array<React.CSSProperties>>([]);
-  useEffect(() => {
-    setParticles(
-      Array.from({ length: 12 }, () => ({
-        width: `${4 + Math.random() * 8}px`,
-        height: `${4 + Math.random() * 8}px`,
-        left: `${Math.random() * 100}%`,
-        top: `${Math.random() * 100}%`,
-        animation: `float-soft ${4 + Math.random() * 4}s ease-in-out infinite`,
-        animationDelay: `${Math.random() * 2}s`,
-      }))
-    );
   }, []);
 
   // 3D tilt effect on mouse move
@@ -122,45 +105,19 @@ export function AuthPage({ onAuth }: AuthPageProps) {
   }
 
   return (
-    <div className="relative min-h-screen w-full overflow-hidden">
-      {/* Background image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{
-          backgroundImage: `url(${assetUrl("/japan-city-bg.jpeg")})`,
-          filter: "brightness(0.7)",
-        }}
-        aria-hidden
-      />
-      {/* Gradient overlay */}
-      <div
-        className="absolute inset-0 bg-gradient-to-br from-background/70 via-background/60 to-background/70"
-        aria-hidden
-      />
-
-      {/* Floating particles — only rendered after mount to avoid hydration
-          mismatch from Math.random() producing different values on server
-          (build-time pre-render) vs client (hydration). */}
-      {mounted && (
-        <div className="pointer-events-none absolute inset-0" aria-hidden>
-          {particles.map((p, i) => (
-            <span
-              key={i}
-              className="absolute rounded-full bg-primary/20"
-              style={p}
-            />
-          ))}
-        </div>
-      )}
+    <div className="relative min-h-screen w-full overflow-hidden bg-[#05030f]">
+      {/* Floating kana galaxy — Three.js 3D backdrop (canvas + center shade).
+          Falls back to a matching CSS sky gradient if WebGL is unavailable. */}
+      <KanaGalaxy />
 
       {/* Content */}
-      <div className="relative flex min-h-screen items-center justify-center p-4">
+      <div className="relative z-10 flex min-h-screen items-center justify-center p-4">
         <div
           ref={cardRef}
           onMouseMove={handleMouseMove}
           onMouseLeave={handleMouseLeave}
           className={cn(
-            "w-full max-w-md rounded-3xl border border-border bg-card p-8 shadow-2xl transition-all duration-500",
+            "w-full max-w-md rounded-3xl border border-white/15 bg-[#0b0718]/70 p-8 shadow-2xl backdrop-blur-2xl transition-all duration-500",
             mounted ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           )}
           style={{
@@ -173,12 +130,12 @@ export function AuthPage({ onAuth }: AuthPageProps) {
             <NikkiAvatar size={72} withHalo />
             <div className="text-center">
               <h1
-                className="text-2xl font-bold text-foreground"
+                className="text-2xl font-bold text-white"
                 style={{ fontFamily: "var(--font-rounded), var(--font-sans)" }}
               >
                 Nihongo with Nikki
               </h1>
-              <p className="jp mt-0.5 text-sm text-muted-foreground">
+              <p className="jp mt-0.5 text-sm text-white/60">
                 {mode === "signup" ? "アカウントを作成" : "ログイン"}
               </p>
             </div>
@@ -187,7 +144,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
           {/* Continue as guest — highlighted at top */}
           <button
             onClick={() => onAuth({ id: "guest", email: "", name: "Guest" })}
-            className="mb-5 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-primary/40 bg-primary/10 px-4 py-3 text-sm font-bold text-primary transition-all hover:bg-primary/20 hover:shadow-md"
+            className="mb-5 flex w-full items-center justify-center gap-2 rounded-xl border border-primary/50 bg-primary/25 px-4 py-3 text-sm font-bold text-white shadow-lg transition-all hover:bg-primary/40 hover:shadow-primary/30"
             style={{ transform: "translateZ(35px)" }}
           >
             <Sparkles className="h-4 w-4" />
@@ -197,18 +154,18 @@ export function AuthPage({ onAuth }: AuthPageProps) {
 
           {/* Divider */}
           <div className="mb-5 flex items-center gap-3">
-            <div className="h-px flex-1 bg-border" />
-            <span className="text-xs font-medium text-muted-foreground">or sign up / login</span>
-            <div className="h-px flex-1 bg-border" />
+            <div className="h-px flex-1 bg-white/15" />
+            <span className="text-xs font-medium text-white/45">or sign up / login</span>
+            <div className="h-px flex-1 bg-white/15" />
           </div>
 
           {/* Mode toggle */}
-          <div className="mb-6 flex rounded-xl bg-muted/50 p-1" style={{ transform: "translateZ(30px)" }}>
+          <div className="mb-6 flex rounded-xl bg-white/10 p-1" style={{ transform: "translateZ(30px)" }}>
             <button
               onClick={() => { setMode("signup"); setError(""); setConfirmPassword(""); }}
               className={cn(
                 "flex-1 rounded-lg py-2 text-sm font-semibold transition-all",
-                mode === "signup" ? "bg-primary text-primary-foreground shadow-sm" : "text-muted-foreground hover:text-foreground"
+                mode === "signup" ? "bg-primary text-primary-foreground shadow-sm" : "text-white/60 hover:text-white"
               )}
             >
               Sign Up
@@ -217,7 +174,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
               onClick={() => { setMode("login"); setError(""); setConfirmPassword(""); }}
               className={cn(
                 "flex-1 rounded-lg py-2 text-sm font-semibold transition-all",
-                mode === "login" ? "bg-primary text-primary-foreground shadow-sm" : "text-muted-foreground hover:text-foreground"
+                mode === "login" ? "bg-primary text-primary-foreground shadow-sm" : "text-white/60 hover:text-white"
               )}
             >
               Login
@@ -228,11 +185,11 @@ export function AuthPage({ onAuth }: AuthPageProps) {
           <form onSubmit={handleSubmit} className="space-y-4" style={{ transform: "translateZ(20px)" }}>
             {mode === "signup" && (
               <div className="space-y-2">
-                <Label htmlFor="name" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                <Label htmlFor="name" className="text-xs font-semibold uppercase tracking-wider text-white/55">
                   Name
                 </Label>
                 <div className="relative">
-                  <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                  <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45" />
                   <Input
                     id="name"
                     type="text"
@@ -240,17 +197,17 @@ export function AuthPage({ onAuth }: AuthPageProps) {
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
                     required
-                    className="pl-9"
+                    className="border-white/20 bg-white/10 pl-9 text-white placeholder:text-white/35"
                   />
                 </div>
               </div>
             )}
             <div className="space-y-2">
-              <Label htmlFor="email" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              <Label htmlFor="email" className="text-xs font-semibold uppercase tracking-wider text-white/55">
                 Username
               </Label>
               <div className="relative">
-                <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45" />
                 <Input
                   id="email"
                   type="text"
@@ -258,16 +215,16 @@ export function AuthPage({ onAuth }: AuthPageProps) {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Choose a username"
                   required
-                  className="pl-9"
+                  className="border-white/20 bg-white/10 pl-9 text-white placeholder:text-white/35"
                 />
               </div>
             </div>
             <div className="space-y-2">
-              <Label htmlFor="password" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              <Label htmlFor="password" className="text-xs font-semibold uppercase tracking-wider text-white/55">
                 Password
               </Label>
               <div className="relative">
-                <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45" />
                 <Input
                   id="password"
                   type={showPassword ? "text" : "password"}
@@ -276,12 +233,12 @@ export function AuthPage({ onAuth }: AuthPageProps) {
                   placeholder="••••••••"
                   required
                   minLength={6}
-                  className="pl-9 pr-9"
+                  className="border-white/20 bg-white/10 pl-9 pr-9 text-white placeholder:text-white/35"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword((s) => !s)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-white/50 hover:text-white"
                 >
                   {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                 </button>
@@ -291,11 +248,11 @@ export function AuthPage({ onAuth }: AuthPageProps) {
             {/* Confirm password — only on signup */}
             {mode === "signup" && (
               <div className="space-y-2">
-                <Label htmlFor="confirmPassword" className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                <Label htmlFor="confirmPassword" className="text-xs font-semibold uppercase tracking-wider text-white/55">
                   Confirm Password
                 </Label>
                 <div className="relative">
-                  <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                  <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45" />
                   <Input
                     id="confirmPassword"
                     type={showConfirmPassword ? "text" : "password"}
@@ -305,7 +262,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
                     required
                     minLength={6}
                     className={cn(
-                      "pl-9 pr-9 transition-colors",
+                      "border-white/20 bg-white/10 pl-9 pr-9 text-white placeholder:text-white/35 transition-colors",
                       passwordsMatch && "border-matcha/50 focus-visible:ring-matcha/30",
                       passwordsMismatch && "border-destructive/50 focus-visible:ring-destructive/30"
                     )}
@@ -324,7 +281,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
                   <button
                     type="button"
                     onClick={() => setShowConfirmPassword((s) => !s)}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-white/50 hover:text-white"
                   >
                     {showConfirmPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                   </button>
@@ -344,7 +301,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
             )}
 
             {error && (
-              <p className="rounded-lg bg-destructive/10 px-3 py-2 text-xs font-medium text-destructive">
+              <p className="rounded-lg border border-destructive/30 bg-destructive/15 px-3 py-2 text-xs font-medium text-destructive">
                 {error}
               </p>
             )}
@@ -370,7 +327,7 @@ export function AuthPage({ onAuth }: AuthPageProps) {
               "Track your progress across kanji, vocab & grammar",
               "Sync your streaks, XP, and study history",
             ].map((feat, i) => (
-              <div key={i} className="flex items-center gap-2 text-xs text-muted-foreground">
+              <div key={i} className="flex items-center gap-2 text-xs text-white/65">
                 <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-matcha" />
                 {feat}
               </div>
