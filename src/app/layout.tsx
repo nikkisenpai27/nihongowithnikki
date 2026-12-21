@@ -26,15 +26,25 @@ const rounded = M_PLUS_Rounded_1c({ variable: "--font-rounded", subsets: ["latin
 export const metadata: Metadata = {
   title: "Nihongo with Nikki — Learn JLPT N5 to N1 with Nikki",
   description:
-    "A warm, friendly Japanese learning platform for JLPT N5 to N1. Study 2,142 kanji, 10,000 vocabulary, 720 grammar points, reading, listening, and stories with Nikki, your personal tutor.",
+    "Learn Japanese with Nikki — a cozy JLPT N5 to N1 platform: 2,426-kanji heatmap, 10,000 vocabulary, 720 grammar points, 500 reading passages, 500 listening exercises, 400 stories, quizzes, and 155 full mock exams with instant report cards.",
   keywords: [
     "Japanese",
     "JLPT",
     "N5",
     "N4",
+    "N3",
+    "N2",
+    "N1",
     "kanji",
+    "kanji heatmap",
     "vocabulary",
     "grammar",
+    "reading",
+    "listening",
+    "hiragana",
+    "katakana",
+    "quiz",
+    "mock test",
     "Nikki",
     "learn Japanese",
   ],
@@ -45,7 +55,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Nihongo with Nikki",
-    description: "Learn JLPT N5 to N1 Japanese with Nikki — your friendly tutor.",
+    description:
+      "Learn JLPT N5 to N1 Japanese with Nikki — kanji heatmap, 10,000 vocabulary, 720 grammar, reading, listening, stories, quizzes and 155 full mock exams with report cards.",
     type: "website",
   },
   manifest: "/manifest.webmanifest",

@@ -18,8 +18,8 @@
 <br />
 
 **A cozy, gamified home for your JLPT N5 → N1 journey.**
-2,142 kanji ・ 10,000 vocabulary ・ 720 grammar points ・ 250 reading passages
-500 listening clips ・ original stories ・ quizzes ・ all wrapped in warmth.
+2,426-kanji heatmap ・ 10,000 vocabulary ・ 720 grammar points ・ 500 reading passages
+500 listening clips ・ 400 stories ・ quizzes ・ 155 JLPT mock exams ・ all wrapped in warmth.
 
 <br />
 
@@ -104,10 +104,10 @@ Nikki greets you by time of day with a warm message and a tip. See your overall 
 
 Interactive Hiragana and Katakana charts. Tap any character and hear it spoken aloud. Covers the basic gojūon, dakuten (が), handakuten (ぱ), and yōon (きゃ). The very first step of your journey, made gentle.
 
-### 漢 Kanji — 2,142 Characters, Beautifully Organized
+### 漢 Kanji — 2,426 Characters, Beautifully Organized
 > _一日五字、一年で千八百二十五字。 Five a day, and look how far you'll go._
 
-Every JLPT kanji (N5–N1) in a color-coded mastery heatmap. Filter by level, tap any cell for full details: readings (on'yomi + kun'yomi), meanings, stroke count, radicals, example compounds, and linked vocabulary. Download flashcards for any kanji to study offline.
+The entire kanji world as an interactive, color-coded mastery heatmap — blue N5 through red N1, with frequency heat underneath. Every tile shows the kanji with its hiragana reading on top and the on/kun yomi right in the box. Switch between compact and expanded tiles, filter by level, grade, frequency or mastery, hover for a quick card, and tap any character for the full study sheet: meanings, stroke count, radicals, example compounds, linked vocabulary, and downloadable flashcards.
 
 ### 単 Vocabulary — 10,000 Words, Gently Sorted
 > _言葉は心の窓。 Words are windows to the heart._
@@ -119,10 +119,10 @@ Ten thousand vocabulary entries organized by Minna no Nihongo lessons (1–50) a
 
 Seven hundred and twenty grammar points across all JLPT levels, mapped to 50 lessons. Each point comes with formation rules, a gentle explanation, three example sentences, usage notes, and links to related grammar. Filter by level, lesson, or category.
 
-### 読 Reading — 250 Passages to Get Lost In
+### 読 Reading — 500 Passages to Get Lost In
 > _読むことは、旅すること。 To read is to travel._
 
-Two hundred and fifty graded reading passages — 50 per JLPT level. Each comes with furigana, side-by-side English translation, comprehension questions, and key vocabulary highlighted. From simple diary entries to advanced essays.
+Five hundred graded reading passages — 100 for every JLPT level. Each comes with furigana, side-by-side English translation, comprehension questions, and key vocabulary highlighted. From simple diary entries to advanced essays.
 
 ### 聴 Listening — 500 Audio Exercises
 > _耳から入る日本語。 Japanese through your ears._
@@ -132,12 +132,17 @@ Five hundred listening exercises with AI-generated natural-speed Japanese audio.
 ### 📖 Stories — Written by Nikki, for You
 > _物語の森へようこそ。 Welcome to the forest of stories._
 
-Original Japanese short stories written by Nikki herself, graded for N5–N4 readers. Each story includes furigana, side-by-side translation, embedded vocabulary lists, and a cozy dedicated reader view. Curl up and read.
+Four hundred original Japanese short stories written by Nikki herself, graded from N5 all the way to N1. Each story includes furigana, side-by-side translation, embedded vocabulary lists, and a cozy dedicated reader view. Curl up and read.
 
 ### 🎯 Quiz — Test What You Know
 > _挑戦する勇気。 The courage to try._
 
 Multiple quiz modes: Kanji→Meaning, Kanji→Reading, Vocabulary, Grammar, and Mixed Daily. Pick your level (N5–N1) and question count. Your history and average score are tracked automatically.
+
+### 📝 JLPT Test — 155 Full Mock Exams
+> _模擬試験で本番練習。 Real exam practice, before the real exam._
+
+Thirty full-length sample papers plus one 40-question quick test for **every level — 155 papers in total**. Each paper follows the **official JLPT blueprint**: real question counts (67 for N5 up to 105 for N2), real section timings (90–165 minutes), 180 marks, sectional minimums, and the official pass marks (N5 80 · N4 90 · N3 90 · N2 95 · N1 100). Vocabulary, kanji, grammar, reading and listening are all tested; listening plays through natural text-to-speech audio; and every paper is strictly **level-pure** — N5 papers only use N5 kanji, all the way up to N1. When time is up, you get an instant **report card** with a pass/fail verdict, section-by-section scores, and a full answer review.
 
 ### 📁 Drive — Free Goodies from Nikki's Desk
 > _どうぞご自由に。 Please, take what you need._
@@ -178,7 +183,7 @@ _Screenshots from the live site_ ✿
   <tr>
     <td width="50%" align="center">
       <b>漢 Kanji Heatmap</b><br />
-      <sub>2,142 characters at a glance, color-coded by mastery</sub>
+      <sub>2,426 characters at a glance, with on/kun readings in every tile</sub>
     </td>
     <td width="50%" align="center">
       <b>単 Vocabulary</b><br />
@@ -230,6 +235,15 @@ _Screenshots from the live site_ ✿
   <tr>
     <td><img src="./.github/screenshots/quiz.png" alt="Quiz — choose your mode, level, and question count" /></td>
     <td><img src="./.github/screenshots/drive.png" alt="Drive — free downloadable study resources organized by level" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>📝 JLPT Practice Tests</b><br />
+      <sub>155 full mock exams — official structure, timings, pass marks & report cards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="./.github/screenshots/jlpt-test.png" alt="JLPT Practice Tests — level hub with the official exam structure table, pass marks and per-level cards" /></td>
   </tr>
 </table>
 
@@ -344,13 +358,14 @@ _Every number is a step on your journey_ ✿
 
 | ✿ | What | Count | Breakdown |
 |:---:|---|---:|---|
-| 漢 | **Kanji** | 2,142 | N5: 100 · N4: 200 · N3: 350 · N2: 350 · N1: 1,142 |
-| 単 | **Vocabulary** | 10,000 | across 120+ lessons |
+| 漢 | **Kanji (heatmap)** | 2,426 | N5: 103 · N4: 182 · N3: 362 · N2: 421 · N1: 1,151 · non-JLPT: 207 |
+| 📝 | **JLPT Mock Exams** | 155 | 30 full papers + 1 quick test per level |
+| 単 | **Vocabulary** | 10,000 | N5: 800 · N4: 700 · N3: 2,250 · N2: 2,250 · N1: 4,000 |
 | 文 | **Grammar** | 720 | N5: 80 · N4: 120 · N3: 120 · N2: 200 · N1: 200 |
-| 読 | **Reading** | 250 | 50 per level |
+| 読 | **Reading** | 500 | 100 per level |
 | 聴 | **Listening** | 500 | all JLPT levels |
-| 📖 | **Stories** | 50+ | original graded readers |
-| あ | **Kana** | 142 | full Hiragana + Katakana (dakuten, yōon) |
+| 📖 | **Stories** | 400 | N5: 51 · N4: 49 · N3: 100 · N2: 100 · N1: 100 |
+| あ | **Kana** | 206 | full Hiragana + Katakana (dakuten, handakuten, yōon) |
 | 🖼️ | **Wallpapers** | 100+ | presets |
 | 🎨 | **Themes** | 8 | incl. animated Rainbow |
 | 🔤 | **Fonts** | 8 | Japanese typefaces |
@@ -491,18 +506,23 @@ nihongowithnikki/
 │   ├── components/
 │   │   ├── nikki/            # Core: app-shell, avatar, theme, search
 │   │   ├── ui/               # shadcn/ui component library
-│   │   └── views/            # 12 feature views (dashboard, kanji, ...)
+│   │   └── views/            # Feature views (dashboard, kanji, JLPT test, ...)
+│   ├── data/
+│   │   └── jlpt/             # ✿ Test banks per level (vocab, kanji, grammar, reading, listening)
 │   └── lib/
-│       ├── data/             # ✿ 12MB of JLPT study data
-│       │   ├── kanji-*.ts    # 2,142 kanji across 30+ files
+│       ├── data/             # ✿ Study data
+│       │   ├── kanji-*.ts    # 2,142 kanji study cards across 37 files
 │       │   ├── vocab-*.ts    # 10,000 vocabulary entries
 │       │   ├── grammar-*.ts  # 720 grammar points
-│       │   ├── reading-*.ts  # 250 reading passages
+│       │   ├── reading-*.ts  # 500 reading passages
 │       │   ├── listening-*.ts# 500 listening exercises
-│       │   └── stories-*.ts  # Original graded stories
+│       │   └── stories-*.ts  # 400 original graded stories
+│       ├── jlpt/             # ✿ Exam engine: official config, paper composer, grader
+│       ├── kanji-web/        # 2,426-kanji heatmap dataset loader
 │       ├── stores/           # Zustand state (settings, nav, progress)
 │       └── types.ts          # TypeScript definitions
 ├── public/
+│   ├── data/                 # kanji-web.json — the heatmap dataset
 │   ├── wallpapers/           # ✿ 100+ cozy backgrounds
 │   ├── nikki-logo.png        # Nikki's mascot
 │   └── japan-city-bg.jpeg    # Auth page background

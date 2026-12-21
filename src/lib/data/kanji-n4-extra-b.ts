@@ -515,7 +515,7 @@ export const kanjiN4ExtraB: KanjiData[] = [
     char: "接",
     level: "N4",
     meaning: ["join", "connect", "touch"],
-    onyomi: ["セツ", "ソウ"],
+    onyomi: ["セツ"],
     kunyomi: ["つ.ぐ"],
     strokes: 11,
     radical: "扌",
