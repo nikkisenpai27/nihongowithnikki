@@ -1,6 +1,7 @@
 "use client";
 
 import { assetUrl } from "@/lib/asset";
+import type { KanjiData } from "@/lib/types";
 
 /**
  * Kanji Heatmap dataset — ported from the kanji-heatmap project (MIT),
@@ -258,4 +259,38 @@ export function loadKanjiWeb(): Promise<KanjiWebData> {
       });
   }
   return pending;
+}
+
+// ---------------------------------------------------------------------------
+// Heatmap-only kanji → study-card shape (flashcard download etc.)
+// ---------------------------------------------------------------------------
+
+/**
+ * Convert a heatmap entry into the KanjiData shape used by study features
+ * (e.g. the flashcard PNG download) so every kanji — not just the curated
+ * Nikki set — supports them. The level string uses the JLPT labels, including
+ * "Not in JLPT" for entries outside the exam; levelColor() maps that to a
+ * neutral gray (and canvas-safe fallbacks keep the PNG render correct).
+ */
+export function entryToKanjiData(char: string, entry: KanjiWebEntry): KanjiData {
+  const level = (entry.j > 0 ? JLPT_LABELS[entry.j] : "Not in JLPT") as KanjiData["level"];
+  return {
+    id: `web-${char}`,
+    char,
+    level,
+    meaning: entry.kw ? [entry.kw] : [],
+    onyomi: entry.on ? entry.on.split(",").map((s) => s.trim()).filter(Boolean) : [],
+    // Kun'yomi follow the KanjiData convention: dots kept, dashes dropped.
+    kunyomi: entry.kun
+      ? entry.kun.split(",").map((s) => s.trim().replace(/-/g, "")).filter(Boolean)
+      : [],
+    strokes: entry.st,
+    radical: entry.p?.[0] ?? "",
+    radicalMeaning: "",
+    grade: entry.g,
+    freq: entry.f[0] ?? 0,
+    parts: entry.p ? [...entry.p] : [],
+    vocab: (entry.w ?? []).map(([w, r, m]) => ({ word: w, reading: r, meaning: m })),
+    examples: [],
+  };
 }

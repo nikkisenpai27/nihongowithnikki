@@ -40,6 +40,7 @@ import {
   FREQ_SOURCES,
   freqRank,
   getFreqCategory,
+  entryToKanjiData,
   JLPT_DOT,
   JLPT_LABELS,
   gradeLabel,
@@ -281,6 +282,10 @@ export function KanjiDetailSheet({
   const onyomi = nikki?.onyomi ?? (entry?.on ? entry.on.split(",") : []);
   const kunyomi = nikki?.kunyomi ?? (entry?.kun ? entry.kun.split(",") : []);
 
+  // Flashcard data for every kanji: the curated Nikki entry when available,
+  // otherwise the heatmap entry converted to the same study-card shape.
+  const flashcardData: KanjiData | null = nikki ?? (entry ? entryToKanjiData(kanji, entry) : null);
+
   const copyKanji = async () => {
     try {
       await navigator.clipboard.writeText(kanji);
@@ -448,17 +453,15 @@ export function KanjiDetailSheet({
                 </div>
               )}
 
-              {/* Nikki extras: audio + flashcard */}
-              {nikki && (
-                <div className="mt-4 flex items-center justify-center gap-2">
-                  <AudioButton
-                    text={onyomi.join("、") || kanji}
-                    size="md"
-                    label="Read the kanji"
-                  />
-                  <KanjiFlashcardDownload kanji={nikki} />
-                </div>
-              )}
+              {/* Audio + flashcard download — available for every kanji */}
+              <div className="mt-4 flex items-center justify-center gap-2">
+                <AudioButton
+                  text={onyomi.join("、") || kanji}
+                  size="md"
+                  label="Read the kanji"
+                />
+                {flashcardData && <KanjiFlashcardDownload kanji={flashcardData} />}
+              </div>
             </article>
 
             {/* ---------------- Right: accordion sections ---------------- */}

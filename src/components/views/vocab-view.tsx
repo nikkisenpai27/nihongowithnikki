@@ -270,7 +270,7 @@ export function VocabView() {
 
       {/* Detail dialog with more examples */}
       <Dialog open={!!detailWord} onOpenChange={(o) => !o && setDetailId(null)}>
-        <DialogContent className="max-w-lg p-0">
+        <DialogContent className="max-h-[85dvh] max-w-lg overflow-y-auto p-0">
           <DialogTitle className="sr-only">Vocabulary detail</DialogTitle>
           {detailWord && (
             <VocabDetail
