@@ -184,17 +184,19 @@ export function AccountView() {
   const level = Math.floor(progress.xp / 100) + 1;
   const xpToNext = 100 - (progress.xp % 100);
   const totalMastered = kanjiMastered + vocabMastered + grammarMastered + storiesRead;
-  const overallPct = Math.round((totalMastered / (2142 + 10000 + 720 + 390)) * 100);
+  const overallPct = Math.round((totalMastered / (2426 + 10000 + 720 + 400)) * 100);
 
-  // Target totals for display (match the JLPT study target counts)
-  // These are the intended totals: 2200 kanji, 10000 vocab, 720 grammar,
-  // 390 stories, 500 listening clips, 250 reading passages.
-  const totalKanjiCount = 2142;
+  // Target totals for display (match the actual site content)
+  // These are the real totals: 2426 kanji (kanji sheet dataset), 10000 vocab,
+  // 720 grammar, 400 stories, 500 listening clips, 500 reading passages.
+  const totalKanjiCount = 2426;
   const totalVocabCount = 10000;
   const totalGrammarCount = 720;
-  const totalStoriesCount = 390;
+  const totalStoriesCount = 400;
   const totalListeningCount = 500;
-  const totalReadingCount = 250;
+  const totalReadingCount = 500;
+  const totalJlptPapers = 155; // 30 mock papers x 5 levels + 5 quick tests
+  const totalKanaCount = 206; // 103 hiragana + 103 katakana
 
   function downloadImage() {
     const canvas = document.createElement("canvas");
@@ -826,7 +828,8 @@ export function AccountView() {
             { label: "Stories", jp: "物語", count: totalStoriesCount, icon: BookText, levels: "N5–N1", tint: "var(--coral)" },
             { label: "Listening", jp: "聴解", count: totalListeningCount, icon: Volume2, levels: "N5–N1", tint: "var(--soft-purple)" },
             { label: "Reading", jp: "読解", count: totalReadingCount, icon: BookOpen, levels: "N5–N1", tint: "var(--matcha)" },
-            { label: "Kana", jp: "仮名", count: 92, icon: Type, levels: "Hiragana & Katakana", tint: "var(--coral)" },
+            { label: "Kana", jp: "仮名", count: totalKanaCount, icon: Type, levels: "Hiragana & Katakana", tint: "var(--coral)" },
+            { label: "JLPT Tests", jp: "模試", count: totalJlptPapers, icon: GraduationCap, levels: "Mock exams N5–N1", tint: "var(--soft-purple)" },
             { label: "Quizzes", jp: "クイズ", count: quizzesTaken, icon: Trophy, levels: "All levels", tint: "var(--warm-yellow)" },
             { label: "Drive", jp: "ドライブ", count: "Free", icon: FolderOpen, levels: "Study notes", tint: "var(--indigo-deep)" },
           ].map((c, i) => (
