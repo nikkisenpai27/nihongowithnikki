@@ -120,7 +120,7 @@ function Onboarding({ onDone }: { onDone: () => void }) {
             <h2 className="mt-4 text-2xl font-bold text-foreground">こんにちは！ I&apos;m Nikki.</h2>
             <p className="jp mt-1 text-lg text-primary">ニキです。よろしくお願いします！</p>
             <p className="mx-auto mt-3 max-w-md text-sm text-muted-foreground">
-              I&apos;ll be your friendly guide through JLPT N5 to N1 Japanese — 2,142 kanji, 10,000 vocabulary, 720 grammar points, stories, listening, and reading. Let&apos;s take 30 seconds
+              I&apos;ll be your friendly guide through JLPT N5 to N1 Japanese — 2,426 kanji, 10,000 vocabulary, 720 grammar points, stories, listening, reading, and 155 JLPT mock exams. Let&apos;s take 30 seconds
               to set up your perfect study space. Ready?
             </p>
             <Button className="mt-5" onClick={() => setStep(1)}>
@@ -415,13 +415,14 @@ export function SettingsView() {
               Nikki believes learning should feel kind, visual, and a little playful. いっしょにがんばろう！
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">
-              <Badge variant="secondary">2,142 kanji</Badge>
+              <Badge variant="secondary">2,426 kanji</Badge>
               <Badge variant="secondary">10,000 words</Badge>
               <Badge variant="secondary">720 grammar points</Badge>
               <Badge variant="secondary">400 stories</Badge>
               <Badge variant="secondary">500 listening</Badge>
-              <Badge variant="secondary">250 reading</Badge>
-              <Badge variant="secondary">92 kana</Badge>
+              <Badge variant="secondary">500 reading</Badge>
+              <Badge variant="secondary">206 kana</Badge>
+              <Badge variant="secondary">155 JLPT mocks</Badge>
               <Badge variant="secondary">Quiz</Badge>
               <Badge variant="secondary">Drive</Badge>
             </div>
@@ -507,7 +508,7 @@ function AccountSection({
       ["Total XP", progress.xp.toLocaleString()],
       ["Day Streak", String(progress.streak)],
       ["Level", String(level)],
-      ["Kanji Mastered", `${kanjiMastered}/2200`],
+      ["Kanji Mastered", `${kanjiMastered}/2426`],
       ["Vocab Mastered", `${vocabMastered}/10000`],
       ["Grammar Mastered", `${grammarMastered}/720`],
       ["Stories Read", `${storiesRead}/${storiesData.length}`],
@@ -546,7 +547,7 @@ function AccountSection({
     <div class="u"><h2>${userInfo?.name||"Learner"}</h2><p>${userInfo?.email||"Guest"}</p></div>
     <div class="s">${[
       ["Total XP",progress.xp.toLocaleString()],["Streak",String(progress.streak)],["Level",String(level)],
-      ["Kanji",`${kanjiMastered}/2200`],["Vocab",`${vocabMastered}/10000`],
+      ["Kanji",`${kanjiMastered}/2426`],["Vocab",`${vocabMastered}/10000`],
       ["Grammar",`${grammarMastered}/720`],["Stories",`${storiesRead}/${storiesData.length}`],
       ["Quizzes",String(quizzesTaken)],["Avg Score",`${avgScore}%`],
     ].map(([l,v])=>`<div class="st"><span class="sl">${l}</span><span class="sv">${v}</span></div>`).join("")}</div>
@@ -595,7 +596,7 @@ function AccountSection({
           { icon: Sparkles, label: "Total XP", value: progress.xp.toLocaleString(), tint: "var(--soft-purple)" },
           { icon: Flame, label: "Streak", value: `${progress.streak}d`, tint: "var(--warm-yellow)" },
           { icon: TrendingUp, label: "Level", value: String(level), tint: "var(--matcha)" },
-          { icon: Languages, label: "Kanji", value: `${kanjiMastered}/2200`, tint: "var(--sakura)" },
+          { icon: Languages, label: "Kanji", value: `${kanjiMastered}/2426`, tint: "var(--sakura)" },
           { icon: BookOpen, label: "Vocab", value: `${vocabMastered}/10000`, tint: "var(--matcha)" },
           { icon: FileText, label: "Grammar", value: `${grammarMastered}/720`, tint: "var(--indigo-deep)" },
           { icon: BookOpen, label: "Stories", value: `${storiesRead}/${storiesData.length}`, tint: "var(--coral)" },

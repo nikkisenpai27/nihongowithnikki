@@ -129,11 +129,12 @@ const LEVEL_META: {
 ];
 
 /**
- * Per-level target counts for display.
- * Kanji total: 2200, Vocab total: 10000, Grammar total: 720
+ * Per-level target counts for display (real counts from the kanji sheet
+ * dataset: kanji-web.json — N5 103, N4 182, N3 362, N2 421, N1 1151).
+ * Kanji total: 2426, Vocab total: 10000, Grammar total: 720
  */
 const TARGET_COUNTS: Record<string, Record<string, number>> = {
-  kanji:   { N5: 100,  N4: 200,  N3: 350,  N2: 350,  N1: 1142 },
+  kanji:   { N5: 103,  N4: 182,  N3: 362,  N2: 421,  N1: 1151 },
   vocab:   { N5: 800,  N4: 700,  N3: 2250, N2: 2250, N1: 4000 },
   grammar: { N5: 80,   N4: 120,  N3: 120,  N2: 200,  N1: 200  },
 };
@@ -211,7 +212,7 @@ export function DashboardView() {
   const tip = NIKKI_TIPS[new Date().getDate() % NIKKI_TIPS.length];
 
   // Use target counts instead of loading actual data (saves 12MB on initial load)
-  const TOTAL_KANJI = 2142;
+  const TOTAL_KANJI = 2426;
   const TOTAL_VOCAB = 10000;
   const TOTAL_GRAMMAR = 720;
   const TOTAL_STORIES = 400;
