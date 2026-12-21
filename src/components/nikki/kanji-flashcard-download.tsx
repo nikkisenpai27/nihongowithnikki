@@ -102,7 +102,7 @@ export function KanjiFlashcardDownload({ kanji }: { kanji: KanjiData }) {
       const url = canvas.toDataURL("image/png");
       const a = document.createElement("a");
       a.href = url;
-      a.download = `kanji-${kanji.char}-${kanji.level}.png`;
+      a.download = `kanji-${kanji.char}-${kanji.level.replace(/\s+/g, "")}.png`;
       a.click();
     } finally {
       setBusy(false);
