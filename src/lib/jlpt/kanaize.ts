@@ -47,7 +47,8 @@ export interface KanaListeningItem {
 
 const KANJI_RE = /[\u4e00-\u9faf]/;
 const RUN_RE = /[\u4e00-\u9faf]+/g;
-const MAX_MATCH = 12;
+/** Longest dictionary key the kanaizer will try at a kanji position. */
+const MAX_MATCH = 24;
 
 const JLPT_NUM: Record<JLPTLevel, 1 | 2 | 3 | 4 | 5> = {
   N5: 5, N4: 4, N3: 3, N2: 2, N1: 1,
@@ -70,16 +71,24 @@ export function isKanjiChar(ch: string): boolean {
   return KANJI_RE.test(ch);
 }
 
-/** Build the per-level kana context (cached by the caller). */
+/**
+ * Build the per-level kana context (cached by the caller).
+ *
+ * `allowed` = the OFFICIAL cumulative kanji set (kanji-web JLPT tags): an
+ * N5 paper may show only the 103 N5-listed kanji, N4 adds the N4 list, …
+ * N1 is unrestricted. Curriculum-derived chars are deliberately NOT added —
+ * they let above-level kanji (e.g. N4-tagged 写 in the N5 word 写真) leak
+ * into lower-level papers. Above-level words must instead be rewritten in
+ * kana via the shipped readings dictionary.
+ */
 export function makeKanaContext(
   level: JLPTLevel,
-  curriculumChars: string[],
   dict: KanaDict,
   map: Record<string, number>,
 ): KanaizeContext {
   const n = JLPT_NUM[level];
   const allAllowed = n === 1;
-  const allowed = new Set<string>(curriculumChars);
+  const allowed = new Set<string>();
   if (!allAllowed) {
     for (const [ch, j] of Object.entries(map)) if (j >= n) allowed.add(ch);
   }
@@ -332,9 +341,8 @@ export function transformListeningItem(
 export function kanaizeText(
   text: string,
   level: JLPTLevel,
-  curriculum: Set<string>,
   dict: KanaDict,
   map: Record<string, number>,
 ): { text: string; matched: string[]; ok: boolean } {
-  return kanaizeWith(text, makeKanaContext(level, [...curriculum], dict, map));
+  return kanaizeWith(text, makeKanaContext(level, dict, map));
 }

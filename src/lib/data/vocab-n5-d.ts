@@ -1888,14 +1888,14 @@ export const vocabN5D: VocabData[] = [
   {
     id: "vn5-765",
     word: "店員",
-    reading: "ていん",
-    romaji: "tein",
+    reading: "てんいん",
+    romaji: "ten'in",
     meaning: "shop clerk",
     level: "N5",
     theme: "Jobs",
     partOfSpeech: "noun",
     lesson: 25,
-    example: { jp: "店員[ていん]はお客[きゃく]さんにサービスをします。", en: "The clerk provides service to customers." },
+    example: { jp: "店員[てんいん]はお客[きゃく]さんにサービスをします。", en: "The clerk provides service to customers." },
   },
   {
     id: "vn5-766",

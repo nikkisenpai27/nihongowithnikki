@@ -114,6 +114,12 @@ function merged(bank: LevelBank, extra: LevelExtraBank): LevelBank {
   };
 }
 
+/** Drop MCQ items whose options contain duplicates — kanaization can make two
+ *  distractors (or a distractor and the answer) collide into one kana string. */
+function optionsUnique<T extends { options: string[] }>(items: T[]): T[] {
+  return items.filter((q) => new Set(q.options).size === q.options.length);
+}
+
 // ---------------------------------------------------------------------------
 // Level-correct kanji questions
 //
@@ -184,11 +190,8 @@ const kanaContexts: Partial<Record<JLPTLevel, KanaizeContext>> = {};
 function kanaCtx(level: JLPTLevel): KanaizeContext {
   let ctx = kanaContexts[level];
   if (!ctx) {
-    const curriculum =
-      (KANA_LEVEL_DATA.curriculum as Record<string, string[]>)[level] ?? [];
     ctx = makeKanaContext(
       level,
-      curriculum,
       KANA_LEVEL_DATA.readings as Record<string, string>,
       kanjiJlptLevels as Record<string, number>,
     );
@@ -204,22 +207,32 @@ function levelBank(
 ): LevelBank {
   const m = merged(bank, extra);
   const ctx = kanaCtx(level);
-  const kanji = [...m.kanji, ...KANJI_LEVEL_PACKS[level]]
-    .filter((q) => kanjiQuestionInLevel(q, level))
-    .map((q) => transformKanjiItem(q, ctx))
-    .filter((q): q is BankMCQ => q !== null);
-  const vocab = m.vocab
-    .map((q) => transformVocabItem(q, ctx))
-    .filter((q): q is BankMCQ => q !== null);
-  const grammar = m.grammar
-    .map((q) => transformGrammarItem(q, ctx))
-    .filter((q): q is BankMCQ => q !== null);
+  const kanji = optionsUnique(
+    [...m.kanji, ...KANJI_LEVEL_PACKS[level]]
+      .filter((q) => kanjiQuestionInLevel(q, level))
+      .map((q) => transformKanjiItem(q, ctx))
+      .filter((q): q is BankMCQ => q !== null),
+  );
+  const vocab = optionsUnique(
+    m.vocab
+      .map((q) => transformVocabItem(q, ctx))
+      .filter((q): q is BankMCQ => q !== null),
+  );
+  const grammar = optionsUnique(
+    m.grammar
+      .map((q) => transformGrammarItem(q, ctx))
+      .filter((q): q is BankMCQ => q !== null),
+  );
   const reading = m.reading
     .map((p) => transformReadingPassage(p, ctx))
-    .filter((p): p is BankReadingPassage => p !== null);
-  const listening = m.listening
-    .map((l) => transformListeningItem(l, ctx))
-    .filter((l): l is BankListeningItem => l !== null);
+    .filter((p): p is BankReadingPassage => p !== null)
+    .map((p) => ({ ...p, questions: optionsUnique(p.questions) }))
+    .filter((p) => p.questions.length > 0);
+  const listening = optionsUnique(
+    m.listening
+      .map((l) => transformListeningItem(l, ctx))
+      .filter((l): l is BankListeningItem => l !== null),
+  );
   return { vocab, kanji, grammar, reading, listening };
 }
 
