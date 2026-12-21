@@ -7,7 +7,7 @@ export const kanjiN4ExtraC: KanjiData[] = [
     char: "昨",
     level: "N4",
     meaning: ["yesterday", "past"],
-    onyomi: ["サク", "ザク"],
+    onyomi: ["サク"],
     kunyomi: [],
     strokes: 9,
     radical: "日",
