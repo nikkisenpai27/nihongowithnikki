@@ -69,10 +69,12 @@
 }
 
 /* Static rainbow accent bar — an opaque gradient strip under headings.
-   Pure decoration, painted once, never animated. */
+   Pure decoration, painted once, never animated.
+   Width follows its shrink-wrapped heading container (w-fit), so the
+   rainbow always runs from the start of the heading to its very end. */
 .rainbow-bar {
   height: 5px;
-  max-width: 280px;
+  width: 100%;
   border-radius: 999px;
   background: linear-gradient(
     90deg,

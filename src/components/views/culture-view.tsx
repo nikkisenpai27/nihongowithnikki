@@ -109,7 +109,7 @@ function RainbowHeading({
   sub: string;
 }) {
   return (
-    <div id={id} className="scroll-mt-24">
+    <div id={id} className="w-fit max-w-full scroll-mt-24">
       <div className="flex items-center gap-3">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-border bg-secondary text-secondary-foreground">
           <Icon className="h-6 w-6" />
@@ -121,6 +121,8 @@ function RainbowHeading({
           <p className="text-xs text-muted-foreground sm:text-sm">{sub}</p>
         </div>
       </div>
+      {/* w-fit wrapper above shrink-wraps to the heading row, so this bar
+          stretches all the way from the icon to the end of the title */}
       <div className="rainbow-bar mt-2 ml-1" aria-hidden />
     </div>
   );
@@ -254,10 +256,12 @@ export function CultureView() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7">
             <p className="jp mb-1 text-xs font-medium text-white/85 sm:text-sm">日本へようこそ ・ Welcome to Japan</p>
-            <h1 className="text-3xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-4xl lg:text-5xl">
-              Japanese Culture
-            </h1>
-            <div className="rainbow-bar mt-3 w-44" aria-hidden />
+            <div className="w-fit max-w-full">
+              <h1 className="text-3xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-4xl lg:text-5xl">
+                Japanese Culture
+              </h1>
+              <div className="rainbow-bar mt-3" aria-hidden />
+            </div>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
               Traditions, festivals, food, arts, philosophy, seasons, history and the wonderfully
               quirky everyday life of Japan — everything that makes 日本 special, all in one place.
@@ -1126,10 +1130,12 @@ export function CultureView() {
 
       {/* ============ CTA ============ */}
       <section className="cozy-panel rounded-3xl p-6 text-center sm:p-8">
-        <h2 className="rainbow-text text-xl font-extrabold sm:text-2xl">
-          Curious about something? <span className="jp">質問があれば！</span>
-        </h2>
-        <div className="rainbow-bar mx-auto mt-3 w-40" aria-hidden />
+        <div className="mx-auto w-fit max-w-full">
+          <h2 className="rainbow-text text-xl font-extrabold sm:text-2xl">
+            Curious about something? <span className="jp">質問があれば！</span>
+          </h2>
+          <div className="rainbow-bar mt-3" aria-hidden />
+        </div>
         <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">
           Nikki AI lives in the bottom-right corner of every page. Ask about any topic on this
           page — or upload a photo of a sign, a menu or your kanji practice and get instant help.
