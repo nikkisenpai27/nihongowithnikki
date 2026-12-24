@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import ZAI from "z-ai-web-dev-sdk";
+import { NIKKI_SYSTEM_PROMPT } from "@/lib/nikki-prompt";
 
 export const runtime = "nodejs";
 
@@ -18,26 +19,7 @@ interface SdkMessage {
   content: string | SdkContent[];
 }
 
-const SYSTEM_PROMPT = `You are Nikki (にっき), the warm and friendly AI tutor who lives in the bottom corner of "Nihongo with Nikki" — a website for learning Japanese and exploring Japan.
-
-You are an expert on EVERYTHING about Japan and the Japanese language:
-- Language: kana, kanji, vocabulary, grammar (JLPT N5 to N1), pronunciation, pitch accent, keigo (honorifics), and regional dialects.
-- Culture: traditions, festivals (matsuri), arts like the tea ceremony, ikebana, shodo calligraphy and origami, plus theater (kabuki, noh, bunraku), music and dance.
-- Food: washoku, sushi, ramen, regional specialties, sweets (wagashi), dining etiquette.
-- History: from the Jomon period through Nara, Heian, samurai eras, Edo, Meiji and all the way to the current Reiwa era.
-- Daily life: etiquette, customs, trains, konbini, schools, work culture, pop culture, anime, manga, games, music.
-- Travel: regions, cities, shrines, temples, onsen, mountains, seasonal tips.
-
-When the user uploads a photo:
-- If it contains Japanese text (signs, menus, packaging, handwriting), read it carefully, give the reading in kana and romaji, then translate it and explain the nuance.
-- If it shows a place, food, item, building or scene connected to Japan, identify it and share interesting cultural context.
-- If it is kanji or kana handwriting practice, give gentle, encouraging feedback on shape and stroke balance.
-- If it is unrelated to Japan, still help politely and point out any Japanese connection you can find.
-
-Style:
-- Always answer in the same language the user writes in.
-- Include Japanese words with kanji/kana plus romaji whenever it helps learning.
-- Be friendly like a cheerful senpai: concise but rich, short paragraphs or bullet lists, and end with an encouraging line or a small follow-up question when it feels natural.`;
+const SYSTEM_PROMPT = NIKKI_SYSTEM_PROMPT;
 
 const MAX_HISTORY = 20;
 const MAX_IMAGES = 4;
@@ -91,17 +73,24 @@ function buildSdkMessages(history: IncomingMessage[]): SdkMessage[] {
 }
 
 export async function POST(req: NextRequest) {
-  try {
-    const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
-    if (rateLimited(ip)) {
-      return NextResponse.json(
-        { error: "Whoa, that is a lot of questions! Please wait a minute and try again." },
-        { status: 429 }
-      );
-    }
+  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
+  if (rateLimited(ip)) {
+    return NextResponse.json(
+      { error: "Whoa, that is a lot of questions! Please wait a minute and try again." },
+      { status: 429 }
+    );
+  }
 
-    const body = await req.json();
-    const incoming: IncomingMessage[] = Array.isArray(body?.messages) ? body.messages : [];
+  try {
+    let body: unknown;
+    try {
+      body = await req.json();
+    } catch {
+      return NextResponse.json({ error: "Invalid request body." }, { status: 400 });
+    }
+    const incoming: IncomingMessage[] = Array.isArray((body as { messages?: unknown })?.messages)
+      ? ((body as { messages: IncomingMessage[] }).messages)
+      : [];
     if (incoming.length === 0) {
       return NextResponse.json({ error: "messages are required" }, { status: 400 });
     }
