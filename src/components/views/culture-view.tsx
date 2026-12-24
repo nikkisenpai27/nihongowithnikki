@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Landmark,
   Flower2,
@@ -184,6 +184,49 @@ export function CultureView() {
     return () => observer.disconnect();
   }, [mapVisible]);
 
+  /* ---- Chips pipeline: the sticky section strip scrolls horizontally.
+     Native scrollbars are overlay-only on modern Chrome (they fade out
+     and take no layout space), so the strip hides its native bar and a
+     real, always-visible full-width track is rendered under it with a
+     rainbow thumb riding along — the "pipeline". ---- */
+  const chipsNavRef = useRef<HTMLElement | null>(null);
+  const chipsThumbRef = useRef<HTMLDivElement | null>(null);
+
+  const updateChipsPipeline = useCallback(() => {
+    const nav = chipsNavRef.current;
+    const thumb = chipsThumbRef.current;
+    const track = thumb?.parentElement;
+    if (!nav || !thumb || !track) return;
+    const { scrollWidth, clientWidth, scrollLeft } = nav;
+    const trackW = track.clientWidth;
+    if (scrollWidth <= clientWidth || trackW <= 0) {
+      // Everything fits — the pipeline reads as one full rainbow bar.
+      thumb.style.width = "100%";
+      thumb.style.transform = "translateX(0px)";
+      return;
+    }
+    const thumbW = Math.max(56, Math.round((clientWidth / scrollWidth) * trackW));
+    const maxScroll = scrollWidth - clientWidth;
+    const progress = maxScroll > 0 ? scrollLeft / maxScroll : 0;
+    const travel = trackW - thumbW;
+    thumb.style.width = thumbW + "px";
+    thumb.style.transform = `translateX(${Math.round(progress * travel)}px)`;
+  }, []);
+
+  useEffect(() => {
+    updateChipsPipeline();
+    const nav = chipsNavRef.current;
+    if (!nav) return;
+    const observer = new ResizeObserver(updateChipsPipeline);
+    observer.observe(nav);
+    if (nav.firstElementChild) observer.observe(nav.firstElementChild);
+    window.addEventListener("resize", updateChipsPipeline, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", updateChipsPipeline);
+    };
+  }, [updateChipsPipeline]);
+
   const filteredPrefs = useMemo(() => {
     const q = query.trim().toLowerCase();
     return PREFECTURES.filter((p) => {
@@ -289,25 +332,38 @@ export function CultureView() {
       </div>
 
       {/* ============ SECTION CHIPS (solid, no backdrop-blur — cheaper to scroll) ============ */}
-      <nav aria-label="Culture sections" className="sticky top-[3.25rem] z-10 -mx-1 overflow-x-auto scroll-pretty px-1 py-1 lg:top-16">
-        <div className="flex w-max max-w-full gap-1.5 rounded-2xl border border-border bg-card p-1.5 shadow-sm">
-          {SECTIONS.map((s) => (
-            <button
-              key={s.id}
-              onClick={() => jump(s.id)}
-              aria-current={active === s.id ? "true" : undefined}
-              className={cn(
-                "shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors",
-                active === s.id
-                  ? "bg-primary text-primary-foreground"
-                  : "text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-              )}
-            >
-              {s.label} <span className="jp opacity-70">{s.jp}</span>
-            </button>
-          ))}
+      <div className="sticky top-[3.25rem] z-10 -mx-1 px-1 py-1 lg:top-16">
+        <nav
+          ref={chipsNavRef}
+          onScroll={updateChipsPipeline}
+          aria-label="Culture sections"
+          className="scrollbar-none overflow-x-auto"
+        >
+          <div className="flex w-max max-w-full gap-1.5 rounded-2xl border border-border bg-card p-1.5 shadow-sm">
+            {SECTIONS.map((s) => (
+              <button
+                key={s.id}
+                onClick={() => jump(s.id)}
+                aria-current={active === s.id ? "true" : undefined}
+                className={cn(
+                  "shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors",
+                  active === s.id
+                    ? "bg-primary text-primary-foreground"
+                    : "text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                )}
+              >
+                {s.label} <span className="jp opacity-70">{s.jp}</span>
+              </button>
+            ))}
+          </div>
+        </nav>
+        {/* Always-visible full-width pipeline — native overlay scrollbars
+            fade out, this solid track spans edge-to-edge and the rainbow
+            thumb rides it as the strip scrolls */}
+        <div className="chips-pipeline mt-1" aria-hidden>
+          <div ref={chipsThumbRef} className="chips-pipeline-thumb" />
         </div>
-      </nav>
+      </div>
 
       {/* ============ ABOUT (LONG READ) ============ */}
       <section

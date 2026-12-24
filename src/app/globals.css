@@ -838,6 +838,46 @@ ruby rt:empty {
   background: var(--muted-foreground);
 }
 
+/* ============ Culture chips pipeline ============
+   The sticky section-chips strip scrolls horizontally. Native scrollbars
+   are overlay-only on modern Chrome (they fade out and take no layout
+   space — which looked like a broken half pipeline), so the strip hides
+   its native bar and a real DOM pipeline is rendered under it: a solid
+   full-width track spanning edge to edge, with a rainbow thumb that
+   travels across it as you scroll — echoing the heading pipelines. */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.chips-pipeline {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--muted);
+  overflow: hidden;
+}
+.chips-pipeline-thumb {
+  height: 100%;
+  min-width: 56px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #ff5f6d,
+    #ff9a5f,
+    #f6c453,
+    #7ed98f,
+    #4cc9b9,
+    #5aa7e8,
+    #b39ddb,
+    #ff8fab
+  );
+  will-change: transform;
+}
+
 /* ============ Utility animations ============ */
 @keyframes float-soft {
   0%, 100% { transform: translateY(0); }
@@ -1047,3 +1087,5 @@ ruby rt:empty {
 /* grid-pattern wallpaper utilities end */
 
 /* recompile trigger: rainbow effects */
+
+/* recompile trigger: chips pipeline */
