@@ -1,6 +1,7 @@
 /**
- * All 47 prefectures of Japan (都道府県) with capitals, regions and notes.
- * Used by the Culture section's interactive prefecture explorer + Google Map.
+ * All 47 prefectures of Japan (都道府県) with capitals, regions and rich
+ * cultural details. Used by the Culture section's interactive prefecture
+ * explorer + Google Map.
  *
  * Region layout follows the standard eight-block convention:
  * 1 + 6 + 7 + 9 + 7 + 5 + 4 + 8 = 47.
@@ -32,6 +33,18 @@ export interface Prefecture {
   capitalJp: string;
   region: PrefectureRegionId;
   desc: string;
+  /** Approximate population, e.g. "5.2M". */
+  population: string;
+  /** Short highlights the prefecture is famous for. */
+  famousFor: string[];
+  /** Signature taste / local specialty dish. */
+  food: string;
+  /** The must-see landmark or sight. */
+  landmark: string;
+  /** Signature festival with its month. */
+  festival: string;
+  /** The season when the prefecture shines most. */
+  bestSeason: string;
 }
 
 export const PREFECTURE_REGIONS: PrefectureRegionMeta[] = [
@@ -54,6 +67,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "札幌",
     region: "hokkaido",
     desc: "Japan's wild northern frontier: powder-snow ski fields, lavender fields in Furano, dairy and miso ramen, the Sapporo Snow Festival — and the homeland of the indigenous Ainu.",
+    population: "5.2M",
+    famousFor: ["Niseko powder snow", "Furano lavender fields", "Ainu heritage"],
+    food: "Miso ramen, soup curry & jingisukan lamb BBQ",
+    landmark: "Blue Pond (Aoiike) & Sapporo Clock Tower",
+    festival: "Sapporo Snow Festival — February",
+    bestSeason: "Winter",
   },
 
   /* ---------------- Tōhoku (6) ---------------- */
@@ -64,6 +83,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "青森市",
     region: "tohoku",
     desc: "Famous for the Nebuta Matsuri's giant illuminated floats, crisp apples and bluefin tuna, the Oirase Gorge, and the Shirakami-Sanchi beech forest (UNESCO).",
+    population: "1.2M",
+    famousFor: ["Nebuta float festival", "Japan's best apples", "Oirase Gorge"],
+    food: "Apples, bluefin tuna & kaiyaki-miso",
+    landmark: "Lake Towada & Shirakami-Sanchi (UNESCO)",
+    festival: "Nebuta Matsuri — August",
+    bestSeason: "Autumn",
   },
   {
     name: "Iwate",
@@ -72,6 +97,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "盛岡市",
     region: "tohoku",
     desc: "Tōhoku's largest prefecture: the UNESCO temple gardens of Hiraizumi, Morioka's ironware and wagashi sweets, and the dramatic Sanriku ria coast.",
+    population: "1.2M",
+    famousFor: ["Hiraizumi temples (UNESCO)", "Nambu ironware", "Sanriku coast"],
+    food: "Wanko soba — endless all-you-can-eat noodles",
+    landmark: "Chūson-ji's Golden Hall, Hiraizumi",
+    festival: "Morioka Sansa Odori dance — August",
+    bestSeason: "Autumn",
   },
   {
     name: "Miyagi",
@@ -80,6 +111,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "仙台市",
     region: "tohoku",
     desc: "Home of samurai lord Date Masamune's city Sendai, Matsushima — one of Japan's Three Views — gyutan beef tongue and zunda-mochi edamame sweets.",
+    population: "2.3M",
+    famousFor: ["Matsushima Bay — one of Japan's Three Views", "Samurai lord Date Masamune", "Sendai Tanabata"],
+    food: "Gyutan (grilled beef tongue) & zunda mochi",
+    landmark: "Matsushima's pine-clad islets",
+    festival: "Sendai Tanabata Festival — August",
+    bestSeason: "Autumn",
   },
   {
     name: "Akita",
@@ -88,6 +125,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "秋田市",
     region: "tohoku",
     desc: "Namahage ogre visits at New Year, candle-lit kamakura snow huts in Yokote, the Kanto pole festival, loyal Akita dogs and milky mountain onsen like Nyūtō.",
+    population: "0.95M",
+    famousFor: ["Namahage ogre ritual", "Akita Inu dogs", "Yokote kamakura snow huts"],
+    food: "Kiritanpo hot pot & Akita sake",
+    landmark: "Nyūtō Onsen & Lake Tazawa",
+    festival: "Kantō pole-balancing festival — August",
+    bestSeason: "Winter",
   },
   {
     name: "Yamagata",
@@ -96,6 +139,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "山形市",
     region: "tohoku",
     desc: "Zao's 'snow monsters' (juhyō), the three sacred Dewa Sanzan mountains, Yamadera's cliffside temple, and top-class cherries and pears.",
+    population: "1.0M",
+    famousFor: ["Zao snow monsters", "Dewa Sanzan sacred peaks", "Satonishiki cherries"],
+    food: "Imoni beef-stew & cherries",
+    landmark: "Yamadera cliffside temple",
+    festival: "Hanagasa Festival — August",
+    bestSeason: "Winter",
   },
   {
     name: "Fukushima",
@@ -104,6 +153,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "福島市",
     region: "tohoku",
     desc: "Aizu-Wakamatsu's samurai Tsuruga Castle, the thatched post town of Ouchi-juku, Kitakata ramen — and a hopeful, rebuilding 2011-coast story.",
+    population: "1.8M",
+    famousFor: ["Tsuruga samurai castle", "Ouchi-juku post town", "Kitakata ramen"],
+    food: "Kitakata ramen & sauce katsu-don",
+    landmark: "Tsuruga Castle, Aizu-Wakamatsu",
+    festival: "Soma Nomaoi wild-horse chase — July",
+    bestSeason: "Autumn",
   },
 
   /* ---------------- Kantō (7) ---------------- */
@@ -114,6 +169,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "水戸市",
     region: "kanto",
     desc: "Kairaku-en garden's 3,000 plum trees, Hitachi Seaside Park's seasonal flower hills, Japan's natto fermentation capital and Lake Kasumigaura.",
+    population: "2.8M",
+    famousFor: ["Hitachi Seaside Park flower hills", "Kairaku-en plum garden", "Natto capital"],
+    food: "Natto fermented soybeans",
+    landmark: "Hitachi Seaside Park's nemophila hills",
+    festival: "Mito Plum Blossom Festival — February",
+    bestSeason: "Spring",
   },
   {
     name: "Tochigi",
@@ -122,6 +183,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "宇都宮市",
     region: "kanto",
     desc: "Nikkō's gold-leaf Tōshōgū shrine (UNESCO), Edo Wonderland, gyoza-crazy Utsunomiya and Japan's top strawberry fields.",
+    population: "1.9M",
+    famousFor: ["Nikkō Tōshōgū (UNESCO)", "Edo Wonderland theme park", "Strawberry picking"],
+    food: "Utsunomiya gyoza & strawberries",
+    landmark: "Nikkō Tōshōgū's gold-leaf Yōmeimon gate",
+    festival: "Nikkō Tōshōgū Grand Festival — May",
+    bestSeason: "Autumn",
   },
   {
     name: "Gunma",
@@ -130,6 +197,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "前橋市",
     region: "kanto",
     desc: "Legendary onsen towns Kusatsu and Ikaho, the Tomioka Silk Mill (UNESCO), and Takasaki — Japan's daruma doll capital.",
+    population: "1.9M",
+    famousFor: ["Kusatsu Onsen", "Tomioka Silk Mill (UNESCO)", "Daruma doll making"],
+    food: "Mizusawa udon & yakimanju",
+    landmark: "Kusatsu Onsen's yubatake spring",
+    festival: "Takasaki Daruma Market — January",
+    bestSeason: "Winter",
   },
   {
     name: "Saitama",
@@ -138,6 +211,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "さいたま市",
     region: "kanto",
     desc: "Tokyo's northern neighbor: Omiya's bonsai village, the Railway Museum, Chichibu's night festival and Kawagoe's 'Little Edo' warehouse streets.",
+    population: "7.3M",
+    famousFor: ["Kawagoe 'Little Edo'", "Omiya Bonsai Village", "Railway Museum"],
+    food: "Kawagoe sweet-potato sweets",
+    landmark: "Kawagoe's wooden warehouse row & bell tower",
+    festival: "Chichibu Night Festival — December",
+    bestSeason: "Autumn",
   },
   {
     name: "Chiba",
@@ -146,6 +225,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "千葉市",
     region: "kanto",
     desc: "Tokyo Disneyland, Narita's airport and temple town, long Kujukuri beaches, peanut farms and Chōshi's soy-sauce breweries.",
+    population: "6.3M",
+    famousFor: ["Tokyo Disneyland", "Naritasan temple town", "Kujukuri beaches"],
+    food: "Peanuts & Chōshi soy sauce",
+    landmark: "Tokyo Disneyland & Naritasan Shinshō-ji",
+    festival: "Narita Gion Festival — July",
+    bestSeason: "Spring",
   },
   {
     name: "Tokyo",
@@ -154,6 +239,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "新宿",
     region: "kanto",
     desc: "The 37-million-person capital: Shibuya's scramble, Asakusa's Sensō-ji, world museums and food, plus its own tropical islands — the Izu and Ogasawara chains.",
+    population: "14.0M",
+    famousFor: ["Shibuya Scramble Crossing", "Sensō-ji, Asakusa", "Tokyo Skytree"],
+    food: "Edomae sushi & every world cuisine",
+    landmark: "Sensō-ji temple & Shibuya Scramble",
+    festival: "Sanja Matsuri — May",
+    bestSeason: "Spring",
   },
   {
     name: "Kanagawa",
@@ -162,6 +253,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "横浜市",
     region: "kanto",
     desc: "Kamakura's Great Buddha, Hakone onsen with Fuji views, Yokohama's Chinatown and harbor, and the Enoshima surf coast — the classic day-trip prefecture.",
+    population: "9.2M",
+    famousFor: ["Kamakura Great Buddha", "Hakone onsen & Fuji views", "Yokohama Chinatown"],
+    food: "Shirasu-don whitebait rice bowls",
+    landmark: "Kamakura's Great Buddha",
+    festival: "Yokohama Chinatown Lunar New Year — February",
+    bestSeason: "Spring",
   },
 
   /* ---------------- Chūbu (9) ---------------- */
@@ -172,6 +269,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "新潟市",
     region: "chubu",
     desc: "Japan's rice-and-sake heartland, Sado Island's taiko drummers and historic gold mines, Nagaoka's giant fireworks and deep snow-country onsen.",
+    population: "2.2M",
+    famousFor: ["Koshihikari rice & sake", "Sado Island taiko", "Nagaoka fireworks"],
+    food: "Koshihikari rice paired with local sake",
+    landmark: "Sado Island & Hoshitoge rice terraces",
+    festival: "Nagaoka Fireworks — August",
+    bestSeason: "Summer",
   },
   {
     name: "Toyama",
@@ -180,6 +283,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "富山市",
     region: "chubu",
     desc: "Gateway to the Tateyama Kurobe Alpine Route's giant snow walls, Toyama Bay's glowing firefly squid, and a 300-year pharmaceutical tradition.",
+    population: "1.0M",
+    famousFor: ["Tateyama snow walls", "Firefly squid of Toyama Bay", "300-year medicine trade"],
+    food: "Masu-zushi cedar-wrapped trout sushi",
+    landmark: "Tateyama Kurobe Alpine Route",
+    festival: "Owara Kaze no Bon wind festival — September",
+    bestSeason: "Spring",
   },
   {
     name: "Ishikawa",
@@ -188,6 +297,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "金沢市",
     region: "chubu",
     desc: "Kanazawa's Kenroku-en garden, samurai and geisha districts, 99% of Japan's gold leaf, Kutani porcelain and Noto's Wajima lacquer.",
+    population: "1.1M",
+    famousFor: ["Kenroku-en garden", "99% of Japan's gold leaf", "Geisha & samurai districts"],
+    food: "Kaisen-don seafood bowls & gold-leaf ice cream",
+    landmark: "Kenroku-en — one of Japan's Three Great Gardens",
+    festival: "Hyakumangoku Matsuri — June",
+    bestSeason: "Autumn",
   },
   {
     name: "Fukui",
@@ -196,6 +311,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "福井市",
     region: "chubu",
     desc: "Eihei-ji, the head temple of Sōtō Zen, one of the world's great dinosaur museums, Tōjinbō's cliffs, Echizen washi paper and winter crab.",
+    population: "0.75M",
+    famousFor: ["Eihei-ji Zen temple", "Dinosaur Museum", "Echizen washi paper"],
+    food: "Echizen snow crab & oroshi soba",
+    landmark: "Eihei-ji — Sōtō Zen's head temple",
+    festival: "Echizen Festival — August",
+    bestSeason: "Winter",
   },
   {
     name: "Yamanashi",
@@ -204,6 +325,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "甲府市",
     region: "chubu",
     desc: "Fuji's northern lakes — the turquoise Fuji Five Lakes — wine and peach orchards, Shōsenkyō gorge and steaming hōtō noodle pots.",
+    population: "0.8M",
+    famousFor: ["Fuji Five Lakes", "Wine & peach orchards", "Shōsenkyō gorge"],
+    food: "Hōtō flat-noodle hot pot",
+    landmark: "Kawaguchiko & Fuji's northern face",
+    festival: "Fujiyoshida Fire Festival — August",
+    bestSeason: "Autumn",
   },
   {
     name: "Nagano",
@@ -212,6 +339,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "長野市",
     region: "chubu",
     desc: "1998 Winter Olympics host: Zenkō-ji temple, snow monkeys bathing in onsen, the Kamikōchi alpine valley, soba heartland and Matsumoto's black 'Crow Castle'.",
+    population: "2.0M",
+    famousFor: ["Snow monkeys in onsen", "Kamikōchi alpine valley", "1998 Winter Olympics"],
+    food: "Shinshu soba & oyaki dumplings",
+    landmark: "Zenkō-ji temple & Jigokudani snow monkeys",
+    festival: "Matsumoto Bonbon dance — August",
+    bestSeason: "Winter",
   },
   {
     name: "Gifu",
@@ -220,6 +353,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "岐阜市",
     region: "chubu",
     desc: "Cormorant fishing (ukai) on the Nagara River, Takayama's preserved old town, the UNESCO thatched village of Shirakawa-gō and Gujō's all-night dance.",
+    population: "1.9M",
+    famousFor: ["Shirakawa-gō (UNESCO)", "Cormorant fishing (ukai)", "Takayama old town"],
+    food: "Hida beef & keichan grilled chicken",
+    landmark: "Shirakawa-gō's thatched gassho farmhouses",
+    festival: "Takayama Matsuri — April & October",
+    bestSeason: "Winter",
   },
   {
     name: "Shizuoka",
@@ -228,6 +367,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "静岡市",
     region: "chubu",
     desc: "Fuji's southern face, Japan's green-tea capital, the deep Suruga Bay, Izu's onsen coastline, and Hamamatsu — home of Yamaha, Suzuki and Kawai.",
+    population: "3.6M",
+    famousFor: ["Japan's green-tea capital", "Fuji's southern face", "Yamaha & Suzuki hometown"],
+    food: "Green tea & sakura ebi",
+    landmark: "Nihondaira & Kunōzan Tōshōgū",
+    festival: "Shizuoka Matsuri — April",
+    bestSeason: "Spring",
   },
   {
     name: "Aichi",
@@ -236,6 +381,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "名古屋市",
     region: "chubu",
     desc: "Land of the unifier samurai (Oda, Toyotomi, Tokugawa were all born here): Nagoya Castle, hitsumabushi eel and miso katsu, Inuyama Castle and Toyota's global HQ.",
+    population: "7.5M",
+    famousFor: ["Birthplace of Oda & Tokugawa", "Toyota's global HQ", "Nagoya Castle"],
+    food: "Hitsumabushi grilled eel & miso katsu",
+    landmark: "Nagoya Castle's golden shachihoko",
+    festival: "Owari Tsushima Tenno Festival — July",
+    bestSeason: "Spring",
   },
 
   /* ---------------- Kansai (7) ---------------- */
@@ -246,6 +397,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "津市",
     region: "kansai",
     desc: "Ise Grand Shrine — Japan's holiest — the pearl-diving ama women of Toba, Matsusaka beef and the Iga ninja museum.",
+    population: "1.7M",
+    famousFor: ["Ise Grand Shrine — Japan's holiest", "Ama pearl divers of Toba", "Iga ninja museum"],
+    food: "Matsusaka beef & ise-ebi spiny lobster",
+    landmark: "Ise Jingū's forested shrine grounds",
+    festival: "Kumano Fireworks — August",
+    bestSeason: "Spring",
   },
   {
     name: "Shiga",
@@ -254,6 +411,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "大津市",
     region: "kansai",
     desc: "Lake Biwa, Japan's largest, Enryaku-ji's warrior-monks on Mount Hiei (UNESCO), Hikone Castle and Ōmi beef.",
+    population: "1.4M",
+    famousFor: ["Lake Biwa — Japan's largest lake", "Enryaku-ji on Mt. Hiei (UNESCO)", "Ōmi beef"],
+    food: "Ōmi beef & funazushi",
+    landmark: "Hikone Castle & Lake Biwa",
+    festival: "Nagahama Hikiyama children's float festival — April",
+    bestSeason: "Spring",
   },
   {
     name: "Kyoto",
@@ -262,6 +425,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "京都市",
     region: "kansai",
     desc: "Japan's thousand-year capital: some 1,600 temples and 400 shrines, the geisha of Gion, kaiseki cuisine, Arashiyama's bamboo and Fushimi Inari's thousand torii.",
+    population: "2.5M",
+    famousFor: ["1,600 temples & geisha of Gion", "Fushimi Inari's 10,000 torii", "Kinkaku-ji Golden Pavilion"],
+    food: "Kaiseki cuisine & matcha sweets",
+    landmark: "Fushimi Inari-taisha & Kinkaku-ji",
+    festival: "Gion Matsuri — July",
+    bestSeason: "Spring",
   },
   {
     name: "Osaka",
@@ -270,6 +439,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "大阪市",
     region: "kansai",
     desc: "The nation's kitchen: kuidaore food culture — takoyaki, okonomiyaki, kushikatsu — Dōtonbori's neon, Osaka Castle, comedy clubs and America-mura street style.",
+    population: "8.8M",
+    famousFor: ["Dōtonbori neon & kuidaore food culture", "Osaka Castle", "Comedy capital of Japan"],
+    food: "Takoyaki, okonomiyaki & kushikatsu",
+    landmark: "Dōtonbori's Glico running man & Osaka Castle",
+    festival: "Tenjin Matsuri river festival — July",
+    bestSeason: "Spring",
   },
   {
     name: "Hyogo",
@@ -278,6 +453,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "神戸市",
     region: "kansai",
     desc: "Kobe beef and harbor chic, the UNESCO White Heron Castle of Himeji, the Nada sake district, Kinosaki's seven public baths and Awaji Island.",
+    population: "5.4M",
+    famousFor: ["Himeji Castle (UNESCO)", "Kobe beef", "Nada sake breweries"],
+    food: "Kobe beef & akashiyaki octopus dumplings",
+    landmark: "Himeji Castle — the White Heron",
+    festival: "Nada Fighting Festival — October",
+    bestSeason: "Spring",
   },
   {
     name: "Nara",
@@ -286,6 +467,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "奈良市",
     region: "kansai",
     desc: "Japan's first permanent capital: bowing deer, Tōdai-ji's Great Buddha, Kasuga's lantern-lined paths, Hōryū-ji — the world's oldest wooden building — and Miwa sōmen noodles.",
+    population: "1.3M",
+    famousFor: ["Bowing deer of Nara Park", "Tōdai-ji Great Buddha", "Hōryū-ji — world's oldest wooden building"],
+    food: "Kakinoha persimmon-leaf sushi & Miwa sōmen",
+    landmark: "Tōdai-ji's Great Buddha Hall",
+    festival: "Omizutori fire ceremony — March",
+    bestSeason: "Spring",
   },
   {
     name: "Wakayama",
@@ -294,6 +481,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "和歌山市",
     region: "kansai",
     desc: "The Kumano Kodō pilgrimage routes (UNESCO), the monasteries and graveyard of Kōyasan, Shirahama's beaches and umeboshi-and-mandarin groves.",
+    population: "0.9M",
+    famousFor: ["Kōyasan monasteries (UNESCO)", "Kumano Kodō pilgrimage trails", "Shirahama beaches"],
+    food: "Umeboshi plums & Wakayama ramen",
+    landmark: "Kōyasan's Okunoin graveyard path",
+    festival: "Kishiwada Danjiri cart festival — September",
+    bestSeason: "Autumn",
   },
 
   /* ---------------- Chūgoku (5) ---------------- */
@@ -304,6 +497,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "鳥取市",
     region: "chugoku",
     desc: "Japan's only sand dunes and the Sand Museum, the sacred volcano Daisen, matsuba crab feasts — and Hokuei, hometown of Detective Conan.",
+    population: "0.53M",
+    famousFor: ["Japan's only sand dunes", "Sacred volcano Daisen", "Detective Conan's hometown"],
+    food: "Matsuba snow crab & Nijisseiki pears",
+    landmark: "Tottori Sand Dunes",
+    festival: "Shan-Shan Fūryū umbrella dance — August",
+    bestSeason: "Autumn",
   },
   {
     name: "Shimane",
@@ -312,6 +511,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "松江市",
     region: "chugoku",
     desc: "Izumo Taisha, where all eight million gods are said to meet each October, Matsue Castle and its tea culture, the Adachi Museum garden and the Iwami Ginzan silver mine (UNESCO).",
+    population: "0.66M",
+    famousFor: ["Izumo Taisha — where 8M gods meet", "Adachi Museum garden", "Iwami Ginzan silver mine (UNESCO)"],
+    food: "Izumo soba & Matsue tea sweets",
+    landmark: "Izumo Taisha's giant shimenawa rope",
+    festival: "Kamiari-sai, when gods gather — November",
+    bestSeason: "Autumn",
   },
   {
     name: "Okayama",
@@ -320,6 +525,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "岡山市",
     region: "chugoku",
     desc: "The 'Land of Sunshine': Kōraku-en garden and black Okayama Castle, Momotarō legend territory, Kurashiki's canal district and Kojima's world-famous denim.",
+    population: "1.9M",
+    famousFor: ["Momotarō the peach boy legend", "Kurashiki canal district", "Kojima denim"],
+    food: "White peaches & Muscat grapes",
+    landmark: "Kōraku-en garden & black Okayama Castle",
+    festival: "Okayama Momotarō Festival — August",
+    bestSeason: "Spring",
   },
   {
     name: "Hiroshima",
@@ -328,6 +539,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "広島市",
     region: "chugoku",
     desc: "Peace Memorial Park and the Atomic Bomb Dome (UNESCO), Miyajima's floating torii — one of Japan's Three Views — okonomiyaki layers, oysters and Carp baseball.",
+    population: "2.7M",
+    famousFor: ["Peace Memorial Park", "Miyajima's floating torii", "Hiroshima-style okonomiyaki"],
+    food: "Layered okonomiyaki & Setouchi oysters",
+    landmark: "Itsukushima Shrine's floating torii gate",
+    festival: "Hiroshima Flower Festival — May",
+    bestSeason: "Autumn",
   },
   {
     name: "Yamaguchi",
@@ -336,6 +553,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "山口市",
     region: "chugoku",
     desc: "Akiyoshidō, Japan's biggest limestone cave, the 123 red torii of Motonosumi Shrine, Tsunoshima's turquoise bridge and Hagi — nursery town of the Meiji Restoration.",
+    population: "1.3M",
+    famousFor: ["Akiyoshidō — Japan's largest cave", "Motonosumi's 123 cliffside torii", "Hagi samurai town"],
+    food: "Fugu pufferfish & kawara soba",
+    landmark: "Akiyoshidō limestone cavern",
+    festival: "Yamaguchi Tanabata Lantern Festival — August",
+    bestSeason: "Spring",
   },
 
   /* ---------------- Shikoku (4) ---------------- */
@@ -346,6 +569,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "徳島市",
     region: "shikoku",
     desc: "The Awa Odori dance festival, the Naruto whirlpools, Iya Valley's vine bridges and a 400-year indigo-dyeing (aizome) heritage.",
+    population: "0.7M",
+    famousFor: ["Awa Odori dance festival", "Naruto whirlpools", "Indigo dyeing (aizome)"],
+    food: "Sudachi citrus & Iya soba",
+    landmark: "Iya Valley's kazuraura vine bridges",
+    festival: "Awa Odori — August",
+    bestSeason: "Summer",
   },
   {
     name: "Kagawa",
@@ -354,6 +583,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "高松市",
     region: "shikoku",
     desc: "Japan's smallest prefecture: Sanuki udon pilgrimages, Kotohira-gū shrine, Ritsurin Garden, Seto Inland Sea islands and the art island of Naoshima.",
+    population: "0.95M",
+    famousFor: ["Sanuki udon", "Naoshima art island", "Ritsurin Garden"],
+    food: "Sanuki udon — Japan's noodle mecca",
+    landmark: "Kotohira-gū shrine's 785 steps",
+    festival: "Kotohira-gū Autumn Festival — October",
+    bestSeason: "Spring",
   },
   {
     name: "Ehime",
@@ -362,6 +597,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "松山市",
     region: "shikoku",
     desc: "Dōgo Onsen — among Japan's oldest baths and a Spirited Away inspiration — hilltop Matsuyama Castle, mikan mandarins and the Shimanami Kaidō cycling route.",
+    population: "1.3M",
+    famousFor: ["Dōgo Onsen — Spirited Away inspiration", "Shimanami Kaidō cycling route", "Mikan mandarins"],
+    food: "Mikan mandarins & jakoten fish cakes",
+    landmark: "Dōgo Onsen Honkan bathhouse",
+    festival: "Niihama Taiko drums — October",
+    bestSeason: "Autumn",
   },
   {
     name: "Kochi",
@@ -370,6 +611,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "高知市",
     region: "shikoku",
     desc: "Sakamoto Ryōma's home turf, Katsurahama beach, seared bonito (katsuo no tataki), the clear Shimanto River and the Yosakoi festival's wooden clappers.",
+    population: "0.69M",
+    famousFor: ["Sakamoto Ryōma the reformer", "Shimanto — Japan's clearest river", "Yosakoi dance"],
+    food: "Katsuo no tataki — seared bonito",
+    landmark: "Katsurahama beach & Ryōma statue",
+    festival: "Yosakoi Festival — August",
+    bestSeason: "Summer",
   },
 
   /* ---------------- Kyūshū & Okinawa (8) ---------------- */
@@ -380,6 +627,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "福岡市",
     region: "kyushu",
     desc: "Gateway to Asia: riverside yatai ramen stalls (birthplace of tonkotsu), mentaiko, Dazaifu Tenmangū shrine and Yanagawa's canal boats.",
+    population: "5.1M",
+    famousFor: ["Riverside yatai ramen stalls", "Birthplace of tonkotsu ramen", "Dazaifu Tenmangū"],
+    food: "Tonkotsu ramen & mentaiko",
+    landmark: "Dazaifu Tenmangū shrine",
+    festival: "Hakata Gion Yamakasa — July",
+    bestSeason: "Spring",
   },
   {
     name: "Saga",
@@ -388,6 +641,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "佐賀市",
     region: "kyushu",
     desc: "The porcelain towns of Arita and Imari (400 years of export history), Karatsu ware, Yutoku Inari's hillside gates and nori seaweed farms in the Ariake Sea.",
+    population: "0.8M",
+    famousFor: ["Arita & Imari porcelain", "Yūtoku Inari shrine", "Ariake Sea nori farms"],
+    food: "Yobuko squid sashimi & Saga beef",
+    landmark: "Yūtoku Inari's hillside red gates",
+    festival: "Karatsu Kunchi — November",
+    bestSeason: "Autumn",
   },
   {
     name: "Nagasaki",
@@ -396,6 +655,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "長崎市",
     region: "kyushu",
     desc: "Centuries of international port history — Dutch, Chinese and Christian heritage — Glover Garden, hidden-Christian sites (UNESCO), champon noodles, castella cake and the Peace Park.",
+    population: "1.3M",
+    famousFor: ["Dutch & Chinese port heritage", "Hidden-Christian sites (UNESCO)", "Kunchi festival"],
+    food: "Champon noodles & castella cake",
+    landmark: "Glover Garden overlooking the harbor",
+    festival: "Nagasaki Kunchi — October",
+    bestSeason: "Autumn",
   },
   {
     name: "Kumamoto",
@@ -404,6 +669,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "熊本市",
     region: "kyushu",
     desc: "Mighty Kumamoto Castle, Mount Aso's enormous caldera, mascot superstar Kumamon, Suizen-ji's garden and horse-meat basashi.",
+    population: "1.7M",
+    famousFor: ["Mount Aso's huge caldera", "Kumamon the mascot", "Kumamoto Castle"],
+    food: "Basashi horse sashimi & karashi renkon",
+    landmark: "Mount Aso's grassland caldera",
+    festival: "Fujisaki Hachimangū festival — September",
+    bestSeason: "Autumn",
   },
   {
     name: "Oita",
@@ -412,6 +683,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "大分市",
     region: "kyushu",
     desc: "Japan's onsen capital: Beppu's steaming 'hells', boutique baths in Yufuin, the temple valleys of Kunisaki and chicken tempura (toriten).",
+    population: "1.1M",
+    famousFor: ["Beppu's steaming 'hells'", "Yufuin boutique onsen town", "Kunisaki temple valleys"],
+    food: "Toriten chicken tempura & Bungo beef",
+    landmark: "Beppu's Jigoku hot-spring hells",
+    festival: "Beppu Hatto Onsen Festival — August",
+    bestSeason: "Winter",
   },
   {
     name: "Miyazaki",
@@ -420,6 +697,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "宮崎市",
     region: "kyushu",
     desc: "Sun-soaked surf beaches, Aoshima's island shrine, Takachiho Gorge's mythology and waterfalls, chicken nanban and the easygoing 'Miyazaki boogie'.",
+    population: "1.0M",
+    famousFor: ["Takachiho Gorge mythology", "Aoshima island shrine", "Surf beaches"],
+    food: "Chicken nanban & ripe mangoes",
+    landmark: "Takachiho Gorge's columnar cliffs & falls",
+    festival: "Takachiho Yokagura night dances — November",
+    bestSeason: "Summer",
   },
   {
     name: "Kagoshima",
@@ -428,6 +711,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "鹿児島市",
     region: "kyushu",
     desc: "Sakurajima volcano glowing over the city, Satsuma samurai legend (Saigō Takamori), Sengan-en garden, kurobuta pork, shōchū and the UNESCO cedar forests of Yakushima.",
+    population: "1.6M",
+    famousFor: ["Sakurajima volcano", "Saigō Takamori the last samurai", "Yakushima's cedar forests (UNESCO)"],
+    food: "Kurobuta black pork & shōchū",
+    landmark: "Sengan-en garden with Sakurajima backdrop",
+    festival: "Sengan-en Nagashi-bina doll floating — March",
+    bestSeason: "Spring",
   },
   {
     name: "Okinawa",
@@ -436,6 +725,12 @@ export const PREFECTURES: Prefecture[] = [
     capitalJp: "那覇市",
     region: "kyushu",
     desc: "The former Ryukyu Kingdom: Shuri Castle, the Churaumi Aquarium, coral reefs and diving, goya champuru, awamori, sanshin music and Japan's famously long-lived island culture.",
+    population: "1.5M",
+    famousFor: ["Shuri Castle — Ryukyu Kingdom", "Churaumi Aquarium & coral reefs", "Eisa drum dance culture"],
+    food: "Goya champuru & Okinawa soba",
+    landmark: "Shuri Castle & Churaumi Aquarium",
+    festival: "Okinawa Zentō Eisa Festival — August",
+    bestSeason: "Summer",
   },
 ];
 
