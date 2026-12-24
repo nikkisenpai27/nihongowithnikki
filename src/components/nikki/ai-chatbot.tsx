@@ -14,12 +14,15 @@ import {
   ExternalLink,
   RotateCcw,
   BrainCircuit,
+  Cpu,
+  LoaderCircle,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import { assetUrl } from "@/lib/asset";
 import { NikkiAvatar } from "./nikki-avatar";
+import { NIKKI_SYSTEM_PROMPT } from "@/lib/nikki-prompt";
 import {
   geminiChat,
   getGeminiKey,
@@ -27,6 +30,13 @@ import {
   clearGeminiKey,
   SetupNeededError,
 } from "@/lib/gemini-chat";
+import {
+  offlineBrainChat,
+  hasWebGPU,
+  cancelOfflineBrain,
+  OFFLINE_BRAIN_SIZE_MB,
+  type BrainProgress,
+} from "@/lib/offline-brain";
 
 interface ChatMessage {
   role: "user" | "assistant";
@@ -45,6 +55,9 @@ const MAX_IMAGES = 4;
 const TIMEOUT_MS = 90_000;
 const TIMEOUT_MSG =
   "That took too long and the connection timed out — please check your internet and try again.";
+
+const VISION_OFFLINE_MSG =
+  "My offline brain can read but it can't see photos — analyzing images needs the live app preview or a free Gemini key (tap the gear icon above). Text questions work right here, though — ask away!";
 
 /** Downscale + compress a picked image so uploads stay small and fast. */
 async function fileToDataUrl(file: File): Promise<string | null> {
@@ -93,11 +106,15 @@ export function AIChatbot() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [savedKey, setSavedKey] = useState<string | null>(null);
   const [keyDraft, setKeyDraft] = useState("");
+  /** Offline-brain download/load progress (null = not downloading). */
+  const [brain, setBrain] = useState<BrainProgress | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const lastHistoryRef = useRef<ChatMessage[] | null>(null);
+  /** Invalidates superseded exchanges (cancel button, clear chat). */
+  const activeRunRef = useRef(0);
 
   // Load any saved fallback key once, after mount (SSR / prerender safe).
   useEffect(() => {
@@ -108,7 +125,7 @@ export function AIChatbot() {
   useEffect(() => {
     const el = scrollRef.current;
     if (el) el.scrollTop = el.scrollHeight;
-  }, [messages, sending, open, error, needsSetup]);
+  }, [messages, sending, open, error, needsSetup, brain]);
 
   // Escape closes the chat panel.
   useEffect(() => {
@@ -121,78 +138,140 @@ export function AIChatbot() {
   }, [open]);
 
   /**
-   * The transport: try the built-in server brain first (/api/chat).
-   * If it is unreachable (static hosting like GitHub Pages returns an HTML
-   * 404 page instead of JSON), fall back to the visitor's saved Gemini key.
+   * The transport: try the built-in server brain first (/api/chat), then the
+   * visitor's saved Gemini key, and finally the keyless offline brain that
+   * runs in the browser itself (WebGPU). Only when even WebGPU is missing
+   * does the compact setup card appear — chat should never dead-end.
    */
-  const deliver = useCallback(async (history: ChatMessage[]): Promise<string> => {
-    const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
-    try {
-      let staticHosting = false;
-      let serverError: string | null = null;
+  const deliver = useCallback(
+    async (history: ChatMessage[], isCurrent: () => boolean, onDelta?: (t: string) => void): Promise<string> => {
+      const controller = new AbortController();
+      let timer: number | undefined = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
 
       try {
-        // Send images only for the newest message — older base64 images would
-        // needlessly bloat every request.
-        const res = await fetch(assetUrl("/api/chat"), {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          signal: controller.signal,
-          body: JSON.stringify({
-            messages: history.map((m, i) => ({
-              role: m.role,
-              content: m.content,
-              images: i === history.length - 1 ? m.images : undefined,
-            })),
-          }),
-        });
-        const text = await res.text();
-        let data: { reply?: string; error?: string } | null = null;
-        try {
-          data = JSON.parse(text) as { reply?: string; error?: string };
-        } catch {
-          data = null; // HTML page or empty body — never trust it blindly
-        }
-        if (data?.reply) return data.reply;
-        if (res.status === 404 || res.status === 405 || !data) {
-          staticHosting = true;
-        } else {
-          serverError = data.error || `The AI server hiccuped (HTTP ${res.status}).`;
-        }
-      } catch (err) {
-        if (controller.signal.aborted) throw new Error(TIMEOUT_MSG);
-        serverError = "Could not reach the AI server.";
-      }
+        let staticHosting = false;
+        let serverUnreachable = false;
+        let serverError: string | null = null;
 
-      if (getGeminiKey()) {
         try {
-          return await geminiChat(history, controller.signal);
+          // Send images only for the newest message — older base64 images would
+          // needlessly bloat every request.
+          const res = await fetch(assetUrl("/api/chat"), {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            signal: controller.signal,
+            body: JSON.stringify({
+              messages: history.map((m, i) => ({
+                role: m.role,
+                content: m.content,
+                images: i === history.length - 1 ? m.images : undefined,
+              })),
+            }),
+          });
+          const text = await res.text();
+          let data: { reply?: string; error?: string } | null = null;
+          try {
+            data = JSON.parse(text) as { reply?: string; error?: string };
+          } catch {
+            data = null; // HTML page or empty body — never trust it blindly
+          }
+          if (data?.reply) return data.reply;
+          if (res.status === 404 || res.status === 405 || !data) {
+            staticHosting = true; // e.g. GitHub Pages serves an HTML 404
+          } else {
+            serverError = data.error || `The AI server hiccuped (HTTP ${res.status}).`;
+          }
         } catch (err) {
           if (controller.signal.aborted) throw new Error(TIMEOUT_MSG);
-          throw err;
+          serverUnreachable = true;
+          serverError = serverError ?? "Could not reach the AI server.";
         }
-      }
 
-      if (staticHosting) throw new SetupNeededError();
-      throw new Error(serverError || "Nikki could not reply right now. Please try again.");
-    } finally {
-      window.clearTimeout(timer);
-    }
-  }, []);
+        window.clearTimeout(timer);
+        timer = undefined;
+
+        const noServer = staticHosting || serverUnreachable;
+        const hasImages = history.some((m) => (m.images?.length ?? 0) > 0);
+
+        // Optional upgrade: the visitor's own Gemini key.
+        if (getGeminiKey()) {
+          try {
+            return await geminiChat(history, controller.signal);
+          } catch (err) {
+            if (controller.signal.aborted) throw new Error(TIMEOUT_MSG);
+            // On the live app surface the key error directly; on static
+            // hosting keep going — the offline brain can still answer.
+            if (!noServer) throw err;
+            serverError = err instanceof Error ? err.message : serverError;
+          }
+        }
+
+        if (noServer && hasImages) {
+          // The offline brain is text-only: route photo questions honestly.
+          throw new Error(VISION_OFFLINE_MSG);
+        }
+
+        if (noServer && (await hasWebGPU())) {
+          try {
+            return await offlineBrainChat(history, NIKKI_SYSTEM_PROMPT, {
+              onProgress: (p) => {
+                if (isCurrent()) setBrain(p);
+              },
+              onDelta,
+            });
+          } finally {
+            if (isCurrent()) setBrain(null);
+          }
+        }
+
+        if (noServer) throw new SetupNeededError();
+        throw new Error(serverError || "Nikki could not reply right now. Please try again.");
+      } finally {
+        if (timer !== undefined) window.clearTimeout(timer);
+      }
+    },
+    []
+  );
 
   const runExchange = useCallback(
     async (history: ChatMessage[]) => {
+      const myRun = ++activeRunRef.current;
+      const isCurrent = () => activeRunRef.current === myRun;
+
       setSending(true);
       setError(null);
       setNeedsSetup(false);
       setCanRetry(false);
       lastHistoryRef.current = history;
       try {
-        const reply = await deliver(history);
-        setMessages((prev) => [...prev, { role: "assistant", content: reply }]);
+        const reply = await deliver(history, isCurrent, (partial) => {
+          if (!isCurrent()) return;
+          setMessages((prev) => {
+            const next = [...prev];
+            const last = next[next.length - 1];
+            if (last && last.role === "assistant") {
+              next[next.length - 1] = { ...last, content: partial };
+            } else {
+              next.push({ role: "assistant", content: partial });
+            }
+            return next;
+          });
+        });
+        if (!isCurrent()) return;
+        setMessages((prev) => {
+          const next = [...prev];
+          const last = next[next.length - 1];
+          if (last && last.role === "assistant" && last.content === reply) return prev;
+          if (last && last.role === "assistant") {
+            next[next.length - 1] = { ...last, content: reply };
+          } else {
+            next.push({ role: "assistant", content: reply });
+          }
+          return next;
+        });
         lastHistoryRef.current = null;
       } catch (err) {
+        if (!isCurrent()) return;
         if (err instanceof SetupNeededError) {
           setNeedsSetup(true);
         } else {
@@ -200,8 +279,11 @@ export function AIChatbot() {
           setCanRetry(true);
         }
       } finally {
-        setSending(false);
-        textareaRef.current?.focus();
+        if (isCurrent()) {
+          setSending(false);
+          setBrain(null);
+          textareaRef.current?.focus();
+        }
       }
     },
     [deliver]
@@ -228,6 +310,8 @@ export function AIChatbot() {
   const retry = useCallback(async () => {
     const history = lastHistoryRef.current;
     if (!history || sending) return;
+    setError(null);
+    setCanRetry(false);
     await runExchange(history);
   }, [sending, runExchange]);
 
@@ -268,12 +352,26 @@ export function AIChatbot() {
     setKeyDraft("");
   }, []);
 
+  /** Cancel an in-flight offline-brain download and invalidate the run. */
+  const cancelDownload = useCallback(() => {
+    activeRunRef.current += 1;
+    cancelOfflineBrain();
+    setSending(false);
+    setBrain(null);
+    setError("Offline brain download cancelled — send a message any time to try again.");
+    setCanRetry(false);
+    lastHistoryRef.current = null;
+  }, []);
+
   function clearChat() {
+    activeRunRef.current += 1;
     setMessages([]);
     setPendingImages([]);
     setError(null);
     setNeedsSetup(false);
     setCanRetry(false);
+    setBrain(null);
+    setSending(false);
     lastHistoryRef.current = null;
   }
 
@@ -367,9 +465,10 @@ export function AIChatbot() {
                   <KeyRound className="h-3.5 w-3.5 text-primary" /> AI connection
                 </div>
                 <p className="leading-relaxed text-muted-foreground">
-                  On the live app Nikki chats through the built-in server — no setup needed. On a
-                  static build (like GitHub Pages) you can connect a free Google Gemini key
-                  instead. It is stored only in this browser and used only to talk to Google.
+                  Nikki uses three brains, best first: the built-in server on the live app, then
+                  your optional free Google Gemini key, then her keyless offline brain that runs in
+                  this browser (WebGPU, ~{Math.round(OFFLINE_BRAIN_SIZE_MB / 100) / 10} GB, one-time
+                  download). A key simply upgrades quality — chat works without one.
                 </p>
                 <div className="flex gap-1.5">
                   {keyInput}
@@ -384,7 +483,7 @@ export function AIChatbot() {
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-1">
                   <span className={savedKey ? "font-medium text-emerald-600" : "text-muted-foreground"}>
-                    {savedKey ? "Gemini key saved — fallback ready." : "No key saved."}
+                    {savedKey ? "Gemini key saved — quality upgrade ready." : "No key saved — offline brain still available."}
                   </span>
                   {keyLink}
                 </div>
@@ -425,21 +524,19 @@ export function AIChatbot() {
                 </div>
               )}
 
-              {/* Static-hosting setup card */}
+              {/* Rare fallback: no server, no WebGPU, no key */}
               {needsSetup && (
                 <div
                   className="space-y-2 rounded-2xl border border-primary/30 bg-primary/5 p-3 text-xs"
                   role="alert"
                 >
                   <div className="flex items-center gap-1.5 font-bold">
-                    <BrainCircuit className="h-4 w-4 text-primary" /> Nikki is missing her server
-                    brain here
+                    <BrainCircuit className="h-4 w-4 text-primary" /> One small step to chat here
                   </div>
                   <p className="leading-relaxed text-muted-foreground">
-                    This looks like a static build (for example GitHub Pages), so the built-in AI
-                    server behind <span className="jp">/api/chat</span> isn&apos;t available. Open
-                    the live app preview for instant chat — or paste a free Google Gemini API key
-                    below and Nikki will chat with you right here.
+                    This static build has no AI server and this browser can&apos;t run Nikki&apos;s
+                    offline brain (it needs WebGPU). Paste a free Google Gemini API key below and
+                    Nikki is all yours — or ask her on the live app preview.
                   </p>
                   <div className="flex gap-1.5">
                     {keyInput}
@@ -487,7 +584,7 @@ export function AIChatbot() {
                 </div>
               ))}
 
-              {sending && (
+              {sending && !brain && (
                 <div className="flex items-start gap-2">
                   <NikkiAvatar size={30} />
                   <div className="rounded-2xl rounded-bl-sm bg-muted px-3 py-2">
@@ -516,6 +613,45 @@ export function AIChatbot() {
                 </div>
               )}
             </div>
+
+            {/* Offline brain download banner */}
+            {brain && (
+              <div className="border-t border-border bg-primary/5 px-3.5 py-2.5 text-xs">
+                <div className="flex items-center gap-2">
+                  <Cpu className="h-4 w-4 shrink-0 text-primary" />
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <span className="font-semibold">Downloading Nikki&apos;s offline brain…</span>
+                      <span className="shrink-0 tabular-nums font-bold text-primary">
+                        {Math.round(brain.pct * 100)}%
+                      </span>
+                    </div>
+                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-primary/15">
+                      <div
+                        className="h-full rounded-full transition-all duration-300"
+                        style={{
+                          width: `${Math.max(2, Math.round(brain.pct * 100))}%`,
+                          background: "linear-gradient(90deg, var(--sakura), var(--coral))",
+                        }}
+                      />
+                    </div>
+                    <p className="mt-1 truncate text-[10px] text-muted-foreground">
+                      {brain.label} · one-time ~{Math.round(OFFLINE_BRAIN_SIZE_MB / 100) / 10} GB,
+                      cached by your browser afterwards
+                    </p>
+                  </div>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="h-7 shrink-0"
+                    onClick={cancelDownload}
+                    aria-label="Cancel offline brain download"
+                  >
+                    <LoaderCircle className="mr-1 h-3 w-3 animate-spin" /> Cancel
+                  </Button>
+                </div>
+              </div>
+            )}
 
             {/* Pending image previews */}
             {pendingImages.length > 0 && (
