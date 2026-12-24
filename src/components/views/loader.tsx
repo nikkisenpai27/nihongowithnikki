@@ -17,6 +17,7 @@ export const ReadingView = dynamic(() => import("./reading-view").then(m => m.Re
 export const ListeningView = dynamic(() => import("./listening-view").then(m => m.ListeningView), { loading: LoadingSpinner });
 export const StoriesView = dynamic(() => import("./stories-view").then(m => m.StoriesView), { loading: LoadingSpinner });
 export const QuizView = dynamic(() => import("./quiz-view").then(m => m.QuizView), { loading: LoadingSpinner });
+export const CultureView = dynamic(() => import("./culture-view").then(m => m.CultureView), { loading: LoadingSpinner });
 export const JlptTestView = dynamic(() => import("./jlpt-test/jlpt-test-view").then(m => m.JlptTestView), { loading: LoadingSpinner });
 export const DriveView = dynamic(() => import("./drive-view").then(m => m.DriveView), { loading: LoadingSpinner });
 export const AccountView = dynamic(() => import("./account-view").then(m => m.AccountView), { loading: LoadingSpinner });

@@ -13,6 +13,7 @@ import {
   User as UserIcon,
   GraduationCap,
   ClipboardCheck,
+  Landmark,
   Settings as SettingsIcon,
   Search,
   Menu,
@@ -31,6 +32,7 @@ import { ThemeSwitcher } from "./theme-switcher";
 import { EffectsSwitcher } from "./effects-switcher";
 import { WallpaperSwitcher } from "./wallpaper-switcher";
 import { NikkiAvatar } from "./nikki-avatar";
+import { AIChatbot } from "./ai-chatbot";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 
@@ -53,6 +55,7 @@ const NAV: NavItem[] = [
   { view: "stories", label: "Stories", jp: "物語", icon: BookText, desc: "Read with Nikki" },
   { view: "quiz", label: "Quiz", jp: "クイズ", icon: GraduationCap, desc: "Test yourself" },
   { view: "test", label: "JLPT Test", jp: "模試", icon: ClipboardCheck, desc: "Mock exams & report cards" },
+  { view: "culture", label: "Culture", jp: "文化", icon: Landmark, desc: "Explore all of Japan" },
   { view: "drive", label: "Drive", jp: "ドライブ", icon: FolderOpen, desc: "Free study notes" },
   { view: "account", label: "Account", jp: "アカウント", icon: UserIcon, desc: "Profile & settings" },
   { view: "settings", label: "Settings", jp: "設定", icon: SettingsIcon, desc: "Preferences" },
@@ -259,6 +262,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           );
         })}
       </nav>
+
+      {/* Floating AI chatbot (bottom-right) */}
+      <AIChatbot />
 
       {/* Footer */}
       <footer className="mt-auto hidden border-t border-border bg-card/40 px-6 py-5 text-center text-xs text-muted-foreground backdrop-blur-sm lg:block lg:pl-[17rem]">
