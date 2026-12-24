@@ -26,6 +26,12 @@ import {
   Search,
   ExternalLink,
   Building2,
+  Users,
+  Utensils,
+  Mountain,
+  PartyPopper,
+  CalendarDays,
+  Star,
   X,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -128,17 +134,24 @@ function RainbowHeading({
   );
 }
 
-/** Cozy topic card — solid surface, warm border, gentle hover lift. */
+/** Cozy topic card — solid washi surface, tinted accent stripe, JP pill. */
 function TopicCard({ title, jp, desc, tint }: Topic) {
   return (
-    <div className="cozy-card rounded-2xl p-4 transition-transform duration-200 hover:-translate-y-0.5">
-      <div className="flex items-baseline justify-between gap-2">
+    <div className="cozy-card rounded-2xl p-4 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
+      <div
+        className="mb-3 h-1 w-10 rounded-full"
+        style={{ background: tint ?? "linear-gradient(90deg, #ff5f6d, #f6c453, #4cc9b9)" }}
+        aria-hidden
+      />
+      <div className="flex items-start justify-between gap-2">
         <h3 className="font-bold leading-tight" style={tint ? { color: tint } : undefined}>
           {title}
         </h3>
-        <span className="jp shrink-0 text-xs text-muted-foreground">{jp}</span>
+        <span className="jp shrink-0 rounded-full border border-border bg-background px-2 py-0.5 text-[11px] text-muted-foreground">
+          {jp}
+        </span>
       </div>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
     </div>
   );
 }
@@ -184,48 +197,32 @@ export function CultureView() {
     return () => observer.disconnect();
   }, [mapVisible]);
 
-  /* ---- Chips pipeline: the sticky section strip scrolls horizontally.
-     Native scrollbars are overlay-only on modern Chrome (they fade out
-     and take no layout space), so the strip hides its native bar and a
-     real, always-visible full-width track is rendered under it with a
-     rainbow thumb riding along — the "pipeline". ---- */
+  /* ---- Chips pipeline: a page-scroll progress bar lives under the sticky
+     section strip. As you read down the page the rainbow fill grows from
+     empty to full, and the strip auto-scrolls to keep the active section
+     chip centered — the pipeline always follows your reading position. ---- */
   const chipsNavRef = useRef<HTMLElement | null>(null);
-  const chipsThumbRef = useRef<HTMLDivElement | null>(null);
+  const progressFillRef = useRef<HTMLDivElement | null>(null);
+  const prefDetailRef = useRef<HTMLDivElement | null>(null);
 
-  const updateChipsPipeline = useCallback(() => {
-    const nav = chipsNavRef.current;
-    const thumb = chipsThumbRef.current;
-    const track = thumb?.parentElement;
-    if (!nav || !thumb || !track) return;
-    const { scrollWidth, clientWidth, scrollLeft } = nav;
-    const trackW = track.clientWidth;
-    if (scrollWidth <= clientWidth || trackW <= 0) {
-      // Everything fits — the pipeline reads as one full rainbow bar.
-      thumb.style.width = "100%";
-      thumb.style.transform = "translateX(0px)";
-      return;
-    }
-    const thumbW = Math.max(56, Math.round((clientWidth / scrollWidth) * trackW));
-    const maxScroll = scrollWidth - clientWidth;
-    const progress = maxScroll > 0 ? scrollLeft / maxScroll : 0;
-    const travel = trackW - thumbW;
-    thumb.style.width = thumbW + "px";
-    thumb.style.transform = `translateX(${Math.round(progress * travel)}px)`;
+  const updateProgress = useCallback(() => {
+    const fill = progressFillRef.current;
+    if (!fill) return;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    fill.style.width = (p * 100).toFixed(1) + "%";
   }, []);
 
+  /* Keep the active chip centered in the strip as sections change. */
   useEffect(() => {
-    updateChipsPipeline();
     const nav = chipsNavRef.current;
     if (!nav) return;
-    const observer = new ResizeObserver(updateChipsPipeline);
-    observer.observe(nav);
-    if (nav.firstElementChild) observer.observe(nav.firstElementChild);
-    window.addEventListener("resize", updateChipsPipeline, { passive: true });
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("resize", updateChipsPipeline);
-    };
-  }, [updateChipsPipeline]);
+    const chip = nav.querySelector<HTMLElement>(`[data-chip="${active}"]`);
+    if (!chip) return;
+    const target = chip.offsetLeft - nav.clientWidth / 2 + chip.offsetWidth / 2;
+    nav.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+  }, [active]);
 
   const filteredPrefs = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -237,7 +234,10 @@ export function CultureView() {
         p.jp.includes(query.trim()) ||
         p.capital.toLowerCase().includes(q) ||
         p.capitalJp.includes(query.trim()) ||
-        p.desc.toLowerCase().includes(q)
+        p.desc.toLowerCase().includes(q) ||
+        p.food.toLowerCase().includes(q) ||
+        p.landmark.toLowerCase().includes(q) ||
+        p.famousFor.some((f) => f.toLowerCase().includes(q))
       );
     });
   }, [regionFilter, query]);
@@ -270,6 +270,7 @@ export function CultureView() {
       scrollRaf.current = requestAnimationFrame(() => {
         scrollRaf.current = null;
         compute();
+        updateProgress();
       });
     }
     onScroll();
@@ -278,11 +279,19 @@ export function CultureView() {
       window.removeEventListener("scroll", onScroll);
       if (scrollRaf.current != null) cancelAnimationFrame(scrollRaf.current);
     };
-  }, []);
+  }, [updateProgress]);
 
   function jump(id: string) {
     sectionRefs.current[id]?.scrollIntoView({ behavior: "smooth", block: "start" });
     setActive(id);
+  }
+
+  /** Select a prefecture and bring its rich mini-guide into view. */
+  function selectPrefecture(p: Prefecture) {
+    setSelectedPref(p);
+    requestAnimationFrame(() => {
+      prefDetailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   return (
@@ -294,9 +303,17 @@ export function CultureView() {
             src="/images/culture/hero-torii.png"
             alt="Red torii gate at sunrise with Mount Fuji and sakura petals"
             eager
-            className="h-56 w-full rounded-none border-0 sm:h-80 lg:h-96"
+            className="h-64 w-full rounded-none border-0 sm:h-80 lg:h-[420px]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+          {/* Vertical Japanese welcome — a noren-style accent on the right */}
+          <span
+            className="jp absolute right-4 top-4 hidden rounded-xl bg-black px-2.5 py-3 text-sm font-bold tracking-widest text-white sm:block"
+            style={{ writingMode: "vertical-rl" }}
+            aria-hidden
+          >
+            日本の文化へようこそ
+          </span>
           <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7">
             <p className="jp mb-1 text-xs font-medium text-white/85 sm:text-sm">日本へようこそ ・ Welcome to Japan</p>
             <div className="w-fit max-w-full">
@@ -314,28 +331,37 @@ export function CultureView() {
       </section>
 
       {/* ============ COZY QUICK FACTS STRIP ============ */}
-      <div className="flex flex-wrap items-center justify-center gap-2">
-        {[
-          { n: "20", label: "culture topics", jp: "テーマ" },
-          { n: "47", label: "prefectures", jp: "都道府県" },
-          { n: "8", label: "regions", jp: "地域" },
-          { n: "1", label: "interactive map", jp: "地図" },
-        ].map((s) => (
-          <span
-            key={s.label}
-            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-semibold shadow-sm"
-          >
-            <span className="text-primary">{s.n}</span> {s.label}{" "}
-            <span className="jp text-muted-foreground">{s.jp}</span>
-          </span>
-        ))}
+      <div className="cozy-card overflow-hidden rounded-3xl">
+        <div className="grid grid-cols-2 sm:grid-cols-4">
+          {[
+            { n: "20", label: "culture topics", jp: "テーマ" },
+            { n: "47", label: "prefecture guides", jp: "都道府県" },
+            { n: "8", label: "regions", jp: "地域" },
+            { n: "3,000+", label: "years of history", jp: "歴史" },
+          ].map((s, i) => (
+            <div
+              key={s.label}
+              className={cn(
+                "flex flex-col items-center gap-1 px-3 py-4 text-center",
+                i % 2 === 0 && "border-r sm:border-r",
+                i === 1 && "sm:border-r",
+                i < 2 && "border-b sm:border-b-0",
+              )}
+              style={{ borderColor: "var(--cozy-border)" }}
+            >
+              <span className="text-xl font-extrabold text-primary">{s.n}</span>
+              <span className="text-xs font-semibold">
+                {s.label} <span className="jp text-muted-foreground">{s.jp}</span>
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
 
-      {/* ============ SECTION CHIPS (solid, no backdrop-blur — cheaper to scroll) ============ */}
+      {/* ============ SECTION CHIPS + PAGE PROGRESS PIPELINE ============ */}
       <div className="sticky top-[3.25rem] z-10 -mx-1 px-1 py-1 lg:top-16">
         <nav
           ref={chipsNavRef}
-          onScroll={updateChipsPipeline}
           aria-label="Culture sections"
           className="scrollbar-none overflow-x-auto"
         >
@@ -343,6 +369,7 @@ export function CultureView() {
             {SECTIONS.map((s) => (
               <button
                 key={s.id}
+                data-chip={s.id}
                 onClick={() => jump(s.id)}
                 aria-current={active === s.id ? "true" : undefined}
                 className={cn(
@@ -357,11 +384,10 @@ export function CultureView() {
             ))}
           </div>
         </nav>
-        {/* Always-visible full-width pipeline — native overlay scrollbars
-            fade out, this solid track spans edge-to-edge and the rainbow
-            thumb rides it as the strip scrolls */}
+        {/* Page-scroll pipeline — the rainbow fill grows from empty to full
+            as you read down the page, and the active chip above follows */}
         <div className="chips-pipeline mt-1" aria-hidden>
-          <div ref={chipsThumbRef} className="chips-pipeline-thumb" />
+          <div ref={progressFillRef} className="chips-pipeline-fill" />
         </div>
       </div>
 
@@ -891,8 +917,8 @@ export function CultureView() {
                     Interactive Map of Japan <span className="jp text-primary">日本地図</span>
                   </h3>
                   <p className="text-xs text-muted-foreground sm:text-sm">
-                    A real Google Map — select any prefecture below and watch it fly to that
-                    region. Click a pin to open Street View-ready detail.
+                    A real Google Map — pick any prefecture below and it flies to that capital,
+                    while a full mini-guide opens with food, festivals and must-sees.
                   </p>
                 </div>
               </div>
@@ -948,118 +974,180 @@ export function CultureView() {
           </div>
         </div>
 
-        {/* ---- Explorer: detail + search + filters ---- */}
-        <div className="grid gap-4 lg:grid-cols-5">
-          <div className="lg:col-span-3">
-            {selectedPref ? (
-              <div className="cozy-card rounded-2xl p-4">
-                <div className="flex items-start justify-between gap-2">
-                  <div className="flex items-baseline gap-2">
-                    <h3 className="text-lg font-extrabold" style={{ color: selectedRegion?.tint }}>
-                      {selectedPref.name}
-                    </h3>
-                    <span className="jp text-sm text-muted-foreground">{selectedPref.jp}</span>
+        {/* ---- Rich prefecture mini-guide (drives the map above) ---- */}
+        <div ref={prefDetailRef} className="scroll-mt-28">
+          {selectedPref ? (
+            <div className="cozy-card overflow-hidden rounded-3xl">
+              <div className="h-1.5 w-full" style={{ background: selectedRegion?.tint }} aria-hidden />
+              <div className="p-5 sm:p-6">
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div>
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <h3 className="text-2xl font-extrabold" style={{ color: selectedRegion?.tint }}>
+                        {selectedPref.name}
+                      </h3>
+                      <span className="jp text-base text-muted-foreground">{selectedPref.jp}</span>
+                    </div>
+                    <div className="mt-2 flex flex-wrap items-center gap-2 text-xs">
+                      <span
+                        className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-bold text-white"
+                        style={{ background: selectedRegion?.tint }}
+                      >
+                        <Map className="h-3 w-3" />
+                        {selectedRegion?.label} <span className="jp opacity-80">{selectedRegion?.jp}</span>
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-muted-foreground">
+                        <Building2 className="h-3.5 w-3.5" /> Capital: <b className="text-foreground">{selectedPref.capital}</b> <span className="jp">{selectedPref.capitalJp}</span>
+                      </span>
+                    </div>
                   </div>
                   <Button
                     variant="ghost"
                     size="icon"
-                    className="h-7 w-7 shrink-0"
+                    className="h-8 w-8 shrink-0"
                     onClick={() => setSelectedPref(null)}
                     aria-label="Clear selected prefecture"
                   >
-                    <X className="h-3.5 w-3.5" />
+                    <X className="h-4 w-4" />
                   </Button>
                 </div>
-                <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
-                  <span className="inline-flex items-center gap-1">
-                    <Building2 className="h-3.5 w-3.5" /> Capital: <b className="text-foreground">{selectedPref.capital}</b> <span className="jp">{selectedPref.capitalJp}</span>
-                  </span>
-                  <span
-                    className="inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 font-semibold"
-                    style={{ background: selectedRegion?.tint, color: "#ffffff" }}
-                  >
-                    {selectedRegion?.label} <span className="jp opacity-80">{selectedRegion?.jp}</span>
-                  </span>
+
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+                  {selectedPref.desc}
+                </p>
+
+                {/* Stat tiles */}
+                <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                  {[
+                    { icon: Users, label: "Population", jp: "人口", value: selectedPref.population },
+                    { icon: CalendarDays, label: "Best season", jp: "見頃", value: selectedPref.bestSeason },
+                    { icon: PartyPopper, label: "Big festival", jp: "お祭り", value: selectedPref.festival },
+                    { icon: Mountain, label: "Must-see", jp: "名所", value: selectedPref.landmark },
+                  ].map((s) => (
+                    <div key={s.label} className="rounded-2xl border border-border bg-background p-3">
+                      <div className="flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
+                        <s.icon className="h-3.5 w-3.5 text-primary" /> {s.label} <span className="jp">{s.jp}</span>
+                      </div>
+                      <p className="mt-1.5 text-sm font-bold leading-snug">{s.value}</p>
+                    </div>
+                  ))}
                 </div>
-                <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">{selectedPref.desc}</p>
-              </div>
-            ) : (
-              <div className="cozy-card rounded-2xl p-4">
-                <div className="grid gap-4 sm:grid-cols-3">
-                  <CozyImg
-                    src="/images/culture/japan-map.png"
-                    alt="Illustrated map of the Japanese archipelago with tiny landmarks"
-                    className="h-36 w-full sm:col-span-1"
-                  />
-                  <div className="sm:col-span-2">
-                    <h3 className="text-sm font-bold">
-                      Japan is divided into 47 prefectures <span className="jp text-muted-foreground">都道府県</span>
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                      Click any prefecture below to center the Google map on its capital and read
-                      what it&apos;s famous for. Filter by region or search by name, capital or food.
-                    </p>
+
+                {/* Food + famous-for */}
+                <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                  <div className="rounded-2xl border border-border bg-background p-3.5">
+                    <div className="flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
+                      <Utensils className="h-3.5 w-3.5 text-primary" /> Signature taste <span className="jp">名物</span>
+                    </div>
+                    <p className="mt-1.5 text-sm font-bold leading-snug">{selectedPref.food}</p>
+                  </div>
+                  <div className="rounded-2xl border border-border bg-background p-3.5">
+                    <div className="flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
+                      <Star className="h-3.5 w-3.5 text-primary" /> Famous for <span className="jp">有名</span>
+                    </div>
+                    <div className="mt-2 flex flex-wrap gap-1.5">
+                      {selectedPref.famousFor.map((f) => (
+                        <span key={f} className="rounded-full border border-border px-2.5 py-1 text-xs font-semibold">
+                          {f}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
-            )}
-          </div>
 
-          <div className="flex flex-col gap-3 lg:col-span-2">
-            {/* Search */}
-            <div className="relative">
-              <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
-              <input
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search prefectures, capitals, foods…"
-                aria-label="Search prefectures"
-                className="w-full rounded-xl border border-border bg-background py-2 pl-8 pr-3 text-sm outline-none focus:border-primary"
-              />
-            </div>
-
-            {/* Region filter chips */}
-            <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter prefectures by region">
-              <button
-                onClick={() => setRegionFilter("all")}
-                className={cn(
-                  "rounded-full px-3 py-1 text-xs font-semibold transition-colors",
-                  regionFilter === "all"
-                    ? "bg-primary text-primary-foreground"
-                    : "border border-border bg-card text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                )}
-              >
-                All <span className="opacity-70">(47)</span>
-              </button>
-              {PREFECTURE_REGIONS.map((r) => {
-                const count = PREFECTURES.filter((p) => p.region === r.id).length;
-                return (
-                  <button
-                    key={r.id}
-                    onClick={() => setRegionFilter(r.id)}
-                    className={cn(
-                      "rounded-full px-3 py-1 text-xs font-semibold transition-colors",
-                      regionFilter === r.id
-                        ? "text-white"
-                        : "border border-border bg-card text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                    )}
-                    style={regionFilter === r.id ? { background: r.tint } : undefined}
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-xs text-muted-foreground">
+                  <span>
+                    The map above is centered on <b className="text-foreground">{selectedPref.capital}</b> — fly there live.
+                  </span>
+                  <a
+                    href={mapsLinkUrl(mapQuery)}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="inline-flex items-center gap-1 font-semibold text-primary hover:underline"
                   >
-                    {r.label} <span className="jp opacity-70">{r.jp}</span> <span className="opacity-70">({count})</span>
-                  </button>
-                );
-              })}
+                    Open {selectedPref.name} in Google Maps <ExternalLink className="h-3 w-3" />
+                  </a>
+                </div>
+              </div>
             </div>
-
-            {/* Current count */}
-            <p className="text-xs text-muted-foreground">
-              Showing <b className="text-foreground">{filteredPrefs.length}</b> of 47 prefectures
-              {regionFilter !== "all" && " in this region"}
-            </p>
-          </div>
+          ) : (
+            <div className="cozy-card rounded-3xl p-5">
+              <div className="grid gap-4 sm:grid-cols-3">
+                <CozyImg
+                  src="/images/culture/japan-map.png"
+                  alt="Illustrated map of the Japanese archipelago with tiny landmarks"
+                  className="h-36 w-full sm:col-span-1"
+                />
+                <div className="sm:col-span-2">
+                  <h3 className="text-sm font-bold">
+                    Pick a prefecture — there are 47 mini-guides <span className="jp text-muted-foreground">都道府県</span>
+                  </h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                    Tap any prefecture below to open a full guide — population, signature food, the
+                    festival to plan around, the must-see landmark — while the Google map flies to
+                    its capital. Search by name, capital, food or landmark; filter by region.
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
 
-        {/* Prefecture cards */}
+        {/* ---- Search + region filters ---- */}
+        <div className="flex flex-col gap-3">
+          <div className="relative">
+            <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search prefectures, capitals, foods, landmarks…"
+              aria-label="Search prefectures"
+              className="w-full rounded-xl border border-border bg-background py-2 pl-8 pr-3 text-sm outline-none focus:border-primary"
+            />
+          </div>
+
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter prefectures by region">
+            <button
+              onClick={() => setRegionFilter("all")}
+              className={cn(
+                "rounded-full px-3 py-1 text-xs font-semibold transition-colors",
+                regionFilter === "all"
+                  ? "bg-primary text-primary-foreground"
+                  : "border border-border bg-card text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+              )}
+            >
+              All <span className="opacity-70">(47)</span>
+            </button>
+            {PREFECTURE_REGIONS.map((r) => {
+              const count = PREFECTURES.filter((p) => p.region === r.id).length;
+              return (
+                <button
+                  key={r.id}
+                  onClick={() => setRegionFilter(r.id)}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-colors",
+                    regionFilter === r.id
+                      ? "text-white"
+                      : "border border-border bg-card text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                  )}
+                  style={regionFilter === r.id ? { background: r.tint } : undefined}
+                >
+                  {regionFilter !== r.id && (
+                    <span className="h-2 w-2 rounded-full" style={{ background: r.tint }} aria-hidden />
+                  )}
+                  {r.label} <span className="jp opacity-70">{r.jp}</span> <span className="opacity-70">({count})</span>
+                </button>
+              );
+            })}
+          </div>
+
+          <p className="text-xs text-muted-foreground">
+            Showing <b className="text-foreground">{filteredPrefs.length}</b> of 47 prefecture guides
+            {regionFilter !== "all" && " in this region"}
+          </p>
+        </div>
+
+        {/* Prefecture cards — region-tinted with capital, population and food */}
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filteredPrefs.map((p) => {
             const region = PREFECTURE_REGIONS.find((r) => r.id === p.region);
@@ -1067,27 +1155,38 @@ export function CultureView() {
             return (
               <button
                 key={p.name}
-                onClick={() => setSelectedPref(p)}
+                onClick={() => selectPrefecture(p)}
                 className={cn(
-                  "cozy-card rounded-2xl p-3.5 text-left transition-transform duration-200 hover:-translate-y-0.5",
+                  "cozy-card rounded-2xl p-4 text-left transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md",
                   isSelected && "ring-2 ring-primary"
                 )}
                 aria-pressed={isSelected}
               >
-                <div className="flex items-baseline justify-between gap-2">
-                  <span className="font-bold leading-tight" style={{ color: region?.tint }}>{p.name}</span>
-                  <span className="jp shrink-0 text-xs text-muted-foreground">{p.jp}</span>
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="font-extrabold leading-tight" style={{ color: region?.tint }}>{p.name}</span>
+                    <span className="jp text-xs text-muted-foreground">{p.jp}</span>
+                  </div>
+                  <span
+                    className="jp mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold text-white"
+                    style={{ background: region?.tint }}
+                  >
+                    {region?.jp}
+                  </span>
                 </div>
-                <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted-foreground">
+                <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
                   <span className="inline-flex items-center gap-1">
                     <Building2 className="h-3 w-3" /> {p.capital}
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <span className="h-2 w-2 rounded-full" style={{ background: region?.tint }} aria-hidden />
-                    {region?.label}
+                    <Users className="h-3 w-3" /> {p.population}
                   </span>
                 </div>
-                <p className="mt-1.5 line-clamp-3 text-xs leading-relaxed text-muted-foreground">{p.desc}</p>
+                <div className="mt-1.5 flex items-start gap-1.5 text-xs text-muted-foreground">
+                  <Utensils className="mt-0.5 h-3 w-3 shrink-0" aria-hidden />
+                  <span className="line-clamp-1">{p.food}</span>
+                </div>
+                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{p.desc}</p>
               </button>
             );
           })}
