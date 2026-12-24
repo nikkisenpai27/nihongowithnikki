@@ -57,6 +57,66 @@
   --radius-2xl: calc(var(--radius) + 10px);
 }
 
+/* ============ Rainbow heading effects (Culture section) ============ */
+.rainbow-text {
+  background-image: linear-gradient(
+    90deg,
+    #ff5f6d,
+    #ff9a5f,
+    #f6c453,
+    #7ed98f,
+    #4cc9b9,
+    #5aa7e8,
+    #b39ddb,
+    #ff8fab,
+    #ff5f6d
+  );
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: rainbow-flow 8s linear infinite;
+}
+
+@keyframes rainbow-flow {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 300% center;
+  }
+}
+
+/* Gentle rainbow border for framed culture cards */
+.rainbow-border {
+  position: relative;
+  background-clip: padding-box;
+}
+.rainbow-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(120deg, #ff5f6d, #f6c453, #7ed98f, #5aa7e8, #b39ddb, #ff8fab, #ff5f6d);
+  background-size: 300% auto;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: rainbow-flow 10s linear infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rainbow-text,
+  .rainbow-border::before {
+    animation: none;
+  }
+}
+
 /* ============ Brand accent palette (shared) ============ */
 :root {
   --sakura: #ff8fab;
@@ -953,3 +1013,5 @@ ruby rt:empty {
 }
 
 /* grid-pattern wallpaper utilities end */
+
+/* recompile trigger: rainbow effects */
