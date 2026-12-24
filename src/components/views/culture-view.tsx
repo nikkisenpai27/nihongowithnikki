@@ -28,7 +28,6 @@ import {
   Building2,
   X,
 } from "lucide-react";
-import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { assetUrl } from "@/lib/asset";
@@ -69,7 +68,8 @@ import {
 /* Helpers                                                             */
 /* ------------------------------------------------------------------ */
 
-function CultureImg({
+/** Cozy image — always lazy + async-decoded below the fold (perf). */
+function CozyImg({
   src,
   alt,
   className,
@@ -85,11 +85,16 @@ function CultureImg({
       src={assetUrl(src)}
       alt={alt}
       loading={eager ? "eager" : "lazy"}
-      className={cn("rounded-2xl border border-border object-cover shadow-sm", className)}
+      decoding="async"
+      className={cn("rounded-2xl border border-border object-cover", className)}
     />
   );
 }
 
+/**
+ * Section heading — SOLID text color (no transparent gradient-clip text)
+ * plus a static, opaque rainbow accent bar. Zero animations.
+ */
 function RainbowHeading({
   id,
   icon: Icon,
@@ -106,7 +111,7 @@ function RainbowHeading({
   return (
     <div id={id} className="scroll-mt-24">
       <div className="flex items-center gap-3">
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-primary/15 text-primary">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-border bg-secondary text-secondary-foreground">
           <Icon className="h-6 w-6" />
         </span>
         <div className="min-w-0">
@@ -116,22 +121,29 @@ function RainbowHeading({
           <p className="text-xs text-muted-foreground sm:text-sm">{sub}</p>
         </div>
       </div>
+      <div className="rainbow-bar mt-2 ml-1" aria-hidden />
     </div>
   );
 }
 
+/** Cozy topic card — solid surface, warm border, gentle hover lift. */
 function TopicCard({ title, jp, desc, tint }: Topic) {
   return (
-    <Card className="rainbow-border relative z-0 gap-2 rounded-2xl border-border/70 p-4 transition-transform hover:-translate-y-0.5">
+    <div className="cozy-card rounded-2xl p-4 transition-transform duration-200 hover:-translate-y-0.5">
       <div className="flex items-baseline justify-between gap-2">
         <h3 className="font-bold leading-tight" style={tint ? { color: tint } : undefined}>
           {title}
         </h3>
         <span className="jp shrink-0 text-xs text-muted-foreground">{jp}</span>
       </div>
-      <p className="text-sm leading-relaxed text-muted-foreground">{desc}</p>
-    </Card>
+      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+    </div>
   );
+}
+
+/** Caption under a photo. */
+function Caption({ children }: { children: React.ReactNode }) {
+  return <p className="text-xs leading-relaxed text-muted-foreground">{children}</p>;
 }
 
 /* ------------------------------------------------------------------ */
@@ -141,11 +153,34 @@ function TopicCard({ title, jp, desc, tint }: Topic) {
 export function CultureView() {
   const [active, setActive] = useState("traditions");
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
+  const scrollRaf = useRef<number | null>(null);
 
   /* ---- Prefecture explorer state ---- */
   const [selectedPref, setSelectedPref] = useState<Prefecture | null>(null);
   const [regionFilter, setRegionFilter] = useState<PrefectureRegionId | "all">("all");
   const [query, setQuery] = useState("");
+
+  /* ---- Lazy Google Map: the iframe only mounts when the map area
+         approaches the viewport — a Maps embed is one of the heaviest
+         things on the page and used to load on every visit. ---- */
+  const mapWrapRef = useRef<HTMLDivElement | null>(null);
+  const [mapVisible, setMapVisible] = useState(false);
+
+  useEffect(() => {
+    const el = mapWrapRef.current;
+    if (!el || mapVisible) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setMapVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "700px 0px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [mapVisible]);
 
   const filteredPrefs = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -168,10 +203,11 @@ export function CultureView() {
     ? PREFECTURE_REGIONS.find((r) => r.id === selectedPref.region)
     : null;
 
-  // Highlight the chip of the section currently in view (scroll-based:
-  // robust for sections of any height).
+  // Highlight the chip of the section currently in view. Scroll handler
+  // is throttled with requestAnimationFrame so it runs at most once per
+  // frame instead of on every scroll event.
   useEffect(() => {
-    function onScroll() {
+    function compute() {
       const line = window.innerHeight * 0.35;
       let current = SECTIONS[0].id;
       for (const s of SECTIONS) {
@@ -179,15 +215,24 @@ export function CultureView() {
         if (!el) continue;
         if (el.getBoundingClientRect().top <= line) current = s.id;
       }
-      // At the very bottom of the page, highlight the last section.
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
         current = SECTIONS[SECTIONS.length - 1].id;
       }
-      setActive(current);
+      setActive((prev) => (prev === current ? prev : current));
+    }
+    function onScroll() {
+      if (scrollRaf.current != null) return;
+      scrollRaf.current = requestAnimationFrame(() => {
+        scrollRaf.current = null;
+        compute();
+      });
     }
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (scrollRaf.current != null) cancelAnimationFrame(scrollRaf.current);
+    };
   }, []);
 
   function jump(id: string) {
@@ -200,19 +245,20 @@ export function CultureView() {
       {/* ============ HERO ============ */}
       <section className="overflow-hidden rounded-3xl border border-border shadow-sm">
         <div className="relative">
-          <CultureImg
+          <CozyImg
             src="/images/culture/hero-torii.png"
             alt="Red torii gate at sunrise with Mount Fuji and sakura petals"
             eager
-            className="h-56 w-full sm:h-80 lg:h-96"
+            className="h-56 w-full rounded-none border-0 sm:h-80 lg:h-96"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7">
             <p className="jp mb-1 text-xs font-medium text-white/85 sm:text-sm">日本へようこそ ・ Welcome to Japan</p>
-            <h1 className="rainbow-text text-3xl font-extrabold tracking-tight drop-shadow-sm sm:text-4xl lg:text-5xl">
+            <h1 className="text-3xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-4xl lg:text-5xl">
               Japanese Culture
             </h1>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
+            <div className="rainbow-bar mt-3 w-44" aria-hidden />
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
               Traditions, festivals, food, arts, philosophy, seasons, history and the wonderfully
               quirky everyday life of Japan — everything that makes 日本 special, all in one place.
             </p>
@@ -220,9 +266,27 @@ export function CultureView() {
         </div>
       </section>
 
-      {/* ============ SECTION CHIPS ============ */}
+      {/* ============ COZY QUICK FACTS STRIP ============ */}
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        {[
+          { n: "20", label: "culture topics", jp: "テーマ" },
+          { n: "47", label: "prefectures", jp: "都道府県" },
+          { n: "8", label: "regions", jp: "地域" },
+          { n: "1", label: "interactive map", jp: "地図" },
+        ].map((s) => (
+          <span
+            key={s.label}
+            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-semibold shadow-sm"
+          >
+            <span className="text-primary">{s.n}</span> {s.label}{" "}
+            <span className="jp text-muted-foreground">{s.jp}</span>
+          </span>
+        ))}
+      </div>
+
+      {/* ============ SECTION CHIPS (solid, no backdrop-blur — cheaper to scroll) ============ */}
       <nav aria-label="Culture sections" className="sticky top-[3.25rem] z-10 -mx-1 overflow-x-auto scroll-pretty px-1 py-1 lg:top-16">
-        <div className="flex w-max max-w-full gap-1.5 rounded-2xl border border-border bg-card/85 p-1.5 backdrop-blur-md">
+        <div className="flex w-max max-w-full gap-1.5 rounded-2xl border border-border bg-card p-1.5 shadow-sm">
           {SECTIONS.map((s) => (
             <button
               key={s.id}
@@ -253,23 +317,39 @@ export function CultureView() {
           jp="日本文化の物語"
           sub="A long read: what Japanese culture is — and why it works the way it does"
         />
-        <div className="rainbow-border relative z-0 rounded-3xl border-border/70 bg-gradient-to-br from-primary/5 via-card to-coral/5 p-5 sm:p-8">
-          <p className="jp mb-4 text-xs font-semibold text-primary">読み物 ・ a long read — about 8 minutes</p>
-          <div className="space-y-5">
-            {ABOUT.map((p, i) => (
-              <div key={i} className="space-y-1">
-                <h3 className="text-base font-bold sm:text-lg">{p.head}</h3>
-                <p
-                  className={cn(
-                    "text-sm leading-relaxed text-muted-foreground sm:text-[15px]",
-                    i === 0 &&
-                      "first-letter:float-left first-letter:mr-2 first-letter:text-5xl first-letter:font-extrabold first-letter:leading-[0.9] first-letter:text-primary"
-                  )}
-                >
-                  {p.body}
-                </p>
+        <div className="cozy-panel rounded-3xl p-5 sm:p-8">
+          <div className="grid gap-5 lg:grid-cols-3">
+            <div className="lg:col-span-2">
+              <p className="jp mb-4 text-xs font-semibold text-primary">読み物 ・ a long read — about 8 minutes</p>
+              <div className="space-y-5">
+                {ABOUT.map((p, i) => (
+                  <div key={i} className="space-y-1">
+                    <h3 className="text-base font-bold sm:text-lg">{p.head}</h3>
+                    <p
+                      className={cn(
+                        "text-sm leading-relaxed text-muted-foreground sm:text-[15px]",
+                        i === 0 &&
+                          "first-letter:float-left first-letter:mr-2 first-letter:text-5xl first-letter:font-extrabold first-letter:leading-[0.9] first-letter:text-primary"
+                      )}
+                    >
+                      {p.body}
+                    </p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
+            <div className="space-y-2">
+              <CozyImg
+                src="/images/culture/about-tearoom.png"
+                alt="Cozy tatami tea room with matcha set glowing in soft afternoon light"
+                className="h-52 w-full lg:h-full"
+              />
+              <Caption>
+                A cozy washitsu tearoom — tatami, shoji light and one warm bowl of matcha. Much of
+                Japanese culture is designed around exactly this feeling: もののあはれ, the gentle
+                awareness of things.
+              </Caption>
+            </div>
           </div>
         </div>
       </section>
@@ -293,10 +373,8 @@ export function CultureView() {
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
           <div className="space-y-2 sm:col-span-2">
-            <CultureImg src="/images/culture/tea-ceremony.png" alt="Tea ceremony master whisking matcha on tatami" className="h-48 w-full sm:h-60" />
-            <p className="text-xs text-muted-foreground">
-              茶道 sadō — the way of tea. One bowl of matcha, prepared like a small ceremony.
-            </p>
+            <CozyImg src="/images/culture/tea-ceremony.png" alt="Tea ceremony master whisking matcha on tatami" className="h-48 w-full sm:h-60" />
+            <Caption>茶道 sadō — the way of tea. One bowl of matcha, prepared like a small ceremony.</Caption>
           </div>
           <div className="grid gap-4 sm:col-span-2 sm:grid-cols-2 lg:col-span-2">
             {TRADITIONS.slice(6, 10).map((t) => (
@@ -311,12 +389,12 @@ export function CultureView() {
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/shodo-calligraphy.png" alt="Calligraphy artist painting kanji with a large brush" className="h-44 w-full" />
-            <p className="text-xs text-muted-foreground">書道 shodō — every stroke counts; ink cannot be erased.</p>
+            <CozyImg src="/images/culture/shodo-calligraphy.png" alt="Calligraphy artist painting kanji with a large brush" className="h-44 w-full" />
+            <Caption>書道 shodō — every stroke counts; ink cannot be erased.</Caption>
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/origami-cranes.png" alt="One thousand colorful origami paper cranes" className="h-44 w-full" />
-            <p className="text-xs text-muted-foreground">千羽鶴 senbazuru — fold 1,000 cranes and a wish may come true.</p>
+            <CozyImg src="/images/culture/origami-cranes.png" alt="One thousand colorful origami paper cranes" className="h-44 w-full" />
+            <Caption>千羽鶴 senbazuru — fold 1,000 cranes and a wish may come true.</Caption>
           </div>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -325,6 +403,8 @@ export function CultureView() {
           ))}
         </div>
       </section>
+
+      <div className="cozy-divider" aria-hidden />
 
       {/* ============ FESTIVALS ============ */}
       <section
@@ -339,7 +419,7 @@ export function CultureView() {
           sub="Matsuri, fireworks and the holiday calendar"
         />
         <div className="grid gap-4 lg:grid-cols-3">
-          <CultureImg src="/images/culture/matsuri-festival.png" alt="Summer festival with red lanterns and fireworks" className="h-52 w-full lg:h-full" />
+          <CozyImg src="/images/culture/matsuri-festival.png" alt="Summer festival with red lanterns and fireworks" className="h-52 w-full lg:h-full" />
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {FESTIVALS.map((f) => (
               <TopicCard key={f.title} {...f} />
@@ -367,10 +447,8 @@ export function CultureView() {
             ))}
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/washoku.png" alt="Traditional washoku meal spread with sushi, miso soup and side dishes" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">
-              和食 washoku — balance, seasonality and umami on one table.
-            </p>
+            <CozyImg src="/images/culture/washoku.png" alt="Traditional washoku meal spread with sushi, miso soup and side dishes" className="h-52 w-full lg:h-full" />
+            <Caption>和食 washoku — balance, seasonality and umami on one table.</Caption>
           </div>
         </div>
       </section>
@@ -399,8 +477,8 @@ export function CultureView() {
             ))}
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/sumo.png" alt="Sumo wrestlers facing off in the dohyo ring" className="h-40 w-full" />
-            <p className="text-xs text-muted-foreground">相撲 sumo — salt, ritual and 150 kg of grace.</p>
+            <CozyImg src="/images/culture/sumo.png" alt="Sumo wrestlers facing off in the dohyo ring" className="h-40 w-full" />
+            <Caption>相撲 sumo — salt, ritual and 150 kg of grace.</Caption>
           </div>
         </div>
       </section>
@@ -417,15 +495,22 @@ export function CultureView() {
           jp="宗教と哲学"
           sub="Shinto, Buddhism, Zen — and the ideas that shape daily life"
         />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {RELIGION.slice(0, 4).map((r) => (
-            <TopicCard key={r.title} {...r} />
-          ))}
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {RELIGION.slice(4).map((r) => (
-            <TopicCard key={r.title} {...r} />
-          ))}
+        <div className="grid gap-4 lg:grid-cols-3">
+          <div className="space-y-2">
+            <CozyImg src="/images/culture/religion-torii.png" alt="Path of red torii gates at a shrine with a small fox statue" className="h-52 w-full lg:h-full" />
+            <Caption>
+              鳥居 torii gates — the doorway between everyday life and the sacred. Walk a shrine
+              path and you literally leave the ordinary world behind.
+            </Caption>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
+            {RELIGION.slice(0, 4).map((r) => (
+              <TopicCard key={r.title} {...r} />
+            ))}
+            {RELIGION.slice(4).map((r) => (
+              <TopicCard key={r.title} {...r} />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -443,8 +528,8 @@ export function CultureView() {
         />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/kitsune-lanterns.png" alt="Fox statues among glowing red paper lanterns at a night shrine" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">稲荷の狐 Inari&apos;s foxes — messengers between the gods and the rice fields.</p>
+            <CozyImg src="/images/culture/kitsune-lanterns.png" alt="Fox statues among glowing red paper lanterns at a night shrine" className="h-52 w-full lg:h-full" />
+            <Caption>稲荷の狐 Inari&apos;s foxes — messengers between the gods and the rice fields.</Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {MYTHOLOGY.map((m) => (
@@ -474,12 +559,12 @@ export function CultureView() {
           </div>
           <div className="space-y-4">
             <div className="space-y-2">
-              <CultureImg src="/images/culture/onsen.png" alt="Open-air hot spring surrounded by autumn maple leaves" className="h-48 w-full" />
-              <p className="text-xs text-muted-foreground">温泉 onsen — steam, mountains and maple leaves.</p>
+              <CozyImg src="/images/culture/onsen.png" alt="Open-air hot spring surrounded by autumn maple leaves" className="h-48 w-full" />
+              <Caption>温泉 onsen — steam, mountains and maple leaves.</Caption>
             </div>
             <div className="space-y-2">
-              <CultureImg src="/images/culture/sakura-hanami.png" alt="Families picnicking under cherry blossoms" className="h-48 w-full" />
-              <p className="text-xs text-muted-foreground">花見 hanami — spring's biggest picnic.</p>
+              <CozyImg src="/images/culture/sakura-hanami.png" alt="Families picnicking under cherry blossoms" className="h-48 w-full" />
+              <Caption>花見 hanami — spring&apos;s biggest picnic.</Caption>
             </div>
           </div>
         </div>
@@ -504,8 +589,8 @@ export function CultureView() {
             ))}
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/language-kana.png" alt="Brushes and an ink stone beside hiragana practice sheets" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">五十音 the gojūon — 46 hiragana, 46 katakana, one doorway.</p>
+            <CozyImg src="/images/culture/language-kana.png" alt="Brushes and an ink stone beside hiragana practice sheets" className="h-52 w-full lg:h-full" />
+            <Caption>五十音 the gojūon — 46 hiragana, 46 katakana, one doorway.</Caption>
           </div>
         </div>
       </section>
@@ -524,8 +609,8 @@ export function CultureView() {
         />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/zen-garden.png" alt="Zen rock garden raked into wave patterns beside a wooden temple" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">枯山水 karesansui — mountains and waves, drawn in gravel.</p>
+            <CozyImg src="/images/culture/zen-garden.png" alt="Zen rock garden raked into wave patterns beside a wooden temple" className="h-52 w-full lg:h-full" />
+            <Caption>枯山水 karesansui — mountains and waves, drawn in gravel.</Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {ARCHITECTURE.map((a) => (
@@ -554,8 +639,8 @@ export function CultureView() {
             ))}
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/taiko-drums.png" alt="Taiko drummers mid-performance with raised bachi sticks" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">太鼓 taiko — the festival heartbeat.</p>
+            <CozyImg src="/images/culture/taiko-drums.png" alt="Taiko drummers mid-performance with raised bachi sticks" className="h-52 w-full lg:h-full" />
+            <Caption>太鼓 taiko — the festival heartbeat.</Caption>
           </div>
         </div>
       </section>
@@ -572,10 +657,19 @@ export function CultureView() {
           jp="文学と詩"
           sub="From the world's first novel to haiku and light novels"
         />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {LITERATURE.map((li) => (
-            <TopicCard key={li.title} {...li} />
-          ))}
+        <div className="grid gap-4 lg:grid-cols-3">
+          <div className="space-y-2">
+            <CozyImg src="/images/culture/literature-books.png" alt="Old Japanese books, a haiku scroll and a warm cup of tea on a desk" className="h-52 w-full lg:h-full" />
+            <Caption>
+              Haiku — seventeen syllables holding a whole season. Japan&apos;s literature runs
+              from court diaries a thousand years old to today&apos;s light novels.
+            </Caption>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
+            {LITERATURE.map((li) => (
+              <TopicCard key={li.title} {...li} />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -593,8 +687,8 @@ export function CultureView() {
         />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/harajuku-fashion.png" alt="Colorful Harajuku street fashion scene with eclectic styles" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">原宿 Harajuku — dress first, explain never.</p>
+            <CozyImg src="/images/culture/harajuku-fashion.png" alt="Colorful Harajuku street fashion scene with eclectic styles" className="h-52 w-full lg:h-full" />
+            <Caption>原宿 Harajuku — dress first, explain never.</Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {FASHION.map((f) => (
@@ -618,10 +712,8 @@ export function CultureView() {
         />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/anime-pop.png" alt="Neon-lit Akihabara street with anime billboards" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">
-              秋葉原 Akihabara — from electric town to otaku capital.
-            </p>
+            <CozyImg src="/images/culture/anime-pop.png" alt="Neon-lit Akihabara street with anime billboards" className="h-52 w-full lg:h-full" />
+            <Caption>秋葉原 Akihabara — from electric town to otaku capital.</Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {POPCULTURE.map((p) => (
@@ -643,10 +735,19 @@ export function CultureView() {
           jp="日常生活とマナー"
           sub="The little rules that make everything run smoothly"
         />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {DAILY.map((d) => (
-            <TopicCard key={d.title} {...d} />
-          ))}
+        <div className="grid gap-4 lg:grid-cols-3">
+          <div className="space-y-2">
+            <CozyImg src="/images/culture/daily-street.png" alt="Quiet Japanese neighborhood street at dusk with a glowing convenience store" className="h-52 w-full lg:h-full" />
+            <Caption>
+              The evening konbini glow — vending machines humming, bicycles parked in neat rows.
+              Daily life in Japan is quiet choreography.
+            </Caption>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
+            {DAILY.map((d) => (
+              <TopicCard key={d.title} {...d} />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -669,8 +770,8 @@ export function CultureView() {
             ))}
           </div>
           <div className="space-y-2">
-            <CultureImg src="/images/culture/shinkansen-tech.png" alt="Shinkansen bullet train speeding past Mount Fuji" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">新幹線 shinkansen — precision at 300 km/h.</p>
+            <CozyImg src="/images/culture/shinkansen-tech.png" alt="Shinkansen bullet train speeding past Mount Fuji" className="h-52 w-full lg:h-full" />
+            <Caption>新幹線 shinkansen — precision at 300 km/h.</Caption>
           </div>
         </div>
       </section>
@@ -689,8 +790,8 @@ export function CultureView() {
         />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="space-y-2">
-            <CultureImg src="/images/culture/shirakawago.png" alt="Thatched gassho farmhouses of Shirakawa-go among autumn hills" className="h-52 w-full lg:h-full" />
-            <p className="text-xs text-muted-foreground">白川郷 Shirakawa-gō — hands clasped in prayer, in wood.</p>
+            <CozyImg src="/images/culture/shirakawago.png" alt="Thatched gassho farmhouses of Shirakawa-go among autumn hills" className="h-52 w-full lg:h-full" />
+            <Caption>白川郷 Shirakawa-gō — hands clasped in prayer, in wood.</Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
             {REGIONS.map((r) => (
@@ -700,7 +801,9 @@ export function CultureView() {
         </div>
       </section>
 
-      {/* ============ 47 PREFECTURES + GOOGLE MAP ============ */}
+      <div className="cozy-divider" aria-hidden />
+
+      {/* ============ 47 PREFECTURES + HIGHLIGHTED GOOGLE MAP ============ */}
       <section
         ref={(el) => { sectionRefs.current["prefectures"] = el; }}
         className="space-y-5"
@@ -713,21 +816,61 @@ export function CultureView() {
           sub="Every prefecture from Hokkaido to Okinawa — click one to explore it on the map"
         />
 
-        {/* Map + selected detail */}
-        <div className="grid gap-4 lg:grid-cols-5">
-          <div className="space-y-2 lg:col-span-3">
-            <div className="overflow-hidden rounded-2xl border border-border bg-muted/30">
-              <iframe
-                key={`${mapQuery}-${mapZoom}`}
-                src={mapsEmbedUrl(mapQuery, mapZoom)}
-                title={selectedPref ? `Google Map — ${selectedPref.name}` : "Google Map of Japan"}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-                className="h-[300px] w-full sm:h-[400px]"
-              />
+        {/* ---- Highlighted interactive Google Map ---- */}
+        <div ref={mapWrapRef}>
+          <div className="cozy-panel rounded-3xl p-4 sm:p-5">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <CozyImg
+                  src="/images/culture/map-mascot.png"
+                  alt="Kawaii Japanese mascot waving beside a map of Japan"
+                  className="h-14 w-14 shrink-0"
+                />
+                <div>
+                  <h3 className="text-lg font-extrabold sm:text-xl">
+                    Interactive Map of Japan <span className="jp text-primary">日本地図</span>
+                  </h3>
+                  <p className="text-xs text-muted-foreground sm:text-sm">
+                    A real Google Map — select any prefecture below and watch it fly to that
+                    region. Click a pin to open Street View-ready detail.
+                  </p>
+                </div>
+              </div>
+              {selectedPref && (
+                <span
+                  className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold text-white"
+                  style={{ background: selectedRegion?.tint }}
+                >
+                  <MapPinned className="h-3.5 w-3.5" />
+                  {selectedPref.name} <span className="jp opacity-80">{selectedPref.jp}</span>
+                </span>
+              )}
             </div>
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+
+            {/* Static rainbow frame around the map (opaque, no animation) */}
+            <div className="map-frame">
+              <div className="overflow-hidden bg-card">
+                {mapVisible ? (
+                  <iframe
+                    src={mapsEmbedUrl(mapQuery, mapZoom)}
+                    title={selectedPref ? `Google Map — ${selectedPref.name}` : "Google Map of Japan"}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                    className="block h-[320px] w-full sm:h-[440px]"
+                  />
+                ) : (
+                  <div className="grid h-[320px] w-full place-items-center sm:h-[440px]">
+                    <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                      <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+                      Warming up the map…
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
               <span>
                 {selectedPref
                   ? <>Map centered on <b className="text-foreground">{selectedPref.capital}</b>, {selectedPref.name}</>
@@ -743,11 +886,13 @@ export function CultureView() {
               </a>
             </div>
           </div>
+        </div>
 
-          <div className="flex flex-col gap-3 lg:col-span-2">
-            {/* Selected prefecture detail */}
+        {/* ---- Explorer: detail + search + filters ---- */}
+        <div className="grid gap-4 lg:grid-cols-5">
+          <div className="lg:col-span-3">
             {selectedPref ? (
-              <Card className="rounded-2xl border-primary/40 p-4">
+              <div className="cozy-card rounded-2xl p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex items-baseline gap-2">
                     <h3 className="text-lg font-extrabold" style={{ color: selectedRegion?.tint }}>
@@ -771,30 +916,36 @@ export function CultureView() {
                   </span>
                   <span
                     className="inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 font-semibold"
-                    style={{ background: `${selectedRegion?.tint}18`, color: selectedRegion?.tint }}
+                    style={{ background: selectedRegion?.tint, color: "#ffffff" }}
                   >
-                    {selectedRegion?.label} <span className="jp">{selectedRegion?.jp}</span>
+                    {selectedRegion?.label} <span className="jp opacity-80">{selectedRegion?.jp}</span>
                   </span>
                 </div>
                 <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">{selectedPref.desc}</p>
-              </Card>
+              </div>
             ) : (
-              <Card className="rounded-2xl border-dashed p-4">
-                <CultureImg
-                  src="/images/culture/japan-map.png"
-                  alt="Illustrated map of the Japanese archipelago with tiny landmarks"
-                  className="mb-3 h-36 w-full"
-                />
-                <h3 className="text-sm font-bold">
-                  Japan is divided into 47 prefectures <span className="jp text-muted-foreground">都道府県</span>
-                </h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-                  Click any prefecture below to center the Google map on its capital and read
-                  what it&apos;s famous for. Filter by region or search by name, capital or food.
-                </p>
-              </Card>
+              <div className="cozy-card rounded-2xl p-4">
+                <div className="grid gap-4 sm:grid-cols-3">
+                  <CozyImg
+                    src="/images/culture/japan-map.png"
+                    alt="Illustrated map of the Japanese archipelago with tiny landmarks"
+                    className="h-36 w-full sm:col-span-1"
+                  />
+                  <div className="sm:col-span-2">
+                    <h3 className="text-sm font-bold">
+                      Japan is divided into 47 prefectures <span className="jp text-muted-foreground">都道府県</span>
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                      Click any prefecture below to center the Google map on its capital and read
+                      what it&apos;s famous for. Filter by region or search by name, capital or food.
+                    </p>
+                  </div>
+                </div>
+              </div>
             )}
+          </div>
 
+          <div className="flex flex-col gap-3 lg:col-span-2">
             {/* Search */}
             <div className="relative">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
@@ -839,6 +990,12 @@ export function CultureView() {
                 );
               })}
             </div>
+
+            {/* Current count */}
+            <p className="text-xs text-muted-foreground">
+              Showing <b className="text-foreground">{filteredPrefs.length}</b> of 47 prefectures
+              {regionFilter !== "all" && " in this region"}
+            </p>
           </div>
         </div>
 
@@ -852,8 +1009,8 @@ export function CultureView() {
                 key={p.name}
                 onClick={() => setSelectedPref(p)}
                 className={cn(
-                  "rainbow-border relative z-0 rounded-2xl border bg-card p-3.5 text-left transition-all hover:-translate-y-0.5 hover:shadow-md",
-                  isSelected ? "border-primary ring-2 ring-primary/40" : "border-border/70"
+                  "cozy-card rounded-2xl p-3.5 text-left transition-transform duration-200 hover:-translate-y-0.5",
+                  isSelected && "ring-2 ring-primary"
                 )}
                 aria-pressed={isSelected}
               >
@@ -882,12 +1039,14 @@ export function CultureView() {
           </p>
         )}
 
-        <p className="text-xs leading-relaxed text-muted-foreground">
-          都道府県 todōfuken — the 47 prefectures are Japan&apos;s first level of government: 1
-          metropolis (東京 Tokyo), 1 circuit (道 Hokkaidō), 2 urban prefectures (府 Osaka and
-          Kyoto) and 43 rural prefectures (県). Each has its own flag, mascot, dialect and
-          stubborn local pride.
-        </p>
+        <div className="cozy-card rounded-2xl p-4">
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            <b className="text-foreground">都道府県 todōfuken</b> — the 47 prefectures are Japan&apos;s
+            first level of government: 1 metropolis (東京 Tokyo), 1 circuit (道 Hokkaidō), 2 urban
+            prefectures (府 Osaka and Kyoto) and 43 rural prefectures (県). Each has its own flag,
+            mascot, dialect and stubborn local pride.
+          </p>
+        </div>
       </section>
 
       {/* ============ HISTORY ============ */}
@@ -902,24 +1061,33 @@ export function CultureView() {
           jp="日本の歴史"
           sub="From Jōmon pottery to the Reiwa era"
         />
-        <ol className="relative space-y-4 border-l-2 border-dashed border-primary/30 pl-6">
-          {HISTORY.map((h) => (
-            <li key={h.era} className="relative">
-              <span
-                className="absolute -left-[1.72rem] top-1.5 h-3 w-3 rounded-full border-2 border-card"
-                style={{ background: "linear-gradient(135deg, var(--sakura), var(--coral))" }}
-                aria-hidden
-              />
-              <Card className="rounded-2xl p-4">
-                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <h3 className="font-bold">{h.era} <span className="jp text-xs text-muted-foreground">時代</span></h3>
-                  <span className="jp text-xs font-medium text-primary">{h.years}</span>
+        <div className="grid gap-5 lg:grid-cols-3">
+          <div className="space-y-2 lg:col-span-1">
+            <CozyImg src="/images/culture/history-castle.png" alt="White Japanese castle with cherry blossoms and samurai armor" className="h-52 w-full lg:h-full" />
+            <Caption>
+              Castles like this watched centuries of samurai, shoguns and emperors come and go —
+              each era left its own layer on the culture.
+            </Caption>
+          </div>
+          <ol className="relative space-y-4 border-l-2 border-dashed border-primary/40 pl-6 lg:col-span-2">
+            {HISTORY.map((h) => (
+              <li key={h.era} className="relative">
+                <span
+                  className="absolute -left-[1.72rem] top-1.5 h-3 w-3 rounded-full border-2 border-card"
+                  style={{ background: "linear-gradient(135deg, var(--sakura), var(--coral))" }}
+                  aria-hidden
+                />
+                <div className="cozy-card rounded-2xl p-4">
+                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <h3 className="font-bold">{h.era} <span className="jp text-xs text-muted-foreground">時代</span></h3>
+                    <span className="jp text-xs font-medium text-primary">{h.years}</span>
+                  </div>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{h.desc}</p>
                 </div>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{h.desc}</p>
-              </Card>
-            </li>
-          ))}
-        </ol>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
 
       {/* ============ FUN FACTS ============ */}
@@ -934,25 +1102,35 @@ export function CultureView() {
           jp="豆知識"
           sub="Little trivia to drop at your next nomikai"
         />
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {FACTS.map((fact, i) => (
-            <div
-              key={i}
-              className="flex items-start gap-2.5 rounded-2xl border border-border/70 bg-card p-3.5 text-sm leading-relaxed"
-            >
-              <span className="jp mt-0.5 shrink-0 text-xs font-bold text-primary">✦</span>
-              <span>{fact}</span>
-            </div>
-          ))}
+        <div className="grid gap-5 lg:grid-cols-3">
+          <div className="space-y-2">
+            <CozyImg src="/images/culture/facts-luckycat.png" alt="White maneki-neko lucky cat with raised paw among gold coins and plum blossoms" className="h-52 w-full lg:h-full" />
+            <Caption>
+              招き猫 maneki-neko — the beckoning cat. A raised right paw invites money, a raised
+              left paw invites customers. Now you know which one to pick.
+            </Caption>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:col-span-2">
+            {FACTS.map((fact, i) => (
+              <div
+                key={i}
+                className="cozy-card flex items-start gap-2.5 rounded-2xl p-3.5 text-sm leading-relaxed"
+              >
+                <span className="jp mt-0.5 shrink-0 text-xs font-bold text-primary">✦</span>
+                <span>{fact}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="rainbow-border relative z-0 rounded-3xl border-border/70 bg-gradient-to-br from-primary/10 via-card to-coral/10 p-6 text-center sm:p-8">
+      <section className="cozy-panel rounded-3xl p-6 text-center sm:p-8">
         <h2 className="rainbow-text text-xl font-extrabold sm:text-2xl">
           Curious about something? <span className="jp">質問があれば！</span>
         </h2>
-        <p className="mx-auto mt-2 max-w-xl text-sm text-muted-foreground">
+        <div className="rainbow-bar mx-auto mt-3 w-40" aria-hidden />
+        <p className="mx-auto mt-3 max-w-xl text-sm text-muted-foreground">
           Nikki AI lives in the bottom-right corner of every page. Ask about any topic on this
           page — or upload a photo of a sign, a menu or your kanji practice and get instant help.
         </p>

@@ -57,9 +57,24 @@
   --radius-2xl: calc(var(--radius) + 10px);
 }
 
-/* ============ Rainbow heading effects (Culture section) ============ */
+/* ============ Cozy Culture styles (solid, opaque, animation-free) ============
+   The culture section used to animate ~40 masked gradient borders and
+   transparent background-clip headings — heavy on the GPU and hard to
+   read. Everything below is now solid, opaque and static: no infinite
+   CSS animations, no transparency tricks. */
+
+/* Section headings: solid warm color (no transparent gradient text) */
 .rainbow-text {
-  background-image: linear-gradient(
+  color: var(--cozy-heading);
+}
+
+/* Static rainbow accent bar — an opaque gradient strip under headings.
+   Pure decoration, painted once, never animated. */
+.rainbow-bar {
+  height: 5px;
+  max-width: 280px;
+  border-radius: 999px;
+  background: linear-gradient(
     90deg,
     #ff5f6d,
     #ff9a5f,
@@ -68,53 +83,52 @@
     #4cc9b9,
     #5aa7e8,
     #b39ddb,
-    #ff8fab,
-    #ff5f6d
+    #ff8fab
   );
-  background-size: 300% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: rainbow-flow 8s linear infinite;
 }
 
-@keyframes rainbow-flow {
-  0% {
-    background-position: 0% center;
-  }
-  100% {
-    background-position: 300% center;
-  }
+/* Cozy framed panel — solid warm surface for section wrappers */
+.cozy-panel {
+  background: var(--cozy-panel-bg);
+  border: 1.5px solid var(--cozy-border);
 }
 
-/* Gentle rainbow border for framed culture cards */
-.rainbow-border {
-  position: relative;
-  background-clip: padding-box;
-}
-.rainbow-border::before {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  padding: 2px;
-  background: linear-gradient(120deg, #ff5f6d, #f6c453, #7ed98f, #5aa7e8, #b39ddb, #ff8fab, #ff5f6d);
-  background-size: 300% auto;
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  animation: rainbow-flow 10s linear infinite;
-  pointer-events: none;
-  z-index: -1;
+/* Cozy card — solid surface, warm border, soft shadow */
+.cozy-card {
+  background: var(--card);
+  border: 1.5px solid var(--cozy-border);
+  box-shadow: 0 2px 10px var(--cozy-shadow);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .rainbow-text,
-  .rainbow-border::before {
-    animation: none;
-  }
+/* Static rainbow frame that spotlights the Google Map (opaque, static) */
+.map-frame {
+  padding: 5px;
+  border-radius: calc(var(--radius-2xl) + 8px);
+  background: linear-gradient(
+    120deg,
+    #ff5f6d,
+    #ff9a5f,
+    #f6c453,
+    #7ed98f,
+    #4cc9b9,
+    #5aa7e8,
+    #b39ddb,
+    #ff8fab
+  );
+  box-shadow: 0 12px 36px var(--cozy-shadow-strong);
+}
+.map-frame > * {
+  border-radius: calc(var(--radius-2xl) + 3px);
+}
+
+/* Cozy decorative divider (sakura dots) between major parts */
+.cozy-divider {
+  height: 10px;
+  background-image: radial-gradient(circle, var(--cozy-divider-dot) 2.5px, transparent 3px);
+  background-size: 18px 10px;
+  background-repeat: repeat-x;
+  background-position: center;
+  opacity: 0.7;
 }
 
 /* ============ Brand accent palette (shared) ============ */
@@ -128,6 +142,22 @@
   --warm-yellow: #f6c453;
   --soft-purple: #b39ddb;
   --cream: #fff9f0;
+  /* Cozy culture tokens (light) */
+  --cozy-heading: #b34a52;
+  --cozy-panel-bg: linear-gradient(180deg, #fff1df, #fffaf1);
+  --cozy-border: #f1dcc6;
+  --cozy-shadow: rgba(214, 116, 108, 0.10);
+  --cozy-shadow-strong: rgba(255, 143, 171, 0.30);
+  --cozy-divider-dot: #e7bfa8;
+}
+.dark {
+  /* Cozy culture tokens (dark) — still solid and opaque */
+  --cozy-heading: #ffb3a7;
+  --cozy-panel-bg: linear-gradient(180deg, #32252b, #2a2027);
+  --cozy-border: #4d3840;
+  --cozy-shadow: rgba(0, 0, 0, 0.35);
+  --cozy-shadow-strong: rgba(255, 143, 171, 0.20);
+  --cozy-divider-dot: #5c434c;
 }
 
 /* ============ SAKURA theme (default) ============ */
