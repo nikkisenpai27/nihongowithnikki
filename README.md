@@ -25,6 +25,7 @@ with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wra
 <br />
 
 [![Live Site](https://img.shields.io/badge/Visit_✿-nikkisenpai27.github.io-ff8fab?style=for-the-badge&labelColor=fce4ec)](https://nikkisenpai27.github.io/nihongowithnikki/)
+[![Site Overview](https://img.shields.io/badge/✿_Site_Overview-PDF-c9a0dc?style=for-the-badge&labelColor=f3e8ff)](docs/nihongo-with-nikki-overview.pdf)
 [![License](https://img.shields.io/badge/License-MIT-c9a0dc?style=for-the-badge&labelColor=f3e8ff)](https://opensource.org/licenses/MIT)
 
 <br />
@@ -37,7 +38,7 @@ with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wra
 
 <br />
 
-[✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ FAQ](#-faq) · [✿ Connect](#-come-say-hi)
+[✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ FAQ](#-faq) · [✿ Connect](#-come-say-hi) · [✿ Site PDF](docs/nihongo-with-nikki-overview.pdf)
 
 </div>
 
@@ -407,6 +408,7 @@ _Every number is a step on your journey_ ✿
 | 🖼️ | **Wallpapers** | 100+ | presets |
 | 🎨 | **Themes** | 8 | incl. animated Rainbow |
 | 🔤 | **Fonts** | 8 | Japanese typefaces |
+| 💻 | **Codebase** | ~340,000 lines | ~31,900 lines of app code + ~307,000 lines of bundled study data — full breakdown in the [Site Overview PDF](docs/nihongo-with-nikki-overview.pdf) |
 
 <br />
 
