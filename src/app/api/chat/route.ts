@@ -25,6 +25,11 @@ const MAX_HISTORY = 20;
 const MAX_IMAGES = 4;
 const MAX_IMAGE_CHARS = 5 * 1024 * 1024; // ~5MB per base64 image
 
+// The gateway picks a default vision model when `model` is omitted.
+// JSON.stringify drops `undefined` values, so the wire payload is unchanged;
+// the cast only satisfies the SDK's stricter TypeScript signature.
+const VISION_MODEL = undefined as unknown as string;
+
 // Lightweight in-memory rate limiter: 30 requests / minute / IP.
 const RATE_LIMIT = 30;
 const WINDOW_MS = 60_000;
@@ -108,6 +113,7 @@ export async function POST(req: NextRequest) {
     try {
       const completion = hasImages
         ? await zai.chat.completions.createVision({
+            model: VISION_MODEL,
             messages: sdkMessages as never,
             thinking: { type: "disabled" },
           })
@@ -120,6 +126,7 @@ export async function POST(req: NextRequest) {
       // One automatic retry — the AI endpoint occasionally hiccups.
       const completion = hasImages
         ? await zai.chat.completions.createVision({
+            model: VISION_MODEL,
             messages: sdkMessages as never,
             thinking: { type: "disabled" },
           })

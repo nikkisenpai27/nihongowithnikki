@@ -13,7 +13,7 @@ export interface QuizResult {
   date: string; // ISO
 }
 
-interface ProgressState {
+export interface ProgressState {
   // mastery maps keyed by item id
   kanji: Record<string, MasteryState>;
   vocab: Record<string, MasteryState>;

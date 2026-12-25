@@ -37,7 +37,7 @@ with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wra
 
 <br />
 
-[✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ Connect](#-come-say-hi)
+[✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ FAQ](#-faq) · [✿ Connect](#-come-say-hi)
 
 </div>
 
@@ -606,6 +606,58 @@ _Little wisdom for your study journey_ ✿
 > 🌸 **Read stories.** They're written for you. Real Japanese, gentle pace, full furigana.
 >
 > 🌸 **Be patient.** 日本語は美しい言葉です。 Japanese is a beautiful language. It's worth the time.
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Roadmap
+
+<div align="center">
+
+_Where Nikki is headed next_ ✿
+
+</div>
+
+<br />
+
+| | Planned |
+|:---:|---|
+| 🔁 | **Spaced-repetition review queue** — kanji and vocab you're learning resurface right before you'd forget them |
+| ✍️ | **Expanded writing practice** — guided stroke drills for every level, with self-check flow |
+| 🌐 | **Optional progress sync** — keep your XP and mastery across devices, still private by default |
+| 📚 | **More stories & passages** — the library keeps growing, level by level |
+| 🗾 | **Deeper prefecture guides** — audio phrases and local recipes per prefecture |
+
+> ✿ _Built in the open — every feature ships as real commits on `main`._
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ FAQ
+
+<div align="center">
+
+_Quick answers before you ask_ ✿
+
+</div>
+
+<br />
+
+| |
+|---|
+| 💰 **Is it really free?** Yes. No paywalls, no ads, no premium tier. Every feature — all 155 mock exams, the 10,000-word bank, Nikki AI — is free. |
+| 👤 **Do I need an account?** No. "Continue as Guest" gets you straight in. Progress is saved locally in your browser either way. |
+| 🔒 **Where is my progress stored?** On your device (localStorage). Nothing is uploaded anywhere. Settings lets you export it as JSON or a shareable progress card image. |
+| 🤖 **Does Nikki AI need an API key?** No — on the static site she runs a private, keyless offline brain (WebGPU) right in your browser. Add a free key if you want photo understanding. |
+| 📡 **Does it work offline?** The site is installable as a PWA, and Nikki AI's keyless offline brain runs entirely in your browser. Pages themselves need an internet connection — true offline browsing is on the roadmap. |
+| 🎯 **How close are the mock exams to the real JLPT?** They follow the official blueprint — real question counts, section timings, 180 marks, sectional minimums and pass marks per level. Practice, not official papers. |
+| 📱 **Does it work on mobile?** Yes — fully responsive, installable as a PWA, and touch-friendly down to small screens. |
 
 <br />
 

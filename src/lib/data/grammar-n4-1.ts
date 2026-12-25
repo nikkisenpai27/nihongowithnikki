@@ -895,7 +895,7 @@ export const grammarN4_1: GrammarData[] = [
 // corresponding to book Lessons 26-38).
 // ───────────────────────────────────────────────────────────
 
-export const minnaN4LessonTitles: { lesson: number; title: string; topic: string }[] = [
+export const minnaN4LessonTitles: { title: string; topic: string }[] = [
   { title: "〜たり〜たりします / 〜て・〜ないで", topic: "Listing actions; means/method; without doing" },
   { title: "〜てから / 〜たあとで / 〜前に", topic: "Temporal sequence: after doing, before doing" },
   { title: "〜てあげる / 〜てくれる / 〜てもらう", topic: "Giving and receiving of actions/favors" },

@@ -977,7 +977,7 @@ export const grammarN4_2: GrammarData[] = [
   }
 ];
 
-export const minnaN4LessonTitles2: { lesson: number; title: string; topic: string }[] = [
+export const minnaN4LessonTitles2: { title: string; topic: string }[] = [
   { title: "第14課", topic: "決定: ことにする・ことになる" },
   { title: "第15課", topic: "理由列举: 〜し・〜し、〜し" },
   { title: "第16課", topic: "同時・期間: ながら・間に・間" },
