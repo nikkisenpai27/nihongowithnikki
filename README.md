@@ -19,7 +19,8 @@
 
 **A cozy, gamified home for your JLPT N5 → N1 journey.**
 2,426-kanji heatmap ・ 10,000 vocabulary ・ 720 grammar points ・ 500 reading passages
-500 listening clips ・ 400 stories ・ quizzes ・ 155 JLPT mock exams ・ all wrapped in warmth.
+500 listening clips ・ 400 stories ・ quizzes ・ 155 JLPT mock exams ・ 20 culture deep-dives
+with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wrapped in warmth.
 
 <br />
 
@@ -52,7 +53,7 @@
 
 Nikki is your virtual study buddy — she greets you by time of day _(おはよう！ こんにちは！ こんばんは！)_, shares a daily tip, tracks your progress, and celebrates every little win with you. No pressure, no streaks-guilt, no paywalls. Just a warm, beautiful space to learn at your own pace.
 
-The interface is built for **comfort first**: glassmorphism cards floating over anime-inspired wallpapers, 8 color themes (including an animated rainbow!), 8 Japanese font choices, and furigana you can toggle on and off. It feels like a cozy room where you actually _want_ to spend time.
+The interface is built for **comfort first**: glassmorphism cards floating over anime-inspired wallpapers, 8 color themes (including an animated rainbow!), 8 Japanese font choices, and furigana you can toggle on and off. Even the login is a moment of calm — a **3D galaxy of floating kana** drifting behind Nikki's welcome. It feels like a cozy room where you actually _want_ to spend time.
 
 <br />
 
@@ -143,6 +144,16 @@ Multiple quiz modes: Kanji→Meaning, Kanji→Reading, Vocabulary, Grammar, and 
 > _模擬試験で本番練習。 Real exam practice, before the real exam._
 
 Thirty full-length sample papers plus one 40-question quick test for **every level — 155 papers in total**. Each paper follows the **official JLPT blueprint**: real question counts (67 for N5 up to 105 for N2), real section timings (90–165 minutes), 180 marks, sectional minimums, and the official pass marks (N5 80 · N4 90 · N3 90 · N2 95 · N1 100). Vocabulary, kanji, grammar, reading and listening are all tested; listening plays through natural text-to-speech audio; and every paper is strictly **level-pure** — N5 papers only use N5 kanji, all the way up to N1. When time is up, you get an instant **report card** with a pass/fail verdict, section-by-section scores, and a full answer review.
+
+### 🗾 Japanese Culture — Explore All of Japan
+> _日本へようこそ！ Welcome to Japan._
+
+A twenty-chapter long read on everything that makes Japan _Japan_: traditions and their crafts, festivals through the year, food as philosophy, martial arts, religion and mythology, seasons, language, architecture, music, literature, fashion, pop culture, daily etiquette, technology, history, and the eight regions — all illustrated with **25 original AI-generated artworks**. The journey ends at an **interactive prefecture explorer**: all **47 prefectures** with capital, population, signature food, must-see landmark and the festival to plan your trip around, wired to a real Google Map that flies to whichever prefecture you tap.
+
+### 🤖 Nikki AI — Your Sensei in the Corner
+> _何でも聞いてね！ Ask me anything._
+
+Nikki's own AI chat lives in the bottom-right of every page. Ask about grammar, culture or travel — in any language — or upload a photo of a menu, a sign, or your kanji practice and she'll take a look. She runs with a full-accuracy online brain when you set a free key, and falls back to a private, keyless **offline brain (WebGPU)** right in your browser on the static site. No account, no paywall — just ask.
 
 ### 📁 Drive — Free Goodies from Nikki's Desk
 > _どうぞご自由に。 Please, take what you need._
@@ -244,6 +255,29 @@ _Screenshots from the live site_ ✿
   </tr>
   <tr>
     <td colspan="2"><img src="./.github/screenshots/jlpt-test.png" alt="JLPT Practice Tests — level hub with the official exam structure table, pass marks and per-level cards" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>🗾 Japanese Culture</b><br />
+      <sub>20 deep-dives, 25 AI artworks, rainbow pipelines</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>🤖 Nikki AI</b><br />
+      <sub>Ask anything, or show her a photo of a menu or sign</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/culture.png" alt="Japanese Culture — hero banner, topic counters and section chips" /></td>
+    <td><img src="./.github/screenshots/nikki-ai.png" alt="Nikki AI chat — greeting, suggested prompts, image upload and input box" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>🗺️ 47 Prefecture Guides</b><br />
+      <sub>Every prefecture on a live Google Map — food, festivals, landmarks</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="./.github/screenshots/culture-prefectures.png" alt="47 prefecture explorer — interactive Google Map of Japan, region filters and prefecture mini-guide cards" /></td>
   </tr>
 </table>
 
@@ -366,6 +400,10 @@ _Every number is a step on your journey_ ✿
 | 聴 | **Listening** | 500 | all JLPT levels |
 | 📖 | **Stories** | 400 | N5: 51 · N4: 49 · N3: 100 · N2: 100 · N1: 100 |
 | あ | **Kana** | 206 | full Hiragana + Katakana (dakuten, handakuten, yōon) |
+| 🗾 | **Culture Topics** | 20 | deep-dives from traditions & mythology to pop culture & daily life |
+| 🗾 | **Prefecture Guides** | 47 | capital, population, food, festival & landmark — on a live Google Map |
+| 🎨 | **Culture Artworks** | 25 | original AI-generated illustrations |
+| 🤖 | **Nikki AI** | 1 | your AI sensei on every page — any language, photos welcome |
 | 🖼️ | **Wallpapers** | 100+ | presets |
 | 🎨 | **Themes** | 8 | incl. animated Rainbow |
 | 🔤 | **Fonts** | 8 | Japanese typefaces |
@@ -502,11 +540,13 @@ nihongowithnikki/
 │   ├── app/                  # Next.js App Router
 │   │   ├── layout.tsx        # Root layout + fonts
 │   │   ├── page.tsx          # Main page (auth + router)
-│   │   └── globals.css       # Themes, wallpapers, animations
+│   │   ├── globals.css       # Themes, wallpapers, animations
+│   │   └── api/chat/         # Nikki AI backend (vision-capable chat endpoint)
 │   ├── components/
-│   │   ├── nikki/            # Core: app-shell, avatar, theme, search
+│   │   ├── auth/             # kana-galaxy.tsx — 3D floating-kana login backdrop
+│   │   ├── nikki/            # Core: app-shell, avatar, theme, search, AI chatbot
 │   │   ├── ui/               # shadcn/ui component library
-│   │   └── views/            # Feature views (dashboard, kanji, JLPT test, ...)
+│   │   └── views/            # Feature views (dashboard, kanji, culture, JLPT test, ...)
 │   ├── data/
 │   │   └── jlpt/             # ✿ Test banks per level (vocab, kanji, grammar, reading, listening)
 │   └── lib/
@@ -516,13 +556,17 @@ nihongowithnikki/
 │       │   ├── grammar-*.ts  # 720 grammar points
 │       │   ├── reading-*.ts  # 500 reading passages
 │       │   ├── listening-*.ts# 500 listening exercises
-│       │   └── stories-*.ts  # 400 original graded stories
+│       │   ├── stories-*.ts  # 400 original graded stories
+│       │   ├── culture-data.ts    # 20 culture topics: long reads, festivals, facts
+│       │   └── prefectures-data.ts # all 47 prefectures — food, festivals, landmarks
 │       ├── jlpt/             # ✿ Exam engine: official config, paper composer, grader
 │       ├── kanji-web/        # 2,426-kanji heatmap dataset loader
+│       ├── offline-brain.ts  # ✿ Keyless WebGPU fallback for Nikki AI
 │       ├── stores/           # Zustand state (settings, nav, progress)
 │       └── types.ts          # TypeScript definitions
 ├── public/
 │   ├── data/                 # kanji-web.json — the heatmap dataset
+│   ├── images/culture/       # ✿ 25 AI-generated culture illustrations
 │   ├── wallpapers/           # ✿ 100+ cozy backgrounds
 │   ├── nikki-logo.png        # Nikki's mascot
 │   └── japan-city-bg.jpeg    # Auth page background
