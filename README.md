@@ -532,6 +532,92 @@ The repo includes a ready-to-use GitHub Actions workflow at `.github/workflows/d
 
 <br />
 
+## ✿ Site Diagram
+
+<div align="center">
+
+_How every page, view, engine, and store connects inside Nihongo with Nikki_ ✿
+
+</div>
+
+<br />
+
+```mermaid
+flowchart TD
+    Entry["page.tsx (App Entry)"] -->|"no nikki-user"| Auth["AuthPage + KanaGalaxy (3D Backdrop)"]
+    Entry -->|"signed in (localStorage)"| Shell["AppShell (Sidebar + Mobile Drawer)"]
+    Auth -->|"sign in"| Shell
+
+    subgraph ShellExtras["Global Shell & Ambient Layer"]
+        Search["GlobalSearch (Lazy-loaded ~13MB Data)"]
+        AI["Nikki AI Chatbot"]
+        FX["ThemeProvider + Wallpapers + ParticleEffects"]
+    end
+
+    Shell --> Search
+    Shell --> AI
+    Shell --> FX
+    AI -->|"online"| ChatAPI["/api/chat (Gemini Vision)"]
+    AI -->|"offline fallback"| WebGPU["offline-brain.ts (WebGPU)"]
+
+    subgraph CoreViews["Core Study Views"]
+        Dash["Dashboard"]
+        Kana["Kana"]
+        Kanji["Kanji (Heatmap + Stroke Order + Writing)"]
+        Vocab["Vocabulary (Flashcards)"]
+        Grammar["Grammar (Detail View)"]
+    end
+
+    subgraph PracticeViews["Immersion, Testing & Culture"]
+        Reading["Reading"]
+        Listening["Listening"]
+        Stories["Stories (Reader)"]
+        Quiz["Quiz"]
+        JLPT["JLPT Test (Runner + Report Card)"]
+        Culture["Japanese Culture (20 Topics + 47 Prefectures)"]
+        Drive["Drive Vault"]
+    end
+
+    subgraph ProfileViews["Personalization"]
+        Account["Account"]
+        Settings["Settings (Themes, Fonts, Goals, Export)"]
+    end
+
+    Shell --> CoreViews
+    Shell --> PracticeViews
+    Shell --> ProfileViews
+
+    subgraph StateData["Client State, Engines & Data"]
+        Stores["Zustand Persist (nav, progress, settings, jlpt-history)"]
+        Data["Bundled Data (src/lib/data + src/data/jlpt + kanji-web.json)"]
+        Exam["JLPT Engine (config, paper composer, grader)"]
+        Audio["Web Speech API (ja-JP) & KanjiVG SVG"]
+    end
+
+    CoreViews --> Stores
+    CoreViews --> Data
+    CoreViews --> Audio
+    PracticeViews --> Stores
+    PracticeViews --> Data
+    JLPT --> Exam
+    ProfileViews --> Stores
+    Search --> Data
+
+    subgraph Deploy["Build & Deploy"]
+        Build["next build (Static Export -> out/)"]
+        GHA["GitHub Actions (deploy.yml)"]
+        Pages["GitHub Pages"]
+    end
+
+    Build --> GHA --> Pages
+```
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
 ## ✿ Project Structure
 
 ```
