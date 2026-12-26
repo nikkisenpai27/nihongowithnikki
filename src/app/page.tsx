@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import dynamic from "next/dynamic";
 import { AppShell } from "@/components/nikki/app-shell";
 import { AuthPage } from "@/components/views/auth-page";
+import { ParticleEffects } from "@/components/nikki/particle-effects";
 import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import {
@@ -63,11 +64,16 @@ export default function Home() {
   }
 
   return (
-    <UserContext.Provider value={user}>
-      <AppShell>
-        <RouterView />
-      </AppShell>
-    </UserContext.Provider>
+    <>
+      {/* Ambient particle layer (snow / maple / sakura / bubbles) — sits
+          behind the app UI, controlled by the ✦ button in the header. */}
+      <ParticleEffects />
+      <UserContext.Provider value={user}>
+        <AppShell>
+          <RouterView />
+        </AppShell>
+      </UserContext.Provider>
+    </>
   );
 }
 

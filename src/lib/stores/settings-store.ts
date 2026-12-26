@@ -231,6 +231,9 @@ export const BACKGROUND_PRESETS: {
   { id: "upload-46-yuki-jjk", label: "Yuki JJK", jp: "雪", url: assetUrl("/wallpapers/uploaded-46-yuki-jjk.jpg") },
 ];
 
+/** Ambient particle effect modes — rendered behind the app content. */
+export type EffectMode = "none" | "snow" | "maple" | "sakura" | "bubbles";
+
 interface SettingsState {
   colorTheme: ColorTheme;
   mode: Mode;
@@ -240,6 +243,8 @@ interface SettingsState {
   studyMode: boolean;
   soundEnabled: boolean;
   onboarded: boolean;
+  // Ambient particle effect (falling snow / maple / sakura / bubbles)
+  effectMode: EffectMode;
   // Background wallpaper
   backgroundMode: BackgroundMode;
   backgroundPreset: BackgroundPreset;
@@ -305,6 +310,7 @@ export const useSettings = create<SettingsState>()(
       studyMode: false,
       soundEnabled: true,
       onboarded: false,
+      effectMode: "none",
       backgroundMode: "none",
       backgroundPreset: "japan-city",
       customBackground: null,
@@ -336,6 +342,7 @@ export const useSettings = create<SettingsState>()(
         studyMode: s.studyMode,
         soundEnabled: s.soundEnabled,
         onboarded: s.onboarded,
+        effectMode: s.effectMode,
         backgroundMode: s.backgroundMode,
         backgroundPreset: s.backgroundPreset,
         customBackground: s.customBackground,

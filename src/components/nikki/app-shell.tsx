@@ -27,6 +27,7 @@ import { cn } from "@/lib/utils";
 import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import { ThemeSwitcher } from "./theme-switcher";
+import { EffectsSwitcher } from "./effects-switcher";
 import { NikkiAvatar } from "./nikki-avatar";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
@@ -200,6 +201,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         </button>
         <ThemeSwitcher />
+        <EffectsSwitcher />
       </header>
 
       {/* Desktop header */}
@@ -217,6 +219,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </Button>
           )}
           <ThemeSwitcher />
+          <EffectsSwitcher />
         </div>
       </header>
 

@@ -778,6 +778,15 @@ ruby rt:empty {
   animation: pulse-glow 4s ease-in-out infinite;
 }
 
+/* Effects-switcher badge — single ping when an effect is enabled */
+@keyframes ping-once {
+  0% { transform: scale(1.6); opacity: 0.4; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-ping-once {
+  animation: ping-once 0.45s cubic-bezier(0.2, 0.8, 0.4, 1) 1;
+}
+
 @keyframes draw-stroke {
   to { stroke-dashoffset: 0; }
 }
