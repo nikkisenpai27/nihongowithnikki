@@ -24,7 +24,7 @@ with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wra
 
 <br />
 
-[![Live Site](https://img.shields.io/badge/Visit_✿-nikkisenpai27.github.io-ff8fab?style=for-the-badge&labelColor=fce4ec)](https://nikkisenpai27.github.io/nihongowithnikki/)
+[![Live Site](https://img.shields.io/badge/Visit_✿-www.jlptnikki.com-ff8fab?style=for-the-badge&labelColor=fce4ec)](https://www.jlptnikki.com/)
 [![Site Overview](https://img.shields.io/badge/✿_Site_Overview-PDF-c9a0dc?style=for-the-badge&labelColor=f3e8ff)](docs/nihongo-with-nikki-overview.pdf)
 [![License](https://img.shields.io/badge/License-MIT-c9a0dc?style=for-the-badge&labelColor=f3e8ff)](https://opensource.org/licenses/MIT)
 
@@ -763,7 +763,7 @@ _You're always welcome_ ✿
 
 | | | |
 |:---:|---|---|
-| 🌐 | **Live Site** | [nikkisenpai27.github.io/nihongowithnikki](https://nikkisenpai27.github.io/nihongowithnikki/) |
+| 🌐 | **Live Site** | [www.jlptnikki.com](https://www.jlptnikki.com/) |
 | 💬 | **Discord** | [Join the cozy server](https://discord.gg/S8ghkzPErv) |
 | 📸 | **Instagram** | [@nikkisenpai27](https://www.instagram.com/nikkisenpai27/) |
 | 🐙 | **GitHub** | [@nikkisenpai27](https://github.com/nikkisenpai27) |
