@@ -1,270 +1,562 @@
 <div align="center">
 
-<img width="120" src="./.github/screenshots/nikki-logo.png" alt="Nikki" />
+<br />
 
-# 🌸 Nihongo with Nikki
-
-### 日本語を一緒に学ぼう ・ Let's learn Japanese together
-
-**A cozy, gamified Japanese learning platform for JLPT N5 → N1.**
-Study 2,142 kanji, 10,000 vocabulary, 720 grammar points, 250 reading passages,
-500 listening clips, original stories, and quizzes — all with Nikki, your personal tutor.
+<img width="140" src="./.github/screenshots/nikki-logo.png" alt="Nikki's mascot logo" />
 
 <br />
 
-[![Live Site](https://img.shields.io/badge/Live_Site-nikkisenpai27.github.io-ff8fab?style=for-the-badge)](https://nikkisenpai27.github.io/nihongowithnikki/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](https://opensource.org/licenses/MIT)
+# ✿ Nihongo with Nikki ✿
+
+### ◦・日本語を一緒に学ぼう・◦
+
+<br />
+
+> _Learning Japanese shouldn't feel like homework._
+> _It should feel like sitting down with a friend who believes in you._
+
+<br />
+
+**A cozy, gamified home for your JLPT N5 → N1 journey.**
+2,142 kanji ・ 10,000 vocabulary ・ 720 grammar points ・ 250 reading passages
+500 listening clips ・ original stories ・ quizzes ・ all wrapped in warmth.
+
+<br />
+
+[![Live Site](https://img.shields.io/badge/Visit_✿-nikkisenpai27.github.io-ff8fab?style=for-the-badge&labelColor=fce4ec)](https://nikkisenpai27.github.io/nihongowithnikki/)
+[![License](https://img.shields.io/badge/License-MIT-c9a0dc?style=for-the-badge&labelColor=f3e8ff)](https://opensource.org/licenses/MIT)
+
+<br />
 
 [![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](#)
 [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](#)
-[![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed_on-GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)](#)
+[![Tailwind](https://img.shields.io/badge/Tailwind_4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](#)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)](#)
 
 <br />
 
-[Features](#-features) ・ [Screenshots](#-screenshots) ・ [Tech Stack](#-tech-stack) ・ [Getting Started](#-getting-started) ・ [Connect](#-connect-with-nikki)
+[✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ Connect](#-come-say-hi)
 
 </div>
 
 <br />
-<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow-line.png" width="100%" alt="rainbow divider" /></div>
-<br />
 
-## 🍵 About
-
-**Nihongo with Nikki** is a warm, immersive web app that makes learning Japanese feel like spending time with a friend. Nikki — your virtual study companion — greets you by time of day, shares daily tips, and guides you through every JLPT level from N5 to N1.
-
-The interface blends a **cozy anime-inspired aesthetic** with **glassmorphism design**, **100+ wallpapers**, **8 color themes**, and **8 Japanese font choices**. Every page is designed for focus, comfort, and that little spark of joy that keeps you coming back.
-
-> _「毎日少しずつ、一緒に頑張ろう！」_
-> _"Little by little, every day — let's do our best together!"_
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
 
 <br />
 
-## ✨ Features
+## ◦・♡・◦ About ◦・♡・◦
 
-### 📊 Dashboard — Your Daily Home
-A personalized greeting that changes by time of day, your overall progress ring, daily streaks, XP, study goals, and quick-access tiles to jump back into any section. Nikki's tip of the day keeps you motivated.
+**Nihongo with Nikki** is a love letter to everyone who's ever stared at a kanji chart and thought _"this is impossible."_ It's not. You just need the right companion.
 
-### あ Kana — Hiragana & Katakana
-Interactive clickable charts for both syllabaries. Tap any character to hear it spoken. Includes the basic gojūon, dakuten, handakuten, and yōon combinations.
+Nikki is your virtual study buddy — she greets you by time of day _(おはよう！ こんにちは！ こんばんは！)_, shares a daily tip, tracks your progress, and celebrates every little win with you. No pressure, no streaks-guilt, no paywalls. Just a warm, beautiful space to learn at your own pace.
 
-### 漢 Kanji — Interactive Heatmap
-All **2,142 JLPT kanji** (N5–N1) displayed in a color-coded mastery heatmap. Filter by level, sort by frequency, tap any cell for full details: readings, meanings, stroke count, radicals, example compounds, and vocabulary. Download flashcards for any kanji.
+The interface is built for **comfort first**: glassmorphism cards floating over anime-inspired wallpapers, 8 color themes (including an animated rainbow!), 8 Japanese font choices, and furigana you can toggle on and off. It feels like a cozy room where you actually _want_ to spend time.
 
-### 単 Vocabulary — 10,000 Words by Lesson
-**10,000 vocabulary entries** organized by Minna no Nihongo lessons (50 lessons across N5–N4, plus N3–N1 thematic sets). Each entry shows the kanji with furigana, reading, meaning, an example sentence, and audio pronunciation. Download flashcards per word.
+<br />
 
-### 文 Grammar — 720 Points Across 50 Lessons
-**720 grammar points** spanning all JLPT levels, mapped to Minna no Nihongo lessons 1–50. Each point includes formation rules, detailed explanations, 3+ example sentences, usage notes, and related grammar. Filter by level, lesson, or category. Download flashcards.
+<div align="center">
 
-### 読 Reading — 250 Graded Passages
-**250 reading passages** (50 per JLPT level) with built-in furigana, side-by-side English translation, comprehension questions, and key vocabulary. Filter by level, search by keyword.
+> ✿ ◦ ✿ ◦ ✿ ◦ ✿ ◦ ✿ ◦ ✿ ◦ ✿ ◦ ✿
+
+</div>
+
+<br />
+
+<div align="center">
+
+### ✿ Perfect for...
+
+| | |
+|:---:|---|
+| 🌱 | **Beginners** starting from zero — learn hiragana, katakana, and your first 100 kanji |
+| 📚 | **Textbook learners** following Minna no Nihongo (all 50 lessons mapped) |
+| 🎯 | **JLPT test-takers** prepping for N5, N4, N3, N2, or N1 |
+| 🍵 | **Casual learners** who want a beautiful, cozy place to study daily |
+| ✍️ | **Japanese enthusiasts** who love fonts, aesthetics, and deep kanji dives |
+
+</div>
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ What's Inside
+
+<div align="center">
+
+_Let me walk you through your new study home_ ✿
+
+</div>
+
+<br />
+
+### 🏠 Dashboard — Your Daily Home
+> _おかえりなさい！ Welcome back._
+
+Nikki greets you by time of day with a warm message and a tip. See your overall progress ring, day streak, XP, daily goal progress, and quick-access tiles to jump back into any section. Everything you need, one glance away.
+
+### あ Kana — Where It All Begins
+> _あいうえお ・ かきくけこ_
+
+Interactive Hiragana and Katakana charts. Tap any character and hear it spoken aloud. Covers the basic gojūon, dakuten (が), handakuten (ぱ), and yōon (きゃ). The very first step of your journey, made gentle.
+
+### 漢 Kanji — 2,142 Characters, Beautifully Organized
+> _一日五字、一年で千八百二十五字。 Five a day, and look how far you'll go._
+
+Every JLPT kanji (N5–N1) in a color-coded mastery heatmap. Filter by level, tap any cell for full details: readings (on'yomi + kun'yomi), meanings, stroke count, radicals, example compounds, and linked vocabulary. Download flashcards for any kanji to study offline.
+
+### 単 Vocabulary — 10,000 Words, Gently Sorted
+> _言葉は心の窓。 Words are windows to the heart._
+
+Ten thousand vocabulary entries organized by Minna no Nihongo lessons (1–50) and JLPT level. Each word shows kanji with furigana, reading, meaning, an example sentence, and audio pronunciation. Search, filter, download flashcards — your word bank grows naturally.
+
+### 文 Grammar — 720 Points, Explained with Care
+> _文法は骨組み。 Grammar is the skeleton of thought._
+
+Seven hundred and twenty grammar points across all JLPT levels, mapped to 50 lessons. Each point comes with formation rules, a gentle explanation, three example sentences, usage notes, and links to related grammar. Filter by level, lesson, or category.
+
+### 読 Reading — 250 Passages to Get Lost In
+> _読むことは、旅すること。 To read is to travel._
+
+Two hundred and fifty graded reading passages — 50 per JLPT level. Each comes with furigana, side-by-side English translation, comprehension questions, and key vocabulary highlighted. From simple diary entries to advanced essays.
 
 ### 聴 Listening — 500 Audio Exercises
-**500 listening exercises** with AI-generated Japanese audio. Listen to dialogues, answer comprehension questions, and read transcripts. Covers all JLPT levels with natural-speed speech.
+> _耳から入る日本語。 Japanese through your ears._
 
-### 📖 Stories — Original Graded Readers
-Original Japanese short stories written by Nikki, graded for N5–N4 learners. Each story includes furigana, side-by-side translation, embedded vocabulary lists, and a cozy story reader view.
+Five hundred listening exercises with AI-generated natural-speed Japanese audio. Listen to dialogues, answer comprehension questions, and read along with full transcripts. Covers all five JLPT levels.
 
-### 🎯 Quiz — Test Yourself
-Multiple quiz modes: Kanji→Meaning, Kanji→Reading, Vocabulary, Grammar, and Mixed Daily. Choose your JLPT level and question count. Track your history and average scores.
+### 📖 Stories — Written by Nikki, for You
+> _物語の森へようこそ。 Welcome to the forest of stories._
 
-### 📁 Drive — Free Study Resources
-A curated Google Drive section with **free downloadable materials**: handwritten grammar notes, PDF worksheets, vocabulary lists, and 100+ JLPT mock tests organized by level.
+Original Japanese short stories written by Nikki herself, graded for N5–N4 readers. Each story includes furigana, side-by-side translation, embedded vocabulary lists, and a cozy dedicated reader view. Curl up and read.
+
+### 🎯 Quiz — Test What You Know
+> _挑戦する勇気。 The courage to try._
+
+Multiple quiz modes: Kanji→Meaning, Kanji→Reading, Vocabulary, Grammar, and Mixed Daily. Pick your level (N5–N1) and question count. Your history and average score are tracked automatically.
+
+### 📁 Drive — Free Goodies from Nikki's Desk
+> _どうぞご自由に。 Please, take what you need._
+
+A curated collection of free downloadable materials: handwritten grammar notes, PDF worksheets, vocabulary lists, and 100+ JLPT mock tests — all organized by level. No signup, no paywall, just shared with love.
 
 <br />
 
-## 📸 Screenshots
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Take a Peek
+
+<div align="center">
+
+_Screenshots from the live site_ ✿
+
+</div>
+
+<br />
 
 <table>
   <tr>
-    <td width="50%" align="center"><b>🏠 Dashboard</b><br /><i>Your cozy daily home</i></td>
-    <td width="50%" align="center"><b>あ Kana Practice</b><br /><i>Click-to-hear charts</i></td>
+    <td width="50%" align="center">
+      <b>🏠 Dashboard</b><br />
+      <sub>Your cozy daily home with Nikki's greeting</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>あ Kana Charts</b><br />
+      <sub>Tap to hear — Hiragana & Katakana</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="./.github/screenshots/dashboard.png" alt="Dashboard" /></td>
-    <td><img src="./.github/screenshots/kana.png" alt="Kana" /></td>
+    <td><img src="./.github/screenshots/dashboard.png" alt="Dashboard — Nikki's daily greeting, progress ring, stats, and quick-access tiles" /></td>
+    <td><img src="./.github/screenshots/kana.png" alt="Kana — interactive Hiragana chart with clickable audio tiles" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><b>漢 Kanji Heatmap</b><br /><i>2,142 kanji at a glance</i></td>
-    <td width="50%" align="center"><b>単 Vocabulary</b><br /><i>10,000 words by lesson</i></td>
+    <td width="50%" align="center">
+      <b>漢 Kanji Heatmap</b><br />
+      <sub>2,142 characters at a glance, color-coded by mastery</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>単 Vocabulary</b><br />
+      <sub>10,000 words by lesson, with furigana & examples</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="./.github/screenshots/kanji.png" alt="Kanji" /></td>
-    <td><img src="./.github/screenshots/vocabulary.png" alt="Vocabulary" /></td>
+    <td><img src="./.github/screenshots/kanji.png" alt="Kanji — interactive heatmap grid of all JLPT kanji" /></td>
+    <td><img src="./.github/screenshots/vocabulary.png" alt="Vocabulary — searchable list with furigana, audio, and flashcards" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><b>文 Grammar</b><br /><i>720 points, 50 lessons</i></td>
-    <td width="50%" align="center"><b>読 Reading</b><br /><i>250 graded passages</i></td>
+    <td width="50%" align="center">
+      <b>文 Grammar</b><br />
+      <sub>720 points across 50 lessons, deeply explained</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>読 Reading</b><br />
+      <sub>250 graded passages with comprehension questions</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="./.github/screenshots/grammar.png" alt="Grammar" /></td>
-    <td><img src="./.github/screenshots/reading.png" alt="Reading" /></td>
+    <td><img src="./.github/screenshots/grammar.png" alt="Grammar — searchable grammar points with explanations and examples" /></td>
+    <td><img src="./.github/screenshots/reading.png" alt="Reading — graded passages with furigana and questions" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><b>聴 Listening</b><br /><i>500 audio exercises</i></td>
-    <td width="50%" align="center"><b>📖 Stories</b><br /><i>Nikki's original graded readers</i></td>
+    <td width="50%" align="center">
+      <b>聴 Listening</b><br />
+      <sub>500 audio exercises with transcripts</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>📖 Stories</b><br />
+      <sub>Original graded readers by Nikki</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="./.github/screenshots/listening.png" alt="Listening" /></td>
-    <td><img src="./.github/screenshots/stories.png" alt="Stories" /></td>
+    <td><img src="./.github/screenshots/listening.png" alt="Listening — audio exercises with comprehension questions" /></td>
+    <td><img src="./.github/screenshots/stories.png" alt="Stories — original Japanese short stories with side-by-side translation" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><b>🎯 Quiz</b><br /><i>Test yourself, track progress</i></td>
-    <td width="50%" align="center"><b>📁 Drive Resources</b><br /><i>Free PDFs & mock tests</i></td>
+    <td width="50%" align="center">
+      <b>🎯 Quiz</b><br />
+      <sub>Multiple modes — test yourself, track your growth</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>📁 Drive</b><br />
+      <sub>Free PDFs, notes & 100+ mock tests</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="./.github/screenshots/quiz.png" alt="Quiz" /></td>
-    <td><img src="./.github/screenshots/drive.png" alt="Drive" /></td>
+    <td><img src="./.github/screenshots/quiz.png" alt="Quiz — choose your mode, level, and question count" /></td>
+    <td><img src="./.github/screenshots/drive.png" alt="Drive — free downloadable study resources organized by level" /></td>
   </tr>
 </table>
 
 <br />
 
-## 🎨 Customization
-
-Make it yours. The settings page lets you personalize everything:
-
-- **8 Color Themes**: Sakura, Matcha, Ocean, Minimal, Night, Tokyo Night, Lavender, and animated Rainbow
-- **100+ Wallpapers**: Anime aesthetic, Japanese scenery, cozy interiors, and more
-- **8 Japanese Fonts**: Noto Sans JP, M PLUS Rounded, Klee One, Zen Kaku Gothic, Shippori Mincho, Hina Mincho, Yuji Syuku, DotGothic16
-- **Furigana Toggle**: Show/hide readings on kanji
-- **Daily Study Goal**: Set your target minutes per day
-- **Progress Tracking**: XP, levels, streaks, mastery per kanji/vocab/grammar
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
 
 <br />
 
-## 🛠 Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| **Framework** | Next.js 16 (App Router, Static Export) |
-| **Language** | TypeScript 5 |
-| **Styling** | Tailwind CSS 4 + shadcn/ui (New York) |
-| **State** | Zustand (client) + Persist middleware |
-| **Icons** | Lucide React |
-| **Fonts** | next/font/google (Noto Sans JP, M PLUS Rounded, Inter) |
-| **Hosting** | GitHub Pages (static export, no server) |
-| **CI/CD** | GitHub Actions (auto-deploy on push) |
-
-<br />
-
-## 📊 By the Numbers
-
-| | |
-|---|---|
-| **Kanji** | 2,142 (N5: 100 ・ N4: 200 ・ N3: 350 ・ N2: 350 ・ N1: 1,142) |
-| **Vocabulary** | 10,000 (across 120+ lessons) |
-| **Grammar** | 720 (N5: 80 ・ N4: 120 ・ N3: 120 ・ N2: 200 ・ N1: 200) |
-| **Reading** | 250 passages (50 per level) |
-| **Listening** | 500 audio exercises |
-| **Stories** | 50+ original graded readers |
-| **Kana** | Full Hiragana + Katakana (with dakuten, yōon) |
-| **Wallpapers** | 100+ presets |
-| **Color Themes** | 8 (incl. animated Rainbow) |
-| **Font Options** | 8 Japanese typefaces |
-
-<br />
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) 18+ or [Bun](https://bun.sh/)
-- A GitHub account (for deployment)
-
-### Installation
-
-```bash
-# Clone the repo
-git clone https://github.com/nikkisenpai27/nihongowithnikki.git
-cd nihongowithnikki
-
-# Install dependencies
-bun install
-
-# Start the dev server
-bun run dev
-```
-
-The site runs at `http://localhost:3000`.
-
-### Build for Production
-
-```bash
-# Build the static export
-bun run build
-
-# The output/ folder contains the static site
-# Deploy it to any static host (GitHub Pages, Netlify, Vercel, etc.)
-```
-
-### Deploy to GitHub Pages
-
-The repo includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) that automatically builds and deploys to GitHub Pages on every push to `main`. Just enable GitHub Pages in your repo settings (Settings → Pages → Source: GitHub Actions).
-
-<br />
-
-## 📁 Project Structure
-
-```
-nihongowithnikki/
-├── src/
-│   ├── app/              # Next.js App Router (layout, page, globals.css)
-│   ├── components/
-│   │   ├── nikki/        # Core components (app-shell, avatar, theme, search)
-│   │   ├── ui/           # shadcn/ui component library
-│   │   └── views/        # Feature views (dashboard, kanji, vocab, etc.)
-│   └── lib/
-│       ├── data/         # JLPT study data (kanji, vocab, grammar, stories...)
-│       ├── stores/       # Zustand state stores (settings, nav, progress)
-│       └── types.ts      # TypeScript type definitions
-├── public/
-│   ├── wallpapers/       # 100+ background images
-│   ├── nikki-logo.png    # Mascot logo
-│   └── japan-city-bg.jpeg
-├── .github/
-│   ├── workflows/        # GitHub Actions deploy workflow
-│   └── screenshots/      # README screenshots
-├── next.config.ts        # Static export + basePath config
-└── package.json
-```
-
-<br />
-
-## 🌸 Connect with Nikki
+## ✿ Make it Yours
 
 <div align="center">
 
-| | |
-|---|---|
-| 🌐 **Live Site** | [nikkisenpai27.github.io/nihongowithnikki](https://nikkisenpai27.github.io/nihongowithnikki/) |
-| 💬 **Discord** | [Join the server](https://discord.gg/S8ghkzPErv) |
-| 📸 **Instagram** | [@nikkisenpai27](https://www.instagram.com/nikkisenpai27/) |
-| 🐙 **GitHub** | [@nikkisenpai27](https://github.com/nikkisenpai27) |
+_Your study space should feel like yours_ ✿
 
 </div>
 
 <br />
 
-## 📜 License
+The settings page lets you personalize everything — because the best study environment is the one that makes you happy.
 
-Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more information.
-
-The study data (kanji, vocabulary, grammar) is organized following the **Minna no Nihongo** textbook structure and JLPT official guidelines. All original stories and content are created by Nikki.
+| | |
+|:---:|---|
+| 🎨 | **8 Color Themes** — Sakura, Matcha, Ocean, Minimal, Night, Tokyo Night, Lavender, and an animated Rainbow that gently shifts hues |
+| 🖼️ | **100+ Wallpapers** — Anime aesthetic, Japanese scenery, cozy interiors, sakura gardens, starry nights, and more |
+| 🔤 | **8 Japanese Fonts** — Noto Sans JP, M PLUS Rounded, Klee One, Zen Kaku Gothic, Shippori Mincho, Hina Mincho, Yuji Syuku, DotGothic16 |
+| 📝 | **Furigana Toggle** — Show or hide readings on kanji, your call |
+| ⏰ | **Daily Study Goal** — Set your target minutes per day, no pressure |
+| 📈 | **Progress Tracking** — XP, levels, streaks, and mastery per kanji / vocab / grammar, all saved locally |
 
 <br />
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow-line.png" width="100%" alt="rainbow divider" />
+> ✿ _Pick a theme. Choose a wallpaper. Sip some tea._
+> ✿ _This is your space now._
 
-### 🌸 日本語を一緒に学ぼう ・ Let's learn Japanese together 🌸
+</div>
 
-**Made with 💜 by [nikkisenpai27](https://github.com/nikkisenpai27)**
+<br />
 
-_「毎日コツコツ、一緒に頑張ろう！」_
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ By the Numbers
+
+<div align="center">
+
+_Every number is a step on your journey_ ✿
+
+</div>
+
+<br />
+
+| ✿ | What | Count | Breakdown |
+|:---:|---|---:|---|
+| 漢 | **Kanji** | 2,142 | N5: 100 · N4: 200 · N3: 350 · N2: 350 · N1: 1,142 |
+| 単 | **Vocabulary** | 10,000 | across 120+ lessons |
+| 文 | **Grammar** | 720 | N5: 80 · N4: 120 · N3: 120 · N2: 200 · N1: 200 |
+| 読 | **Reading** | 250 | 50 per level |
+| 聴 | **Listening** | 500 | all JLPT levels |
+| 📖 | **Stories** | 50+ | original graded readers |
+| あ | **Kana** | 142 | full Hiragana + Katakana (dakuten, yōon) |
+| 🖼️ | **Wallpapers** | 100+ | presets |
+| 🎨 | **Themes** | 8 | incl. animated Rainbow |
+| 🔤 | **Fonts** | 8 | Japanese typefaces |
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Nikki's Study Journey
+
+<div align="center">
+
+_From the very first あ to the final N1 kanji_ ✿
+
+</div>
+
+<br />
+
+```
+        ◦ You are here ◦
+              ↓
+  あ ──→ 漢 ──→ 単 ──→ 文 ──→ 読 ──→ 聴 ──→ 🎯 N1!
+  N5      N5     N5     N5-4   N5-1   N5-1
+  start   kanji  words  grammar read   listen  ✿ pass!
+```
+
+| Stage | Level | What You'll Do |
+|:---:|:---:|---|
+| 🌱 **Sprout** | N5 | Learn hiragana, katakana, 100 basic kanji, simple greetings, copula grammar |
+| 🌿 **Growing** | N4 | 200 more kanji, daily-life vocabulary, polite/plain forms, conditionals |
+| 🌳 **Bridge** | N3 | 350 kanji, intermediate grammar, bridge to natural Japanese |
+| 🎋 **Advanced** | N2 | 350 more kanji, 200 grammar points, read real texts |
+| 🏔️ **Master** | N1 | 1,142 advanced kanji, 200 grammar points, native-level comprehension |
+
+> ✿ _「どのレベルから始めても大丈夫。どこからでも始められるよ。」_
+> ✿ _"No matter where you start, it's okay. You can begin from anywhere."_
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Tech Stack
+
+<div align="center">
+
+_Built with care, deployed with love_ ✿
+
+</div>
+
+<br />
+
+| Layer | Technology | Why |
+|:---:|---|---|
+| **Framework** | Next.js 16 (App Router) | Static export, no server needed |
+| **Language** | TypeScript 5 | Type safety for 12MB of study data |
+| **Styling** | Tailwind CSS 4 + shadcn/ui | Cozy glassmorphism components |
+| **State** | Zustand + Persist | Your progress saved locally, never lost |
+| **Icons** | Lucide React | Soft, friendly icon set |
+| **Fonts** | next/font/google | 3 self-hosted, 5 on-demand |
+| **Hosting** | GitHub Pages | Free, fast, forever |
+| **CI/CD** | GitHub Actions | Auto-deploys on every push |
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Set Up Your Own
+
+<div align="center">
+
+_Want to run it locally or fork it? Here's how_ ✿
+
+</div>
+
+<br />
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18+ or [Bun](https://bun.sh/)
+- A terminal and a smile
+
+### Quick Start
+
+```bash
+# ✿ Clone the repo
+git clone https://github.com/nikkisenpai27/nihongowithnikki.git
+cd nihongowithnikki
+
+# ✿ Install dependencies
+bun install
+
+# ✿ Start the dev server
+bun run dev
+```
+
+Open `http://localhost:3000` and you're home. ✿
+
+### Build for Production
+
+```bash
+# ✿ Build the static export
+bun run build
+
+# ✿ The out/ folder contains the complete static site
+# Deploy it anywhere: GitHub Pages, Netlify, Vercel, Cloudflare Pages...
+```
+
+### Deploy to GitHub Pages
+
+The repo includes a ready-to-use GitHub Actions workflow at `.github/workflows/deploy.yml`. It automatically builds and deploys to GitHub Pages on every push to `main`.
+
+**To enable:**
+1. Go to your repo **Settings → Pages**
+2. Set **Source** to **GitHub Actions**
+3. Push to `main` — the deploy runs automatically
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Project Structure
+
+```
+nihongowithnikki/
+├── src/
+│   ├── app/                  # Next.js App Router
+│   │   ├── layout.tsx        # Root layout + fonts
+│   │   ├── page.tsx          # Main page (auth + router)
+│   │   └── globals.css       # Themes, wallpapers, animations
+│   ├── components/
+│   │   ├── nikki/            # Core: app-shell, avatar, theme, search
+│   │   ├── ui/               # shadcn/ui component library
+│   │   └── views/            # 12 feature views (dashboard, kanji, ...)
+│   └── lib/
+│       ├── data/             # ✿ 12MB of JLPT study data
+│       │   ├── kanji-*.ts    # 2,142 kanji across 30+ files
+│       │   ├── vocab-*.ts    # 10,000 vocabulary entries
+│       │   ├── grammar-*.ts  # 720 grammar points
+│       │   ├── reading-*.ts  # 250 reading passages
+│       │   ├── listening-*.ts# 500 listening exercises
+│       │   └── stories-*.ts  # Original graded stories
+│       ├── stores/           # Zustand state (settings, nav, progress)
+│       └── types.ts          # TypeScript definitions
+├── public/
+│   ├── wallpapers/           # ✿ 100+ cozy backgrounds
+│   ├── nikki-logo.png        # Nikki's mascot
+│   └── japan-city-bg.jpeg    # Auth page background
+├── .github/
+│   ├── workflows/deploy.yml  # GitHub Actions auto-deploy
+│   └── screenshots/          # README images
+├── next.config.ts            # Static export + basePath
+└── package.json
+```
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Tips from Nikki
+
+<div align="center">
+
+_Little wisdom for your study journey_ ✿
+
+</div>
+
+<br />
+
+> 🌸 **Start small.** Five kanji a day is enough. Consistency beats intensity.
+>
+> 🌸 **Read out loud.** Your brain remembers what your mouth practices. Say each word three times.
+>
+> 🌸 **Don't fear mistakes.** 間違いは学びのあかしです。 Mistakes are proof you're trying.
+>
+> 🌸 **Keep your streak.** Even five minutes today counts. Tomorrow you'll thank yourself.
+>
+> 🌸 **Mix it up.** A little kanji, a little vocab, a little grammar. Variety keeps learning fresh.
+>
+> 🌸 **Read stories.** They're written for you. Real Japanese, gentle pace, full furigana.
+>
+> 🌸 **Be patient.** 日本語は美しい言葉です。 Japanese is a beautiful language. It's worth the time.
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Come Say Hi
+
+<div align="center">
+
+_You're always welcome_ ✿
+
+<br />
+
+| | | |
+|:---:|---|---|
+| 🌐 | **Live Site** | [nikkisenpai27.github.io/nihongowithnikki](https://nikkisenpai27.github.io/nihongowithnikki/) |
+| 💬 | **Discord** | [Join the cozy server](https://discord.gg/S8ghkzPErv) |
+| 📸 | **Instagram** | [@nikkisenpai27](https://www.instagram.com/nikkisenpai27/) |
+| 🐙 | **GitHub** | [@nikkisenpai27](https://github.com/nikkisenpai27) |
+
+</div>
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ License
+
+Distributed under the **MIT License** — free to use, fork, and learn from.
+
+The study data (kanji, vocabulary, grammar) follows the **Minna no Nihongo** textbook structure and official JLPT guidelines. All original stories and Nikki's content are created with love by **nikkisenpai27**.
+
+<br />
+
+<br />
+
+<div align="center">
+
+<img width="100" src="./.github/screenshots/nikki-logo.png" alt="Nikki" />
+
+<br />
+<br />
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="60%" alt="divider" />
+
+<br />
+<br />
+
+### ◦・✿・◦・✿・◦・✿・◦
+
+### 日本語を一緒に学ぼう
+
+### Let's learn Japanese together
+
+### ◦・✿・◦・✿・◦・✿・◦
+
+<br />
+
+**Made with 💜 and a lot of tea by [nikkisenpai27](https://github.com/nikkisenpai27)**
+
+<br />
+
+> _「毎日コツコツ、一緒に頑張ろう！」_
+> _"Little by little, every day — let's do our best together!"_
+
+<br />
+<br />
+
+✿ ・ ✿ ・ ✿
 
 </div>
