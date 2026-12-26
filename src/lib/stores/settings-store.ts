@@ -232,7 +232,15 @@ export const BACKGROUND_PRESETS: {
 ];
 
 /** Ambient particle effect modes — rendered behind the app content. */
-export type EffectMode = "none" | "snow" | "maple" | "sakura" | "bubbles" | "stars";
+export type EffectMode =
+  | "none"
+  | "snow"
+  | "maple"
+  | "sakura"
+  | "bubbles"
+  | "stars"
+  | "matrix"
+  | "plexus";
 
 interface SettingsState {
   colorTheme: ColorTheme;

@@ -1,7 +1,18 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Sparkles, Snowflake, Leaf, Flower2, Circle, Star, Ban, Check } from "lucide-react";
+import {
+  Sparkles,
+  Snowflake,
+  Leaf,
+  Flower2,
+  Circle,
+  Star,
+  Binary,
+  Waypoints,
+  Ban,
+  Check,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -26,6 +37,8 @@ const OPTIONS: {
   { id: "sakura", label: "Sakura", jp: "桜", icon: Flower2 },
   { id: "bubbles", label: "Bubbles", jp: "シャボン", icon: Circle },
   { id: "stars", label: "Starlight", jp: "星空", icon: Star },
+  { id: "matrix", label: "Rainbow Matrix", jp: "電脳", icon: Binary },
+  { id: "plexus", label: "Plexus", jp: "星座", icon: Waypoints },
 ];
 
 /** Compact header dropdown that picks the ambient particle effect. */
@@ -102,7 +115,9 @@ export function EffectsSwitcher() {
         })}
         <DropdownMenuSeparator />
         <p className="px-3 py-2 text-[11px] leading-relaxed text-muted-foreground">
-          Real falling particles, glowing stars &amp; shooting stars behind your study space. Pick your season!
+          Real falling particles, glowing stars &amp; shooting stars, rainbow
+          matrix rain and a plexus network behind your study space. Pick your
+          vibe!
         </p>
       </DropdownMenuContent>
     </DropdownMenu>
