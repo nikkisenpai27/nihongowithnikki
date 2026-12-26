@@ -262,6 +262,63 @@ The settings page lets you personalize everything — because the best study env
 
 <br />
 
+### ✿ A Peek at the Settings
+
+<div align="center">
+
+_Everything is adjustable — here's the personalization playground_ ✿
+
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>🎨 Themes & Wallpapers</b><br />
+      <sub>8 color schemes + 100+ wallpaper gallery</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>🔤 Fonts & Background</b><br />
+      <sub>8 Japanese fonts, opacity & blur controls</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/settings-themes.png" alt="Settings — theme picker and wallpaper gallery" /></td>
+    <td><img src="./.github/screenshots/settings-fonts.png" alt="Settings — font selection, background opacity and blur" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>📝 Reading & Voice</b><br />
+      <sub>Furigana, romaji, speech speed & voice options</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>📤 Export & Overview</b><br />
+      <sub>Download progress as image/PDF/JSON + content stats</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/settings-reading.png" alt="Settings — voice, audio, furigana and romaji options" /></td>
+    <td><img src="./.github/screenshots/settings-export.png" alt="Settings — display options, export progress, content overview" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>🌸 Onboarding Wizard</b><br />
+      <sub>Nikki walks you through the setup</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>⏰ Goals & Stats</b><br />
+      <sub>Daily study goal, XP, streaks & progress export</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/settings-onboarding.png" alt="Settings — onboarding wizard welcome step with Nikki" /></td>
+    <td><img src="./.github/screenshots/settings-goal.png" alt="Settings — daily study goal, progress stats, export and reset" /></td>
+  </tr>
+</table>
+
+<br />
+
 <div align="center">
 
 > ✿ _Pick a theme. Choose a wallpaper. Sip some tea._
