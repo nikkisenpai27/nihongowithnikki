@@ -746,6 +746,8 @@ _Quick answers before you ask_ ✿
 | 📡 **Does it work offline?** The site is installable as a PWA, and Nikki AI's keyless offline brain runs entirely in your browser. Pages themselves need an internet connection — true offline browsing is on the roadmap. |
 | 🎯 **How close are the mock exams to the real JLPT?** They follow the official blueprint — real question counts, section timings, 180 marks, sectional minimums and pass marks per level. Practice, not official papers. |
 | 📱 **Does it work on mobile?** Yes — fully responsive, installable as a PWA, and touch-friendly down to small screens. |
+| 🌐 **What's the official domain?** [www.jlptnikki.com](https://www.jlptnikki.com/) — GitHub Pages redirects `jlptnikki.com` and the old `nikkisenpai27.github.io` links to it. |
+| 🚀 **How do deployments work?** Push to `main` → GitHub Actions builds a static export and deploys it. The Pages **Source** must be set to *GitHub Actions* (not *Deploy from a branch*) — a branch source can overwrite the site with stale builds. No `basePath` is used, since the custom domain serves from the root. |
 
 <br />
 
