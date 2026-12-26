@@ -40,6 +40,47 @@ export class BrainCancelledError extends Error {
   }
 }
 
+/**
+ * A download/load/generation failure that has been translated into a
+ * plain-language, actionable message — never a raw web-llm/technical
+ * stack string. The chat widget surfaces these verbatim.
+ */
+export class BrainDownloadError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "BrainDownloadError";
+  }
+}
+
+/**
+ * Translate a web-llm engine load/generation failure into something a
+ * visitor can act on. Keeps cancelled / missing-WebGPU errors as-is so
+ * upstream handling stays intact.
+ */
+function classifyLoadError(err: unknown): Error {
+  if (err instanceof BrainCancelledError || err instanceof WebGPUMissingError) return err;
+  const raw = err instanceof Error ? `${err.name} ${err.message}` : String(err);
+  const m = raw.toLowerCase();
+  if (/quota|storage.*full|exceeded|storagefull/.test(m)) {
+    return new BrainDownloadError(
+      "Your browser's storage is full, so the offline brain can't be saved. Free up some site data and send your message again — or paste a free Gemini key in the settings for instant answers."
+    );
+  }
+  if (/device.*(lost|reset)|out of memory|oom|gpu|adapter|validation|pipeline|shader/.test(m)) {
+    return new BrainDownloadError(
+      "Your device's GPU couldn't load the offline brain. Close a few heavy tabs and send your message again — or paste a free Gemini key in the settings for instant answers."
+    );
+  }
+  if (/fetch|network|timeout|timed out|failed|aborted|connection|socket|http|cors|cdn/.test(m)) {
+    return new BrainDownloadError(
+      "The offline brain couldn't finish downloading — a network hiccup or data limit interrupted it. Your progress is saved: send your message again to continue where it left off, or paste a free Gemini key in the settings for instant answers."
+    );
+  }
+  return new BrainDownloadError(
+    "The offline brain couldn't start on this device. Send your message again to retry, or paste a free Gemini key in the settings for instant answers."
+  );
+}
+
 export interface BrainProgress {
   /** 0 – 1 */
   pct: number;
@@ -60,7 +101,15 @@ export async function hasWebGPU(): Promise<boolean> {
       cachedWebGPU = false;
       return cachedWebGPU;
     }
-    const adapter = await navigator.gpu.requestAdapter();
+    // Some environments leave requestAdapter() pending for a long time —
+    // race it against a short timeout so the chat never hangs on probing.
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const adapter = await Promise.race([
+      navigator.gpu.requestAdapter(),
+      new Promise<null>((resolve) => {
+        timer = setTimeout(() => resolve(null), 4000);
+      }),
+    ]).finally(() => clearTimeout(timer));
     cachedWebGPU = Boolean(adapter);
   } catch {
     cachedWebGPU = false;
@@ -96,7 +145,13 @@ async function getEngine(): Promise<MLCEngine> {
           report(pct, report0.text || "Downloading Nikki's offline brain…");
         },
       });
-      await engine.reload(MODEL_ID);
+      try {
+        await engine.reload(MODEL_ID);
+      } catch (err) {
+        // A partially-downloaded model stays cached — a retry resumes,
+        // so every failure here must tell the visitor exactly that.
+        throw classifyLoadError(err);
+      }
       report(1, "Ready!");
       return engine;
     })().catch((err) => {
@@ -180,6 +235,14 @@ export async function offlineBrainChat(
     const cleaned = cleanReply(text);
     if (!cleaned) throw new Error("The offline brain returned an empty reply — please try again.");
     return cleaned;
+  } catch (err) {
+    if (err instanceof Error && /empty reply/.test(err.message)) throw err;
+    const raw = err instanceof Error ? `${err.name} ${err.message}` : String(err);
+    if (/abort|cancel/i.test(raw)) throw err;
+    // Generation failures (GPU hiccup mid-answer etc.) — keep them human.
+    throw new BrainDownloadError(
+      "Nikki's offline brain hiccuped mid-answer (GPU pressure). Send your message again — the model is already loaded, so it will be quick."
+    );
   } finally {
     clearTimeout(timer);
     signal?.removeEventListener("abort", onAbort);
