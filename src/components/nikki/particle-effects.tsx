@@ -2,42 +2,94 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useSettings, type EffectMode } from "@/lib/stores/settings-store";
+import { assetUrl } from "@/lib/asset";
 
 /**
  * Ambient particle effects — falling snow, maple leaves, sakura petals,
- * and soap bubbles. Rendered in a fixed full-screen canvas layer behind
- * the app content (pointer-events: none), driven by requestAnimationFrame.
+ * soap bubbles, and a glowing starlit sky with shooting stars.
  *
- * Particles are drawn with canvas 2D (not DOM elements) so hundreds of
- * particles stay at 60fps without layout thrash.
+ * Rendered in a fixed full-screen canvas layer behind the app content
+ * (pointer-events: none), driven by requestAnimationFrame.
+ *
+ * Realism approach:
+ *  - Leaves / petals / blossoms use photographic PNG sprites extracted from
+ *    real imagery, drawn with a simulated 3D tumble (rotation + scaleX flip)
+ *  - Petals flutter faster with strong horizontal sway; leaves spiral down
+ *  - Snow uses a soft radial-glow sprite at small sizes
+ *  - Bubbles are delicate rim sprites with subtle size breathing
+ *  - Stars twinkle in place with warm gold glow; shooting stars streak
+ *    diagonally with fading gradient trails
  */
 
+type Mode = Exclude<EffectMode, "none">;
+
+interface Sprite {
+  img: HTMLImageElement;
+  aspect: number; // w / h
+}
+
 interface Particle {
-  x: number; // px
-  y: number; // px
-  size: number; // px
-  speedY: number; // px/s
-  driftX: number; // px/s horizontal sway
-  driftPhase: number; // for sine sway
-  rotation: number; // rad
-  rotationSpeed: number; // rad/s
-  opacity: number;
-  wobble: number; // bubbles only
-  hue: number; // bubbles only (iridescence)
+  spriteIdx: number;
+  x: number;
+  y: number;
+  size: number; // drawn height in px
+  speedY: number;
+  swayAmp: number;
+  swayFreq: number;
+  swayPhase: number;
+  rot: number;
+  rotSpeed: number;
+  flipPhase: number;
+  flipSpeed: number;
+  alpha: number;
+  breathe: number; // bubbles only
+  tint: number; // stars only — 0 white, 1 gold, 2 pink
 }
 
-interface EffectConfig {
-  count: number;
-  speed: [number, number]; // min/max fall speed px/s
-  size: [number, number]; // min/max size px
-  drift: number; // horizontal sway amplitude
+interface ShootingStar {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  traveled: number;
+  maxDist: number;
+  trail: number;
+  alpha: number;
+  size: number;
 }
 
-const CONFIGS: Record<Exclude<EffectMode, "none">, EffectConfig> = {
-  snow: { count: 90, speed: [30, 70], size: [2, 5], drift: 18 },
-  maple: { count: 22, speed: [35, 75], size: [14, 24], drift: 60 },
-  sakura: { count: 34, speed: [30, 65], size: [8, 16], drift: 55 },
-  bubbles: { count: 26, speed: [18, 40], size: [5, 16], drift: 30 },
+interface StarField {
+  stars: Particle[];
+  shooters: ShootingStar[];
+  nextShootAt: number;
+}
+
+const CONFIGS: Record<
+  Mode,
+  { count: number; size: [number, number]; speed: [number, number]; alpha: [number, number] }
+> = {
+  snow: { count: 150, size: [2, 4.6], speed: [22, 55], alpha: [0.5, 1] },
+  maple: { count: 22, size: [9, 15], speed: [26, 52], alpha: [0.7, 1] },
+  sakura: { count: 38, size: [5, 9], speed: [20, 44], alpha: [0.65, 1] },
+  bubbles: { count: 24, size: [5, 11], speed: [14, 30], alpha: [0.6, 1] },
+  stars: { count: 0, size: [6, 16], speed: [0, 0], alpha: [0.45, 1] },
+};
+
+/** Sprite sets + spawn weights per mode. */
+const SPRITE_SETS: Record<Mode, { path: string; weight: number }[]> = {
+  snow: [{ path: "/effects/snow.png", weight: 1 }],
+  maple: [
+    { path: "/effects/maple-red.png", weight: 1 },
+    { path: "/effects/maple-orange.png", weight: 1 },
+    { path: "/effects/maple-yellow.png", weight: 1 },
+  ],
+  sakura: [
+    { path: "/effects/sakura-petal.png", weight: 0.62 },
+    { path: "/effects/sakura-blossom.png", weight: 0.24 },
+    { path: "/effects/sakura-sprig.png", weight: 0.14 },
+  ],
+  bubbles: [{ path: "/effects/bubble.png", weight: 1 }],
+  stars: [{ path: "/effects/star-glow.png", weight: 1 }],
 };
 
 /** Deterministic pseudo-random in [min, max). */
@@ -45,157 +97,89 @@ function rand(min: number, max: number): number {
   return min + Math.random() * (max - min);
 }
 
-function makeParticle(mode: Exclude<EffectMode, "none">, w: number, h: number, spawnAnywhere = false): Particle {
+function pickSpriteIdx(mode: Mode): number {
+  const set = SPRITE_SETS[mode];
+  const total = set.reduce((s, e) => s + e.weight, 0);
+  let r = Math.random() * total;
+  for (let i = 0; i < set.length; i++) {
+    r -= set[i].weight;
+    if (r <= 0) return i;
+  }
+  return 0;
+}
+
+function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): Particle {
   const cfg = CONFIGS[mode];
-  return {
+  const idx = pickSpriteIdx(mode);
+  const p: Particle = {
+    spriteIdx: idx,
     x: rand(0, w),
-    y: spawnAnywhere ? rand(0, h) : rand(-cfg.size[1] * 2, -10),
+    y: spawnAnywhere ? rand(0, h) : rand(-30, -12),
     size: rand(cfg.size[0], cfg.size[1]),
     speedY: rand(cfg.speed[0], cfg.speed[1]),
-    driftX: rand(0.4, 1) * (Math.random() < 0.5 ? -1 : 1) * cfg.drift * 0.5,
-    driftPhase: rand(0, Math.PI * 2),
-    rotation: rand(0, Math.PI * 2),
-    rotationSpeed: rand(-0.8, 0.8),
-    opacity: rand(0.55, 0.95),
-    wobble: rand(0.5, 1.4),
-    hue: rand(160, 260),
+    swayAmp: 0,
+    swayFreq: 0,
+    swayPhase: rand(0, Math.PI * 2),
+    rot: rand(0, Math.PI * 2),
+    rotSpeed: 0,
+    flipPhase: rand(0, Math.PI * 2),
+    flipSpeed: 0,
+    alpha: rand(cfg.alpha[0], cfg.alpha[1]),
+    breathe: rand(0, Math.PI * 2),
+    tint: Math.random() < 0.68 ? 0 : Math.random() < 0.72 ? 1 : 2,
   };
+
+  if (mode === "snow") {
+    p.swayAmp = rand(5, 14);
+    p.swayFreq = rand(0.5, 1.4);
+    // Nearer flakes (bigger) fall faster — subtle parallax
+    p.speedY *= 0.75 + (p.size / cfg.size[1]) * 0.5;
+  } else if (mode === "maple") {
+    p.swayAmp = rand(26, 52);
+    p.swayFreq = rand(0.45, 0.95);
+    p.rotSpeed = rand(-0.9, 0.9);
+    p.flipSpeed = rand(0.7, 1.6) * (Math.random() < 0.5 ? -1 : 1);
+    p.speedY = rand(26, 52) * (0.85 + (p.size / cfg.size[1]) * 0.3);
+  } else if (mode === "sakura") {
+    const isBlossom = idx > 0;
+    if (isBlossom) {
+      p.size = rand(10, 16);
+      p.swayAmp = rand(16, 30);
+      p.swayFreq = rand(0.6, 1.0);
+      p.rotSpeed = rand(-0.5, 0.5);
+      p.flipSpeed = rand(0.4, 0.8) * (Math.random() < 0.5 ? -1 : 1);
+      p.speedY = rand(26, 48);
+    } else {
+      p.swayAmp = rand(16, 34);
+      p.swayFreq = rand(1.4, 2.6); // petals flutter quickly
+      p.rotSpeed = rand(-1.4, 1.4);
+      p.flipSpeed = rand(1.4, 2.8) * (Math.random() < 0.5 ? -1 : 1);
+      p.speedY = rand(20, 42);
+    }
+  } else if (mode === "bubbles") {
+    p.swayAmp = rand(7, 16);
+    p.swayFreq = rand(1.0, 2.0);
+    p.y = spawnAnywhere ? rand(0, h) : h + p.size * 2 + rand(4, 30);
+    p.speedY = rand(14, 30);
+  }
+  return p;
 }
 
-/* ── Drawing helpers ─────────────────────────────────────────────────── */
-
-function drawSnow(ctx: CanvasRenderingContext2D, p: Particle) {
-  ctx.globalAlpha = p.opacity;
-  ctx.fillStyle = "#ffffff";
-  ctx.shadowColor = "rgba(255,255,255,0.8)";
-  ctx.shadowBlur = p.size * 1.6;
-  ctx.beginPath();
-  ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.shadowBlur = 0;
-}
-
-/** A simple 5-lobe sakura petal with a notch — drawn with two bezier arcs. */
-function drawSakura(ctx: CanvasRenderingContext2D, p: Particle) {
-  const s = p.size;
-  ctx.save();
-  ctx.translate(p.x, p.y);
-  ctx.rotate(p.rotation);
-  ctx.globalAlpha = p.opacity;
-
-  const grad = ctx.createLinearGradient(-s, -s, s, s);
-  grad.addColorStop(0, "#ffd9e2");
-  grad.addColorStop(1, "#ff8fab");
-  ctx.fillStyle = grad;
-
-  // Petal shape: rounded body with a small notch at the tip
-  ctx.beginPath();
-  ctx.moveTo(0, -s);
-  ctx.bezierCurveTo(s * 0.9, -s * 0.75, s * 0.8, s * 0.55, 0, s * 0.85);
-  ctx.bezierCurveTo(-s * 0.8, s * 0.55, -s * 0.9, -s * 0.75, 0, -s);
-  ctx.fill();
-
-  // Notch highlight
-  ctx.fillStyle = "rgba(255,255,255,0.55)";
-  ctx.beginPath();
-  ctx.arc(0, s * 0.1, s * 0.16, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.restore();
-}
-
-/** A maple leaf — stylized 3-lobe shape with stem, in autumn colors. */
-function drawMaple(ctx: CanvasRenderingContext2D, p: Particle) {
-  const s = p.size;
-  ctx.save();
-  ctx.translate(p.x, p.y);
-  ctx.rotate(p.rotation);
-  ctx.globalAlpha = p.opacity;
-
-  const colors = ["#e85d2a", "#d94f30", "#f0762f", "#c73e21"];
-  ctx.fillStyle = colors[Math.floor(p.hue) % colors.length];
-
-  // Center lobe (pointing down-right along fall direction)
-  ctx.beginPath();
-  ctx.moveTo(0, s);
-  ctx.bezierCurveTo(s * 0.55, s * 0.35, s * 0.5, -s * 0.45, 0, -s * 0.35);
-  ctx.bezierCurveTo(-s * 0.5, -s * 0.45, -s * 0.55, s * 0.35, 0, s);
-  ctx.fill();
-
-  // Side lobes
-  ctx.beginPath();
-  ctx.moveTo(s * 0.72, -s * 0.5);
-  ctx.bezierCurveTo(s * 0.28, -s * 0.62, s * 0.22, -s * 0.1, s * 0.42, s * 0.12);
-  ctx.bezierCurveTo(s * 0.3, -s * 0.1, s * 0.45, -s * 0.34, s * 0.72, -s * 0.5);
-  ctx.fill();
-
-  ctx.beginPath();
-  ctx.moveTo(-s * 0.72, -s * 0.5);
-  ctx.bezierCurveTo(-s * 0.28, -s * 0.62, -s * 0.22, -s * 0.1, -s * 0.42, s * 0.12);
-  ctx.bezierCurveTo(-s * 0.3, -s * 0.1, -s * 0.45, -s * 0.34, -s * 0.72, -s * 0.5);
-  ctx.fill();
-
-  // Stem
-  ctx.strokeStyle = "rgba(120,50,15,0.85)";
-  ctx.lineWidth = Math.max(1, s * 0.08);
-  ctx.beginPath();
-  ctx.moveTo(0, s * 0.9);
-  ctx.quadraticCurveTo(s * 0.1, s * 1.15, s * 0.22, s * 1.3);
-  ctx.stroke();
-
-  // Vein
-  ctx.strokeStyle = "rgba(255,255,255,0.3)";
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.moveTo(0, s * 0.8);
-  ctx.lineTo(0, -s * 0.3);
-  ctx.stroke();
-
-  ctx.restore();
-}
-
-/** Iridescent soap bubble — ring highlight, shine arc, subtle film. */
-function drawBubble(ctx: CanvasRenderingContext2D, p: Particle, t: number) {
-  const s = p.size;
-  ctx.save();
-  ctx.translate(p.x, p.y);
-
-  // Iridescent hue slowly cycles
-  const hue = (p.hue + t * 30) % 360;
-
-  // Film
-  const grad = ctx.createRadialGradient(-s * 0.3, -s * 0.3, s * 0.1, 0, 0, s);
-  grad.addColorStop(0, `hsla(${hue}, 70%, 90%, ${0.14 * p.opacity})`);
-  grad.addColorStop(0.75, `hsla(${(hue + 40) % 360}, 80%, 75%, ${0.10 * p.opacity})`);
-  grad.addColorStop(1, `hsla(${(hue + 80) % 360}, 85%, 70%, ${0.22 * p.opacity})`);
-  ctx.globalAlpha = 1;
-  ctx.fillStyle = grad;
-  ctx.beginPath();
-  ctx.arc(0, 0, s, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Rim
-  ctx.globalAlpha = p.opacity * 0.9;
-  ctx.strokeStyle = `hsla(${(hue + 60) % 360}, 90%, 85%, 0.75)`;
-  ctx.lineWidth = Math.max(1, s * 0.09);
-  ctx.beginPath();
-  ctx.arc(0, 0, s - ctx.lineWidth / 2, 0, Math.PI * 2);
-  ctx.stroke();
-
-  // Shine highlight
-  ctx.globalAlpha = p.opacity;
-  ctx.strokeStyle = "rgba(255,255,255,0.85)";
-  ctx.lineWidth = Math.max(1, s * 0.1);
-  ctx.beginPath();
-  ctx.arc(0, 0, s * 0.68, Math.PI * 1.05, Math.PI * 1.45);
-  ctx.stroke();
-
-  // Small sparkle dot
-  ctx.fillStyle = "rgba(255,255,255,0.9)";
-  ctx.beginPath();
-  ctx.arc(-s * 0.34, -s * 0.4, Math.max(1, s * 0.1), 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.restore();
+function makeShootingStar(w: number, h: number): ShootingStar {
+  const dir = Math.random() < 0.5 ? 1 : -1;
+  const angle = rand(0.32, 0.68); // ~18°–39° below horizontal
+  const speed = rand(460, 780);
+  return {
+    x: dir === 1 ? rand(-40, w * 0.72) : rand(w * 0.28, w + 40),
+    y: rand(-30, h * 0.42),
+    vx: Math.cos(angle) * speed * dir,
+    vy: Math.sin(angle) * speed,
+    traveled: 0,
+    maxDist: rand(360, 720),
+    trail: rand(120, 230),
+    alpha: rand(0.7, 1),
+    size: rand(9, 15),
+  };
 }
 
 /* ── Main component ──────────────────────────────────────────────────── */
@@ -204,21 +188,63 @@ export function ParticleEffects() {
   const effectMode = useSettings((s) => s.effectMode);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const rafRef = useRef<number>(0);
+  const spritesRef = useRef<Record<string, Sprite[]>>({});
   const particlesRef = useRef<Particle[]>([]);
+  const starFieldRef = useRef<StarField | null>(null);
+  const populatedKeyRef = useRef<string>("");
   const sizeRef = useRef({ w: 0, h: 0 });
+  const [ready, setReady] = useState<Mode | null>(null);
   const [mounted, setMounted] = useState(false);
 
-  // Mount flag for SSR-safety
   useEffect(() => setMounted(true), []);
 
+  // Load sprites whenever the mode changes (cached across switches)
   useEffect(() => {
-    if (!mounted) return;
+    if (!mounted || effectMode === "none") {
+      setReady(null);
+      return;
+    }
+    const mode = effectMode as Mode;
+    let cancelled = false;
+
+    const cached = spritesRef.current[mode];
+    if (cached) {
+      setReady(mode);
+      return;
+    }
+
+    const set = SPRITE_SETS[mode];
+    Promise.all(
+      set.map(
+        (entry) =>
+          new Promise<Sprite | null>((resolve) => {
+            const img = new Image();
+            img.onload = () =>
+              resolve({ img, aspect: img.naturalWidth / img.naturalHeight });
+            img.onerror = () => resolve(null);
+            img.src = assetUrl(entry.path);
+          })
+      )
+    ).then((results) => {
+      if (cancelled) return;
+      const ok = results.filter(Boolean) as Sprite[];
+      if (ok.length === 0) return; // all failed — stay quiet
+      spritesRef.current[mode] = ok;
+      setReady(mode);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [effectMode, mounted]);
+
+  // Main animation loop
+  useEffect(() => {
+    if (!mounted || !ready || ready !== effectMode) return;
     const canvas = canvasRef.current;
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
-
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     function resize() {
       const c = canvasRef.current;
@@ -237,84 +263,328 @@ export function ParticleEffects() {
     resize();
     window.addEventListener("resize", resize);
 
-    const mode = effectMode;
+    const mode = ready as Mode;
+    const { w, h } = sizeRef.current;
 
-    if (mode === "none") {
-      particlesRef.current = [];
-      cancelAnimationFrame(rafRef.current);
-      ctx.clearRect(0, 0, sizeRef.current.w, sizeRef.current.h);
-      return () => window.removeEventListener("resize", resize);
+    // (Re)populate particles when the mode changes or window is resized
+    const key = `pop-${mode}-${w}`;
+    if (populatedKeyRef.current !== key) {
+      if (mode === "stars") {
+        // Static twinkling star field
+        const count = Math.max(70, Math.min(170, Math.round((w * h) / 13000)));
+        const stars: Particle[] = Array.from({ length: count }, () => {
+          const big = Math.random() < 0.12;
+          const p = makeParticle("snow", w, h, true); // reuse struct
+          p.size = big ? rand(14, 22) : rand(6, 13);
+          p.alpha = big ? rand(0.75, 1) : rand(0.45, 0.9);
+          p.swayFreq = rand(0.35, 1.7); // twinkle speed
+          p.spriteIdx = 0;
+          return p;
+        });
+        starFieldRef.current = { stars, shooters: [], nextShootAt: 0.8 };
+        particlesRef.current = [];
+      } else {
+        particlesRef.current = Array.from(
+          { length: CONFIGS[mode].count },
+          () => makeParticle(mode, w, h, true)
+        );
+        starFieldRef.current = null;
+      }
+      populatedKeyRef.current = key;
     }
 
-    const cfg = CONFIGS[mode];
-    // Spawn initial particles anywhere on screen so the effect looks full immediately
-    particlesRef.current = Array.from({ length: cfg.count }, () =>
-      makeParticle(mode, sizeRef.current.w, sizeRef.current.h, true)
-    );
-
     let last = performance.now();
-    const start = last;
+    let elapsed = 0;
+
+    function drawSpriteCentered(
+      sprite: Sprite,
+      p: Particle,
+      scale: number,
+      alpha: number
+    ) {
+      const dh = p.size * scale;
+      const dw = dh * sprite.aspect;
+      ctx!.save();
+      ctx!.translate(p.x, p.y);
+      ctx!.rotate(p.rot);
+      const flip = Math.cos(p.flipPhase);
+      if (Math.abs(flip) < 0.08) {
+        ctx!.restore();
+        return;
+      }
+      ctx!.scale(Math.max(Math.abs(flip), 0.08) * (flip < 0 ? -1 : 1), 1);
+      ctx!.globalAlpha = alpha;
+      ctx!.drawImage(sprite.img, -dw / 2, -dh / 2, dw, dh);
+      ctx!.restore();
+    }
 
     function frame(now: number) {
-      const ctx2 = canvasRef.current?.getContext("2d");
+      const c = canvasRef.current;
+      const ctx2 = c?.getContext("2d");
       if (!ctx2) return;
-      const { w, h } = sizeRef.current;
-      const dt = Math.min((now - last) / 1000, 0.05); // clamp tab-switch jumps
+      const { w: cw, h: ch } = sizeRef.current;
+      const dt = Math.min((now - last) / 1000, 0.05);
       last = now;
-      const t = (now - start) / 1000;
+      elapsed += dt;
 
-      ctx2.clearRect(0, 0, w, h);
-      const ps = particlesRef.current;
+      ctx2.clearRect(0, 0, cw, ch);
+      const sprites = spritesRef.current[mode] ?? [];
 
-      for (let i = 0; i < ps.length; i++) {
-        const p = ps[i];
-
-        // Motion
-        p.driftPhase += dt * (mode === "snow" ? 0.9 : 1.4);
-        p.rotation += p.rotationSpeed * dt;
-        p.x += (p.driftX * Math.sin(p.driftPhase) + (mode === "bubbles" ? p.wobble * 12 * Math.sin(p.driftPhase * 0.6) : 0)) * dt;
-        // Bubbles rise; the rest fall
-        p.y += (mode === "bubbles" ? -p.speedY : p.speedY) * dt;
-
-        // Slight fall-direction tilt for leaves/petals
-        const tilt = mode === "maple" || mode === "sakura" ? Math.sin(p.driftPhase) * 0.35 : 0;
-
-        // Recycle when out of view
-        if (mode === "bubbles") {
-          if (p.y + p.size * 2 < -10) {
-            ps[i] = makeParticle(mode, w, h, false);
-            ps[i].y = h + p.size * 2;
-            continue;
-          }
-        } else if (p.y - p.size * 2 > h + 20) {
-          ps[i] = makeParticle(mode, w, h, false);
-          continue;
-        }
-        // Horizontal wrap-around
-        if (p.x < -40) p.x = w + 30;
-        if (p.x > w + 40) p.x = -30;
-
-        // Draw
-        const draw = () => {
-          if (mode === "snow") drawSnow(ctx2, p);
-          else if (mode === "sakura") drawSakura(ctx2, p);
-          else if (mode === "maple") drawMaple(ctx2, p);
-          else drawBubble(ctx2, p, t);
-        };
-        if (tilt !== 0) {
-          ctx2.save();
-          ctx2.translate(p.x, p.y);
-          ctx2.rotate(tilt);
-          ctx2.translate(-p.x, -p.y);
-          draw();
-          ctx2.restore();
-        } else {
-          draw();
-        }
+      if (mode === "stars") {
+        drawStarsFrame(ctx2, cw, ch, dt, elapsed, sprites[0]);
+      } else {
+        drawFallingFrame(ctx2, cw, ch, dt, mode, sprites);
       }
 
       ctx2.globalAlpha = 1;
       rafRef.current = requestAnimationFrame(frame);
+    }
+
+    /* Snow — drawn procedurally at display resolution so it stays crisp:
+       soft grey-blue body (reads on light bg) + white sparkle core (reads on
+       dark bg) — like real snowflakes catching light. */
+    function drawSnowProc(ctx2: CanvasRenderingContext2D, p: Particle, alpha: number) {
+      ctx2.save();
+      // Outer soft halo
+      ctx2.globalAlpha = 0.25 * alpha;
+      ctx2.fillStyle = "rgb(165, 176, 205)";
+      ctx2.beginPath();
+      ctx2.arc(p.x, p.y, p.size * 1.35, 0, Math.PI * 2);
+      ctx2.fill();
+      // Flake body — light grey-blue so it contrasts with cream backgrounds
+      ctx2.globalAlpha = 0.9 * alpha;
+      ctx2.fillStyle = "rgb(196, 205, 226)";
+      ctx2.beginPath();
+      ctx2.arc(p.x, p.y, p.size * 0.9, 0, Math.PI * 2);
+      ctx2.fill();
+      // Bright core highlight
+      ctx2.globalAlpha = alpha;
+      ctx2.fillStyle = "#ffffff";
+      ctx2.beginPath();
+      ctx2.arc(p.x, p.y, p.size * 0.48, 0, Math.PI * 2);
+      ctx2.fill();
+      ctx2.restore();
+    }
+
+    /* Bubbles — procedural glass circles: cool rim, film, glossy arc, sparkle. */
+    function drawBubbleProc(
+      ctx2: CanvasRenderingContext2D,
+      p: Particle,
+      alpha: number,
+      breatheScale: number
+    ) {
+      const s = p.size * breatheScale;
+      ctx2.save();
+      ctx2.translate(p.x, p.y);
+      ctx2.rotate(p.rot);
+      // Film
+      ctx2.globalAlpha = 0.14 * alpha;
+      ctx2.fillStyle = "#ffffff";
+      ctx2.beginPath();
+      ctx2.arc(0, 0, s, 0, Math.PI * 2);
+      ctx2.fill();
+      // Rim — cool glass grey, visible on light backgrounds
+      ctx2.globalAlpha = 0.85 * alpha;
+      ctx2.strokeStyle = "rgb(146, 160, 186)";
+      ctx2.lineWidth = Math.max(0.7, s * 0.13);
+      ctx2.beginPath();
+      ctx2.arc(0, 0, s, 0, Math.PI * 2);
+      ctx2.stroke();
+      // Glossy highlight arc
+      ctx2.globalAlpha = alpha;
+      ctx2.strokeStyle = "rgba(255, 255, 255, 0.95)";
+      ctx2.lineWidth = Math.max(0.8, s * 0.14);
+      ctx2.beginPath();
+      ctx2.arc(0, 0, s * 0.72, Math.PI * 1.05, Math.PI * 1.5);
+      ctx2.stroke();
+      // Sparkle dot
+      ctx2.fillStyle = "#ffffff";
+      ctx2.beginPath();
+      ctx2.arc(-s * 0.32, -s * 0.4, Math.max(0.6, s * 0.11), 0, Math.PI * 2);
+      ctx2.fill();
+      ctx2.restore();
+    }
+
+    /* Falling modes: snow / maple / sakura / bubbles */
+    function drawFallingFrame(
+      ctx2: CanvasRenderingContext2D,
+      cw: number,
+      ch: number,
+      dt: number,
+      mode: Mode,
+      sprites: Sprite[]
+    ) {
+      const ps = particlesRef.current;
+      for (let i = 0; i < ps.length; i++) {
+        const p = ps[i];
+        const sprite = sprites[p.spriteIdx % sprites.length];
+
+        // Motion
+        p.swayPhase += dt * p.swayFreq * Math.PI * 2;
+        p.rot += p.rotSpeed * dt;
+        p.flipPhase += p.flipSpeed * dt;
+        const sway = Math.sin(p.swayPhase) * p.swayAmp;
+
+        if (mode === "bubbles") {
+          p.breathe += dt * 1.6;
+          p.y -= p.speedY * dt;
+          p.x += sway * dt * 1.4;
+          p.rot = Math.sin(p.swayPhase * 0.5) * 0.12;
+        } else {
+          p.y += p.speedY * dt;
+          p.x += sway * dt;
+        }
+
+        // Recycle
+        if (mode === "bubbles") {
+          if (p.y + p.size * 2 < -14) {
+            ps[i] = makeParticle(mode, cw, ch, false);
+            continue;
+          }
+        } else if (p.y - p.size * 2 > ch + 24) {
+          ps[i] = makeParticle(mode, cw, ch, false);
+          continue;
+        }
+        if (p.x < -60) p.x = cw + 40;
+        if (p.x > cw + 60) p.x = -40;
+
+        if (!sprite) continue;
+
+        // Light catch: dim slightly when edge-on
+        const flipFace = Math.abs(Math.cos(p.flipPhase));
+        const alpha = p.alpha * (0.72 + 0.28 * flipFace);
+
+        if (mode === "snow") {
+          drawSnowProc(ctx2, p, p.alpha);
+        } else if (mode === "bubbles") {
+          const breatheScale = 1 + Math.sin(p.breathe) * 0.045;
+          drawBubbleProc(ctx2, p, alpha, breatheScale);
+        } else {
+          drawSpriteCentered(sprite, p, 1, alpha);
+        }
+
+        // Sakura petals: tiny white glint when catching light
+        if (mode === "sakura" && p.spriteIdx === 0 && flipFace > 0.94) {
+          ctx2.save();
+          ctx2.globalAlpha = (flipFace - 0.94) * 2.2 * p.alpha;
+          ctx2.fillStyle = "#ffffff";
+          ctx2.beginPath();
+          ctx2.arc(p.x, p.y, p.size * 0.16, 0, Math.PI * 2);
+          ctx2.fill();
+          ctx2.restore();
+        }
+      }
+    }
+
+    /* Stars: twinkling field + shooting stars */
+    function drawStarsFrame(
+      ctx2: CanvasRenderingContext2D,
+      cw: number,
+      ch: number,
+      dt: number,
+      t: number,
+      glowSprite: Sprite | undefined
+    ) {
+      const field = starFieldRef.current;
+      if (!field) return;
+
+      // Twinkling stars — saturated sprite + solid amber core dot so they
+      // stay visible on light backgrounds too
+      if (glowSprite) {
+        for (const s of field.stars) {
+          const tw = 0.5 + 0.5 * Math.sin(t * s.swayFreq * Math.PI * 2 + s.swayPhase);
+          const alpha = s.alpha * (0.45 + 0.55 * Math.pow(tw, 1.4));
+          const scale = 0.85 + 0.3 * tw;
+          const dh = s.size * scale;
+          const dw = dh * glowSprite.aspect;
+          ctx2.save();
+          ctx2.translate(s.x, s.y);
+          ctx2.globalAlpha = alpha;
+          ctx2.drawImage(glowSprite.img, -dw / 2, -dh / 2, dw, dh);
+          // Solid core dot (amber) — guarantees visibility on any background
+          const coreR = s.size > 12 ? 1.9 : 1.15;
+          ctx2.globalAlpha = Math.min(1, alpha * 1.15);
+          ctx2.fillStyle = s.size > 12 ? "#ffb765" : "#ffc98a";
+          ctx2.beginPath();
+          ctx2.arc(0, 0, coreR, 0, Math.PI * 2);
+          ctx2.fill();
+          ctx2.restore();
+        }
+      }
+
+      // Shooting stars
+      field.nextShootAt -= dt;
+      if (field.nextShootAt <= 0 && field.shooters.length < 3) {
+        field.shooters.push(makeShootingStar(cw, ch));
+        field.nextShootAt = rand(1.4, 3.8);
+      }
+
+      for (let i = field.shooters.length - 1; i >= 0; i--) {
+        const s = field.shooters[i];
+        const step = Math.hypot(s.vx, s.vy) * dt;
+        s.x += s.vx * dt;
+        s.y += s.vy * dt;
+        s.traveled += step;
+
+        // Fade in fast, fade out near the end of its journey
+        const inFade = Math.min(1, s.traveled / (s.maxDist * 0.12));
+        const outFade = Math.min(1, (s.maxDist - s.traveled) / (s.maxDist * 0.3));
+        const alpha = s.alpha * inFade * Math.max(0, outFade);
+
+        const speed = Math.hypot(s.vx, s.vy);
+        const tx = s.x - (s.vx / speed) * s.trail;
+        const ty = s.y - (s.vy / speed) * s.trail;
+
+        if (alpha > 0.02) {
+          // Gradient trail — saturated amber so it reads on light backgrounds
+          const grad = ctx2.createLinearGradient(s.x, s.y, tx, ty);
+          grad.addColorStop(0, `rgba(255, 248, 230, ${0.95 * alpha})`);
+          grad.addColorStop(0.22, `rgba(255, 208, 130, ${0.75 * alpha})`);
+          grad.addColorStop(0.6, `rgba(255, 176, 84, ${0.35 * alpha})`);
+          grad.addColorStop(1, "rgba(255, 160, 60, 0)");
+          ctx2.save();
+          ctx2.strokeStyle = grad;
+          ctx2.lineCap = "round";
+          ctx2.lineWidth = 2.6;
+          ctx2.beginPath();
+          ctx2.moveTo(s.x, s.y);
+          ctx2.lineTo(tx, ty);
+          ctx2.stroke();
+          // Bright core line
+          ctx2.strokeStyle = `rgba(255, 255, 255, ${0.9 * alpha})`;
+          ctx2.lineWidth = 1.3;
+          ctx2.beginPath();
+          ctx2.moveTo(s.x, s.y);
+          ctx2.lineTo(
+            s.x - (s.vx / speed) * s.trail * 0.45,
+            s.y - (s.vy / speed) * s.trail * 0.45
+          );
+          ctx2.stroke();
+
+          // Glowing head
+          if (glowSprite) {
+            const dh = s.size * 1.15;
+            const dw = dh * glowSprite.aspect;
+            ctx2.globalAlpha = alpha;
+            ctx2.drawImage(glowSprite.img, s.x - dw / 2, s.y - dh / 2, dw, dh);
+          }
+          ctx2.globalAlpha = Math.min(1, alpha * 1.2);
+          ctx2.fillStyle = "#ffffff";
+          ctx2.beginPath();
+          ctx2.arc(s.x, s.y, 2, 0, Math.PI * 2);
+          ctx2.fill();
+          ctx2.restore();
+        }
+
+        if (
+          s.traveled >= s.maxDist ||
+          s.x < -s.trail - 60 ||
+          s.x > cw + s.trail + 60 ||
+          s.y > ch + s.trail
+        ) {
+          field.shooters.splice(i, 1);
+        }
+      }
     }
 
     rafRef.current = requestAnimationFrame(frame);
@@ -323,38 +593,44 @@ export function ParticleEffects() {
       cancelAnimationFrame(rafRef.current);
       window.removeEventListener("resize", resize);
     };
-  }, [effectMode, mounted]);
+  }, [effectMode, mounted, ready]);
 
-  // Respect reduced motion preference
+  // Respect reduced motion preference — draw a static sparse layer
   useEffect(() => {
-    if (effectMode === "none") return;
+    if (!mounted || !ready || effectMode === "none") return;
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) {
-      // Show a static sparse layer instead of animating
-      const canvas = canvasRef.current;
-      const ctx = canvas?.getContext("2d");
-      if (!canvas || !ctx) return;
-      const { w, h } = sizeRef.current;
-      ctx.clearRect(0, 0, w, h);
-      const cfg = CONFIGS[effectMode as Exclude<EffectMode, "none">];
-      for (let i = 0; i < Math.floor(cfg.count / 3); i++) {
-        const p = makeParticle(effectMode as Exclude<EffectMode, "none">, w, h, true);
-        if (effectMode === "snow") drawSnow(ctx, p);
-        else if (effectMode === "sakura") drawSakura(ctx, p);
-        else if (effectMode === "maple") drawMaple(ctx, p);
-        else drawBubble(ctx, p, 0);
-      }
+    if (!mq.matches) return;
+    const canvas = canvasRef.current;
+    const ctx = canvas?.getContext("2d");
+    if (!canvas || !ctx) return;
+    const { w, h } = sizeRef.current;
+    ctx.clearRect(0, 0, w, h);
+    const mode = ready as Mode;
+    const sprites = spritesRef.current[mode] ?? [];
+    if (!sprites.length) return;
+    const cfg = CONFIGS[mode];
+    const n = Math.floor(cfg.count / 3);
+    for (let i = 0; i < n; i++) {
+      const p = makeParticle(mode, w, h, true);
+      const sprite = sprites[p.spriteIdx % sprites.length];
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.globalAlpha = p.alpha;
+      const dh = p.size;
+      const dw = dh * sprite.aspect;
+      ctx.drawImage(sprite.img, -dw / 2, -dh / 2, dw, dh);
+      ctx.restore();
     }
-  }, [effectMode]);
+  }, [effectMode, mounted, ready]);
 
-  if (!mounted || effectMode === "none") return null;
+  if (!mounted || effectMode === "none" || ready !== effectMode) return null;
 
   return (
     <canvas
       ref={canvasRef}
       aria-hidden
       className="pointer-events-none fixed inset-0 z-[5]"
-      style={{ mixBlendMode: effectMode === "bubbles" ? "screen" : "normal" }}
     />
   );
 }
