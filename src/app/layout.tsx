@@ -24,7 +24,7 @@ const notojp = Noto_Sans_JP({ variable: "--font-notojp", subsets: ["latin"], wei
 const rounded = M_PLUS_Rounded_1c({ variable: "--font-rounded", subsets: ["latin"], weight: ["400", "700"], display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nikkisenpai27.github.io"),
+  metadataBase: new URL("https://www.jlptnikki.com"),
   title: "Nihongo with Nikki — Learn JLPT N5 to N1 with Nikki",
   description:
     "Learn Japanese with Nikki — a cozy JLPT N5 to N1 platform: 2,426-kanji heatmap, 10,000 vocabulary, 720 grammar points, 500 reading passages, 500 listening exercises, 400 stories, quizzes, 155 full mock exams with instant report cards, a 20-chapter Japanese culture guide covering all 47 prefectures, and an AI tutor on every page.",
