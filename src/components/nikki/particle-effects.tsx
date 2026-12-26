@@ -5,26 +5,31 @@ import { useSettings, type EffectMode } from "@/lib/stores/settings-store";
 import { assetUrl } from "@/lib/asset";
 
 /**
- * Ambient particle effects — falling snow, maple leaves, sakura petals,
- * soap bubbles, and a glowing starlit sky with shooting stars.
+ * Ambient particle effects — delicate snowfall, maple leaves, sakura petals,
+ * soap bubbles, a glowing starlit sky with shooting stars, rainbow matrix
+ * rain, and an interactive plexus network.
  *
  * Rendered in a fixed full-screen canvas layer behind the app content
  * (pointer-events: none), driven by requestAnimationFrame.
  *
  * Realism approach:
- *  - Leaves / petals / blossoms use photographic PNG sprites extracted from
- *    real imagery, drawn with a simulated 3D tumble (rotation + scaleX flip)
- *  - Petals flutter faster with strong horizontal sway; leaves spiral down
- *  - Snow uses a soft radial-glow sprite at small sizes
+ *  - Snow uses a pre-rendered soft radial-gradient puff — tiny, translucent,
+ *    drifting with a slow global wind (no more heavy grey blobs)
+ *  - Leaves / petals / blossoms use photographic PNG sprites drawn with a
+ *    simulated 3D tumble (rotation + scaleX flip)
  *  - Bubbles are delicate rim sprites with subtle size breathing
  *  - Stars twinkle in place with warm gold glow; shooting stars streak
  *    diagonally with fading gradient trails
+ *  - Matrix rain: full-width katakana columns in rainbow hues with bright
+ *    heads, mutating glyphs and fading trails
+ *  - Plexus: slowly wandering nodes joined by distance-based links, plus
+ *    live links to the pointer; palette adapts to light/dark theme
  */
 
 type Mode = Exclude<EffectMode, "none">;
 
 interface Sprite {
-  img: HTMLImageElement;
+  img: CanvasImageSource;
   aspect: number; // w / h
 }
 
@@ -43,7 +48,6 @@ interface Particle {
   flipSpeed: number;
   alpha: number;
   breathe: number; // bubbles only
-  tint: number; // stars only — 0 white, 1 gold, 2 pink
 }
 
 interface ShootingStar {
@@ -64,20 +68,40 @@ interface StarField {
   nextShootAt: number;
 }
 
+interface MatrixColumn {
+  x: number;
+  y: number; // head y (top of the leading glyph)
+  speed: number;
+  fontSize: number;
+  glyphs: string[];
+  hue: number;
+  nextMutate: number;
+}
+
+interface PlexusNode {
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  r: number;
+}
+
 const CONFIGS: Record<
   Mode,
   { count: number; size: [number, number]; speed: [number, number]; alpha: [number, number] }
 > = {
-  snow: { count: 150, size: [2, 4.6], speed: [22, 55], alpha: [0.5, 1] },
+  // Delicate, airy snowfall — small translucent puffs, sparse and slow
+  snow: { count: 72, size: [1.6, 3.4], speed: [14, 34], alpha: [0.45, 0.85] },
   maple: { count: 22, size: [9, 15], speed: [26, 52], alpha: [0.7, 1] },
   sakura: { count: 38, size: [5, 9], speed: [20, 44], alpha: [0.65, 1] },
   bubbles: { count: 24, size: [5, 11], speed: [14, 30], alpha: [0.6, 1] },
   stars: { count: 0, size: [6, 16], speed: [0, 0], alpha: [0.45, 1] },
+  matrix: { count: 0, size: [0, 0], speed: [0, 0], alpha: [0, 0] },
+  plexus: { count: 0, size: [0, 0], speed: [0, 0], alpha: [0, 0] },
 };
 
-/** Sprite sets + spawn weights per mode. */
-const SPRITE_SETS: Record<Mode, { path: string; weight: number }[]> = {
-  snow: [{ path: "/effects/snow.png", weight: 1 }],
+/** Sprite sets + spawn weights per sprite-based mode (matrix/plexus are procedural). */
+const SPRITE_SETS: Partial<Record<Mode, { path: string; weight: number }[]>> = {
   maple: [
     { path: "/effects/maple-red.png", weight: 1 },
     { path: "/effects/maple-orange.png", weight: 1 },
@@ -92,6 +116,13 @@ const SPRITE_SETS: Record<Mode, { path: string; weight: number }[]> = {
   stars: [{ path: "/effects/star-glow.png", weight: 1 }],
 };
 
+/** Full-width katakana + digits for the matrix rain. */
+const MATRIX_GLYPHS =
+  "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン0123456789";
+
+/** Overall opacity of the matrix layer so it never fights the app content. */
+const MATRIX_ALPHA = 0.85;
+
 /** Deterministic pseudo-random in [min, max). */
 function rand(min: number, max: number): number {
   return min + Math.random() * (max - min);
@@ -99,6 +130,7 @@ function rand(min: number, max: number): number {
 
 function pickSpriteIdx(mode: Mode): number {
   const set = SPRITE_SETS[mode];
+  if (!set) return 0;
   const total = set.reduce((s, e) => s + e.weight, 0);
   let r = Math.random() * total;
   for (let i = 0; i < set.length; i++) {
@@ -108,11 +140,27 @@ function pickSpriteIdx(mode: Mode): number {
   return 0;
 }
 
+/* ── Procedural sprites ──────────────────────────────────────────────── */
+
+/** Soft translucent snow puff — replaces the old solid grey circles. */
+function makeSnowPuff(): Sprite {
+  const c = document.createElement("canvas");
+  c.width = c.height = 64;
+  const g = c.getContext("2d")!;
+  const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grad.addColorStop(0, "rgba(255, 255, 255, 0.95)");
+  grad.addColorStop(0.2, "rgba(246, 249, 255, 0.6)");
+  grad.addColorStop(0.48, "rgba(224, 231, 246, 0.26)");
+  grad.addColorStop(1, "rgba(224, 231, 246, 0)");
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 64, 64);
+  return { img: c, aspect: 1 };
+}
+
 function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): Particle {
   const cfg = CONFIGS[mode];
-  const idx = pickSpriteIdx(mode);
   const p: Particle = {
-    spriteIdx: idx,
+    spriteIdx: pickSpriteIdx(mode),
     x: rand(0, w),
     y: spawnAnywhere ? rand(0, h) : rand(-30, -12),
     size: rand(cfg.size[0], cfg.size[1]),
@@ -126,14 +174,13 @@ function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): 
     flipSpeed: 0,
     alpha: rand(cfg.alpha[0], cfg.alpha[1]),
     breathe: rand(0, Math.PI * 2),
-    tint: Math.random() < 0.68 ? 0 : Math.random() < 0.72 ? 1 : 2,
   };
 
   if (mode === "snow") {
-    p.swayAmp = rand(5, 14);
-    p.swayFreq = rand(0.5, 1.4);
+    p.swayAmp = rand(5, 12);
+    p.swayFreq = rand(0.4, 1.1);
     // Nearer flakes (bigger) fall faster — subtle parallax
-    p.speedY *= 0.75 + (p.size / cfg.size[1]) * 0.5;
+    p.speedY *= 0.8 + (p.size / cfg.size[1]) * 0.4;
   } else if (mode === "maple") {
     p.swayAmp = rand(26, 52);
     p.swayFreq = rand(0.45, 0.95);
@@ -141,7 +188,7 @@ function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): 
     p.flipSpeed = rand(0.7, 1.6) * (Math.random() < 0.5 ? -1 : 1);
     p.speedY = rand(26, 52) * (0.85 + (p.size / cfg.size[1]) * 0.3);
   } else if (mode === "sakura") {
-    const isBlossom = idx > 0;
+    const isBlossom = p.spriteIdx > 0;
     if (isBlossom) {
       p.size = rand(10, 16);
       p.swayAmp = rand(16, 30);
@@ -182,6 +229,51 @@ function makeShootingStar(w: number, h: number): ShootingStar {
   };
 }
 
+/* ── Matrix rain ─────────────────────────────────────────────────────── */
+
+function makeMatrixColumns(w: number): MatrixColumn[] {
+  const cols: MatrixColumn[] = [];
+  const cell = 19; // horizontal spacing between columns
+  const n = Math.ceil(w / cell);
+  for (let i = 0; i < n; i++) {
+    // Skip some columns for a sparser, more organic rain
+    if (Math.random() < 0.18) continue;
+    const fontSize = rand(11.5, 15);
+    const len = Math.round(rand(6, 16));
+    cols.push({
+      x: i * cell + (cell - fontSize) / 2,
+      y: rand(-600, 200),
+      speed: rand(42, 148),
+      fontSize,
+      glyphs: Array.from(
+        { length: len },
+        () => MATRIX_GLYPHS[Math.floor(Math.random() * MATRIX_GLYPHS.length)]
+      ),
+      // Full rainbow spread across the screen width
+      hue: (i / n) * 360,
+      nextMutate: rand(0.1, 0.6),
+    });
+  }
+  return cols;
+}
+
+/* ── Plexus network ──────────────────────────────────────────────────── */
+
+function makePlexusNodes(w: number, h: number): PlexusNode[] {
+  const count = Math.max(36, Math.min(104, Math.round((w * h) / 17000)));
+  return Array.from({ length: count }, () => {
+    const angle = rand(0, Math.PI * 2);
+    const speed = rand(8, 26);
+    return {
+      x: rand(0, w),
+      y: rand(0, h),
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      r: Math.random() < 0.14 ? rand(2, 2.9) : rand(1.1, 1.9),
+    };
+  });
+}
+
 /* ── Main component ──────────────────────────────────────────────────── */
 
 export function ParticleEffects() {
@@ -191,6 +283,9 @@ export function ParticleEffects() {
   const spritesRef = useRef<Record<string, Sprite[]>>({});
   const particlesRef = useRef<Particle[]>([]);
   const starFieldRef = useRef<StarField | null>(null);
+  const matrixRef = useRef<MatrixColumn[]>([]);
+  const plexusRef = useRef<PlexusNode[]>([]);
+  const pointerRef = useRef<{ x: number; y: number } | null>(null);
   const populatedKeyRef = useRef<string>("");
   const sizeRef = useRef({ w: 0, h: 0 });
   const [ready, setReady] = useState<Mode | null>(null);
@@ -198,7 +293,7 @@ export function ParticleEffects() {
 
   useEffect(() => setMounted(true), []);
 
-  // Load sprites whenever the mode changes (cached across switches)
+  // Prepare assets whenever the mode changes (cached across switches)
   useEffect(() => {
     if (!mounted || effectMode === "none") {
       setReady(null);
@@ -213,7 +308,18 @@ export function ParticleEffects() {
       return;
     }
 
-    const set = SPRITE_SETS[mode];
+    // Procedural modes need no network assets
+    if (mode === "snow") {
+      spritesRef.current.snow = [makeSnowPuff()];
+      setReady("snow");
+      return;
+    }
+    if (mode === "matrix" || mode === "plexus") {
+      setReady(mode);
+      return;
+    }
+
+    const set = SPRITE_SETS[mode] ?? [];
     Promise.all(
       set.map(
         (entry) =>
@@ -283,6 +389,12 @@ export function ParticleEffects() {
         });
         starFieldRef.current = { stars, shooters: [], nextShootAt: 0.8 };
         particlesRef.current = [];
+      } else if (mode === "matrix") {
+        matrixRef.current = makeMatrixColumns(w);
+        particlesRef.current = [];
+      } else if (mode === "plexus") {
+        plexusRef.current = makePlexusNodes(w, h);
+        particlesRef.current = [];
       } else {
         particlesRef.current = Array.from(
           { length: CONFIGS[mode].count },
@@ -291,6 +403,20 @@ export function ParticleEffects() {
         starFieldRef.current = null;
       }
       populatedKeyRef.current = key;
+    }
+
+    // Plexus: track the pointer so nodes can link to it
+    const trackPointer = (e: PointerEvent) => {
+      pointerRef.current = { x: e.clientX, y: e.clientY };
+    };
+    const clearPointer = () => {
+      pointerRef.current = null;
+    };
+    if (mode === "plexus") {
+      window.addEventListener("pointermove", trackPointer, { passive: true });
+      window.addEventListener("pointerdown", trackPointer, { passive: true });
+      window.addEventListener("blur", clearPointer);
+      document.documentElement.addEventListener("pointerleave", clearPointer);
     }
 
     let last = performance.now();
@@ -332,6 +458,10 @@ export function ParticleEffects() {
 
       if (mode === "stars") {
         drawStarsFrame(ctx2, cw, ch, dt, elapsed, sprites[0]);
+      } else if (mode === "matrix") {
+        drawMatrixFrame(ctx2, cw, ch, dt, elapsed);
+      } else if (mode === "plexus") {
+        drawPlexusFrame(ctx2, cw, ch, dt);
       } else {
         drawFallingFrame(ctx2, cw, ch, dt, mode, sprites);
       }
@@ -340,30 +470,88 @@ export function ParticleEffects() {
       rafRef.current = requestAnimationFrame(frame);
     }
 
-    /* Snow — drawn procedurally at display resolution so it stays crisp:
-       soft grey-blue body (reads on light bg) + white sparkle core (reads on
-       dark bg) — like real snowflakes catching light. */
-    function drawSnowProc(ctx2: CanvasRenderingContext2D, p: Particle, alpha: number) {
-      ctx2.save();
-      // Outer soft halo
-      ctx2.globalAlpha = 0.25 * alpha;
-      ctx2.fillStyle = "rgb(165, 176, 205)";
-      ctx2.beginPath();
-      ctx2.arc(p.x, p.y, p.size * 1.35, 0, Math.PI * 2);
-      ctx2.fill();
-      // Flake body — light grey-blue so it contrasts with cream backgrounds
-      ctx2.globalAlpha = 0.9 * alpha;
-      ctx2.fillStyle = "rgb(196, 205, 226)";
-      ctx2.beginPath();
-      ctx2.arc(p.x, p.y, p.size * 0.9, 0, Math.PI * 2);
-      ctx2.fill();
-      // Bright core highlight
-      ctx2.globalAlpha = alpha;
-      ctx2.fillStyle = "#ffffff";
-      ctx2.beginPath();
-      ctx2.arc(p.x, p.y, p.size * 0.48, 0, Math.PI * 2);
-      ctx2.fill();
-      ctx2.restore();
+    /* Falling modes: snow / maple / sakura / bubbles */
+    function drawFallingFrame(
+      ctx2: CanvasRenderingContext2D,
+      cw: number,
+      ch: number,
+      dt: number,
+      mode: Mode,
+      sprites: Sprite[]
+    ) {
+      const ps = particlesRef.current;
+      // Slow global wind for snow — breathes left and right over time
+      const wind = mode === "snow" ? Math.sin(elapsed * 0.12) * 9 + 4 : 0;
+
+      for (let i = 0; i < ps.length; i++) {
+        const p = ps[i];
+        const sprite = sprites[p.spriteIdx % sprites.length];
+
+        // Motion
+        p.swayPhase += dt * p.swayFreq * Math.PI * 2;
+        p.rot += p.rotSpeed * dt;
+        p.flipPhase += p.flipSpeed * dt;
+        const sway = Math.sin(p.swayPhase) * p.swayAmp;
+
+        if (mode === "bubbles") {
+          p.breathe += dt * 1.6;
+          p.y -= p.speedY * dt;
+          p.x += sway * dt * 1.4;
+          p.rot = Math.sin(p.swayPhase * 0.5) * 0.12;
+        } else {
+          p.y += p.speedY * dt;
+          if (mode === "snow") {
+            // Sway + wind; larger (nearer) flakes catch more wind
+            p.x += (sway + wind * (0.45 + (p.size / CONFIGS.snow.size[1]) * 0.75)) * dt;
+          } else {
+            p.x += sway * dt;
+          }
+        }
+
+        // Recycle
+        if (mode === "bubbles") {
+          if (p.y + p.size * 2 < -14) {
+            ps[i] = makeParticle(mode, cw, ch, false);
+            continue;
+          }
+        } else if (p.y - p.size * 3 > ch + 24) {
+          ps[i] = makeParticle(mode, cw, ch, false);
+          continue;
+        }
+        if (p.x < -60) p.x = cw + 40;
+        if (p.x > cw + 60) p.x = -40;
+
+        if (!sprite) continue;
+
+        // Light catch: dim slightly when edge-on
+        const flipFace = Math.abs(Math.cos(p.flipPhase));
+        const alpha = p.alpha * (0.72 + 0.28 * flipFace);
+
+        if (mode === "snow") {
+          // Soft translucent puff — p.size is the bright core, halo is ~3x wider
+          const d = p.size * 6;
+          ctx2.save();
+          ctx2.globalAlpha = p.alpha;
+          ctx2.drawImage(sprite.img, p.x - d / 2, p.y - d / 2, d, d);
+          ctx2.restore();
+        } else if (mode === "bubbles") {
+          const breatheScale = 1 + Math.sin(p.breathe) * 0.045;
+          drawBubbleProc(ctx2, p, alpha, breatheScale);
+        } else {
+          drawSpriteCentered(sprite, p, 1, alpha);
+        }
+
+        // Sakura petals: tiny white glint when catching light
+        if (mode === "sakura" && p.spriteIdx === 0 && flipFace > 0.94) {
+          ctx2.save();
+          ctx2.globalAlpha = (flipFace - 0.94) * 2.2 * p.alpha;
+          ctx2.fillStyle = "#ffffff";
+          ctx2.beginPath();
+          ctx2.arc(p.x, p.y, p.size * 0.16, 0, Math.PI * 2);
+          ctx2.fill();
+          ctx2.restore();
+        }
+      }
     }
 
     /* Bubbles — procedural glass circles: cool rim, film, glossy arc, sparkle. */
@@ -403,77 +591,6 @@ export function ParticleEffects() {
       ctx2.arc(-s * 0.32, -s * 0.4, Math.max(0.6, s * 0.11), 0, Math.PI * 2);
       ctx2.fill();
       ctx2.restore();
-    }
-
-    /* Falling modes: snow / maple / sakura / bubbles */
-    function drawFallingFrame(
-      ctx2: CanvasRenderingContext2D,
-      cw: number,
-      ch: number,
-      dt: number,
-      mode: Mode,
-      sprites: Sprite[]
-    ) {
-      const ps = particlesRef.current;
-      for (let i = 0; i < ps.length; i++) {
-        const p = ps[i];
-        const sprite = sprites[p.spriteIdx % sprites.length];
-
-        // Motion
-        p.swayPhase += dt * p.swayFreq * Math.PI * 2;
-        p.rot += p.rotSpeed * dt;
-        p.flipPhase += p.flipSpeed * dt;
-        const sway = Math.sin(p.swayPhase) * p.swayAmp;
-
-        if (mode === "bubbles") {
-          p.breathe += dt * 1.6;
-          p.y -= p.speedY * dt;
-          p.x += sway * dt * 1.4;
-          p.rot = Math.sin(p.swayPhase * 0.5) * 0.12;
-        } else {
-          p.y += p.speedY * dt;
-          p.x += sway * dt;
-        }
-
-        // Recycle
-        if (mode === "bubbles") {
-          if (p.y + p.size * 2 < -14) {
-            ps[i] = makeParticle(mode, cw, ch, false);
-            continue;
-          }
-        } else if (p.y - p.size * 2 > ch + 24) {
-          ps[i] = makeParticle(mode, cw, ch, false);
-          continue;
-        }
-        if (p.x < -60) p.x = cw + 40;
-        if (p.x > cw + 60) p.x = -40;
-
-        if (!sprite) continue;
-
-        // Light catch: dim slightly when edge-on
-        const flipFace = Math.abs(Math.cos(p.flipPhase));
-        const alpha = p.alpha * (0.72 + 0.28 * flipFace);
-
-        if (mode === "snow") {
-          drawSnowProc(ctx2, p, p.alpha);
-        } else if (mode === "bubbles") {
-          const breatheScale = 1 + Math.sin(p.breathe) * 0.045;
-          drawBubbleProc(ctx2, p, alpha, breatheScale);
-        } else {
-          drawSpriteCentered(sprite, p, 1, alpha);
-        }
-
-        // Sakura petals: tiny white glint when catching light
-        if (mode === "sakura" && p.spriteIdx === 0 && flipFace > 0.94) {
-          ctx2.save();
-          ctx2.globalAlpha = (flipFace - 0.94) * 2.2 * p.alpha;
-          ctx2.fillStyle = "#ffffff";
-          ctx2.beginPath();
-          ctx2.arc(p.x, p.y, p.size * 0.16, 0, Math.PI * 2);
-          ctx2.fill();
-          ctx2.restore();
-        }
-      }
     }
 
     /* Stars: twinkling field + shooting stars */
@@ -587,17 +704,173 @@ export function ParticleEffects() {
       }
     }
 
+    /* Rainbow matrix rain — katakana columns with bright heads and fading
+       trails; hue spreads across the screen width and slowly rotates. */
+    function drawMatrixFrame(
+      ctx2: CanvasRenderingContext2D,
+      cw: number,
+      ch: number,
+      dt: number,
+      t: number
+    ) {
+      const cols = matrixRef.current;
+      ctx2.save();
+      ctx2.textBaseline = "top";
+
+      for (const col of cols) {
+        col.y += col.speed * dt;
+
+        // Occasionally mutate a glyph for that authentic digital-rain shimmer
+        if (t >= col.nextMutate) {
+          col.glyphs[Math.floor(Math.random() * col.glyphs.length)] =
+            MATRIX_GLYPHS[Math.floor(Math.random() * MATRIX_GLYPHS.length)];
+          col.nextMutate = t + rand(0.12, 0.55);
+        }
+
+        const fs = col.fontSize;
+        const hue = (col.hue + t * 12) % 360;
+        const len = col.glyphs.length;
+        ctx2.font = `500 ${fs}px "Hiragino Kaku Gothic ProN", "Noto Sans JP", monospace`;
+
+        for (let k = 0; k < len; k++) {
+          const gy = col.y - k * fs * 1.12;
+          if (gy < -fs) break;
+          if (gy > ch + fs) continue;
+          const fade = 1 - k / len;
+          if (k === 0) {
+            // Bright head
+            ctx2.fillStyle = `rgba(255, 255, 255, ${0.95 * MATRIX_ALPHA})`;
+          } else if (k === 1) {
+            ctx2.fillStyle = `hsla(${hue}, 100%, 80%, ${0.92 * MATRIX_ALPHA})`;
+          } else {
+            ctx2.fillStyle = `hsla(${hue}, 92%, 58%, ${fade * 0.85 * MATRIX_ALPHA})`;
+          }
+          ctx2.fillText(col.glyphs[k], col.x, gy);
+        }
+
+        // Soft glow around the head
+        if (col.y > -fs && col.y < ch + fs) {
+          const hx = col.x + fs / 2;
+          const hy = col.y + fs / 2;
+          const gr = fs * 1.2;
+          const g = ctx2.createRadialGradient(hx, hy, 0, hx, hy, gr);
+          g.addColorStop(0, `hsla(${hue}, 100%, 85%, ${0.3 * MATRIX_ALPHA})`);
+          g.addColorStop(1, `hsla(${hue}, 100%, 70%, 0)`);
+          ctx2.fillStyle = g;
+          ctx2.fillRect(hx - gr, hy - gr, gr * 2, gr * 2);
+        }
+
+        // Column finished its fall — respawn above the viewport
+        if (col.y - len * fs * 1.12 > ch) {
+          col.y = rand(-500, -60);
+          col.speed = rand(42, 148);
+          col.fontSize = rand(11.5, 15);
+          col.glyphs.length = Math.round(rand(6, 16));
+          for (let m = 0; m < col.glyphs.length; m++) {
+            if (!col.glyphs[m]) {
+              col.glyphs[m] =
+                MATRIX_GLYPHS[Math.floor(Math.random() * MATRIX_GLYPHS.length)];
+            }
+          }
+        }
+      }
+      ctx2.restore();
+    }
+
+    /* Plexus — drifting nodes joined by proximity links + pointer links.
+       Palette adapts to the active light/dark theme every frame. */
+    function drawPlexusFrame(
+      ctx2: CanvasRenderingContext2D,
+      cw: number,
+      ch: number,
+      dt: number
+    ) {
+      const nodes = plexusRef.current;
+      const dark = document.documentElement.classList.contains("dark");
+      const lineRGB = dark ? "196, 186, 235" : "122, 112, 158";
+      const dotRGB = dark ? "226, 218, 255" : "99, 90, 138";
+      const LINK = Math.min(130, Math.max(95, cw / 12));
+      const LINK2 = LINK * LINK;
+
+      // Move + bounce inside the viewport
+      for (const n of nodes) {
+        n.x += n.vx * dt;
+        n.y += n.vy * dt;
+        if (n.x <= n.r && n.vx < 0) n.vx = -n.vx;
+        if (n.x >= cw - n.r && n.vx > 0) n.vx = -n.vx;
+        if (n.y <= n.r && n.vy < 0) n.vy = -n.vy;
+        if (n.y >= ch - n.r && n.vy > 0) n.vy = -n.vy;
+      }
+
+      // Proximity links
+      ctx2.lineWidth = 1;
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = a.x - b.x;
+          const dy = a.y - b.y;
+          const d2 = dx * dx + dy * dy;
+          if (d2 < LINK2) {
+            const strength = 1 - Math.sqrt(d2) / LINK;
+            ctx2.strokeStyle = `rgba(${lineRGB}, ${strength * 0.4})`;
+            ctx2.beginPath();
+            ctx2.moveTo(a.x, a.y);
+            ctx2.lineTo(b.x, b.y);
+            ctx2.stroke();
+          }
+        }
+      }
+
+      // Links to the pointer
+      const m = pointerRef.current;
+      if (m) {
+        const R = 150;
+        for (const n of nodes) {
+          const dx = n.x - m.x;
+          const dy = n.y - m.y;
+          const d = Math.hypot(dx, dy);
+          if (d < R) {
+            ctx2.strokeStyle = `rgba(${lineRGB}, ${(1 - d / R) * 0.45})`;
+            ctx2.beginPath();
+            ctx2.moveTo(n.x, n.y);
+            ctx2.lineTo(m.x, m.y);
+            ctx2.stroke();
+          }
+        }
+      }
+
+      // Nodes — soft halo on the larger "hub" dots
+      for (const n of nodes) {
+        if (n.r > 2) {
+          ctx2.fillStyle = `rgba(${dotRGB}, 0.16)`;
+          ctx2.beginPath();
+          ctx2.arc(n.x, n.y, n.r * 3.4, 0, Math.PI * 2);
+          ctx2.fill();
+        }
+        ctx2.fillStyle = `rgba(${dotRGB}, 0.8)`;
+        ctx2.beginPath();
+        ctx2.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx2.fill();
+      }
+    }
+
     rafRef.current = requestAnimationFrame(frame);
 
     return () => {
       cancelAnimationFrame(rafRef.current);
       window.removeEventListener("resize", resize);
+      window.removeEventListener("pointermove", trackPointer);
+      window.removeEventListener("pointerdown", trackPointer);
+      window.removeEventListener("blur", clearPointer);
+      document.documentElement.removeEventListener("pointerleave", clearPointer);
     };
   }, [effectMode, mounted, ready]);
 
   // Respect reduced motion preference — draw a static sparse layer
   useEffect(() => {
     if (!mounted || !ready || effectMode === "none") return;
+    if (ready === "matrix" || ready === "plexus") return; // inherently animated
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
     if (!mq.matches) return;
     const canvas = canvasRef.current;
@@ -617,7 +890,8 @@ export function ParticleEffects() {
       ctx.translate(p.x, p.y);
       ctx.rotate(p.rot);
       ctx.globalAlpha = p.alpha;
-      const dh = p.size;
+      const scale = mode === "snow" ? 6 : 1;
+      const dh = p.size * scale;
       const dw = dh * sprite.aspect;
       ctx.drawImage(sprite.img, -dw / 2, -dh / 2, dw, dh);
       ctx.restore();
