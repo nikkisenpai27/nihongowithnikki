@@ -43,3 +43,6 @@ agent-ctx/
 # Hide dev progress from repo
 DEV_PROGRESS.md
 rebuild_history.sh
+
+# Local asset-pipeline tooling (sprites are committed in public/effects/)
+scripts/
