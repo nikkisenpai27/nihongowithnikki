@@ -13,13 +13,13 @@ import { assetUrl } from "@/lib/asset";
  * (pointer-events: none), driven by requestAnimationFrame.
  *
  * Realism approach:
- *  - Snow uses a pre-rendered soft radial-gradient puff — tiny, translucent,
- *    drifting with a slow global wind (no more heavy grey blobs)
+ *  - Snow mixes soft radial-gradient puffs with rotating crystal snowflakes
+ *    (six-armed dendrite sprites), drifting with a slow global wind
  *  - Leaves / petals / blossoms use photographic PNG sprites drawn with a
  *    simulated 3D tumble (rotation + scaleX flip)
- *  - Bubbles are delicate rim sprites with subtle size breathing
- *  - Stars twinkle in place with warm gold glow; shooting stars streak
- *    diagonally with fading gradient trails
+ *  - Bubbles are large iridescent rainbow-rimmed glass circles with glow
+ *  - Stars twinkle in place with warm gold glow and lens flares; shooting
+ *    stars streak diagonally with long glowing gradient trails
  *  - Matrix rain: full-width katakana columns in rainbow hues with bright
  *    heads, mutating glyphs and fading trails
  *  - Plexus: slowly wandering nodes joined by distance-based links, plus
@@ -48,6 +48,7 @@ interface Particle {
   flipSpeed: number;
   alpha: number;
   breathe: number; // bubbles only
+  hue: number; // rainbow bubbles
 }
 
 interface ShootingStar {
@@ -90,11 +91,11 @@ const CONFIGS: Record<
   Mode,
   { count: number; size: [number, number]; speed: [number, number]; alpha: [number, number] }
 > = {
-  // Delicate, airy snowfall — small translucent puffs, sparse and slow
-  snow: { count: 72, size: [1.6, 3.4], speed: [14, 34], alpha: [0.45, 0.85] },
-  maple: { count: 22, size: [9, 15], speed: [26, 52], alpha: [0.7, 1] },
-  sakura: { count: 38, size: [5, 9], speed: [20, 44], alpha: [0.65, 1] },
-  bubbles: { count: 24, size: [5, 11], speed: [14, 30], alpha: [0.6, 1] },
+  // Airy snowfall — translucent puffs mixed with crystal snowflakes
+  snow: { count: 78, size: [1.6, 3.4], speed: [14, 34], alpha: [0.45, 0.85] },
+  maple: { count: 20, size: [16, 26], speed: [26, 52], alpha: [0.7, 1] },
+  sakura: { count: 34, size: [8, 14], speed: [20, 44], alpha: [0.65, 1] },
+  bubbles: { count: 18, size: [11, 24], speed: [14, 30], alpha: [0.6, 1] },
   stars: { count: 0, size: [6, 16], speed: [0, 0], alpha: [0.45, 1] },
   matrix: { count: 0, size: [0, 0], speed: [0, 0], alpha: [0, 0] },
   plexus: { count: 0, size: [0, 0], speed: [0, 0], alpha: [0, 0] },
@@ -157,6 +158,105 @@ function makeSnowPuff(): Sprite {
   return { img: c, aspect: 1 };
 }
 
+/** Crystal snowflake sprite — six-armed dendrite star with an icy glow. */
+function makeSnowflakeSprite(variant: number): Sprite {
+  const S = 96;
+  const c = document.createElement("canvas");
+  c.width = c.height = S;
+  const g = c.getContext("2d")!;
+  g.translate(S / 2, S / 2);
+  g.lineCap = "round";
+
+  // Soft icy halo behind the crystal
+  const halo = g.createRadialGradient(0, 0, 2, 0, 0, S / 2);
+  halo.addColorStop(0, "rgba(216, 236, 255, 0.55)");
+  halo.addColorStop(0.45, "rgba(202, 228, 255, 0.18)");
+  halo.addColorStop(1, "rgba(202, 228, 255, 0)");
+  g.fillStyle = halo;
+  g.fillRect(-S / 2, -S / 2, S, S);
+
+  g.strokeStyle = "rgba(255, 255, 255, 0.95)";
+  g.shadowColor = "rgba(186, 220, 255, 0.9)";
+  g.shadowBlur = 5;
+
+  const R = 40;
+  for (let arm = 0; arm < 6; arm++) {
+    const a = (arm * Math.PI) / 3;
+    const ca = Math.cos(a);
+    const sa = Math.sin(a);
+    // Main spine
+    g.lineWidth = 2.3;
+    g.beginPath();
+    g.moveTo(0, 0);
+    g.lineTo(ca * R, sa * R);
+    g.stroke();
+    // Paired side branches
+    const branch = (dist: number, len: number, spread: number) => {
+      const bx = ca * dist;
+      const by = sa * dist;
+      g.lineWidth = 1.4;
+      for (const sign of [-1, 1]) {
+        const ba = a + spread * sign;
+        g.beginPath();
+        g.moveTo(bx, by);
+        g.lineTo(bx + Math.cos(ba) * len, by + Math.sin(ba) * len);
+        g.stroke();
+      }
+    };
+    if (variant === 0) {
+      branch(R * 0.38, R * 0.3, 0.9);
+      branch(R * 0.62, R * 0.26, 0.85);
+      branch(R * 0.82, R * 0.18, 0.8);
+    } else if (variant === 1) {
+      branch(R * 0.45, R * 0.34, 1.05);
+      branch(R * 0.7, R * 0.22, 0.9);
+      // Diamond plate near the tip
+      g.save();
+      g.translate(ca * R * 0.88, sa * R * 0.88);
+      g.rotate(a);
+      g.fillStyle = "rgba(255, 255, 255, 0.85)";
+      g.beginPath();
+      g.moveTo(0, -3.4);
+      g.lineTo(3.4, 0);
+      g.lineTo(0, 3.4);
+      g.lineTo(-3.4, 0);
+      g.closePath();
+      g.fill();
+      g.restore();
+    } else {
+      branch(R * 0.32, R * 0.26, 0.95);
+      branch(R * 0.55, R * 0.2, 0.85);
+      branch(R * 0.76, R * 0.14, 0.8);
+    }
+  }
+
+  // Hexagonal core
+  g.fillStyle = "rgba(255, 255, 255, 0.9)";
+  g.beginPath();
+  for (let k = 0; k < 6; k++) {
+    const a = (k * Math.PI) / 3;
+    const px = Math.cos(a) * 5.5;
+    const py = Math.sin(a) * 5.5;
+    if (k === 0) g.moveTo(px, py);
+    else g.lineTo(px, py);
+  }
+  g.closePath();
+  g.fill();
+
+  // Warm glints — light catching the crystal edges
+  g.shadowBlur = 0;
+  g.fillStyle = "rgba(255, 226, 170, 0.5)";
+  for (let k = 0; k < 3; k++) {
+    const a = rand(0, Math.PI * 2);
+    const rr = rand(10, R * 0.85);
+    g.beginPath();
+    g.arc(Math.cos(a) * rr, Math.sin(a) * rr, 1.1, 0, Math.PI * 2);
+    g.fill();
+  }
+
+  return { img: c, aspect: 1 };
+}
+
 function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): Particle {
   const cfg = CONFIGS[mode];
   const p: Particle = {
@@ -174,13 +274,25 @@ function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): 
     flipSpeed: 0,
     alpha: rand(cfg.alpha[0], cfg.alpha[1]),
     breathe: rand(0, Math.PI * 2),
+    hue: rand(0, 360),
   };
 
   if (mode === "snow") {
-    p.swayAmp = rand(5, 12);
-    p.swayFreq = rand(0.4, 1.1);
-    // Nearer flakes (bigger) fall faster — subtle parallax
-    p.speedY *= 0.8 + (p.size / cfg.size[1]) * 0.4;
+    // Mix soft puffs with crystal snowflakes (~40% of the snowfall)
+    if (Math.random() < 0.42) {
+      p.spriteIdx = 1 + Math.floor(Math.random() * 3);
+      p.size = rand(10, 18);
+      p.swayAmp = rand(10, 20);
+      p.swayFreq = rand(0.3, 0.8);
+      p.rotSpeed = rand(-0.6, 0.6);
+      p.speedY = rand(12, 26);
+      p.alpha = rand(0.6, 0.95);
+    } else {
+      p.swayAmp = rand(5, 12);
+      p.swayFreq = rand(0.4, 1.1);
+      // Nearer flakes (bigger) fall faster — subtle parallax
+      p.speedY *= 0.8 + (p.size / cfg.size[1]) * 0.4;
+    }
   } else if (mode === "maple") {
     p.swayAmp = rand(26, 52);
     p.swayFreq = rand(0.45, 0.95);
@@ -190,7 +302,7 @@ function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): 
   } else if (mode === "sakura") {
     const isBlossom = p.spriteIdx > 0;
     if (isBlossom) {
-      p.size = rand(10, 16);
+      p.size = rand(17, 26);
       p.swayAmp = rand(16, 30);
       p.swayFreq = rand(0.6, 1.0);
       p.rotSpeed = rand(-0.5, 0.5);
@@ -204,8 +316,8 @@ function makeParticle(mode: Mode, w: number, h: number, spawnAnywhere = false): 
       p.speedY = rand(20, 42);
     }
   } else if (mode === "bubbles") {
-    p.swayAmp = rand(7, 16);
-    p.swayFreq = rand(1.0, 2.0);
+    p.swayAmp = rand(9, 20);
+    p.swayFreq = rand(0.7, 1.5);
     p.y = spawnAnywhere ? rand(0, h) : h + p.size * 2 + rand(4, 30);
     p.speedY = rand(14, 30);
   }
@@ -222,10 +334,10 @@ function makeShootingStar(w: number, h: number): ShootingStar {
     vx: Math.cos(angle) * speed * dir,
     vy: Math.sin(angle) * speed,
     traveled: 0,
-    maxDist: rand(360, 720),
-    trail: rand(120, 230),
-    alpha: rand(0.7, 1),
-    size: rand(9, 15),
+    maxDist: rand(420, 860),
+    trail: rand(150, 290),
+    alpha: rand(0.75, 1),
+    size: rand(11, 18),
   };
 }
 
@@ -260,7 +372,7 @@ function makeMatrixColumns(w: number): MatrixColumn[] {
 /* ── Plexus network ──────────────────────────────────────────────────── */
 
 function makePlexusNodes(w: number, h: number): PlexusNode[] {
-  const count = Math.max(36, Math.min(104, Math.round((w * h) / 17000)));
+  const count = Math.max(34, Math.min(96, Math.round((w * h) / 19000)));
   return Array.from({ length: count }, () => {
     const angle = rand(0, Math.PI * 2);
     const speed = rand(8, 26);
@@ -269,7 +381,7 @@ function makePlexusNodes(w: number, h: number): PlexusNode[] {
       y: rand(0, h),
       vx: Math.cos(angle) * speed,
       vy: Math.sin(angle) * speed,
-      r: Math.random() < 0.14 ? rand(2, 2.9) : rand(1.1, 1.9),
+      r: Math.random() < 0.16 ? rand(3, 4.6) : rand(1.7, 2.9),
     };
   });
 }
@@ -310,7 +422,12 @@ export function ParticleEffects() {
 
     // Procedural modes need no network assets
     if (mode === "snow") {
-      spritesRef.current.snow = [makeSnowPuff()];
+      spritesRef.current.snow = [
+        makeSnowPuff(),
+        makeSnowflakeSprite(0),
+        makeSnowflakeSprite(1),
+        makeSnowflakeSprite(2),
+      ];
       setReady("snow");
       return;
     }
@@ -387,7 +504,7 @@ export function ParticleEffects() {
           p.spriteIdx = 0;
           return p;
         });
-        starFieldRef.current = { stars, shooters: [], nextShootAt: 0.8 };
+        starFieldRef.current = { stars, shooters: [], nextShootAt: 0.4 };
         particlesRef.current = [];
       } else if (mode === "matrix") {
         matrixRef.current = makeMatrixColumns(w);
@@ -502,7 +619,11 @@ export function ParticleEffects() {
           p.y += p.speedY * dt;
           if (mode === "snow") {
             // Sway + wind; larger (nearer) flakes catch more wind
-            p.x += (sway + wind * (0.45 + (p.size / CONFIGS.snow.size[1]) * 0.75)) * dt;
+            const windScale =
+              p.spriteIdx === 0
+                ? 0.45 + (p.size / CONFIGS.snow.size[1]) * 0.75
+                : 0.7 + (p.size / 18) * 0.5;
+            p.x += (sway + wind * windScale) * dt;
           } else {
             p.x += sway * dt;
           }
@@ -528,12 +649,28 @@ export function ParticleEffects() {
         const alpha = p.alpha * (0.72 + 0.28 * flipFace);
 
         if (mode === "snow") {
-          // Soft translucent puff — p.size is the bright core, halo is ~3x wider
-          const d = p.size * 6;
-          ctx2.save();
-          ctx2.globalAlpha = p.alpha;
-          ctx2.drawImage(sprite.img, p.x - d / 2, p.y - d / 2, d, d);
-          ctx2.restore();
+          if (p.spriteIdx === 0) {
+            // Soft translucent puff — p.size is the bright core, halo is ~3x wider
+            const d = p.size * 6;
+            ctx2.save();
+            ctx2.globalAlpha = p.alpha;
+            ctx2.drawImage(sprite.img, p.x - d / 2, p.y - d / 2, d, d);
+            ctx2.restore();
+          } else {
+            // Crystal snowflake: glowing halo + slowly rotating dendrite star
+            const d = p.size * 1.7;
+            ctx2.save();
+            ctx2.translate(p.x, p.y);
+            ctx2.rotate(p.rot);
+            const halo = ctx2.createRadialGradient(0, 0, 0, 0, 0, d * 0.8);
+            halo.addColorStop(0, `rgba(224, 240, 255, ${0.5 * p.alpha})`);
+            halo.addColorStop(1, "rgba(224, 240, 255, 0)");
+            ctx2.fillStyle = halo;
+            ctx2.fillRect(-d * 0.8, -d * 0.8, d * 1.6, d * 1.6);
+            ctx2.globalAlpha = p.alpha;
+            ctx2.drawImage(sprite.img, -d / 2, -d / 2, d, d);
+            ctx2.restore();
+          }
         } else if (mode === "bubbles") {
           const breatheScale = 1 + Math.sin(p.breathe) * 0.045;
           drawBubbleProc(ctx2, p, alpha, breatheScale);
@@ -554,7 +691,8 @@ export function ParticleEffects() {
       }
     }
 
-    /* Bubbles — procedural glass circles: cool rim, film, glossy arc, sparkle. */
+    /* Bubbles — large iridescent glass circles: rainbow film, dual-hue rim,
+       glossy arc, sparkle and a soft rainbow outer glow. */
     function drawBubbleProc(
       ctx2: CanvasRenderingContext2D,
       p: Particle,
@@ -562,33 +700,51 @@ export function ParticleEffects() {
       breatheScale: number
     ) {
       const s = p.size * breatheScale;
+      const hue2 = (p.hue + 140) % 360;
       ctx2.save();
       ctx2.translate(p.x, p.y);
       ctx2.rotate(p.rot);
-      // Film
-      ctx2.globalAlpha = 0.14 * alpha;
-      ctx2.fillStyle = "#ffffff";
+      // Soft rainbow outer glow
+      const og = ctx2.createRadialGradient(0, 0, s * 0.7, 0, 0, s * 1.55);
+      og.addColorStop(0, `hsla(${p.hue}, 95%, 80%, ${0.2 * alpha})`);
+      og.addColorStop(0.55, `hsla(${hue2}, 95%, 78%, ${0.1 * alpha})`);
+      og.addColorStop(1, "hsla(0, 0%, 100%, 0)");
+      ctx2.fillStyle = og;
+      ctx2.beginPath();
+      ctx2.arc(0, 0, s * 1.55, 0, Math.PI * 2);
+      ctx2.fill();
+      // Iridescent film — hue shifts across the bubble surface
+      const fg = ctx2.createRadialGradient(-s * 0.3, -s * 0.35, s * 0.1, 0, 0, s);
+      fg.addColorStop(0, `hsla(${p.hue}, 90%, 92%, ${0.1 * alpha})`);
+      fg.addColorStop(0.55, `hsla(${(p.hue + 60) % 360}, 90%, 82%, ${0.16 * alpha})`);
+      fg.addColorStop(1, `hsla(${hue2}, 95%, 76%, ${0.24 * alpha})`);
+      ctx2.fillStyle = fg;
       ctx2.beginPath();
       ctx2.arc(0, 0, s, 0, Math.PI * 2);
       ctx2.fill();
-      // Rim — cool glass grey, visible on light backgrounds
-      ctx2.globalAlpha = 0.85 * alpha;
-      ctx2.strokeStyle = "rgb(146, 160, 186)";
-      ctx2.lineWidth = Math.max(0.7, s * 0.13);
+      // Rainbow rim — two complementary hues around the glass edge
+      ctx2.lineWidth = Math.max(1.1, s * 0.11);
+      ctx2.globalAlpha = 0.9 * alpha;
+      ctx2.strokeStyle = `hsl(${p.hue}, 90%, 72%)`;
       ctx2.beginPath();
       ctx2.arc(0, 0, s, 0, Math.PI * 2);
+      ctx2.stroke();
+      ctx2.globalAlpha = 0.65 * alpha;
+      ctx2.strokeStyle = `hsl(${hue2}, 90%, 68%)`;
+      ctx2.beginPath();
+      ctx2.arc(0, 0, s * 0.93, Math.PI * 0.15, Math.PI * 1.05);
       ctx2.stroke();
       // Glossy highlight arc
       ctx2.globalAlpha = alpha;
       ctx2.strokeStyle = "rgba(255, 255, 255, 0.95)";
-      ctx2.lineWidth = Math.max(0.8, s * 0.14);
+      ctx2.lineWidth = Math.max(0.9, s * 0.11);
       ctx2.beginPath();
       ctx2.arc(0, 0, s * 0.72, Math.PI * 1.05, Math.PI * 1.5);
       ctx2.stroke();
       // Sparkle dot
       ctx2.fillStyle = "#ffffff";
       ctx2.beginPath();
-      ctx2.arc(-s * 0.32, -s * 0.4, Math.max(0.6, s * 0.11), 0, Math.PI * 2);
+      ctx2.arc(-s * 0.32, -s * 0.4, Math.max(0.8, s * 0.1), 0, Math.PI * 2);
       ctx2.fill();
       ctx2.restore();
     }
@@ -619,21 +775,48 @@ export function ParticleEffects() {
           ctx2.globalAlpha = alpha;
           ctx2.drawImage(glowSprite.img, -dw / 2, -dh / 2, dw, dh);
           // Solid core dot (amber) — guarantees visibility on any background
-          const coreR = s.size > 12 ? 1.9 : 1.15;
+          const coreR = s.size > 12 ? 2.2 : 1.3;
           ctx2.globalAlpha = Math.min(1, alpha * 1.15);
           ctx2.fillStyle = s.size > 12 ? "#ffb765" : "#ffc98a";
           ctx2.beginPath();
           ctx2.arc(0, 0, coreR, 0, Math.PI * 2);
           ctx2.fill();
+          // Lens-flare cross on the brightest stars for extra glow
+          if (s.size > 12) {
+            const fl = s.size * (0.9 + 0.55 * tw);
+            const lg = ctx2.createLinearGradient(-fl, 0, fl, 0);
+            lg.addColorStop(0, "rgba(255, 205, 130, 0)");
+            lg.addColorStop(0.5, `rgba(255, 232, 180, ${0.8 * alpha})`);
+            lg.addColorStop(1, "rgba(255, 205, 130, 0)");
+            ctx2.strokeStyle = lg;
+            ctx2.lineWidth = 1.1;
+            ctx2.beginPath();
+            ctx2.moveTo(-fl, 0);
+            ctx2.lineTo(fl, 0);
+            ctx2.stroke();
+            const lg2 = ctx2.createLinearGradient(0, -fl, 0, fl);
+            lg2.addColorStop(0, "rgba(255, 205, 130, 0)");
+            lg2.addColorStop(0.5, `rgba(255, 232, 180, ${0.8 * alpha})`);
+            lg2.addColorStop(1, "rgba(255, 205, 130, 0)");
+            ctx2.strokeStyle = lg2;
+            ctx2.beginPath();
+            ctx2.moveTo(0, -fl);
+            ctx2.lineTo(0, fl);
+            ctx2.stroke();
+          }
           ctx2.restore();
         }
       }
 
       // Shooting stars
       field.nextShootAt -= dt;
-      if (field.nextShootAt <= 0 && field.shooters.length < 3) {
+      if (field.nextShootAt <= 0 && field.shooters.length < 7) {
         field.shooters.push(makeShootingStar(cw, ch));
-        field.nextShootAt = rand(1.4, 3.8);
+        // Busy sky: occasionally launch a pair together
+        if (Math.random() < 0.35 && field.shooters.length < 7) {
+          field.shooters.push(makeShootingStar(cw, ch));
+        }
+        field.nextShootAt = rand(0.5, 1.6);
       }
 
       for (let i = field.shooters.length - 1; i >= 0; i--) {
@@ -653,23 +836,30 @@ export function ParticleEffects() {
         const ty = s.y - (s.vy / speed) * s.trail;
 
         if (alpha > 0.02) {
+          ctx2.save();
+          ctx2.lineCap = "round";
+          // Wide soft glow beneath the whole trail
+          ctx2.strokeStyle = `rgba(255, 190, 110, ${0.2 * alpha})`;
+          ctx2.lineWidth = 8;
+          ctx2.beginPath();
+          ctx2.moveTo(s.x, s.y);
+          ctx2.lineTo(tx, ty);
+          ctx2.stroke();
           // Gradient trail — saturated amber so it reads on light backgrounds
           const grad = ctx2.createLinearGradient(s.x, s.y, tx, ty);
           grad.addColorStop(0, `rgba(255, 248, 230, ${0.95 * alpha})`);
           grad.addColorStop(0.22, `rgba(255, 208, 130, ${0.75 * alpha})`);
           grad.addColorStop(0.6, `rgba(255, 176, 84, ${0.35 * alpha})`);
           grad.addColorStop(1, "rgba(255, 160, 60, 0)");
-          ctx2.save();
           ctx2.strokeStyle = grad;
-          ctx2.lineCap = "round";
-          ctx2.lineWidth = 2.6;
+          ctx2.lineWidth = 3;
           ctx2.beginPath();
           ctx2.moveTo(s.x, s.y);
           ctx2.lineTo(tx, ty);
           ctx2.stroke();
           // Bright core line
           ctx2.strokeStyle = `rgba(255, 255, 255, ${0.9 * alpha})`;
-          ctx2.lineWidth = 1.3;
+          ctx2.lineWidth = 1.5;
           ctx2.beginPath();
           ctx2.moveTo(s.x, s.y);
           ctx2.lineTo(
@@ -678,9 +868,19 @@ export function ParticleEffects() {
           );
           ctx2.stroke();
 
-          // Glowing head
+          // Glowing head — big warm halo + sprite
+          const hg = ctx2.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.size * 1.4);
+          hg.addColorStop(0, `rgba(255, 236, 200, ${0.8 * alpha})`);
+          hg.addColorStop(1, "rgba(255, 200, 120, 0)");
+          ctx2.fillStyle = hg;
+          ctx2.fillRect(
+            s.x - s.size * 1.4,
+            s.y - s.size * 1.4,
+            s.size * 2.8,
+            s.size * 2.8
+          );
           if (glowSprite) {
-            const dh = s.size * 1.15;
+            const dh = s.size * 1.7;
             const dw = dh * glowSprite.aspect;
             ctx2.globalAlpha = alpha;
             ctx2.drawImage(glowSprite.img, s.x - dw / 2, s.y - dh / 2, dw, dh);
@@ -688,7 +888,7 @@ export function ParticleEffects() {
           ctx2.globalAlpha = Math.min(1, alpha * 1.2);
           ctx2.fillStyle = "#ffffff";
           ctx2.beginPath();
-          ctx2.arc(s.x, s.y, 2, 0, Math.PI * 2);
+          ctx2.arc(s.x, s.y, 2.4, 0, Math.PI * 2);
           ctx2.fill();
           ctx2.restore();
         }
@@ -789,7 +989,7 @@ export function ParticleEffects() {
       const dark = document.documentElement.classList.contains("dark");
       const lineRGB = dark ? "196, 186, 235" : "122, 112, 158";
       const dotRGB = dark ? "226, 218, 255" : "99, 90, 138";
-      const LINK = Math.min(130, Math.max(95, cw / 12));
+      const LINK = Math.min(155, Math.max(115, cw / 10));
       const LINK2 = LINK * LINK;
 
       // Move + bounce inside the viewport
@@ -803,7 +1003,7 @@ export function ParticleEffects() {
       }
 
       // Proximity links
-      ctx2.lineWidth = 1;
+      ctx2.lineWidth = 1.6;
       for (let i = 0; i < nodes.length; i++) {
         const a = nodes[i];
         for (let j = i + 1; j < nodes.length; j++) {
@@ -813,7 +1013,7 @@ export function ParticleEffects() {
           const d2 = dx * dx + dy * dy;
           if (d2 < LINK2) {
             const strength = 1 - Math.sqrt(d2) / LINK;
-            ctx2.strokeStyle = `rgba(${lineRGB}, ${strength * 0.4})`;
+            ctx2.strokeStyle = `rgba(${lineRGB}, ${strength * 0.5})`;
             ctx2.beginPath();
             ctx2.moveTo(a.x, a.y);
             ctx2.lineTo(b.x, b.y);
@@ -825,13 +1025,13 @@ export function ParticleEffects() {
       // Links to the pointer
       const m = pointerRef.current;
       if (m) {
-        const R = 150;
+        const R = 200;
         for (const n of nodes) {
           const dx = n.x - m.x;
           const dy = n.y - m.y;
           const d = Math.hypot(dx, dy);
           if (d < R) {
-            ctx2.strokeStyle = `rgba(${lineRGB}, ${(1 - d / R) * 0.45})`;
+            ctx2.strokeStyle = `rgba(${lineRGB}, ${(1 - d / R) * 0.55})`;
             ctx2.beginPath();
             ctx2.moveTo(n.x, n.y);
             ctx2.lineTo(m.x, m.y);
@@ -840,15 +1040,20 @@ export function ParticleEffects() {
         }
       }
 
-      // Nodes — soft halo on the larger "hub" dots
+      // Nodes — soft halo on every dot, brighter cores
       for (const n of nodes) {
-        if (n.r > 2) {
-          ctx2.fillStyle = `rgba(${dotRGB}, 0.16)`;
+        if (n.r > 2.9) {
+          ctx2.fillStyle = `rgba(${dotRGB}, 0.18)`;
           ctx2.beginPath();
           ctx2.arc(n.x, n.y, n.r * 3.4, 0, Math.PI * 2);
           ctx2.fill();
+        } else {
+          ctx2.fillStyle = `rgba(${dotRGB}, 0.12)`;
+          ctx2.beginPath();
+          ctx2.arc(n.x, n.y, n.r * 2.4, 0, Math.PI * 2);
+          ctx2.fill();
         }
-        ctx2.fillStyle = `rgba(${dotRGB}, 0.8)`;
+        ctx2.fillStyle = `rgba(${dotRGB}, 0.85)`;
         ctx2.beginPath();
         ctx2.arc(n.x, n.y, n.r, 0, Math.PI * 2);
         ctx2.fill();
@@ -890,7 +1095,7 @@ export function ParticleEffects() {
       ctx.translate(p.x, p.y);
       ctx.rotate(p.rot);
       ctx.globalAlpha = p.alpha;
-      const scale = mode === "snow" ? 6 : 1;
+      const scale = mode === "snow" ? (p.spriteIdx === 0 ? 6 : 1.7) : 1;
       const dh = p.size * scale;
       const dw = dh * sprite.aspect;
       ctx.drawImage(sprite.img, -dw / 2, -dh / 2, dw, dh);
