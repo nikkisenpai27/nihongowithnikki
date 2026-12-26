@@ -53,6 +53,17 @@ const SUGGESTIONS = [
 
 const MAX_IMAGES = 4;
 const TIMEOUT_MS = 90_000;
+
+/** True when the visitor asked their browser to minimize data usage —
+ * never auto-download a ~1.1 GB model behind their back. */
+function dataSaverOn(): boolean {
+  try {
+    const c = (navigator as { connection?: { saveData?: boolean } }).connection;
+    return Boolean(c?.saveData);
+  } catch {
+    return false;
+  }
+}
 const TIMEOUT_MSG =
   "That took too long and the connection timed out — please check your internet and try again.";
 
@@ -108,6 +119,8 @@ export function AIChatbot() {
   const [keyDraft, setKeyDraft] = useState("");
   /** Offline-brain download/load progress (null = not downloading). */
   const [brain, setBrain] = useState<BrainProgress | null>(null);
+  /** WebGPU capability, probed once on mount (null = still probing). */
+  const [gpuOk, setGpuOk] = useState<boolean | null>(null);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -119,6 +132,7 @@ export function AIChatbot() {
   // Load any saved fallback key once, after mount (SSR / prerender safe).
   useEffect(() => {
     setSavedKey(getGeminiKey());
+    void hasWebGPU().then(setGpuOk);
   }, []);
 
   // Auto-scroll to the newest message.
@@ -211,7 +225,7 @@ export function AIChatbot() {
           throw new Error(VISION_OFFLINE_MSG);
         }
 
-        if (noServer && (await hasWebGPU())) {
+        if (noServer && !dataSaverOn() && (await hasWebGPU())) {
           try {
             return await offlineBrainChat(history, NIKKI_SYSTEM_PROMPT, {
               onProgress: (p) => {
@@ -534,10 +548,18 @@ export function AIChatbot() {
                     <BrainCircuit className="h-4 w-4 text-primary" /> One small step to chat here
                   </div>
                   <p className="leading-relaxed text-muted-foreground">
-                    This static build has no AI server and this browser can&apos;t run Nikki&apos;s
-                    offline brain (it needs WebGPU). Paste a free Google Gemini API key below and
-                    Nikki is all yours — or ask her on the live app preview.
+                    This static build has no AI server. Nikki&apos;s offline brain can run right in
+                    your browser — a one-time ~1.1 GB download, cached afterwards —
+                    {gpuOk === false
+                      ? " but this browser doesn't support WebGPU, so that route is unavailable."
+                      : " or she can answer instantly with a free Google Gemini key below."}
                   </p>
+                  {gpuOk === true && (
+                    <p className="leading-relaxed text-muted-foreground">
+                      Your browser can run the offline brain — send a message again (with Data
+                      Saver off) to start the one-time download.
+                    </p>
+                  )}
                   <div className="flex gap-1.5">
                     {keyInput}
                     <Button
