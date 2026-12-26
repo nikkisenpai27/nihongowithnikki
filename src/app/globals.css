@@ -674,19 +674,24 @@ body.has-wallpaper::before {
 }
 
 /* ============ Frosted-glass effect when wallpaper is active ============ */
-/* When a wallpaper is active, make all card / panel backgrounds
-   semi-transparent with a backdrop blur, so the wallpaper is
-   clearly visible THROUGH the content (not just in gaps).
+/* When a wallpaper (static image OR animated scene) is active, make all
+   card / panel backgrounds semi-transparent with a backdrop blur, so the
+   wallpaper is clearly visible THROUGH the content (not just in gaps).
    !important is needed to override Tailwind's layered utilities. */
 body.has-wallpaper [data-slot="card"],
-body.has-wallpaper .bg-card {
+body.has-animated-wallpaper [data-slot="card"],
+body.has-wallpaper .bg-card,
+body.has-animated-wallpaper .bg-card {
   background-color: color-mix(in srgb, var(--card) 40%, transparent) !important;
   backdrop-filter: blur(20px) saturate(1.3) !important;
   -webkit-backdrop-filter: blur(20px) saturate(1.3) !important;
 }
 body.has-wallpaper [data-slot="popover-content"],
+body.has-animated-wallpaper [data-slot="popover-content"],
 body.has-wallpaper [role="dialog"],
-body.has-wallpaper .bg-popover {
+body.has-animated-wallpaper [role="dialog"],
+body.has-wallpaper .bg-popover,
+body.has-animated-wallpaper .bg-popover {
   background-color: color-mix(in srgb, var(--popover) 75%, transparent) !important;
   backdrop-filter: blur(24px) saturate(1.3) !important;
   -webkit-backdrop-filter: blur(24px) saturate(1.3) !important;
@@ -822,4 +827,41 @@ ruby rt:empty {
     radial-gradient(circle at 86% 12%, color-mix(in srgb, var(--warm-yellow) 12%, transparent) 0, transparent 20%),
     radial-gradient(circle at 78% 82%, color-mix(in srgb, var(--soft-purple) 12%, transparent) 0, transparent 24%),
     radial-gradient(circle at 22% 86%, color-mix(in srgb, var(--matcha-soft) 14%, transparent) 0, transparent 22%);
+}
+
+/* ==================================================================== */
+/* ============ Animated wallpapers (living backgrounds) ============== */
+/* ==================================================================== */
+/* Mounted by <AnimatedWallpaper /> as a portal child of <body>.
+   z-index: -1 paints it above the static wallpaper pseudo-element
+   (body::before, also negative, generated first) but BELOW all app
+   content. The <bb-*> children are canvas web components that fill
+   the host; they handle their own DPR, resize and visibility pausing. */
+.animated-wallpaper {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  animation: awp-fade-in 0.9s ease;
+}
+@keyframes awp-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animated-wallpaper > * {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+}
+
+/* ---- accessibility: skip the living wallpaper when reduced motion is on.
+   The container's own fade-in is exempt so the wallpaper still appears. */
+@media (prefers-reduced-motion: reduce) {
+  .animated-wallpaper > * {
+    display: none;
+  }
 }

@@ -242,6 +242,55 @@ export type EffectMode =
   | "matrix"
   | "plexus";
 
+/**
+ * Animated wallpapers — the vendored beautiful-backgrounds canvas scenes
+ * (see src/lib/bb/), rendered as full-screen living wallpapers behind the
+ * app content. Each id maps to a <bb-{id}> web component.
+ */
+export type AnimatedWallpaperMode =
+  | "none"
+  | "ambient-ribbon"
+  | "contour-flow"
+  | "digital-glitch"
+  | "digital-rain"
+  | "drifting-orbs"
+  | "fluid-morph"
+  | "glow-swirl"
+  | "gradient-slats"
+  | "hexagon-wave"
+  | "light-shafts"
+  | "liquid-lines"
+  | "neon-rails"
+  | "silk-waves"
+  | "smoke-ring"
+  | "star-trail";
+
+/** Metadata for each animated wallpaper (used by the picker UIs). */
+export const ANIMATED_WALLPAPERS: {
+  id: AnimatedWallpaperMode;
+  label: string;
+  jp: string;
+  desc: string;
+  swatch: string;
+}[] = [
+  { id: "none", label: "None", jp: "なし", desc: "No animated wallpaper", swatch: "transparent" },
+  { id: "ambient-ribbon", label: "Ambient Ribbon", jp: "リボン", desc: "Warm ribbons of light flowing across the dark", swatch: "linear-gradient(135deg,#120a06,#e8792f,#b33a1f)" },
+  { id: "contour-flow", label: "Contour Flow", jp: "等高線", desc: "Topographic moss lines drifting like a living map", swatch: "linear-gradient(135deg,#0e1008,#89964e,#41501f)" },
+  { id: "digital-glitch", label: "Digital Glitch", jp: "グリッチ", desc: "Retro glitch text flickering with static noise", swatch: "linear-gradient(135deg,#0a0a0a,#9acd32,#e04b3a)" },
+  { id: "digital-rain", label: "Digital Rain", jp: "電子雨", desc: "Falling katakana code, straight from the matrix", swatch: "linear-gradient(135deg,#020604,#0f8a3c,#041008)" },
+  { id: "drifting-orbs", label: "Drifting Orbs", jp: "光球", desc: "Soft muted orbs wandering and blurring together", swatch: "linear-gradient(135deg,#0d0d0d,#1f3d7a,#7a1f3d)" },
+  { id: "fluid-morph", label: "Fluid Morph", jp: "流体", desc: "Teal liquid blobs slowly melting into each other", swatch: "linear-gradient(135deg,#042f2e,#14b8a6,#99f6e4)" },
+  { id: "glow-swirl", label: "Glow Swirl", jp: "渦光", desc: "A swirling galaxy of blue and violet glow", swatch: "linear-gradient(135deg,#0c0a12,#3377ff,#ff33cc)" },
+  { id: "gradient-slats", label: "Gradient Slats", jp: "スラット", desc: "A crimson to golden wash glowing through slats", swatch: "linear-gradient(135deg,#c41e3a,#6a2c9e,#f5c800)" },
+  { id: "hexagon-wave", label: "Hexagon Wave", jp: "蜂巣", desc: "A pulsing honeycomb rolling through the hues", swatch: "linear-gradient(135deg,#1a0520,#c026d3,#0891b2)" },
+  { id: "light-shafts", label: "Light Shafts", jp: "光柱", desc: "Crystal shafts of teal and violet light", swatch: "linear-gradient(135deg,#08090d,#47d1d1,#a347d1)" },
+  { id: "liquid-lines", label: "Liquid Lines", jp: "液線", desc: "Serpentine neon lines flowing like silk currents", swatch: "linear-gradient(135deg,#05070d,#3b82f6,#8b5cf6)" },
+  { id: "neon-rails", label: "Neon Rails", jp: "ネオン", desc: "Trains of light racing along a cyber grid", swatch: "linear-gradient(135deg,#05010f,#ff2fd6,#00e5ff)" },
+  { id: "silk-waves", label: "Silk Waves", jp: "絹波", desc: "Ocean silk rippling in slow motion", swatch: "linear-gradient(135deg,#04101c,#005588,#0099cc)" },
+  { id: "smoke-ring", label: "Smoke Ring", jp: "煙輪", desc: "A rainbow nebula of smoke breathing in and out", swatch: "linear-gradient(135deg,#070310,#b24c8b,#156aff)" },
+  { id: "star-trail", label: "Star Trail", jp: "星痕", desc: "Streaking stars orbiting a glowing vortex", swatch: "linear-gradient(135deg,#0b0805,#f59e0b,#ef4444)" },
+];
+
 interface SettingsState {
   colorTheme: ColorTheme;
   mode: Mode;
@@ -253,6 +302,8 @@ interface SettingsState {
   onboarded: boolean;
   // Ambient particle effect (falling snow / maple / sakura / bubbles)
   effectMode: EffectMode;
+  // Animated wallpaper scene (aurora / galaxy / neon-rain / …)
+  animatedWallpaper: AnimatedWallpaperMode;
   // Background wallpaper
   backgroundMode: BackgroundMode;
   backgroundPreset: BackgroundPreset;
@@ -319,6 +370,7 @@ export const useSettings = create<SettingsState>()(
       soundEnabled: true,
       onboarded: false,
       effectMode: "none",
+      animatedWallpaper: "none",
       backgroundMode: "none",
       backgroundPreset: "japan-city",
       customBackground: null,
@@ -351,6 +403,7 @@ export const useSettings = create<SettingsState>()(
         soundEnabled: s.soundEnabled,
         onboarded: s.onboarded,
         effectMode: s.effectMode,
+        animatedWallpaper: s.animatedWallpaper,
         backgroundMode: s.backgroundMode,
         backgroundPreset: s.backgroundPreset,
         customBackground: s.customBackground,

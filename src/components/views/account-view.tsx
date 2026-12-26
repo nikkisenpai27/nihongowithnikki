@@ -43,7 +43,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger } from "@/components/ui/alert-dialog";
 import { SectionHeader } from "../nikki/shared";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
-import { useSettings, JP_FONT_OPTIONS, BACKGROUND_PRESETS, type ColorTheme, type JpFont, type BackgroundMode, type BackgroundPreset } from "@/lib/stores/settings-store";
+import { useSettings, JP_FONT_OPTIONS, BACKGROUND_PRESETS, ANIMATED_WALLPAPERS, type ColorTheme, type JpFont, type BackgroundMode, type BackgroundPreset, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { LEVEL_COLORS } from "@/lib/data/kanji";
@@ -480,6 +480,46 @@ export function AccountView() {
             <ToggleGroupItem value="preset" className="text-xs">Preset gallery</ToggleGroupItem>
             <ToggleGroupItem value="custom" className="text-xs">Upload my own</ToggleGroupItem>
           </ToggleGroup>
+        </div>
+
+        {/* Animated wallpapers — living scenes behind the app */}
+        <div className="mb-4">
+          <div className="mb-2 flex items-center justify-between">
+            <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Animated wallpaper <span className="jp font-normal">動く壁紙</span>
+            </label>
+            <span className="text-[10px] text-muted-foreground">also in the top-right ▦ button</span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {ANIMATED_WALLPAPERS.map((w) => {
+              const active = settings.animatedWallpaper === w.id;
+              return (
+                <button
+                  key={w.id}
+                  onClick={() => settings.set("animatedWallpaper", w.id as AnimatedWallpaperMode)}
+                  title={w.desc}
+                  className={cn(
+                    "flex items-center gap-2 rounded-full border-2 py-1.5 pl-2 pr-3 text-xs font-medium transition-all",
+                    active
+                      ? "border-primary bg-primary/10 text-primary shadow-sm"
+                      : "border-border text-foreground/80 hover:border-primary/40 hover:bg-accent/40"
+                  )}
+                >
+                  <span
+                    className="h-5 w-5 shrink-0 rounded-full border border-border shadow-inner"
+                    style={{ background: w.swatch }}
+                    aria-hidden
+                  />
+                  {w.label}
+                  <span className="jp text-[10px] text-muted-foreground">{w.jp}</span>
+                  {active && <Check className="h-3 w-3" />}
+                </button>
+              );
+            })}
+          </div>
+          <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground">
+            Living scenes rendered behind everything — mixes with any static wallpaper and works on top of the effects too.
+          </p>
         </div>
 
         {/* Preset gallery — scrollable carousel */}

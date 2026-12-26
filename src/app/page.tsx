@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { AppShell } from "@/components/nikki/app-shell";
 import { AuthPage } from "@/components/views/auth-page";
 import { ParticleEffects } from "@/components/nikki/particle-effects";
+import { AnimatedWallpaper } from "@/components/nikki/animated-wallpaper";
 import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import {
@@ -65,6 +66,9 @@ export default function Home() {
 
   return (
     <>
+      {/* Animated wallpaper layer (aurora / galaxy / neon rain / …) —
+          sits at z -1 behind everything, chosen via the wallpaper button. */}
+      <AnimatedWallpaper />
       {/* Ambient particle layer (snow / maple / sakura / bubbles) — sits
           behind the app UI, controlled by the ✦ button in the header. */}
       <ParticleEffects />
