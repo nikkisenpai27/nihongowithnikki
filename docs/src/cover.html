@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: 794px 1123px; margin: 0; }
+  :root {
+    --c-bg: #f0f0ef;
+    --c-accent: #8c7325;
+    --c-text: #22211f;
+    --c-muted: #8f8d86;
+    --c-mid: #504934;
+    --c-surface: #efeeec;
+  }
+  html, body {
+    margin: 0; padding: 0;
+    width: 794px; height: 1123px;
+    background: var(--c-bg);
+    font-family: 'Inter', sans-serif;
+  }
+  @media screen {
+    html { height: auto; display: flex; justify-content: center; min-height: 100vh; background: var(--c-bg); }
+    body { transform-origin: top center; scale: min(1, calc(100vw / 794), calc(100vh / 1123)); margin: 0 auto; box-shadow: 0 0 60px rgba(0,0,0,0.12); }
+  }
+  .cover { position: relative; width: 794px; height: 1123px; border: none; outline: none; box-shadow: none; }
+
+  /* Layer 1 - background grid (clipped) */
+  .cover-layer-1 {
+    position: absolute; inset: 0; overflow: hidden; z-index: 1;
+    background-image:
+      linear-gradient(to right, rgba(140, 115, 37, 0.05) 0.5px, transparent 0.5px),
+      linear-gradient(to bottom, rgba(140, 115, 37, 0.05) 0.5px, transparent 0.5px);
+    background-size: 50px 50px;
+  }
+
+  /* Layer 2 - structure: ultra-thick vertical anchor line */
+  .cover-layer-2 { position: absolute; inset: 0; z-index: 2; }
+  .anchor-line {
+    position: absolute;
+    left: 95px; top: 112px; bottom: 112px;
+    width: 8px;
+    background: var(--c-accent);
+  }
+
+  /* Layer 3 - content */
+  .cover-layer-3 { position: absolute; inset: 0; z-index: 3; }
+  .kicker {
+    position: absolute; left: 158px; top: 168px;
+    font-size: 16pt; font-weight: 400;
+    letter-spacing: 3pt; text-transform: uppercase;
+    color: var(--c-text); opacity: 0.6;
+  }
+  .hero {
+    position: absolute; left: 158px; top: 300px;
+    font-size: 58pt; font-weight: 900; line-height: 1.15;
+    color: var(--c-text);
+    max-width: 560px;
+  }
+  .summary {
+    position: absolute; left: 158px; top: 561px;
+    font-size: 16.5pt; font-weight: 400; line-height: 1.6;
+    color: var(--c-text); opacity: 0.85;
+    max-width: 476px;
+  }
+  .meta {
+    position: absolute; left: 158px; top: 842px;
+    font-size: 18pt; font-weight: 500; line-height: 1.5;
+    color: var(--c-mid);
+  }
+  .meta .sub { font-size: 16pt; font-weight: 400; color: var(--c-muted); }
+  .footer {
+    position: absolute; left: 158px; top: 1010px;
+    font-size: 13pt; font-weight: 400;
+    letter-spacing: 2pt; text-transform: uppercase;
+    color: var(--c-text); opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="cover-layer-1"></div>
+    <div class="cover-layer-2">
+      <div class="anchor-line"></div>
+    </div>
+    <div class="cover-layer-3">
+      <div class="kicker">Site &amp; Codebase Overview</div>
+      <div class="hero">Nihongo<br>with Nikki</div>
+      <div class="summary">
+        A cozy, gamified JLPT study platform: 2,426 kanji, 10,000 vocabulary,
+        720 grammar points, 500 reading and listening sets, 400 stories,
+        155 full mock exams, a 20-chapter culture guide covering all 47
+        prefectures, and an AI tutor on every page.
+      </div>
+      <div class="meta">
+        nikkisenpai27<br>
+        <span class="sub">Nihongo with Nikki &middot; GitHub Pages &middot; December 2026</span>
+      </div>
+      <div class="footer">github.com/nikkisenpai27/nihongowithnikki</div>
+    </div>
+  </div>
+</body>
+</html>

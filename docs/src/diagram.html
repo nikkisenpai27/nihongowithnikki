@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root {
+    --page-bg: #ffffff;
+    --box-bg: #f4f4f3;
+    --box-bg-2: #efeeec;
+    --border: #d1cfc6;
+    --accent: #8c7325;
+    --mid: #504934;
+    --text: #22211f;
+    --muted: #8f8d86;
+  }
+  html, body { margin: 0; padding: 0; background: var(--page-bg); }
+  .canvas {
+    width: 900px;
+    padding: 24px 20px;
+    background: var(--page-bg);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    box-sizing: border-box;
+  }
+  .layer { display: flex; justify-content: center; }
+  .node {
+    background: var(--box-bg);
+    border: 1.5px solid var(--border);
+    border-left: 5px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 26px;
+    max-width: 620px;
+    box-sizing: border-box;
+  }
+  .node.alt { background: var(--box-bg-2); }
+  .node-title {
+    font-size: 22px; font-weight: 700; color: var(--text);
+    margin: 0 0 6px 0; line-height: 1.25;
+  }
+  .node-desc {
+    font-size: 17px; color: var(--muted); margin: 0; line-height: 1.45;
+  }
+  .node-desc b { color: var(--mid); font-weight: 600; }
+  .arrow-row { display: flex; justify-content: center; align-items: center; height: 44px; position: relative; }
+  .arrow {
+    width: 2px; height: 100%;
+    background: var(--mid);
+    position: relative;
+  }
+  .arrow::after {
+    content: '';
+    position: absolute; bottom: 0; left: -5px;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 9px solid var(--mid);
+  }
+  .arrow-label {
+    position: absolute; left: calc(50% + 12px); top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px; color: var(--muted);
+    background: var(--page-bg); padding: 1px 6px; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div class="canvas" id="canvas">
+
+  <div class="layer"><div class="node alt" style="max-width:420px;">
+    <p class="node-title">Visitor</p>
+    <p class="node-desc">Any modern browser · mobile or desktop</p>
+  </div></div>
+
+  <div class="arrow-row"><div class="arrow"></div><span class="arrow-label">https</span></div>
+
+  <div class="layer"><div class="node" style="max-width:620px;">
+    <p class="node-title">Static site on GitHub Pages</p>
+    <p class="node-desc">Installable PWA manifest · robots.txt · basePath-aware assets</p>
+  </div></div>
+
+  <div class="arrow-row"><div class="arrow"></div></div>
+
+  <div class="layer"><div class="node alt" style="max-width:560px;">
+    <p class="node-title">App entry &mdash; page.tsx</p>
+    <p class="node-desc">Auth gate with the <b>3D floating-kana galaxy</b> (Three.js canvas)</p>
+  </div></div>
+
+  <div class="arrow-row"><div class="arrow"></div><span class="arrow-label">session in localStorage</span></div>
+
+  <div class="layer"><div class="node" style="max-width:620px;">
+    <p class="node-title">App shell</p>
+    <p class="node-desc">Sidebar navigation · global search · <b>Nikki AI chat</b> · themes, wallpapers &amp; particle effects</p>
+  </div></div>
+
+  <div class="arrow-row"><div class="arrow"></div><span class="arrow-label">lazy-loaded views</span></div>
+
+  <div class="layer"><div class="node alt" style="max-width:620px;">
+    <p class="node-title">14 feature views</p>
+    <p class="node-desc"><b>Study</b> &middot; kana, kanji, vocabulary, grammar &nbsp;&nbsp;<b>Practice</b> &middot; reading, listening, stories, quiz, 155 mock exams &nbsp;&nbsp;<b>Explore</b> &middot; culture, drive &nbsp;&nbsp;<b>You</b> &middot; dashboard, account, settings</p>
+  </div></div>
+
+  <div class="arrow-row"><div class="arrow"></div></div>
+
+  <div class="layer"><div class="node" style="max-width:620px;">
+    <p class="node-title">Engines, state &amp; data</p>
+    <p class="node-desc"><b>JLPT engine</b> (official blueprint, composer, grader) · <b>offline AI brain</b> (WebGPU) · <b>Zustand persist</b> stores · <b>12 MB bundled curriculum</b> + 2,426-kanji heatmap dataset</p>
+  </div></div>
+
+</div>
+</body>
+</html>
