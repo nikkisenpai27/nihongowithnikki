@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Landmark,
   Flower2,
@@ -17,7 +17,7 @@ import {
   Shirt,
   Gamepad2,
   Cpu,
-  Map,
+  Map as MapIcon,
   MapPinned,
   Handshake,
   Hourglass,
@@ -37,7 +37,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { assetUrl } from "@/lib/asset";
-import { BookmarkButton } from "../nikki/item-actions";
+import { ItemActionButtons } from "../nikki/item-actions";
 import {
   SECTIONS,
   ABOUT,
@@ -93,6 +93,7 @@ function CozyImg({
       alt={alt}
       loading={eager ? "eager" : "lazy"}
       decoding="async"
+      fetchPriority={eager ? "high" : "auto"}
       className={cn("rounded-2xl border border-border object-cover", className)}
     />
   );
@@ -135,8 +136,10 @@ function RainbowHeading({
   );
 }
 
-/** Cozy topic card — solid washi surface, tinted accent stripe, JP pill. */
-function TopicCard({ title, jp, desc, tint }: Topic) {
+/** Cozy topic card — solid washi surface, tinted accent stripe, JP pill.
+ *  Memoized: this view re-renders on every scroll (active-chip tracking)
+ *  and there are ~100 of these — memo keeps scroll smooth. */
+const TopicCard = memo(function TopicCard({ title, jp, desc, tint }: Topic) {
   return (
     <div className="cozy-card rounded-2xl p-4 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
       <div
@@ -152,24 +155,74 @@ function TopicCard({ title, jp, desc, tint }: Topic) {
           <span className="jp rounded-full border border-border bg-background px-2 py-0.5 text-[11px] text-muted-foreground">
             {jp}
           </span>
-          <BookmarkButton
+          <ItemActionButtons
             kind="culture"
             id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}
             label={title}
             sub={desc}
-            compact
           />
         </span>
       </div>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
     </div>
   );
-}
+});
 
 /** Caption under a photo. */
 function Caption({ children }: { children: React.ReactNode }) {
   return <p className="text-xs leading-relaxed text-muted-foreground">{children}</p>;
 }
+
+/** One prefecture card in the 47-prefecture grid (memoized for scroll perf). */
+const PrefectureCard = memo(function PrefectureCard({
+  p,
+  region,
+  isSelected,
+  onSelect,
+}: {
+  p: Prefecture;
+  region?: { id: PrefectureRegionId; label: string; jp: string; tint: string };
+  isSelected: boolean;
+  onSelect: (p: Prefecture) => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={() => onSelect(p)}
+      className={cn(
+        "cozy-card rounded-2xl p-4 text-left transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md",
+        isSelected && "ring-2 ring-primary"
+      )}
+      aria-pressed={isSelected}
+    >
+      <div className="flex items-start justify-between gap-2">
+        <div className="flex items-baseline gap-1.5">
+          <span className="font-extrabold leading-tight" style={{ color: region?.tint }}>{p.name}</span>
+          <span className="jp text-xs text-muted-foreground">{p.jp}</span>
+        </div>
+        <span
+          className="jp mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold text-white"
+          style={{ background: region?.tint }}
+        >
+          {region?.jp}
+        </span>
+      </div>
+      <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
+        <span className="inline-flex items-center gap-1">
+          <Building2 className="h-3 w-3" /> {p.capital}
+        </span>
+        <span className="inline-flex items-center gap-1">
+          <Users className="h-3 w-3" /> {p.population}
+        </span>
+      </div>
+      <div className="mt-1.5 flex items-start gap-1.5 text-xs text-muted-foreground">
+        <Utensils className="mt-0.5 h-3 w-3 shrink-0" aria-hidden />
+        <span className="line-clamp-1">{p.food}</span>
+      </div>
+      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{p.desc}</p>
+    </button>
+  );
+});
 
 /* ------------------------------------------------------------------ */
 /* View                                                                */
@@ -184,6 +237,16 @@ export function CultureView() {
   const [selectedPref, setSelectedPref] = useState<Prefecture | null>(null);
   const [regionFilter, setRegionFilter] = useState<PrefectureRegionId | "all">("all");
   const [query, setQuery] = useState("");
+
+  /* Scroll to the prefecture mini-guide AFTER React has rendered it —
+     the old requestAnimationFrame ran before the commit, so the first
+     click could scroll to the stale layout (bug fix). */
+  const pendingDetailScroll = useRef(false);
+  useEffect(() => {
+    if (!pendingDetailScroll.current) return;
+    pendingDetailScroll.current = false;
+    prefDetailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [selectedPref]);
 
   /* ---- Lazy Google Map: the iframe only mounts when the map area
          approaches the viewport — a Maps embed is one of the heaviest
@@ -252,6 +315,13 @@ export function CultureView() {
     });
   }, [regionFilter, query]);
 
+  // Region chip counts — memoized (was recomputed on every render).
+  const regionCounts = useMemo(() => {
+    const m = new Map<PrefectureRegionId, number>();
+    for (const p of PREFECTURES) m.set(p.region, (m.get(p.region) ?? 0) + 1);
+    return m;
+  }, []);
+
   const mapQuery = prefectureMapQuery(selectedPref);
   const mapZoom = selectedPref ? 9 : 5;
   const selectedRegion = selectedPref
@@ -297,12 +367,18 @@ export function CultureView() {
   }
 
   /** Select a prefecture and bring its rich mini-guide into view. */
-  function selectPrefecture(p: Prefecture) {
-    setSelectedPref(p);
-    requestAnimationFrame(() => {
-      prefDetailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  }
+  const selectPrefecture = useCallback(
+    function selectPrefecture(p: Prefecture) {
+      if (selectedPref?.name === p.name) {
+        // Same prefecture — no state change, so scroll directly.
+        prefDetailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      pendingDetailScroll.current = true;
+      setSelectedPref(p);
+    },
+    [selectedPref]
+  );
 
   return (
     <div className="space-y-10 pb-4">
@@ -404,7 +480,7 @@ export function CultureView() {
       {/* ============ ABOUT (LONG READ) ============ */}
       <section
         ref={(el) => { sectionRefs.current["about"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="about"
@@ -453,7 +529,7 @@ export function CultureView() {
       {/* ============ TRADITIONS ============ */}
       <section
         ref={(el) => { sectionRefs.current["traditions"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="traditions"
@@ -505,7 +581,7 @@ export function CultureView() {
       {/* ============ FESTIVALS ============ */}
       <section
         ref={(el) => { sectionRefs.current["festivals"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="festivals"
@@ -527,7 +603,7 @@ export function CultureView() {
       {/* ============ FOOD ============ */}
       <section
         ref={(el) => { sectionRefs.current["food"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="food"
@@ -552,7 +628,7 @@ export function CultureView() {
       {/* ============ MARTIAL ARTS ============ */}
       <section
         ref={(el) => { sectionRefs.current["martial"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="martial"
@@ -582,7 +658,7 @@ export function CultureView() {
       {/* ============ RELIGION ============ */}
       <section
         ref={(el) => { sectionRefs.current["religion"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="religion"
@@ -600,10 +676,7 @@ export function CultureView() {
             </Caption>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-2">
-            {RELIGION.slice(0, 4).map((r) => (
-              <TopicCard key={r.title} {...r} />
-            ))}
-            {RELIGION.slice(4).map((r) => (
+            {RELIGION.map((r) => (
               <TopicCard key={r.title} {...r} />
             ))}
           </div>
@@ -613,7 +686,7 @@ export function CultureView() {
       {/* ============ MYTHOLOGY ============ */}
       <section
         ref={(el) => { sectionRefs.current["mythology"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="mythology"
@@ -638,7 +711,7 @@ export function CultureView() {
       {/* ============ SEASONS ============ */}
       <section
         ref={(el) => { sectionRefs.current["seasons"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="seasons"
@@ -669,7 +742,7 @@ export function CultureView() {
       {/* ============ LANGUAGE ============ */}
       <section
         ref={(el) => { sectionRefs.current["language"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="language"
@@ -694,7 +767,7 @@ export function CultureView() {
       {/* ============ ARCHITECTURE ============ */}
       <section
         ref={(el) => { sectionRefs.current["architecture"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="architecture"
@@ -719,7 +792,7 @@ export function CultureView() {
       {/* ============ MUSIC & STAGE ============ */}
       <section
         ref={(el) => { sectionRefs.current["music"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="music"
@@ -744,7 +817,7 @@ export function CultureView() {
       {/* ============ LITERATURE ============ */}
       <section
         ref={(el) => { sectionRefs.current["literature"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="literature"
@@ -772,7 +845,7 @@ export function CultureView() {
       {/* ============ FASHION ============ */}
       <section
         ref={(el) => { sectionRefs.current["fashion"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="fashion"
@@ -797,7 +870,7 @@ export function CultureView() {
       {/* ============ POP CULTURE ============ */}
       <section
         ref={(el) => { sectionRefs.current["popculture"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="popculture"
@@ -822,7 +895,7 @@ export function CultureView() {
       {/* ============ DAILY LIFE ============ */}
       <section
         ref={(el) => { sectionRefs.current["dailylife"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="dailylife"
@@ -850,7 +923,7 @@ export function CultureView() {
       {/* ============ TECHNOLOGY ============ */}
       <section
         ref={(el) => { sectionRefs.current["technology"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="technology"
@@ -875,11 +948,11 @@ export function CultureView() {
       {/* ============ REGIONS ============ */}
       <section
         ref={(el) => { sectionRefs.current["regions"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="regions"
-          icon={Map}
+          icon={MapIcon}
           title="Regions of Japan"
           jp="日本の地域"
           sub="Eight directions, eight different Japans"
@@ -902,7 +975,7 @@ export function CultureView() {
       {/* ============ 47 PREFECTURES + HIGHLIGHTED GOOGLE MAP ============ */}
       <section
         ref={(el) => { sectionRefs.current["prefectures"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="prefectures"
@@ -1003,7 +1076,7 @@ export function CultureView() {
                         className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-bold text-white"
                         style={{ background: selectedRegion?.tint }}
                       >
-                        <Map className="h-3 w-3" />
+                        <MapIcon className="h-3 w-3" />
                         {selectedRegion?.label} <span className="jp opacity-80">{selectedRegion?.jp}</span>
                       </span>
                       <span className="inline-flex items-center gap-1 text-muted-foreground">
@@ -1129,7 +1202,7 @@ export function CultureView() {
               All <span className="opacity-70">(47)</span>
             </button>
             {PREFECTURE_REGIONS.map((r) => {
-              const count = PREFECTURES.filter((p) => p.region === r.id).length;
+              const count = regionCounts.get(r.id) ?? 0;
               return (
                 <button
                   key={r.id}
@@ -1157,47 +1230,20 @@ export function CultureView() {
           </p>
         </div>
 
-        {/* Prefecture cards — region-tinted with capital, population and food */}
+        {/* Prefecture cards — region-tinted with capital, population and food.
+            Memoized: the whole view re-renders on scroll (active-chip tracking). */}
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filteredPrefs.map((p) => {
             const region = PREFECTURE_REGIONS.find((r) => r.id === p.region);
             const isSelected = selectedPref?.name === p.name;
             return (
-              <button
+              <PrefectureCard
                 key={p.name}
-                onClick={() => selectPrefecture(p)}
-                className={cn(
-                  "cozy-card rounded-2xl p-4 text-left transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md",
-                  isSelected && "ring-2 ring-primary"
-                )}
-                aria-pressed={isSelected}
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="flex items-baseline gap-1.5">
-                    <span className="font-extrabold leading-tight" style={{ color: region?.tint }}>{p.name}</span>
-                    <span className="jp text-xs text-muted-foreground">{p.jp}</span>
-                  </div>
-                  <span
-                    className="jp mt-0.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold text-white"
-                    style={{ background: region?.tint }}
-                  >
-                    {region?.jp}
-                  </span>
-                </div>
-                <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
-                  <span className="inline-flex items-center gap-1">
-                    <Building2 className="h-3 w-3" /> {p.capital}
-                  </span>
-                  <span className="inline-flex items-center gap-1">
-                    <Users className="h-3 w-3" /> {p.population}
-                  </span>
-                </div>
-                <div className="mt-1.5 flex items-start gap-1.5 text-xs text-muted-foreground">
-                  <Utensils className="mt-0.5 h-3 w-3 shrink-0" aria-hidden />
-                  <span className="line-clamp-1">{p.food}</span>
-                </div>
-                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{p.desc}</p>
-              </button>
+                p={p}
+                region={region}
+                isSelected={isSelected}
+                onSelect={selectPrefecture}
+              />
             );
           })}
         </div>
@@ -1221,7 +1267,7 @@ export function CultureView() {
       {/* ============ HISTORY ============ */}
       <section
         ref={(el) => { sectionRefs.current["history"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="history"
@@ -1262,7 +1308,7 @@ export function CultureView() {
       {/* ============ FUN FACTS ============ */}
       <section
         ref={(el) => { sectionRefs.current["facts"] = el; }}
-        className="space-y-5"
+        className="scroll-mt-24 space-y-5 lg:scroll-mt-28"
       >
         <RainbowHeading
           id="facts"

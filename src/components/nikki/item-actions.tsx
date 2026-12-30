@@ -46,6 +46,129 @@ const BTN =
  *  (a new {} on every call would re-render the component forever). */
 const EMPTY_MASTERY: Record<string, MasteryState> = {};
 
+/** Tick + bookmark pair for kanji. Works for every kanji in the heatmap:
+ *  curated (Nikki) kanji cycle the mastery system; heatmap-only kanji use
+ *  the done mark keyed by the character itself.
+ *
+ *  mini       — tiny corner-icon sizes for heatmap tiles
+ *  activeOnly — render nothing for untouched items (compact tiles stay clean) */
+export function KanjiActions({
+  char,
+  nikkiId,
+  keyword,
+  meaning,
+  level,
+  className,
+  compact,
+  mini,
+  activeOnly,
+}: {
+  char: string;
+  /** Nikki-curated kanji id (mastery system) — omit for heatmap-only kanji. */
+  nikkiId?: string;
+  keyword?: string;
+  meaning?: string;
+  level?: JLPTLevel;
+  className?: string;
+  compact?: boolean;
+  mini?: boolean;
+  activeOnly?: boolean;
+}) {
+  const mastery = useProgress((s) => s.kanji);
+  const cycleMastery = useProgress((s) => s.cycleMastery);
+  const done = useMarks((s) => s.done);
+  const bookmarks = useMarks((s) => s.bookmarks);
+  const toggleDone = useMarks((s) => s.toggleDone);
+  const toggleBookmark = useMarks((s) => s.toggleBookmark);
+
+  const label = keyword || char;
+  const saved = Boolean(bookmarks[markKey("kanji", char)]);
+
+  const tick = nikkiId
+    ? mastery[nikkiId] === "learning"
+      ? "learning"
+      : mastery[nikkiId] === "mastered"
+        ? "done"
+        : "none"
+    : done[markKey("kanji", char)]
+      ? "done"
+      : "none";
+
+  function onTick(e: React.MouseEvent) {
+    e.stopPropagation();
+    if (nikkiId) cycleMastery("kanji", nikkiId);
+    else toggleDone({ kind: "kanji", id: char, label, sub: meaning, level });
+  }
+
+  const tickTitle =
+    tick === "none"
+      ? nikkiId
+        ? "Mark as learning"
+        : "Mark as done / learning"
+      : tick === "learning"
+        ? "Learning — click to mark mastered"
+        : nikkiId
+          ? "Mastered — click to reset"
+          : "Done — click to unmark";
+
+  const btnSize = mini ? "h-5 w-5" : compact ? "h-6 w-6" : "h-8 w-8";
+  const iconSize = mini ? "h-3.5 w-3.5" : compact ? "h-4 w-4" : "h-5 w-5";
+  const active = tick !== "none" || saved;
+
+  // Compact tiles: keep them clean — show icons only once there's a state.
+  if (activeOnly && !active) return null;
+
+  return (
+    <span className={cn("flex shrink-0 items-center gap-0", className)}>
+      <button
+        type="button"
+        onClick={onTick}
+        className={cn(
+          "inline-flex items-center justify-center rounded-full transition-all active:scale-90",
+          btnSize,
+          mini ? "opacity-55 hover:opacity-100" : "hover:bg-accent",
+          tick === "none" && "text-muted-foreground/40",
+          tick === "learning" && "text-warm-yellow",
+          tick === "done" && "text-matcha"
+        )}
+        aria-pressed={tick !== "none"}
+        aria-label={`${tickTitle}: ${label}`}
+        title={tickTitle}
+      >
+        {tick === "none" ? (
+          <Circle className={iconSize} />
+        ) : tick === "learning" ? (
+          <CheckCircle2 className={iconSize} />
+        ) : (
+          <BadgeCheck className={iconSize} />
+        )}
+      </button>
+      <button
+        type="button"
+        onClick={(e) => {
+          e.stopPropagation();
+          toggleBookmark({ kind: "kanji", id: char, label, sub: meaning, level });
+        }}
+        className={cn(
+          "inline-flex items-center justify-center rounded-full transition-all active:scale-90",
+          btnSize,
+          mini ? "opacity-55 hover:opacity-100" : "hover:bg-accent",
+          saved ? "text-primary" : mini ? "text-muted-foreground/40" : "text-muted-foreground/50"
+        )}
+        aria-pressed={saved}
+        aria-label={saved ? `Remove "${label}" from saved` : `Save "${label}" for later`}
+        title={saved ? "Saved for later — click to remove" : "Save for later"}
+      >
+        {saved ? (
+          <BookmarkCheck className={cn(iconSize, "fill-current")} />
+        ) : (
+          <Bookmark className={iconSize} />
+        )}
+      </button>
+    </span>
+  );
+}
+
 /** Standalone bookmark button — used in detail views too. */
 export function BookmarkButton({ kind, id, label, sub, level, className, compact }: ItemActionProps & { compact?: boolean }) {
   const bookmarks = useMarks((s) => s.bookmarks);

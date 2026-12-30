@@ -13,6 +13,7 @@ import {
   ReadingView, ListeningView, StoriesView, QuizView, JlptTestView, CultureView, DriveView, AccountView, SettingsView,
 } from "@/components/views/loader";
 import { useSettings } from "@/lib/stores/settings-store";
+import { startCloudSync, pushUserDataNow } from "@/lib/user-sync";
 import { createContext, useContext, type ReactNode } from "react";
 
 // Lazy-load GlobalSearchResults — it imports ALL study data (kanji, vocab,
@@ -46,17 +47,28 @@ export default function Home() {
       const stored = localStorage.getItem("nikki-user");
       if (stored) {
         const u = JSON.parse(stored);
-        if (u && u.id) setUser(u);
+        if (u && u.id) {
+          setUser(u);
+          // Returning session: restore the saved account data from the server
+          // (no-op for guests and offline/static mode).
+          startCloudSync(u);
+        }
       }
     } catch { /* ignore */ }
   }, []);
 
   function handleAuth(u: UserCtx) {
     setUser(u);
+    // Sign up / log in: pull the saved account data and start auto-sync.
+    startCloudSync(u);
   }
 
   function handleLogout() {
     localStorage.removeItem("nikki-user");
+    // Best-effort: flush the latest learning data to the account, then
+    // clear the server session cookie.
+    pushUserDataNow();
+    fetch("/api/auth/logout", { method: "POST" }).catch(() => {});
     setUser(null);
   }
 

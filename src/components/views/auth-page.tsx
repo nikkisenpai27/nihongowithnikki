@@ -12,16 +12,50 @@ import {
   Check,
   X,
   Sparkles,
+  CloudCog,
+  CloudOff,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { KanaGalaxy } from "../auth/kana-galaxy";
+import { CaptchaWidget, type CaptchaWidgetHandle, type CaptchaValue } from "../auth/captcha-widget";
 import { cn } from "@/lib/utils";
 
 interface AuthPageProps {
   onAuth: (user: { id: string; email: string; name: string }) => void;
+}
+
+interface ServerUser {
+  id: string;
+  username: string;
+  name: string;
+}
+
+/** Probe once whether the site has a live backend (accounts server).
+ *  Static GitHub Pages builds have no backend — the auth then falls back
+ *  to the offline local-account mode. */
+function useServerAvailability(): boolean | null {
+  const [available, setAvailable] = useState<boolean | null>(null);
+  useEffect(() => {
+    let dead = false;
+    (async () => {
+      try {
+        const ctrl = new AbortController();
+        const t = setTimeout(() => ctrl.abort(), 4000);
+        const res = await fetch("/api/auth/captcha", { method: "POST", cache: "no-store", signal: ctrl.signal });
+        clearTimeout(t);
+        if (!dead) setAvailable(res.ok);
+      } catch {
+        if (!dead) setAvailable(false);
+      }
+    })();
+    return () => {
+      dead = true;
+    };
+  }, []);
+  return available;
 }
 
 export function AuthPage({ onAuth }: AuthPageProps) {
@@ -36,6 +70,11 @@ export function AuthPage({ onAuth }: AuthPageProps) {
   const [error, setError] = useState("");
   const [mounted, setMounted] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
+
+  // Human verification
+  const serverAvailable = useServerAvailability();
+  const [captcha, setCaptcha] = useState<CaptchaValue | null>(null);
+  const captchaRef = useRef<CaptchaWidgetHandle>(null);
 
   // Whether the two password fields match (for live visual feedback)
   const passwordsMatch = mode === "signup" && confirmPassword.length > 0 && password === confirmPassword;
@@ -74,8 +113,47 @@ export function AuthPage({ onAuth }: AuthPageProps) {
       return;
     }
 
+    // Human verification must be answered before anything else
+    if (!captcha || !captcha.answer) {
+      setError("Please solve the human check first.");
+      return;
+    }
+
     setLoading(true);
     try {
+      if (serverAvailable) {
+        // ---------- real backend: accounts live on the server ----------
+        const payload: Record<string, unknown> =
+          mode === "signup"
+            ? { username: email, password, name, captchaToken: captcha.token, captchaAnswer: captcha.answer }
+            : { username: email, password, captchaToken: captcha.token, captchaAnswer: captcha.answer };
+        const res = await fetch(`/api/auth/${mode}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data?.ok) {
+          if (data?.error === "captcha_failed" || data?.error === "captcha_missing") {
+            captchaRef.current?.refresh();
+          }
+          throw new Error(
+            (data?.message as string) || "Something went wrong. Please try again."
+          );
+        }
+        const u = data.user as ServerUser;
+        const user = { id: u.id, email: u.username, name: u.name };
+        localStorage.setItem("nikki-user", JSON.stringify(user));
+        onAuth(user);
+        return;
+      }
+
+      // ---------- offline fallback (static hosting) ----------
+      if (captcha.token === "local" && captcha.answer !== captcha.expectedAnswer) {
+        captchaRef.current?.refresh();
+        throw new Error("That answer isn't right — try the new check.");
+      }
+
       if (mode === "signup") {
         // Client-side signup: store user in localStorage
         const users = JSON.parse(localStorage.getItem("nikki-users") || "[]");
@@ -303,6 +381,35 @@ export function AuthPage({ onAuth }: AuthPageProps) {
             {error && (
               <p className="rounded-lg border border-destructive/30 bg-destructive/15 px-3 py-2 text-xs font-medium text-destructive">
                 {error}
+              </p>
+            )}
+
+            {/* Human verification — blocks bots from creating accounts */}
+            {serverAvailable !== null && (
+              <CaptchaWidget
+                ref={captchaRef}
+                serverMode={serverAvailable}
+                onChange={setCaptcha}
+              />
+            )}
+            {serverAvailable !== null && (
+              <p
+                className={cn(
+                  "flex items-center gap-1.5 text-[11px] font-medium",
+                  serverAvailable ? "text-matcha" : "text-white/45"
+                )}
+              >
+                {serverAvailable ? (
+                  <>
+                    <CloudCog className="h-3 w-3" />
+                    Secure server accounts — your learning data syncs and survives new devices
+                  </>
+                ) : (
+                  <>
+                    <CloudOff className="h-3 w-3" />
+                    Offline mode — accounts are saved on this device only
+                  </>
+                )}
               </p>
             )}
 

@@ -46,6 +46,7 @@ import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { useSettings, JP_FONT_OPTIONS, BACKGROUND_PRESETS, ANIMATED_WALLPAPERS, type ColorTheme, type JpFont, type BackgroundMode, type BackgroundPreset, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
 import { ContributionGraph } from "../nikki/contribution-graph";
+import { SavedCompletedCard } from "../nikki/saved-completed";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { LEVEL_COLORS } from "@/lib/data/kanji";
 // Data imports removed for performance — using hardcoded counts
@@ -396,6 +397,10 @@ export function AccountView() {
         </p>
         <ContributionGraph />
       </Card>
+
+      {/* Saved & Completed — everything ticked or bookmarked, ordered
+          Kanji → Vocabulary → Grammar → Reading → Listening → Stories */}
+      <SavedCompletedCard />
 
       {/* Progress Stats Grid */}
       <Card className="p-5">

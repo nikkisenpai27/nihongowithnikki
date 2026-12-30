@@ -32,7 +32,7 @@ import { StrokeOrderAnimation } from "@/components/nikki/stroke-order";
 import { GuidedWritingPractice } from "@/components/nikki/guided-writing-practice";
 import { KanjiFlashcardDownload } from "@/components/nikki/kanji-flashcard-download";
 import { useProgress } from "@/lib/stores/progress-store";
-import { BookmarkButton } from "@/components/nikki/item-actions";
+import { KanjiActions } from "@/components/nikki/item-actions";
 import { cleanKun } from "@/lib/data/kanji";
 import type { KanjiData } from "@/lib/types";
 import {
@@ -378,11 +378,11 @@ export function KanjiDetailSheet({
                       {gradeLabel(entry?.g ?? 0)}
                     </span>
                   )}
-                  <BookmarkButton
-                    kind="kanji"
-                    id={kanji}
-                    label={keyword || kanji}
-                    sub={nikki?.meaning[0] ?? undefined}
+                  <KanjiActions
+                    char={kanji}
+                    nikkiId={nikki?.id}
+                    keyword={keyword || kanji}
+                    meaning={nikki?.meaning[0]}
                     level={nikki?.level}
                     compact
                   />

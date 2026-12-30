@@ -47,3 +47,6 @@ rebuild_history.sh
 # Local asset-pipeline tooling (sprites are committed in public/effects/)
 scripts/
 .cache/
+
+# Auth HMAC secret (never commit)
+db/.auth-secret

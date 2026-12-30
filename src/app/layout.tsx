@@ -87,6 +87,26 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Page-level protection (works even on static hosting, where no
+            server headers exist). Mirrors the API-layer CSP — see
+            src/lib/server/security-headers.ts. */}
+        <meta
+          httpEquiv="Content-Security-Policy"
+          content={[
+            "default-src 'self'",
+            "script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval'",
+            "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+            "img-src 'self' data: blob: https:",
+            "media-src 'self' blob: data:",
+            "font-src 'self' data: https://fonts.gstatic.com",
+            "connect-src 'self' https:",
+            "frame-src 'self' https://www.google.com https://maps.google.com",
+            "object-src 'none'",
+            "base-uri 'self'",
+            "form-action 'self'",
+          ].join("; ")}
+        />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
       </head>
       <body
         className={`${inter.variable} ${notojp.variable} ${rounded.variable} antialiased`}
