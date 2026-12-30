@@ -6,16 +6,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: "pages"
+  group: "pages-deploy"
   cancel-in-progress: false
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -27,6 +25,9 @@ jobs:
       - name: Install dependencies
         run: bun install
 
+      - name: Generate Prisma client
+        run: bunx prisma generate || true
+
       - name: Build static site
         # No NEXT_PUBLIC_BASE_PATH — the site is served from the domain ROOT
         # at https://www.jlptnikki.com (custom domain). A basePath would make
@@ -36,18 +37,15 @@ jobs:
       - name: Add .nojekyll
         run: touch ./out/.nojekyll
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Deploy to gh-pages branch
+        # GitHub Pages for this repository serves the `gh-pages` branch, so
+        # the build is pushed there directly. (actions/deploy-pages only
+        # works when Pages is configured for "GitHub Actions" mode, which
+        # caused failed runs on every push.)
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: ./out
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./out
+          force_orphan: true
+          commit_message: "Deploy ${{ github.sha }} to GitHub Pages"
