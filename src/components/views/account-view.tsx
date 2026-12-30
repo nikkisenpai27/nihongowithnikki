@@ -45,6 +45,7 @@ import { SectionHeader } from "../nikki/shared";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { useSettings, JP_FONT_OPTIONS, BACKGROUND_PRESETS, ANIMATED_WALLPAPERS, type ColorTheme, type JpFont, type BackgroundMode, type BackgroundPreset, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
+import { ContributionGraph } from "../nikki/contribution-graph";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { LEVEL_COLORS } from "@/lib/data/kanji";
 // Data imports removed for performance — using hardcoded counts
@@ -382,6 +383,18 @@ export function AccountView() {
             <p className="mt-1 text-[10px] text-muted-foreground">Overall</p>
           </div>
         </div>
+      </Card>
+
+      {/* Learning Activity — GitHub-style contribution graph */}
+      <Card className="p-5">
+        <h3 className="mb-1 flex items-center gap-2 text-sm font-bold text-foreground">
+          <Flame className="h-4 w-4 text-primary" /> Learning Activity
+          <span className="jp font-normal text-muted-foreground">学習記録</span>
+        </h3>
+        <p className="mb-3 text-xs text-muted-foreground">
+          Your study log for the last 365 days — every mastery tap, story, quiz and answer fills a box.
+        </p>
+        <ContributionGraph />
       </Card>
 
       {/* Progress Stats Grid */}

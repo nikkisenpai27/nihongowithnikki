@@ -3,6 +3,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { MasteryState, JLPTLevel, QuizType } from "@/lib/types";
+import { recordLearnActivity } from "./activity-store";
 
 export interface QuizResult {
   id: string;
@@ -63,12 +64,15 @@ export const useProgress = create<ProgressState>()(
       lastStudyDate: null,
       dailyGoalMinutes: 15,
       studiedTodayMinutes: 0,
-      setMastery: (kind, id, state) =>
+      setMastery: (kind, id, state) => {
+        if (get()[kind][id] !== state) recordLearnActivity(1);
         set((s) => ({
           [kind]: { ...s[kind], [id]: state },
           xp: s.xp + (s[kind][id] !== state ? 2 : 0),
-        })),
+        }));
+      },
       cycleMastery: (kind, id) => {
+        recordLearnActivity(1);
         const cur = get()[kind][id] ?? "new";
         const next: MasteryState =
           cur === "new" ? "learning" : cur === "learning" ? "mastered" : "new";
@@ -78,17 +82,24 @@ export const useProgress = create<ProgressState>()(
         }));
         get().touchStreak();
       },
-      markStoryRead: (id) =>
+      markStoryRead: (id) => {
+        if (!get().storiesRead.includes(id)) recordLearnActivity(1);
         set((s) => ({
           storiesRead: s.storiesRead.includes(id) ? s.storiesRead : [...s.storiesRead, id],
           xp: s.storiesRead.includes(id) ? s.xp : s.xp + 10,
-        })),
-      addQuizResult: (r) =>
+        }));
+      },
+      addQuizResult: (r) => {
+        recordLearnActivity(2);
         set((s) => ({
           quizHistory: [r, ...s.quizHistory].slice(0, 50),
           xp: s.xp + r.score * 3,
-        })),
-      addXp: (n) => set((s) => ({ xp: s.xp + n })),
+        }));
+      },
+      addXp: (n) => {
+        recordLearnActivity(1);
+        set((s) => ({ xp: s.xp + n }));
+      },
       touchStreak: () => {
         const today = todayStr();
         const last = get().lastStudyDate;
@@ -102,7 +113,8 @@ export const useProgress = create<ProgressState>()(
         }
         set({ streak: nextStreak, lastStudyDate: today, studiedTodayMinutes: 0 });
       },
-      addStudyMinutes: (n) =>
+      addStudyMinutes: (n) => {
+        recordLearnActivity(1);
         set((s) => {
           const today = todayStr();
           const reset = s.lastStudyDate !== today ? 0 : s.studiedTodayMinutes;
@@ -110,7 +122,8 @@ export const useProgress = create<ProgressState>()(
             studiedTodayMinutes: reset + n,
             lastStudyDate: today,
           };
-        }),
+        });
+      },
       setDailyGoal: (n) => set({ dailyGoalMinutes: n }),
       resetProgress: () =>
         set({
