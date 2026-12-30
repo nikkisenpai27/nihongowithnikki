@@ -14,6 +14,8 @@ import { levelColor } from "@/lib/data/kanji";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { ItemActionButtons, SavedFilterChip } from "../nikki/item-actions";
 import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
 import type { JLPTLevel } from "@/lib/types";
@@ -29,14 +31,17 @@ export function StoriesView() {
   const globalSearch = useNav((s) => s.search);
   const storiesRead = useProgress((s) => s.storiesRead);
   const showFurigana = useSettings((s) => s.showFurigana);
+  const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
   const [query, setQuery] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
 
   const q = (query || globalSearch).trim().toLowerCase();
 
   const filtered = useMemo(() => {
     return storiesData.filter((s) => {
+      if (savedOnly && !bookmarks[markKey("story", s.id)]) return false;
       if (level !== "all" && s.level !== level) return false;
       if (q) {
         const hay = [s.title, s.titleReading, s.summary, ...s.tags].join(" ").toLowerCase();
@@ -44,7 +49,7 @@ export function StoriesView() {
       }
       return true;
     });
-  }, [level, q]);
+  }, [level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? storiesData.find((s) => s.id === selectedId) : null;
 
@@ -104,6 +109,7 @@ export function StoriesView() {
           <ToggleGroupItem value="N2">N2</ToggleGroupItem>
           <ToggleGroupItem value="N1">N1</ToggleGroupItem>
         </ToggleGroup>
+        <SavedFilterChip kind="story" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
       {filtered.length === 0 ? (
@@ -113,11 +119,19 @@ export function StoriesView() {
           {filtered.map((s) => {
             const read = storiesRead.includes(s.id);
             return (
-              <button
+              <div
                 key={s.id}
+                role="button"
+                tabIndex={0}
                 onClick={() => openStory(s.id)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    openStory(s.id);
+                  }
+                }}
                 className={cn(
-                  "group flex flex-col rounded-2xl border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                  "group flex cursor-pointer flex-col rounded-2xl border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
                   read ? "border-matcha/40" : "border-border"
                 )}
               >
@@ -145,10 +159,19 @@ export function StoriesView() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
-                  <Sparkles className="h-3.5 w-3.5" /> Read this story
+                <div className="mt-3 flex items-center justify-between">
+                  <ItemActionButtons
+                    kind="story"
+                    id={s.id}
+                    label={s.title.replace(/\[[^\]]+\]/g, "")}
+                    sub={s.summary}
+                    level={s.level}
+                  />
+                  <span className="flex items-center gap-1 text-xs font-semibold text-primary">
+                    <Sparkles className="h-3.5 w-3.5" /> Read this story
+                  </span>
                 </div>
-              </button>
+              </div>
             );
           })}
         </div>

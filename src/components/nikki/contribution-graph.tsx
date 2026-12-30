@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Flame } from "lucide-react";
 import { useActivity, localDateKey } from "@/lib/stores/activity-store";
 import { useProgress } from "@/lib/stores/progress-store";
@@ -9,14 +9,17 @@ import { useJlptHistory } from "@/lib/stores/jlpt-history-store";
 /**
  * GitHub-style contribution graph for learning activity.
  * - Shows the last 365 days (all days, aligned to weeks Sun→Sat).
+ * - Boxes auto-scale to the card width so ALL 365 boxes stay fully visible
+ *   (no clipped columns) on any screen.
  * - Boxes are tinted with the app's theme color (var(--primary)), so they
  *   automatically follow every color theme and light/dark mode.
- * - Data comes from real learning events: mastery taps, stories, quizzes,
- *   listening/reading answers, study minutes and JLPT attempts.
+ * - Data comes from real learning "commits": tick marks (learning/mastered),
+ *   bookmarks, stories, quizzes, listening/reading answers, study minutes
+ *   and JLPT attempts.
  */
 
-const CELL = 12; // px
-const GAP = 3; // px
+const GAP = 2; // px between boxes
+const LABEL_W = 30; // weekday label column + gap
 const DAYS = 365;
 
 /** Intensity 0–4 for a day's activity count (learning events are smaller
@@ -35,11 +38,11 @@ function boxColor(level: number): string {
     case 0:
       return "var(--muted)";
     case 1:
-      return "color-mix(in srgb, var(--primary) 25%, var(--muted))";
+      return "color-mix(in srgb, var(--primary) 32%, var(--muted))";
     case 2:
-      return "color-mix(in srgb, var(--primary) 45%, var(--muted))";
+      return "color-mix(in srgb, var(--primary) 58%, var(--muted))";
     case 3:
-      return "color-mix(in srgb, var(--primary) 70%, var(--muted))";
+      return "color-mix(in srgb, var(--primary) 82%, var(--muted))";
     default:
       return "var(--primary)";
   }
@@ -97,7 +100,28 @@ export function ContributionGraph() {
   const quizHistory = useProgress((s) => s.quizHistory);
   const attempts = useJlptHistory((s) => s.attempts);
 
+  // Measure the available width so the whole year always fits the card.
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const [availW, setAvailW] = useState<number | null>(null);
+  useEffect(() => {
+    const el = wrapRef.current;
+    if (!el) return;
+    const update = () => setAvailW(el.clientWidth);
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
   const cal = useMemo(() => buildCalendar(), [mounted]);
+
+  // Box size: fit all 53 columns into the measured width (7–14px per box).
+  const CELL = useMemo(() => {
+    if (availW == null) return 11; // SSR default (GitHub-like)
+    const usable = Math.max(0, availW - LABEL_W);
+    const fit = Math.floor(usable / cal.totalCols) - GAP;
+    return Math.max(7, Math.min(fit, 14));
+  }, [availW, cal]);
 
   // Merge the durable daily counter with the capped per-item histories
   // (quiz results and JLPT attempts carry their own dates).
@@ -118,29 +142,43 @@ export function ContributionGraph() {
   const stats = useMemo(() => {
     let total = 0;
     let active = 0;
-    let best = 0;
     for (const [, v] of Object.entries(counts)) {
       total += v;
       if (v > 0) active++;
-      if (v > best) best = v;
     }
-    return { total, active, best };
+    return { total, active };
   }, [counts]);
+
+  const todayKey = localDateKey();
+  const todayCount = mounted ? counts[todayKey] ?? 0 : 0;
 
   const gridTemplateRows = `repeat(7, ${CELL}px)`;
   const gridWidth = cal.totalCols * (CELL + GAP) - GAP;
+  const cellBorder =
+    "inset 0 0 0 1px color-mix(in srgb, var(--border) 65%, transparent)";
+
+  // Drop month labels that would overlap the previous one (tight widths).
+  const monthLabels = useMemo(() => {
+    const out: { col: number; label: string }[] = [];
+    for (const m of cal.monthLabels) {
+      const prev = out[out.length - 1];
+      if (prev && (m.col - prev.col) * (CELL + GAP) < 30) continue;
+      out.push(m);
+    }
+    return out;
+  }, [cal, CELL]);
 
   return (
-    <div>
+    <div ref={wrapRef}>
       <div className="overflow-x-auto pb-1 [scrollbar-width:thin]">
         <div className="inline-flex flex-col">
           {/* Month labels */}
-          <div style={{ paddingLeft: 34, width: 34 + gridWidth }}>
-            <div className="relative h-[14px]">
-              {cal.monthLabels.map(({ col, label }) => (
+          <div style={{ paddingLeft: LABEL_W, width: LABEL_W + gridWidth }}>
+            <div className="relative" style={{ height: 14 }}>
+              {monthLabels.map(({ col, label }) => (
                 <span
                   key={`${col}-${label}`}
-                  className="absolute top-0 whitespace-nowrap text-[9px] font-medium text-muted-foreground"
+                  className="absolute top-0 whitespace-nowrap text-[10px] font-semibold text-muted-foreground"
                   style={{ left: col * (CELL + GAP) }}
                 >
                   {label}
@@ -149,7 +187,7 @@ export function ContributionGraph() {
             </div>
           </div>
           {/* Grid with weekday labels */}
-          <div className="flex gap-[6px]">
+          <div className="flex" style={{ gap: 6 }}>
             <div
               className="grid"
               style={{ gridTemplateRows, gap: GAP, paddingTop: 0 }}
@@ -157,8 +195,8 @@ export function ContributionGraph() {
               {[0, 1, 2, 3, 4, 5, 6].map((d) => (
                 <span
                   key={d}
-                  className="flex items-center text-[9px] leading-none text-muted-foreground"
-                  style={{ height: CELL, width: 28 }}
+                  className="flex items-center justify-end pr-1 text-[9px] font-medium leading-none text-muted-foreground"
+                  style={{ height: CELL, width: LABEL_W - 6 }}
                 >
                   {WEEKDAY_LABELS[d] ?? ""}
                 </span>
@@ -186,20 +224,25 @@ export function ContributionGraph() {
                   const k = localDateKey(d);
                   const count = mounted ? counts[k] ?? 0 : 0;
                   const lv = levelOf(count);
+                  const isToday = mounted && k === todayKey;
                   return (
                     <div
                       key={`${wi}-${di}`}
                       title={
                         mounted
-                          ? `${count} learning ${count === 1 ? "activity" : "activities"} · ${d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}`
+                          ? `${count} ${count === 1 ? "commit" : "commits"} · ${d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}${isToday ? " · today" : ""}`
                           : undefined
                       }
-                      className="rounded-[2.5px] transition-colors"
+                      className="relative rounded-[3px] transition-all hover:z-10 hover:scale-125"
                       style={{
                         height: CELL,
                         width: CELL,
                         backgroundColor: mounted ? boxColor(lv) : "var(--muted)",
-                        boxShadow: "inset 0 0 0 1px color-mix(in srgb, var(--border) 45%, transparent)",
+                        boxShadow: isToday
+                          ? `0 0 0 1.5px var(--primary), ${cellBorder}`
+                          : lv > 0
+                            ? `inset 0 0 0 1px color-mix(in srgb, var(--primary) 28%, transparent)`
+                            : cellBorder,
                       }}
                     />
                   );
@@ -217,22 +260,28 @@ export function ContributionGraph() {
           {[0, 1, 2, 3, 4].map((lv) => (
             <span
               key={lv}
-              className="rounded-[2.5px]"
+              className="rounded-[3px]"
               style={{
-                height: 10,
-                width: 10,
-                backgroundColor: boxColor(lv),
-                boxShadow: "inset 0 0 0 1px color-mix(in srgb, var(--border) 45%, transparent)",
+                height: 12,
+                width: 12,
+                backgroundColor: mounted ? boxColor(lv) : "var(--muted)",
+                boxShadow: cellBorder,
               }}
             />
           ))}
           <span>More</span>
         </div>
-        <div className="flex items-center gap-2 text-[10px] font-medium text-muted-foreground">
+        <div className="flex flex-wrap items-center gap-2 text-[10px] font-medium text-muted-foreground">
+          {mounted && todayCount > 0 && (
+            <span className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-2 py-0.5 font-bold text-primary">
+              <Flame className="h-3 w-3" /> +{todayCount} today
+            </span>
+          )}
           <Flame className="h-3 w-3 text-warm-yellow" />
           <span>
-            {mounted ? stats.total.toLocaleString() : "0"} learning activities in the last year
-            {mounted && stats.active > 0 && ` · ${stats.active} active days`}
+            {mounted ? stats.total.toLocaleString() : "0"} learning{" "}
+            {stats.total === 1 ? "commit" : "commits"} in the last year
+            {mounted && stats.active > 0 && ` · ${stats.active} active day${stats.active === 1 ? "" : "s"}`}
           </span>
         </div>
       </div>

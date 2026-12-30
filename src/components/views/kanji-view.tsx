@@ -21,6 +21,8 @@ import { kanjiData } from "@/lib/data/kanji";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { SavedFilterChip } from "../nikki/item-actions";
 import { SectionHeader, EmptyState } from "../nikki/shared";
 import type { KanjiData } from "@/lib/types";
 import {
@@ -128,6 +130,8 @@ export function KanjiView() {
   const [freqRange, setFreqRange] = useState<[number, number]>(FULL_FREQ);
   const [jlptSet, setJlptSet] = useState<Set<J>>(new Set(ALL_J));
   const [filterOpen, setFilterOpen] = useState(false);
+  const bookmarks = useMarks((s) => s.bookmarks);
+  const [savedOnly, setSavedOnly] = useState(false);
 
   // -- hover popup --
   const [hover, setHover] = useState<{
@@ -179,7 +183,8 @@ export function KanjiView() {
     const freqActive = freqRange[0] !== FULL_FREQ[0] || freqRange[1] !== FULL_FREQ[1];
     const jlptAll = jlptSet.size === ALL_J.length;
 
-    return searched.filter(([, e]) => {
+    return searched.filter(([kanji, e]) => {
+      if (savedOnly && !bookmarks[markKey("kanji", kanji)]) return false;
       if (!jlptAll && !jlptSet.has(e.j)) return false;
       if (strokesActive && (e.st < strokeRange[0] || e.st > strokeRange[1])) return false;
       if (freqActive) {
@@ -188,7 +193,7 @@ export function KanjiView() {
       }
       return true;
     });
-  }, [searched, jlptSet, strokeRange, freqRange, freqSource]);
+  }, [searched, jlptSet, strokeRange, freqRange, freqSource, savedOnly, bookmarks]);
 
   // -- sort --
   const sorted = useMemo(() => {
@@ -364,6 +369,7 @@ export function KanjiView() {
         <Badge variant="secondary" className="h-6 px-2.5 text-xs tabular-nums">
           {freqMatches.toLocaleString()} kanji match
         </Badge>
+        <SavedFilterChip kind="kanji" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
         {borderMode === "mastery" && (
           <div className="ml-auto flex items-center gap-1.5 text-xs text-muted-foreground">
             <Badge variant="secondary" className="gap-1">

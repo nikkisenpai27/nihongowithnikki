@@ -20,8 +20,9 @@ import { grammarData, grammarCategories } from "@/lib/data/grammar";
 import { levelColor } from "@/lib/data/kanji";
 import { lessonsForLevel } from "@/lib/data/lessons";
 import { useSettings } from "@/lib/stores/settings-store";
-import { useProgress } from "@/lib/stores/progress-store";
 import { useNav } from "@/lib/stores/nav-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { ItemActionButtons, SavedFilterChip, BookmarkButton } from "../nikki/item-actions";
 import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
 import { FlashcardDialog } from "../nikki/flashcard-dialog";
@@ -37,11 +38,13 @@ export function GrammarView() {
   const back = useNav((s) => s.back);
   const globalSearch = useNav((s) => s.search);
   const showFurigana = useSettings((s) => s.showFurigana);
+  const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
   const [lesson, setLesson] = useState<string>("1");
   const [category, setCategory] = useState<string>("all");
   const [query, setQuery] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
   const [flashOpen, setFlashOpen] = useState(false);
 
   const q = (query || globalSearch).trim().toLowerCase();
@@ -50,6 +53,7 @@ export function GrammarView() {
 
   const filtered = useMemo(() => {
     return grammarData.filter((g) => {
+      if (savedOnly && !bookmarks[markKey("grammar", g.id)]) return false;
       if (level !== "all" && g.level !== level) return false;
       if (lessonNum !== null && g.lesson !== lessonNum) return false;
       if (category !== "all" && g.category !== category) return false;
@@ -59,7 +63,7 @@ export function GrammarView() {
       }
       return true;
     });
-  }, [level, lessonNum, category, q]);
+  }, [level, lessonNum, category, q, savedOnly, bookmarks]);
 
   function changeLevel(v: string) {
     const lv = (v as LevelFilter) || "all";
@@ -114,6 +118,7 @@ export function GrammarView() {
           <ToggleGroupItem value="N2">N2</ToggleGroupItem>
           <ToggleGroupItem value="N1">N1</ToggleGroupItem>
         </ToggleGroup>
+        <SavedFilterChip kind="grammar" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
         <Select value={lesson} onValueChange={setLesson}>
           <SelectTrigger className="h-9 w-full sm:w-[200px]">
             <BookMarked className="mr-1.5 h-3.5 w-3.5 text-primary" />
@@ -122,7 +127,7 @@ export function GrammarView() {
           <SelectContent className="max-h-72">
             <SelectItem value="all">All lessons</SelectItem>
             {lessonOptions.map((l) => (
-              <SelectItem key={l.lesson} value={String(l.lesson)}>
+              <SelectItem key={`${l.level}-${l.lesson}`} value={String(l.lesson)}>
                 <span className="jp text-xs text-muted-foreground">L{l.lesson}</span> {l.title}
                 <span className="ml-1.5 inline-flex rounded px-1 text-[9px] font-bold uppercase text-muted-foreground">{l.level}</span>
               </SelectItem>
@@ -176,10 +181,18 @@ export function GrammarView() {
       ) : (
         <div className="grid gap-2.5">
           {filtered.map((g) => (
-            <button
+            <div
               key={g.id}
+              role="button"
+              tabIndex={0}
               onClick={() => openGrammar(g.id)}
-              className="group flex items-center gap-5 rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  openGrammar(g.id);
+                }
+              }}
+              className="group flex cursor-pointer items-center gap-5 rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <div className="flex w-28 shrink-0 flex-col items-start gap-1">
                 <FuriganaText text={g.point} showFurigana={false} className="jp text-lg font-bold" style={{ color: levelColor(g.level) }} />
@@ -193,7 +206,15 @@ export function GrammarView() {
                   {g.lesson && <Badge variant="secondary" className="text-[10px] font-normal">L{g.lesson}</Badge>}
                 </div>
               </div>
-            </button>
+              <ItemActionButtons
+                kind="grammar"
+                id={g.id}
+                masteryKind="grammar"
+                label={g.point}
+                sub={g.meaning}
+                level={g.level}
+              />
+            </div>
           ))}
         </div>
       )}

@@ -28,6 +28,8 @@ import { Card } from "@/components/ui/card";
 import { listeningData } from "@/lib/data/listening";
 import { useNav } from "@/lib/stores/nav-store";
 import { useProgress } from "@/lib/stores/progress-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { ItemActionButtons, SavedFilterChip } from "../nikki/item-actions";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
@@ -46,14 +48,17 @@ export function ListeningView() {
   const openListening = useNav((s) => s.openListening);
   const back = useNav((s) => s.back);
   const globalSearch = useNav((s) => s.search);
+  const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
   const [query, setQuery] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
 
   const q = (query || globalSearch).trim().toLowerCase();
 
   const filtered = useMemo(() => {
     return listeningData.filter((p) => {
+      if (savedOnly && !bookmarks[markKey("listening", p.id)]) return false;
       if (level !== "all" && p.level !== level) return false;
       if (q) {
         const hay = [p.title, p.context, p.translation, ...p.tags].join(" ").toLowerCase();
@@ -61,7 +66,7 @@ export function ListeningView() {
       }
       return true;
     });
-  }, [level, q]);
+  }, [level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? listeningData.find((p) => p.id === selectedId) : null;
 
@@ -114,6 +119,7 @@ export function ListeningView() {
           <ToggleGroupItem value="N2">N2</ToggleGroupItem>
           <ToggleGroupItem value="N1">N1</ToggleGroupItem>
         </ToggleGroup>
+        <SavedFilterChip kind="listening" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
       {filtered.length === 0 ? (
@@ -121,10 +127,18 @@ export function ListeningView() {
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((p) => (
-            <button
+            <div
               key={p.id}
+              role="button"
+              tabIndex={0}
               onClick={() => openListening(p.id)}
-              className="group flex flex-col rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  openListening(p.id);
+                }
+              }}
+              className="group flex cursor-pointer flex-col rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <div className="mb-3 flex items-center justify-between">
                 <LevelBadge level={p.level} />
@@ -145,10 +159,19 @@ export function ListeningView() {
                   ))}
                 </div>
               </div>
-              <div className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
-                <Headphones className="h-3.5 w-3.5" /> {isJpLevel(p.level) ? "聞いてみる" : "Start listening"}
+              <div className="mt-3 flex items-center justify-between">
+                <ItemActionButtons
+                  kind="listening"
+                  id={p.id}
+                  label={p.title}
+                  sub={p.context}
+                  level={p.level}
+                />
+                <span className="flex items-center gap-1 text-xs font-semibold text-primary">
+                  <Headphones className="h-3.5 w-3.5" /> {isJpLevel(p.level) ? "聞いてみる" : "Start listening"}
+                </span>
               </div>
-            </button>
+            </div>
           ))}
         </div>
       )}

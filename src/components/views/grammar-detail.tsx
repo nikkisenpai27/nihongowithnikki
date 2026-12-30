@@ -9,6 +9,7 @@ import { AudioButton } from "../nikki/audio-button";
 import { LevelBadge } from "../nikki/shared";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
+import { BookmarkButton } from "../nikki/item-actions";
 import { grammarData } from "@/lib/data/grammar";
 import { levelColor } from "@/lib/data/kanji";
 import type { GrammarData } from "@/lib/types";
@@ -45,6 +46,13 @@ export function GrammarDetail({ point, onBack }: { point: GrammarData; onBack?: 
           >
             {st === "mastered" ? "Mastered" : st === "learning" ? "Learning" : "Mark as learning"}
           </button>
+          <BookmarkButton
+            kind="grammar"
+            id={point.id}
+            label={point.point}
+            sub={point.meaning}
+            level={point.level}
+          />
         </div>
         <h2 className="jp text-3xl font-bold text-foreground">{point.point}</h2>
         <p className="mt-1 text-sm text-muted-foreground">{point.reading}</p>

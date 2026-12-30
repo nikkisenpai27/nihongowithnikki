@@ -28,9 +28,10 @@ import { Badge } from "@/components/ui/badge";
 import { vocabData } from "@/lib/data/vocab";
 import { levelColor } from "@/lib/data/kanji";
 import { minnaLessons, lessonsForLevel } from "@/lib/data/lessons";
-import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { ItemActionButtons, SavedFilterChip } from "../nikki/item-actions";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
@@ -66,14 +67,14 @@ export function VocabView() {
   const globalSearch = useNav((s) => s.search);
   const setView = useNav((s) => s.setView);
 
-  const mastery = useProgress((s) => s.vocab);
-  const cycleMastery = useProgress((s) => s.cycleMastery);
   const showRomaji = useSettings((s) => s.showRomaji);
   const showFurigana = useSettings((s) => s.showFurigana);
+  const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
   const [lesson, setLesson] = useState<string>("1");
   const [query, setQuery] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
   const [flashOpen, setFlashOpen] = useState(false);
   const [detailId, setDetailId] = useState<string | null>(null);
 
@@ -84,6 +85,7 @@ export function VocabView() {
 
   const filtered = useMemo(() => {
     return vocabData.filter((v) => {
+      if (savedOnly && !bookmarks[markKey("vocab", v.id)]) return false;
       if (level !== "all" && v.level !== level) return false;
       if (lessonNum !== null && v.lesson !== lessonNum) return false;
       if (q) {
@@ -92,14 +94,7 @@ export function VocabView() {
       }
       return true;
     });
-  }, [level, lessonNum, q]);
-
-  function masteryColor(id: string) {
-    const st = mastery[id] ?? "new";
-    if (st === "mastered") return "text-matcha";
-    if (st === "learning") return "text-warm-yellow";
-    return "text-muted-foreground/40";
-  }
+  }, [level, lessonNum, q, savedOnly, bookmarks]);
 
   function changeLevel(v: string) {
     const lv = (v as LevelFilter) || "all";
@@ -159,6 +154,16 @@ export function VocabView() {
           <ToggleGroupItem value="N2">N2</ToggleGroupItem>
           <ToggleGroupItem value="N1">N1</ToggleGroupItem>
         </ToggleGroup>
+        <SavedFilterChip
+          kind="vocab"
+          active={savedOnly}
+          onToggle={() => {
+            setSavedOnly((v) => {
+              if (!v) setLesson("all"); // show every saved word, not just lesson 1
+              return !v;
+            });
+          }}
+        />
         <Select value={lesson} onValueChange={setLesson}>
           <SelectTrigger className="h-9 w-full sm:w-[200px]">
             <BookMarked className="mr-1.5 h-3.5 w-3.5 text-primary" />
@@ -205,7 +210,6 @@ export function VocabView() {
         /* Grammar-style horizontal list */
         <div className="grid gap-2.5">
           {filtered.map((v) => {
-            const st = mastery[v.id] ?? "new";
             const isKatakana = /[\u30a0-\u30ff]/.test(v.word) && !/[\u3040-\u309f]/.test(v.word.replace(/[\u30a0-\u30ff]/g, ""));
             return (
               <div
@@ -245,16 +249,14 @@ export function VocabView() {
                   </div>
                 </div>
                 <AudioButton text={v.word} />
-                <button
-                  onClick={(e) => { e.stopPropagation(); cycleMastery("vocab", v.id); }}
-                  className={cn(
-                    "inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-accent",
-                    masteryColor(v.id)
-                  )}
-                  aria-label={`Mastery: ${st}`}
-                >
-                  <Sparkles className="h-5 w-5" />
-                </button>
+                <ItemActionButtons
+                  kind="vocab"
+                  id={v.id}
+                  masteryKind="vocab"
+                  label={v.word}
+                  sub={v.meaning}
+                  level={v.level}
+                />
                 <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground opacity-0 transition-opacity group-hover:opacity-100" />
               </div>
             );
@@ -278,6 +280,16 @@ export function VocabView() {
               showRomaji={showRomaji}
               showFurigana={showFurigana}
               moreExamples={moreExamples}
+              actions={
+                <ItemActionButtons
+                  kind="vocab"
+                  id={detailWord.id}
+                  masteryKind="vocab"
+                  label={detailWord.word}
+                  sub={detailWord.meaning}
+                  level={detailWord.level}
+                />
+              }
             />
           )}
         </DialogContent>
@@ -291,11 +303,13 @@ function VocabDetail({
   showRomaji,
   showFurigana,
   moreExamples,
+  actions,
 }: {
   v: VocabData;
   showRomaji: boolean;
   showFurigana: boolean;
   moreExamples: VocabData[];
+  actions?: React.ReactNode;
 }) {
   const { speak } = useJapaneseAudio();
   const pos = POS_INFO[v.partOfSpeech];
@@ -321,7 +335,10 @@ function VocabDetail({
           <span className="jp">読み: <span className="text-foreground">{v.reading}</span></span>
           {showRomaji && <span>romaji: <span className="italic text-foreground">{v.romaji}</span></span>}
         </div>
-        <p className="mt-2 text-lg font-semibold text-foreground">{v.meaning}</p>
+        <div className="mt-2 flex items-center justify-between gap-2">
+          <p className="text-lg font-semibold text-foreground">{v.meaning}</p>
+          {actions}
+        </div>
       </div>
 
       <div className="space-y-4 p-5">

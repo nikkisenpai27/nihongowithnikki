@@ -392,7 +392,7 @@ export function AccountView() {
           <span className="jp font-normal text-muted-foreground">学習記録</span>
         </h3>
         <p className="mb-3 text-xs text-muted-foreground">
-          Your study log for the last 365 days — every mastery tap, story, quiz and answer fills a box.
+          Your study log for the last 365 days — every tick, bookmark, mastery tap, story, quiz and answer fills a box.
         </p>
         <ContributionGraph />
       </Card>

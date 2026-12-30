@@ -28,6 +28,8 @@ import { levelColor } from "@/lib/data/kanji";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
 import { useProgress } from "@/lib/stores/progress-store";
+import { useMarks, markKey } from "@/lib/stores/marks-store";
+import { ItemActionButtons, SavedFilterChip } from "../nikki/item-actions";
 import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
@@ -42,14 +44,17 @@ export function ReadingView() {
   const back = useNav((s) => s.back);
   const globalSearch = useNav((s) => s.search);
   const showFurigana = useSettings((s) => s.showFurigana);
+  const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
   const [query, setQuery] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
 
   const q = (query || globalSearch).trim().toLowerCase();
 
   const filtered = useMemo(() => {
     return readingData.filter((p) => {
+      if (savedOnly && !bookmarks[markKey("reading", p.id)]) return false;
       if (level !== "all" && p.level !== level) return false;
       if (q) {
         const hay = [p.title, p.titleReading, p.summary, ...p.tags].join(" ").toLowerCase();
@@ -57,7 +62,7 @@ export function ReadingView() {
       }
       return true;
     });
-  }, [level, q]);
+  }, [level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? readingData.find((p) => p.id === selectedId) : null;
 
@@ -110,6 +115,7 @@ export function ReadingView() {
           <ToggleGroupItem value="N2">N2</ToggleGroupItem>
           <ToggleGroupItem value="N1">N1</ToggleGroupItem>
         </ToggleGroup>
+        <SavedFilterChip kind="reading" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
       {filtered.length === 0 ? (
@@ -117,10 +123,18 @@ export function ReadingView() {
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((p) => (
-            <button
+            <div
               key={p.id}
+              role="button"
+              tabIndex={0}
               onClick={() => openReading(p.id)}
-              className="group flex flex-col rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  openReading(p.id);
+                }
+              }}
+              className="group flex cursor-pointer flex-col rounded-2xl border border-border bg-card p-5 text-left transition-all hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <div className="mb-3 flex items-center justify-between">
                 <LevelBadge level={p.level} />
@@ -143,10 +157,19 @@ export function ReadingView() {
                   ))}
                 </div>
               </div>
-              <div className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
-                <Play className="h-3.5 w-3.5" /> Start reading
+              <div className="mt-3 flex items-center justify-between">
+                <ItemActionButtons
+                  kind="reading"
+                  id={p.id}
+                  label={p.title.replace(/\[[^\]]+\]/g, "")}
+                  sub={p.summary}
+                  level={p.level}
+                />
+                <span className="flex items-center gap-1 text-xs font-semibold text-primary">
+                  <Play className="h-3.5 w-3.5" /> Start reading
+                </span>
               </div>
-            </button>
+            </div>
           ))}
         </div>
       )}

@@ -37,6 +37,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { assetUrl } from "@/lib/asset";
+import { BookmarkButton } from "../nikki/item-actions";
 import {
   SECTIONS,
   ABOUT,
@@ -147,8 +148,17 @@ function TopicCard({ title, jp, desc, tint }: Topic) {
         <h3 className="font-bold leading-tight" style={tint ? { color: tint } : undefined}>
           {title}
         </h3>
-        <span className="jp shrink-0 rounded-full border border-border bg-background px-2 py-0.5 text-[11px] text-muted-foreground">
-          {jp}
+        <span className="flex shrink-0 items-center gap-1">
+          <span className="jp rounded-full border border-border bg-background px-2 py-0.5 text-[11px] text-muted-foreground">
+            {jp}
+          </span>
+          <BookmarkButton
+            kind="culture"
+            id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}
+            label={title}
+            sub={desc}
+            compact
+          />
         </span>
       </div>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
