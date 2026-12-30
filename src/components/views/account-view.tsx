@@ -31,6 +31,9 @@ import {
   X,
   Eye,
   Sparkle,
+  Bookmark,
+  Layers,
+  ChevronRight,
 } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -45,8 +48,8 @@ import { SectionHeader } from "../nikki/shared";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { useSettings, JP_FONT_OPTIONS, BACKGROUND_PRESETS, ANIMATED_WALLPAPERS, type ColorTheme, type JpFont, type BackgroundMode, type BackgroundPreset, type AnimatedWallpaperMode } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
+import { useNav } from "@/lib/stores/nav-store";
 import { ContributionGraph } from "../nikki/contribution-graph";
-import { SavedCompletedCard } from "../nikki/saved-completed";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import { LEVEL_COLORS } from "@/lib/data/kanji";
 // Data imports removed for performance — using hardcoded counts
@@ -72,6 +75,7 @@ const THEMES: { id: ColorTheme; label: string; jp: string; swatch: string; gradi
 export function AccountView() {
   const settings = useSettings();
   const progress = useProgress();
+  const setView = useNav((s) => s.setView);
   const [pfp, setPfp] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const wallpaperRef = useRef<HTMLInputElement>(null);
@@ -398,9 +402,23 @@ export function AccountView() {
         <ContributionGraph />
       </Card>
 
-      {/* Saved & Completed — everything ticked or bookmarked, ordered
-          Kanji → Vocabulary → Grammar → Reading → Listening → Stories */}
-      <SavedCompletedCard />
+      {/* Saved & Completed moved to its own page — slim pointer */}
+      <Card className="flex flex-wrap items-center justify-between gap-3 p-5">
+        <div className="min-w-0">
+          <h3 className="flex items-center gap-2 text-sm font-bold text-foreground">
+            <Layers className="h-4 w-4 text-primary" /> Saved &amp; Completed
+            <span className="jp font-normal text-muted-foreground">保存・完了</span>
+          </h3>
+          <p className="mt-1 text-xs text-muted-foreground">
+            Everything you saved or completed now lives on its own full page — same fixed order:
+            Kanji, Vocabulary, Grammar, Reading, Listening, Stories.
+          </p>
+        </div>
+        <Button size="sm" className="shrink-0 gap-1.5" onClick={() => setView("saved")}>
+          <Bookmark className="h-4 w-4 fill-current" /> Open saved items
+          <ChevronRight className="h-4 w-4" />
+        </Button>
+      </Card>
 
       {/* Progress Stats Grid */}
       <Card className="p-5">

@@ -14,6 +14,7 @@ import {
   GraduationCap,
   ClipboardCheck,
   Landmark,
+  Bookmark,
   Settings as SettingsIcon,
   Search,
   Menu,
@@ -57,6 +58,7 @@ const NAV: NavItem[] = [
   { view: "test", label: "JLPT Test", jp: "模試", icon: ClipboardCheck, desc: "Mock exams & report cards" },
   { view: "culture", label: "Culture", jp: "文化", icon: Landmark, desc: "Explore all of Japan" },
   { view: "drive", label: "Drive", jp: "ドライブ", icon: FolderOpen, desc: "Free study notes" },
+  { view: "saved", label: "Saved", jp: "保存", icon: Bookmark, desc: "Saved & completed items" },
   { view: "account", label: "Account", jp: "アカウント", icon: UserIcon, desc: "Profile & settings" },
   { view: "settings", label: "Settings", jp: "設定", icon: SettingsIcon, desc: "Preferences" },
 ];

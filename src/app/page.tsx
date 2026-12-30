@@ -10,7 +10,7 @@ import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import {
   DashboardView, KanjiView, KanaView, VocabView, GrammarView,
-  ReadingView, ListeningView, StoriesView, QuizView, JlptTestView, CultureView, DriveView, AccountView, SettingsView,
+  ReadingView, ListeningView, StoriesView, QuizView, JlptTestView, CultureView, DriveView, SavedView, AccountView, SettingsView,
 } from "@/components/views/loader";
 import { useSettings } from "@/lib/stores/settings-store";
 import { startCloudSync, pushUserDataNow } from "@/lib/user-sync";
@@ -106,6 +106,7 @@ const VIEWS: Record<string, () => React.ReactNode> = {
   test: () => <JlptTestView />,
   culture: () => <CultureView />,
   drive: () => <DriveView />,
+  saved: () => <SavedView />,
   account: () => <AccountView />,
   settings: () => <SettingsView />,
 };

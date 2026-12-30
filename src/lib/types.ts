@@ -110,6 +110,7 @@ export type ViewKey =
   | "test"
   | "culture"
   | "drive"
+  | "saved"
   | "account"
   | "settings";
 
