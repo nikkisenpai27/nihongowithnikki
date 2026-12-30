@@ -169,6 +169,129 @@ export function KanjiActions({
   );
 }
 
+/** Big labeled Done + Saved buttons for detail sheets (kanji study card).
+ *  Same state system as KanjiActions, but with visible text labels so the
+ *  actions are obvious at a glance:
+ *
+ *  Done  — Not started → Learning (yellow) → Done (green), click cycles
+ *  Saved — Save (ghost) ↔ Saved (filled primary) */
+export function KanjiDoneSaveButtons({
+  char,
+  nikkiId,
+  keyword,
+  meaning,
+  level,
+  className,
+}: {
+  char: string;
+  /** Nikki-curated kanji id (mastery system) — omit for heatmap-only kanji. */
+  nikkiId?: string;
+  keyword?: string;
+  meaning?: string;
+  level?: JLPTLevel;
+  className?: string;
+}) {
+  const mastery = useProgress((s) => s.kanji);
+  const cycleMastery = useProgress((s) => s.cycleMastery);
+  const done = useMarks((s) => s.done);
+  const bookmarks = useMarks((s) => s.bookmarks);
+  const toggleDone = useMarks((s) => s.toggleDone);
+  const toggleBookmark = useMarks((s) => s.toggleBookmark);
+
+  const label = keyword || char;
+  const saved = Boolean(bookmarks[markKey("kanji", char)]);
+
+  const state = nikkiId
+    ? mastery[nikkiId] === "learning"
+      ? "learning"
+      : mastery[nikkiId] === "mastered"
+        ? "done"
+        : "none"
+    : done[markKey("kanji", char)]
+      ? "done"
+      : "none";
+
+  function onDone(e: React.MouseEvent) {
+    e.stopPropagation();
+    if (nikkiId) cycleMastery("kanji", nikkiId);
+    else toggleDone({ kind: "kanji", id: char, label, sub: meaning, level });
+  }
+
+  const doneBtn =
+    state === "none"
+      ? {
+          label: "Mark done",
+          icon: <Circle className="h-4 w-4" />,
+          cls: "border-border bg-muted/50 text-foreground/75 hover:bg-muted hover:text-foreground",
+          title: nikkiId
+            ? "Mark as learning — click again when mastered"
+            : "Mark this kanji as done",
+        }
+      : state === "learning"
+        ? {
+            label: "Learning",
+            icon: <CheckCircle2 className="h-4 w-4" />,
+            cls: "border-warm-yellow/70 bg-warm-yellow/25 text-yellow-900 dark:text-warm-yellow",
+            title: "Learning — click to mark mastered",
+          }
+        : {
+            label: "Done",
+            icon: <BadgeCheck className="h-4 w-4" />,
+            cls: "border-matcha/70 bg-matcha/25 text-green-900 dark:text-matcha",
+            title: nikkiId ? "Mastered — click to reset" : "Done — click to unmark",
+          };
+
+  const saveBtn = saved
+    ? {
+        label: "Saved",
+        icon: <BookmarkCheck className="h-4 w-4 fill-current" />,
+        cls: "border-primary bg-primary text-primary-foreground hover:bg-primary/90",
+        title: "Saved for later — click to remove",
+      }
+    : {
+        label: "Save",
+        icon: <Bookmark className="h-4 w-4" />,
+        cls: "border-border bg-muted/50 text-foreground/75 hover:bg-muted hover:text-foreground",
+        title: "Save for later",
+      };
+
+  return (
+    <span className={cn("flex flex-wrap items-center justify-center gap-2", className)}>
+      <button
+        type="button"
+        onClick={onDone}
+        aria-pressed={state !== "none"}
+        aria-label={`${doneBtn.title}: ${label}`}
+        title={doneBtn.title}
+        className={cn(
+          "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-sm font-bold transition-all active:scale-95",
+          doneBtn.cls
+        )}
+      >
+        {doneBtn.icon}
+        {doneBtn.label}
+      </button>
+      <button
+        type="button"
+        onClick={(e) => {
+          e.stopPropagation();
+          toggleBookmark({ kind: "kanji", id: char, label, sub: meaning, level });
+        }}
+        aria-pressed={saved}
+        aria-label={saved ? `Remove "${label}" from saved` : `Save "${label}" for later`}
+        title={saveBtn.title}
+        className={cn(
+          "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-sm font-bold transition-all active:scale-95",
+          saveBtn.cls
+        )}
+      >
+        {saveBtn.icon}
+        {saveBtn.label}
+      </button>
+    </span>
+  );
+}
+
 /** Standalone bookmark button — used in detail views too. */
 export function BookmarkButton({ kind, id, label, sub, level, className, compact }: ItemActionProps & { compact?: boolean }) {
   const bookmarks = useMarks((s) => s.bookmarks);

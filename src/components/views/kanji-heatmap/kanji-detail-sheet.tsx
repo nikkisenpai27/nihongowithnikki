@@ -32,7 +32,7 @@ import { StrokeOrderAnimation } from "@/components/nikki/stroke-order";
 import { GuidedWritingPractice } from "@/components/nikki/guided-writing-practice";
 import { KanjiFlashcardDownload } from "@/components/nikki/kanji-flashcard-download";
 import { useProgress } from "@/lib/stores/progress-store";
-import { KanjiActions } from "@/components/nikki/item-actions";
+import { KanjiDoneSaveButtons } from "@/components/nikki/item-actions";
 import { cleanKun } from "@/lib/data/kanji";
 import type { KanjiData } from "@/lib/types";
 import {
@@ -55,7 +55,7 @@ import { cn } from "@/lib/utils";
 /** Dotted-border chip used for every study-index badge. */
 function IndexBadge({ label, value }: { label: string; value: number }) {
   return (
-    <span className="inline-flex items-center gap-1 rounded-full border border-border bg-muted/60 px-2.5 py-0.5 text-[11px] font-bold">
+    <span className="inline-flex items-center gap-1 rounded-full border border-border bg-muted/60 px-2.5 py-0.5 text-xs font-bold">
       {label} <span className="tabular-nums">{value}</span>
     </span>
   );
@@ -164,7 +164,7 @@ function InfoRow({
 }) {
   return (
     <div className="flex items-start gap-3 py-2">
-      <span className="flex w-24 shrink-0 items-center pt-1 text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">
+      <span className="flex w-24 shrink-0 items-center gap-0.5 pt-1 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
         {label}
         {hint && (
           <span title={hint} aria-label={hint}>
@@ -378,13 +378,18 @@ export function KanjiDetailSheet({
                       {gradeLabel(entry?.g ?? 0)}
                     </span>
                   )}
-                  <KanjiActions
+                </div>
+
+                {/* Done + Save — big labeled actions, same state system as
+                    every other section (feeds account box + contribution
+                    graph). Sits on its own row so it can't be missed. */}
+                <div className="mt-3">
+                  <KanjiDoneSaveButtons
                     char={kanji}
                     nikkiId={nikki?.id}
                     keyword={keyword || kanji}
                     meaning={nikki?.meaning[0]}
                     level={nikki?.level}
-                    compact
                   />
                 </div>
               </div>
@@ -474,7 +479,7 @@ export function KanjiDetailSheet({
             </article>
 
             {/* ---------------- Right: accordion sections ---------------- */}
-            <div className="min-w-0">
+            <div className="min-w-0 rounded-3xl border border-border bg-card/80 p-2 md:p-3">
               {/* General Information */}
               <Section title="General Information" jp="基本情報" icon={Info} defaultOpen>
                 <div className="flex flex-wrap gap-1.5">
