@@ -22,7 +22,7 @@ import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
 import { useMarks, markKey } from "@/lib/stores/marks-store";
-import { SavedFilterChip, KanjiActions } from "../nikki/item-actions";
+import { SavedFilterChip } from "../nikki/item-actions";
 import { SectionHeader, EmptyState } from "../nikki/shared";
 import type { KanjiData } from "@/lib/types";
 import {
@@ -131,7 +131,6 @@ export function KanjiView() {
   const [jlptSet, setJlptSet] = useState<Set<J>>(new Set(ALL_J));
   const [filterOpen, setFilterOpen] = useState(false);
   const bookmarks = useMarks((s) => s.bookmarks);
-  const doneMarks = useMarks((s) => s.done);
   const [savedOnly, setSavedOnly] = useState(false);
 
   // -- hover popup --
@@ -446,42 +445,21 @@ export function KanjiView() {
               : "grid grid-cols-[repeat(auto-fill,minmax(120px,1fr))] gap-2.5 sm:grid-cols-[repeat(auto-fill,minmax(138px,1fr))] xl:grid-cols-[repeat(auto-fill,minmax(150px,1fr))]"
           }
         >
-          {sorted.map(([kanji, entry]) => {
-            const nikki = nikkiByChar.get(kanji);
-            const doneKanji = doneMarks[markKey("kanji", kanji)];
-            return (
-              <div key={kanji} className="relative">
-                <KanjiTile
-                  kanji={kanji}
-                  entry={entry}
-                  source={freqSource}
-                  borderMode={borderMode}
-                  tileMode={kanjiTileMode}
-                  masteryState={
-                    nikki?.mastery ?? (doneKanji ? "mastered" : "new")
-                  }
-                  showKeyword={showFurigana}
-                  onHover={handleHover}
-                  onLeave={handleLeave}
-                  onOpen={openTile}
-                />
-                {/* Tick + bookmark corner actions (same pair as every other
-                    section) — full size on expanded tiles, state-only badges
-                    on compact tiles so they stay clean. */}
-                <div className="absolute right-0.5 top-0.5 z-10">
-                  <KanjiActions
-                    char={kanji}
-                    nikkiId={nikki?.data.id}
-                    keyword={entry.kw}
-                    meaning={nikki?.data.meaning[0]}
-                    level={nikki?.data.level}
-                    mini
-                    activeOnly={compactTiles}
-                  />
-                </div>
-              </div>
-            );
-          })}
+          {sorted.map(([kanji, entry]) => (
+            <KanjiTile
+              key={kanji}
+              kanji={kanji}
+              entry={entry}
+              source={freqSource}
+              borderMode={borderMode}
+              tileMode={kanjiTileMode}
+              masteryState={nikkiByChar.get(kanji)?.mastery ?? "new"}
+              showKeyword={showFurigana}
+              onHover={handleHover}
+              onLeave={handleLeave}
+              onOpen={openTile}
+            />
+          ))}
         </div>
       )}
 
