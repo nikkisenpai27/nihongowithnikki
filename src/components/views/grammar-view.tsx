@@ -29,6 +29,7 @@ import { FlashcardDialog } from "../nikki/flashcard-dialog";
 import type { JLPTLevel, VocabData } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { GrammarDetail } from "./grammar-detail";
+import { DetailPager, useArrowKeyNav } from "../nikki/detail-pager";
 
 type LevelFilter = "all" | JLPTLevel;
 
@@ -74,13 +75,44 @@ export function GrammarView() {
 
   const selected = selectedId ? grammarData.find((g) => g.id === selectedId) : null;
 
+  // -- prev / next navigation inside the current (filtered) list --
+  const selIdx = selected ? filtered.findIndex((g) => g.id === selected.id) : -1;
+  const hasPager = !!selected && selIdx >= 0 && filtered.length > 1;
+  const gotoNeighbor = (dir: -1 | 1) => {
+    if (selIdx < 0) return;
+    const n = filtered[selIdx + dir];
+    if (!n) return;
+    openGrammar(n.id);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  const pagerProps = hasPager
+    ? {
+        index: selIdx,
+        total: filtered.length,
+        jp: "文法",
+        onPrev: () => gotoNeighbor(-1),
+        onNext: () => gotoNeighbor(1),
+        prevLabel: selIdx > 0 ? filtered[selIdx - 1].point : undefined,
+        nextLabel: selIdx < filtered.length - 1 ? filtered[selIdx + 1].point : undefined,
+      }
+    : null;
+  useArrowKeyNav(
+    hasPager,
+    hasPager ? () => gotoNeighbor(-1) : undefined,
+    hasPager ? () => gotoNeighbor(1) : undefined
+  );
+
   if (selected) {
     return (
-      <div>
-        <Button variant="ghost" size="sm" onClick={back} className="mb-3 hidden lg:inline-flex">
-          <Filter className="mr-1 h-4 w-4" /> Back to list
-        </Button>
-        <GrammarDetail point={selected} onBack={back} />
+      <div className="space-y-4">
+        {pagerProps && <DetailPager {...pagerProps} />}
+        <div>
+          <Button variant="ghost" size="sm" onClick={back} className="mb-3 hidden lg:inline-flex">
+            <Filter className="mr-1 h-4 w-4" /> Back to list
+          </Button>
+          <GrammarDetail point={selected} onBack={back} />
+        </div>
+        {pagerProps && <DetailPager {...pagerProps} className="bg-background" />}
       </div>
     );
   }

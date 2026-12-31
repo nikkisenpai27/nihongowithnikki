@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   BookOpen,
   Search,
@@ -37,6 +37,7 @@ import { SectionHeader, EmptyState, LevelBadge } from "../nikki/shared";
 import { FuriganaText } from "../nikki/furigana";
 import { AudioButton } from "../nikki/audio-button";
 import { FlashcardDialog } from "../nikki/flashcard-dialog";
+import { DetailPager, useArrowKeyNav } from "../nikki/detail-pager";
 import type { JLPTLevel, VocabData } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -103,6 +104,32 @@ export function VocabView() {
   }
 
   const detailWord = detailId ? vocabData.find((v) => v.id === detailId) : null;
+
+  // -- prev / next navigation inside the current (filtered) list --
+  const detailIdx = detailWord ? filtered.findIndex((v) => v.id === detailWord.id) : -1;
+  const hasVocabPager = !!detailWord && detailIdx >= 0 && filtered.length > 1;
+  const gotoVocabNeighbor = (dir: -1 | 1) => {
+    if (detailIdx < 0) return;
+    const n = filtered[detailIdx + dir];
+    if (n) setDetailId(n.id);
+  };
+  const vocabPagerProps = hasVocabPager
+    ? {
+        index: detailIdx,
+        total: filtered.length,
+        jp: "単語",
+        onPrev: () => gotoVocabNeighbor(-1),
+        onNext: () => gotoVocabNeighbor(1),
+        prevLabel: detailIdx > 0 ? filtered[detailIdx - 1].word : undefined,
+        nextLabel: detailIdx < filtered.length - 1 ? filtered[detailIdx + 1].word : undefined,
+      }
+    : null;
+  useArrowKeyNav(
+    hasVocabPager,
+    hasVocabPager ? () => gotoVocabNeighbor(-1) : undefined,
+    hasVocabPager ? () => gotoVocabNeighbor(1) : undefined
+  );
+
   // More examples: other words from the same lesson AND same level
   const moreExamples = useMemo(() => {
     if (!detailWord) return [];
@@ -110,6 +137,12 @@ export function VocabView() {
       .filter((v) => v.id !== detailWord.id && v.lesson === detailWord.lesson && v.level === detailWord.level)
       .slice(0, 6);
   }, [detailWord]);
+
+  // Reset the dialog scroll when another word is loaded.
+  const dialogScrollRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    dialogScrollRef.current?.scrollTo({ top: 0 });
+  }, [detailId]);
 
   return (
     <div>
@@ -272,25 +305,33 @@ export function VocabView() {
 
       {/* Detail dialog with more examples */}
       <Dialog open={!!detailWord} onOpenChange={(o) => !o && setDetailId(null)}>
-        <DialogContent className="max-h-[85dvh] max-w-lg overflow-y-auto p-0">
+        <DialogContent ref={dialogScrollRef} className="max-h-[85dvh] max-w-lg overflow-y-auto p-0">
           <DialogTitle className="sr-only">Vocabulary detail</DialogTitle>
           {detailWord && (
-            <VocabDetail
-              v={detailWord}
-              showRomaji={showRomaji}
-              showFurigana={showFurigana}
-              moreExamples={moreExamples}
-              actions={
-                <ItemActionButtons
-                  kind="vocab"
-                  id={detailWord.id}
-                  masteryKind="vocab"
-                  label={detailWord.word}
-                  sub={detailWord.meaning}
-                  level={detailWord.level}
+            <div>
+              <VocabDetail
+                v={detailWord}
+                showRomaji={showRomaji}
+                showFurigana={showFurigana}
+                moreExamples={moreExamples}
+                actions={
+                  <ItemActionButtons
+                    kind="vocab"
+                    id={detailWord.id}
+                    masteryKind="vocab"
+                    label={detailWord.word}
+                    sub={detailWord.meaning}
+                    level={detailWord.level}
+                  />
+                }
+              />
+              {vocabPagerProps && (
+                <DetailPager
+                  {...vocabPagerProps}
+                  className="sticky bottom-0 z-10 rounded-none border-x-0 border-b-0 bg-background/95 backdrop-blur"
                 />
-              }
-            />
+              )}
+            </div>
           )}
         </DialogContent>
       </Dialog>

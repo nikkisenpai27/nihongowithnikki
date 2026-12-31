@@ -35,6 +35,7 @@ import { FuriganaText } from "../nikki/furigana";
 import { useJapaneseAudio } from "../nikki/use-japanese-audio";
 import type { JLPTLevel, ReadingPassage } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { DetailPager, useArrowKeyNav } from "../nikki/detail-pager";
 
 type LevelFilter = "all" | JLPTLevel;
 
@@ -66,8 +67,41 @@ export function ReadingView() {
 
   const selected = selectedId ? readingData.find((p) => p.id === selectedId) : null;
 
+  // -- prev / next navigation inside the current (filtered) list --
+  const selIdx = selected ? filtered.findIndex((p) => p.id === selected.id) : -1;
+  const hasPager = !!selected && selIdx >= 0 && filtered.length > 1;
+  const gotoNeighbor = (dir: -1 | 1) => {
+    if (selIdx < 0) return;
+    const n = filtered[selIdx + dir];
+    if (!n) return;
+    openReading(n.id);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  const pagerProps = hasPager
+    ? {
+        index: selIdx,
+        total: filtered.length,
+        jp: "読解",
+        onPrev: () => gotoNeighbor(-1),
+        onNext: () => gotoNeighbor(1),
+        prevLabel: selIdx > 0 ? filtered[selIdx - 1].title : undefined,
+        nextLabel: selIdx < filtered.length - 1 ? filtered[selIdx + 1].title : undefined,
+      }
+    : null;
+  useArrowKeyNav(
+    hasPager,
+    hasPager ? () => gotoNeighbor(-1) : undefined,
+    hasPager ? () => gotoNeighbor(1) : undefined
+  );
+
   if (selected) {
-    return <ReadingReader passage={selected} onBack={back} />;
+    return (
+      <div className="space-y-4">
+        {pagerProps && <DetailPager {...pagerProps} />}
+        <ReadingReader passage={selected} onBack={back} />
+        {pagerProps && <DetailPager {...pagerProps} className="bg-background" />}
+      </div>
+    );
   }
 
   return (

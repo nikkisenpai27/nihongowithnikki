@@ -33,11 +33,14 @@ import {
   CalendarDays,
   Star,
   X,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { assetUrl } from "@/lib/asset";
 import { ItemActionButtons } from "../nikki/item-actions";
+import { useArrowKeyNav } from "../nikki/detail-pager";
 import {
   SECTIONS,
   ABOUT,
@@ -378,6 +381,25 @@ export function CultureView() {
       setSelectedPref(p);
     },
     [selectedPref]
+  );
+
+  // -- prev / next prefecture arrows in the mini-guide header --
+  const prefIdx = selectedPref
+    ? filteredPrefs.findIndex((p) => p.name === selectedPref.name)
+    : -1;
+  const hasPrefPager = !!selectedPref && prefIdx >= 0 && filteredPrefs.length > 1;
+  const gotoPref = useCallback(
+    (dir: -1 | 1) => {
+      if (prefIdx < 0) return;
+      const n = filteredPrefs[prefIdx + dir];
+      if (n) selectPrefecture(n);
+    },
+    [prefIdx, filteredPrefs, selectPrefecture]
+  );
+  useArrowKeyNav(
+    hasPrefPager,
+    hasPrefPager ? () => gotoPref(-1) : undefined,
+    hasPrefPager ? () => gotoPref(1) : undefined
   );
 
   return (
@@ -1084,15 +1106,54 @@ export function CultureView() {
                       </span>
                     </div>
                   </div>
-                  <Button
-                    variant="ghost"
-                    size="icon"
-                    className="h-8 w-8 shrink-0"
-                    onClick={() => setSelectedPref(null)}
-                    aria-label="Clear selected prefecture"
-                  >
-                    <X className="h-4 w-4" />
-                  </Button>
+                  <div className="flex shrink-0 items-center gap-1">
+                    {hasPrefPager && (
+                      <>
+                        <Button
+                          variant="ghost"
+                          size="icon"
+                          className="h-8 w-8"
+                          disabled={prefIdx <= 0}
+                          onClick={() => gotoPref(-1)}
+                          aria-label="Previous prefecture"
+                          title={
+                            prefIdx > 0
+                              ? `Previous: ${filteredPrefs[prefIdx - 1].name} ${filteredPrefs[prefIdx - 1].jp}`
+                              : "Previous prefecture"
+                          }
+                        >
+                          <ChevronLeft className="h-4 w-4" />
+                        </Button>
+                        <span className="min-w-[3.5rem] text-center text-xs font-semibold tabular-nums text-muted-foreground">
+                          {prefIdx + 1} / {filteredPrefs.length}
+                        </span>
+                        <Button
+                          variant="ghost"
+                          size="icon"
+                          className="h-8 w-8"
+                          disabled={prefIdx >= filteredPrefs.length - 1}
+                          onClick={() => gotoPref(1)}
+                          aria-label="Next prefecture"
+                          title={
+                            prefIdx < filteredPrefs.length - 1
+                              ? `Next: ${filteredPrefs[prefIdx + 1].name} ${filteredPrefs[prefIdx + 1].jp}`
+                              : "Next prefecture"
+                          }
+                        >
+                          <ChevronRight className="h-4 w-4" />
+                        </Button>
+                      </>
+                    )}
+                    <Button
+                      variant="ghost"
+                      size="icon"
+                      className="h-8 w-8 shrink-0"
+                      onClick={() => setSelectedPref(null)}
+                      aria-label="Clear selected prefecture"
+                    >
+                      <X className="h-4 w-4" />
+                    </Button>
+                  </div>
                 </div>
 
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">

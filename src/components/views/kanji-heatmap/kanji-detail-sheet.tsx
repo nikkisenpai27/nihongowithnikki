@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   X,
   PenLine,
@@ -10,6 +10,8 @@ import {
   Copy,
   Volume2,
   Info,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import {
   Drawer,
@@ -215,6 +217,16 @@ function Section({
 // The sheet
 // ---------------------------------------------------------------------------
 
+/** Prev / next info for walking through the kanji list inside the sheet. */
+export interface KanjiPagerInfo {
+  index: number;
+  total: number;
+  onPrev?: () => void;
+  onNext?: () => void;
+  prevKanji?: string;
+  nextKanji?: string;
+}
+
 interface KanjiDetailSheetProps {
   open: boolean;
   onOpenChange: (v: boolean) => void;
@@ -225,6 +237,8 @@ interface KanjiDetailSheetProps {
   /** Heatmap dataset entry (kanji-heatmap project data). */
   entry?: KanjiWebEntry | null;
   source: FreqSourceId;
+  /** Present when the kanji belongs to the current list — adds arrows. */
+  pager?: KanjiPagerInfo | null;
 }
 
 export function KanjiDetailSheet({
@@ -234,10 +248,18 @@ export function KanjiDetailSheet({
   nikki,
   entry,
   source,
+  pager,
 }: KanjiDetailSheetProps) {
   const mastery = useProgress((s) => (nikki ? s.kanji[nikki.id] ?? "new" : "new"));
   const cycleMastery = useProgress((s) => s.cycleMastery);
   const [copied, setCopied] = useState(false);
+
+  // Jump back to the top of the sheet when another kanji is loaded —
+  // keeps the study card (not the scroll position of the previous one).
+  const scrollRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    scrollRef.current?.scrollTo({ top: 0 });
+  }, [kanji]);
 
   const MASTERY = {
     new: { label: "Not started", jp: "未", cls: "bg-muted text-muted-foreground" },
@@ -323,20 +345,46 @@ export function KanjiDetailSheet({
           <X className="h-4 w-4" />
         </button>
 
-        <div className="scroll-pretty h-full overflow-y-auto px-4 pb-8 pt-2 md:px-6">
+        <div ref={scrollRef} className="scroll-pretty h-full overflow-y-auto px-4 pb-8 pt-2 md:px-6">
           <div className="mx-auto grid max-w-4xl grid-cols-1 gap-5 lg:grid-cols-[340px_1fr] lg:items-start">
             {/* ---------------- Left: reference card ---------------- */}
             <article className="w-full animate-in rounded-3xl border-2 border-dotted p-4 lg:sticky lg:top-0">
               <div className="flex flex-col items-center text-center">
-                <button
-                  type="button"
-                  onDoubleClick={copyKanji}
-                  title="Double-click to copy"
-                  className="jp select-none rounded-2xl px-4 text-[88px] leading-none transition-colors hover:bg-foreground/5 sm:text-[110px]"
-                  aria-label={`Kanji ${kanji}`}
-                >
-                  {kanji}
-                </button>
+                <div className="flex items-center justify-center gap-1">
+                  {pager && (
+                    <button
+                      type="button"
+                      onClick={pager.onPrev}
+                      disabled={!pager.onPrev}
+                      aria-label="Previous kanji"
+                      title={pager.prevKanji ? `Previous: ${pager.prevKanji}` : "Previous kanji"}
+                      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-card disabled:hover:text-muted-foreground"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onDoubleClick={copyKanji}
+                    title="Double-click to copy"
+                    className="jp select-none rounded-2xl px-4 text-[88px] leading-none transition-colors hover:bg-foreground/5 sm:text-[110px]"
+                    aria-label={`Kanji ${kanji}`}
+                  >
+                    {kanji}
+                  </button>
+                  {pager && (
+                    <button
+                      type="button"
+                      onClick={pager.onNext}
+                      disabled={!pager.onNext}
+                      aria-label="Next kanji"
+                      title={pager.nextKanji ? `Next: ${pager.nextKanji}` : "Next kanji"}
+                      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border bg-card text-muted-foreground transition-colors hover:bg-muted hover:text-foreground disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-card disabled:hover:text-muted-foreground"
+                    >
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  )}
+                </div>
                 {copied ? (
                   <span className="mt-1 inline-flex items-center gap-1 text-xs font-bold text-primary">
                     <Copy className="h-3 w-3" /> Copied {kanji}
@@ -348,6 +396,12 @@ export function KanjiDetailSheet({
                 )}
 
                 <p className="mt-2 text-lg font-bold uppercase tracking-wide">{keyword}</p>
+
+                {pager && (
+                  <span className="mt-1 text-[11px] font-semibold tabular-nums text-muted-foreground">
+                    {pager.index + 1} / {pager.total.toLocaleString()} ・ use the arrows to study the next kanji
+                  </span>
+                )}
 
                 {/* mastery + level chips */}
                 <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">

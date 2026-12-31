@@ -21,6 +21,7 @@ import { FuriganaText } from "../nikki/furigana";
 import type { JLPTLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { StoryReader } from "./story-reader";
+import { DetailPager, useArrowKeyNav } from "../nikki/detail-pager";
 
 type LevelFilter = "all" | JLPTLevel;
 
@@ -53,8 +54,44 @@ export function StoriesView() {
 
   const selected = selectedId ? storiesData.find((s) => s.id === selectedId) : null;
 
+  // -- prev / next navigation inside the current (filtered) list --
+  const selIdx = selected ? filtered.findIndex((s) => s.id === selected.id) : -1;
+  const hasPager = !!selected && selIdx >= 0 && filtered.length > 1;
+  const gotoNeighbor = (dir: -1 | 1) => {
+    if (selIdx < 0) return;
+    const n = filtered[selIdx + dir];
+    if (!n) return;
+    openStory(n.id);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  const pagerProps = hasPager
+    ? {
+        index: selIdx,
+        total: filtered.length,
+        jp: "物語",
+        onPrev: () => gotoNeighbor(-1),
+        onNext: () => gotoNeighbor(1),
+        prevLabel: selIdx > 0 ? filtered[selIdx - 1].title.replace(/\[[^\]]+\]/g, "") : undefined,
+        nextLabel:
+          selIdx < filtered.length - 1
+            ? filtered[selIdx + 1].title.replace(/\[[^\]]+\]/g, "")
+            : undefined,
+      }
+    : null;
+  useArrowKeyNav(
+    hasPager,
+    hasPager ? () => gotoNeighbor(-1) : undefined,
+    hasPager ? () => gotoNeighbor(1) : undefined
+  );
+
   if (selected) {
-    return <StoryReader story={selected} onBack={back} />;
+    return (
+      <div className="space-y-4">
+        {pagerProps && <DetailPager {...pagerProps} />}
+        <StoryReader story={selected} onBack={back} />
+        {pagerProps && <DetailPager {...pagerProps} className="bg-background" />}
+      </div>
+    );
   }
 
   const readCount = storiesData.filter((s) => storiesRead.includes(s.id)).length;

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import * as wanakana from "wanakana";
 import {
   Languages,
@@ -46,6 +46,7 @@ import {
 } from "./kanji-heatmap/kanji-filter-dialog";
 import { KanjiLegend } from "./kanji-heatmap/kanji-legend";
 import { KanjiDetailSheet } from "./kanji-heatmap/kanji-detail-sheet";
+import { useArrowKeyNav } from "../nikki/detail-pager";
 
 type J = KanjiWebEntry["j"];
 const ALL_J: J[] = [5, 4, 3, 2, 1, 0];
@@ -234,6 +235,39 @@ export function KanjiView() {
   const setLevelFilter = (j: J | "all") => {
     setJlptSet(j === "all" ? new Set(ALL_J) : new Set([j]));
   };
+
+  // -- prev / next kanji navigation inside the detail sheet --
+  const detailIdx = detail ? sorted.findIndex(([k]) => k === detail.kanji) : -1;
+  const gotoKanji = useCallback(
+    (k: string) => {
+      setHover(null);
+      const nk = nikkiByChar.get(k) ?? null;
+      setDetail({ kanji: k, nikki: nk?.data ?? null, entry: data ? data[k] ?? null : null });
+    },
+    [data, nikkiByChar]
+  );
+  const kanjiPager =
+    detail && detailIdx >= 0 && sorted.length > 1
+      ? {
+          index: detailIdx,
+          total: sorted.length,
+          onPrev:
+            detailIdx > 0
+              ? () => gotoKanji(sorted[detailIdx - 1][0])
+              : undefined,
+          onNext:
+            detailIdx < sorted.length - 1
+              ? () => gotoKanji(sorted[detailIdx + 1][0])
+              : undefined,
+          prevKanji: detailIdx > 0 ? sorted[detailIdx - 1][0] : undefined,
+          nextKanji: detailIdx < sorted.length - 1 ? sorted[detailIdx + 1][0] : undefined,
+        }
+      : null;
+  useArrowKeyNav(
+    detail !== null && !!kanjiPager,
+    kanjiPager ? kanjiPager.onPrev : undefined,
+    kanjiPager ? kanjiPager.onNext : undefined
+  );
 
   // -- tile interactions --
   const openTile = (kanji: string) => {
@@ -532,6 +566,7 @@ export function KanjiView() {
         nikki={detail?.nikki ?? null}
         entry={detail?.entry ?? null}
         source={freqSource}
+        pager={kanjiPager}
       />
     </div>
   );
