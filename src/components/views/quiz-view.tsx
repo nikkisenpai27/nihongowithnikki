@@ -31,8 +31,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { kanjiData } from "@/lib/data/kanji";
-import { vocabData } from "@/lib/data/vocab";
-import { grammarData } from "@/lib/data/grammar";
+import { useProgressiveData, loadVocabAll, loadGrammarAll } from "@/lib/data/loaders";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { SectionHeader, LevelBadge } from "../nikki/shared";
@@ -70,7 +69,13 @@ function pickDistractors<T>(pool: T[], correct: T, n: number): T[] {
 
 type LevelFilter = JLPTLevel;
 
-function buildQuestions(type: QuizType, level: LevelFilter, count: number): Question[] {
+function buildQuestions(
+  type: QuizType,
+  level: LevelFilter,
+  count: number,
+  data: { kanji: typeof kanjiData; vocab: import("@/lib/types").VocabData[]; grammar: import("@/lib/types").GrammarData[] }
+): Question[] {
+  const { kanji: kanjiData, vocab: vocabData, grammar: grammarData } = data;
   const lvlFilter = (l: JLPTLevel) => l === level;
   const questions: Question[] = [];
 
@@ -216,15 +221,31 @@ export function QuizView() {
   const setMastery = useProgress((s) => s.setMastery);
   const quizHistory = useProgress((s) => s.quizHistory);
   const showFurigana = useSettings((s) => s.showFurigana);
+  // Vocab/grammar stream in per level; kanji still comes from its shared chunk.
+  const vocabData = useProgressiveData(loadVocabAll);
+  const grammarData = useProgressiveData(loadGrammarAll);
+
+  // The selected quiz level is playable once its slice of each dataset has
+  // arrived — N5/N4 usually within a second of opening the section.
+  const levelReady = (arr: { level: string }[]) => arr.some((x) => x.level === level);
+  const needsVocab = type === "vocab" || type === "mixed";
+  const needsGrammar = type === "grammar" || type === "mixed";
+  const dataReady =
+    (!needsVocab || levelReady(vocabData)) &&
+    (!needsGrammar || levelReady(grammarData));
 
   const start = useCallback(() => {
-    const qs = buildQuestions(type, level, count);
+    const qs = buildQuestions(type, level, count, {
+      kanji: kanjiData,
+      vocab: vocabData,
+      grammar: grammarData,
+    });
     setQuestions(qs);
     setAnswers(new Array(qs.length).fill(null));
     setCurrent(0);
     setSelected(null);
     setPhase("playing");
-  }, [type, level, count]);
+  }, [type, level, count, vocabData, grammarData]);
 
   const q = questions[current];
 
@@ -350,8 +371,8 @@ export function QuizView() {
                 </SelectContent>
               </Select>
             </div>
-            <Button className="ml-auto" onClick={start} size="lg">
-              <Sparkles className="mr-2 h-4 w-4" /> Start quiz
+            <Button className="ml-auto" onClick={start} size="lg" disabled={!dataReady} title={dataReady ? undefined : "Preparing quiz data…"}>
+              <Sparkles className="mr-2 h-4 w-4" /> {dataReady ? "Start quiz" : "Preparing…"}
             </Button>
           </div>
         </Card>

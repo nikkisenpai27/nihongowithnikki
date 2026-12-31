@@ -10,8 +10,8 @@ import { LevelBadge } from "../nikki/shared";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useProgress } from "@/lib/stores/progress-store";
 import { BookmarkButton } from "../nikki/item-actions";
-import { grammarData } from "@/lib/data/grammar";
-import { levelColor } from "@/lib/data/kanji";
+import { useProgressiveData, loadGrammarAll } from "@/lib/data/loaders";
+import { levelColor } from "@/lib/data/kanji-utils";
 import type { GrammarData } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
@@ -20,6 +20,9 @@ export function GrammarDetail({ point, onBack }: { point: GrammarData; onBack?: 
   const grammarMastery = useProgress((s) => s.grammar);
   const cycleMastery = useProgress((s) => s.cycleMastery);
   const st = grammarMastery[point.id] ?? "new";
+  // Progressive data — used only for the related-grammar lookup; badges fill
+  // in as level chunks arrive instead of blocking on the full barrel.
+  const grammarData = useProgressiveData(loadGrammarAll);
 
   return (
     <div className="space-y-5">

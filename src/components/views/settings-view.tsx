@@ -46,10 +46,7 @@ import { useProgress, type ProgressState } from "@/lib/stores/progress-store";
 import { SectionHeader } from "../nikki/shared";
 import { NikkiAvatar } from "../nikki/nikki-avatar";
 import { cn } from "@/lib/utils";
-import { kanjiData } from "@/lib/data/kanji";
-import { vocabData } from "@/lib/data/vocab";
-import { grammarData } from "@/lib/data/grammar";
-import { storiesData } from "@/lib/data/stories";
+import { useProgressiveData, loadStoriesAll } from "@/lib/data/loaders";
 
 const THEMES: { id: ColorTheme; label: string; jp: string; swatch: string; bg: string }[] = [
   { id: "sakura", label: "Sakura", jp: "桜", swatch: "#ff8fab", bg: "#fff9f0" },
@@ -443,6 +440,8 @@ function AccountSection({
   const [pfp, setPfp] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const [userInfo, setUserInfo] = useState<{ name: string; email: string } | null>(null);
+  // Progressive stories total for the progress report (cached loader).
+  const storiesData = useProgressiveData(loadStoriesAll);
 
   useEffect(() => {
     try {

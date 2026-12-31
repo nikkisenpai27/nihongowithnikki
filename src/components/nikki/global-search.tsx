@@ -5,10 +5,7 @@ import { Search, X, Languages, BookOpen, SpellCheck, BookText, FileText } from "
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { kanjiData, cleanKun } from "@/lib/data/kanji";
-import { vocabData } from "@/lib/data/vocab";
-import { grammarData } from "@/lib/data/grammar";
-import { storiesData } from "@/lib/data/stories";
-import { readingData } from "@/lib/data/reading";
+import { useAllStudyData } from "@/lib/data/loaders";
 import { useSettings } from "@/lib/stores/settings-store";
 import { LevelBadge } from "./shared";
 import { FuriganaText } from "./furigana";
@@ -36,6 +33,10 @@ export function GlobalSearchResults({
 }: Props) {
   const showFurigana = useSettings((s) => s.showFurigana);
   const q = query.trim().toLowerCase();
+  // Datasets stream in per level (parallel chunks) instead of one ≈13MB
+  // blocking bundle — first results appear in under a second and enrich
+  // as N4→N1 chunks arrive.
+  const { vocabData, grammarData, storiesData, readingData } = useAllStudyData();
 
   const results = useMemo(() => {
     if (!q) return { kanji: [], vocab: [], grammar: [], stories: [], reading: [] };
@@ -61,7 +62,7 @@ export function GlobalSearchResults({
         .filter((p) => [p.title, p.titleReading, p.summary, ...p.tags].join(" ").toLowerCase().includes(q))
         .slice(0, 8),
     };
-  }, [q]);
+  }, [q, vocabData, grammarData, storiesData, readingData]);
 
   const total =
     results.kanji.length + results.vocab.length + results.grammar.length + results.stories.length + results.reading.length;

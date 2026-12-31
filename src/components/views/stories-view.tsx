@@ -9,8 +9,8 @@ import {
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { storiesData } from "@/lib/data/stories";
-import { levelColor } from "@/lib/data/kanji";
+import { useProgressiveData, loadStoriesAll } from "@/lib/data/loaders";
+import { levelColor } from "@/lib/data/kanji-utils";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
@@ -35,6 +35,9 @@ export function StoriesView() {
   const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
+  // Stories stream in per JLPT level (N5 first) — no 1.7MB blocking chunk.
+  const storiesData = useProgressiveData(loadStoriesAll);
+  const dataLoading = storiesData.length === 0;
   const [query, setQuery] = useState("");
   const [savedOnly, setSavedOnly] = useState(false);
 
@@ -50,7 +53,7 @@ export function StoriesView() {
       }
       return true;
     });
-  }, [level, q, savedOnly, bookmarks]);
+  }, [storiesData, level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? storiesData.find((s) => s.id === selectedId) : null;
 
@@ -149,7 +152,12 @@ export function StoriesView() {
         <SavedFilterChip kind="story" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
-      {filtered.length === 0 ? (
+      {dataLoading ? (
+        <div className="flex min-h-[160px] items-center justify-center gap-2 text-sm text-muted-foreground">
+          <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+          Loading stories…
+        </div>
+      ) : filtered.length === 0 ? (
         <EmptyState icon={Search} title="No stories found" description="Try a different level or search term." />
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

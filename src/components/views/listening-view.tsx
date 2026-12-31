@@ -25,7 +25,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { listeningData } from "@/lib/data/listening";
+import { useProgressiveData, loadListeningAll } from "@/lib/data/loaders";
 import { useNav } from "@/lib/stores/nav-store";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useMarks, markKey } from "@/lib/stores/marks-store";
@@ -52,6 +52,9 @@ export function ListeningView() {
   const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
+  // Audio exercises stream in per JLPT level (N5 first).
+  const listeningData = useProgressiveData(loadListeningAll);
+  const dataLoading = listeningData.length === 0;
   const [query, setQuery] = useState("");
   const [savedOnly, setSavedOnly] = useState(false);
 
@@ -67,7 +70,7 @@ export function ListeningView() {
       }
       return true;
     });
-  }, [level, q, savedOnly, bookmarks]);
+  }, [listeningData, level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? listeningData.find((p) => p.id === selectedId) : null;
 
@@ -156,7 +159,12 @@ export function ListeningView() {
         <SavedFilterChip kind="listening" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
-      {filtered.length === 0 ? (
+      {dataLoading ? (
+        <div className="flex min-h-[160px] items-center justify-center gap-2 text-sm text-muted-foreground">
+          <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+          Loading exercises…
+        </div>
+      ) : filtered.length === 0 ? (
         <EmptyState icon={Search} title="No exercises found" description="Try a different level or search." />
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

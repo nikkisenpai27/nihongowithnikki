@@ -54,9 +54,10 @@ export const kanjiData: KanjiData[] = allKanji.filter((k) => {
   return true;
 });
 
-export function cleanKun(k: string): string {
-  return k.replace(/\./g, "");
-}
+// Kanji string/colour helpers live in kanji-utils.ts (no data imports) so
+// lightweight consumers don't drag this whole dataset into their chunk.
+// Re-exported here for backwards compatibility.
+export { cleanKun, LEVEL_COLORS, levelColor } from "./kanji-utils";
 
 export function findKanji(id: string): KanjiData | undefined {
   return kanjiData.find((k) => k.id === id);
@@ -64,19 +65,4 @@ export function findKanji(id: string): KanjiData | undefined {
 
 export function findKanjiByChar(char: string): KanjiData | undefined {
   return kanjiData.find((k) => k.char === char);
-}
-
-export const LEVEL_COLORS: Record<string, string> = {
-  N5: "#0ea5e9",
-  N4: "#16a34a",
-  N3: "#ca8a04",
-  N2: "#ea580c",
-  N1: "#dc2626",
-  // Non-JLPT kanji get the same neutral gray the heatmap uses for them.
-  "Not in JLPT": "#9ca3af",
-};
-export function levelColor(level: string): string {
-  // Concrete hex fallback (not var(--primary)) so the value also works as a
-  // canvas strokeStyle when rendering downloadable flashcards.
-  return LEVEL_COLORS[level] ?? "#ff8fab";
 }

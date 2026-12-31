@@ -35,7 +35,7 @@ import { GuidedWritingPractice } from "@/components/nikki/guided-writing-practic
 import { KanjiFlashcardDownload } from "@/components/nikki/kanji-flashcard-download";
 import { useProgress } from "@/lib/stores/progress-store";
 import { KanjiDoneSaveButtons } from "@/components/nikki/item-actions";
-import { cleanKun } from "@/lib/data/kanji";
+import { cleanKun } from "@/lib/data/kanji-utils";
 import type { KanjiData } from "@/lib/types";
 import {
   type KanjiWebEntry,

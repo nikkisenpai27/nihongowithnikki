@@ -24,6 +24,7 @@ import { useProgress } from "@/lib/stores/progress-store";
 import { useNav } from "@/lib/stores/nav-store";
 import type { ViewKey } from "@/lib/types";
 import { SectionHeader } from "../nikki/shared";
+import { loadVocabAll, loadGrammarAll, loadStoriesAll } from "@/lib/data/loaders";
 
 /**
  * "Saved & Completed" — its own full page (moved out of Account).
@@ -81,45 +82,62 @@ function useResolvedLabels(ids: { kanji: string[]; vocab: string[]; grammar: str
     let dead = false;
     (async () => {
       const out: Record<string, { label: string; sub?: string }> = {};
+      // All datasets resolve in PARALLEL (each streams its level chunks
+      // concurrently too) — the old version awaited four multi-MB barrels
+      // one after another, which made Saved the slowest section to open.
+      const jobs: Promise<void>[] = [];
+      if (ids.kanji.length > 0) {
+        jobs.push(
+          import("@/lib/data/kanji").then(({ kanjiData }) => {
+            const byId = new Map(kanjiData.map((k) => [k.id, k]));
+            for (const id of ids.kanji) {
+              const k = byId.get(id);
+              out[`kanji:${id}`] = k
+                ? { label: k.char, sub: k.meaning[0] }
+                : { label: id };
+            }
+          })
+        );
+      }
+      if (ids.vocab.length > 0) {
+        jobs.push(
+          loadVocabAll().then((vocabData) => {
+            const byId = new Map(vocabData.map((v) => [v.id, v]));
+            for (const id of ids.vocab) {
+              const v = byId.get(id);
+              out[`vocab:${id}`] = v
+                ? { label: v.word, sub: v.meaning }
+                : { label: id };
+            }
+          })
+        );
+      }
+      if (ids.grammar.length > 0) {
+        jobs.push(
+          loadGrammarAll().then((grammarData) => {
+            const byId = new Map(grammarData.map((g) => [g.id, g]));
+            for (const id of ids.grammar) {
+              const g = byId.get(id);
+              out[`grammar:${id}`] = g
+                ? { label: g.point, sub: g.meaning }
+                : { label: id };
+            }
+          })
+        );
+      }
+      if (ids.story.length > 0) {
+        jobs.push(
+          loadStoriesAll().then((storiesData) => {
+            const byId = new Map(storiesData.map((s) => [s.id, s]));
+            for (const id of ids.story) {
+              const s = byId.get(id);
+              out[`story:${id}`] = s ? { label: s.title, sub: s.titleReading } : { label: id };
+            }
+          })
+        );
+      }
       try {
-        if (ids.kanji.length > 0) {
-          const { kanjiData } = await import("@/lib/data/kanji");
-          const byId = new Map(kanjiData.map((k) => [k.id, k]));
-          for (const id of ids.kanji) {
-            const k = byId.get(id);
-            out[`kanji:${id}`] = k
-              ? { label: k.char, sub: k.meaning[0] }
-              : { label: id };
-          }
-        }
-        if (ids.vocab.length > 0) {
-          const { vocabData } = await import("@/lib/data/vocab");
-          const byId = new Map(vocabData.map((v) => [v.id, v]));
-          for (const id of ids.vocab) {
-            const v = byId.get(id);
-            out[`vocab:${id}`] = v
-              ? { label: v.word, sub: v.meaning }
-              : { label: id };
-          }
-        }
-        if (ids.grammar.length > 0) {
-          const { grammarData } = await import("@/lib/data/grammar");
-          const byId = new Map(grammarData.map((g) => [g.id, g]));
-          for (const id of ids.grammar) {
-            const g = byId.get(id);
-            out[`grammar:${id}`] = g
-              ? { label: g.point, sub: g.meaning }
-              : { label: id };
-          }
-        }
-        if (ids.story.length > 0) {
-          const { storiesData } = await import("@/lib/data/stories");
-          const byId = new Map(storiesData.map((s) => [s.id, s]));
-          for (const id of ids.story) {
-            const s = byId.get(id);
-            out[`story:${id}`] = s ? { label: s.title, sub: s.titleReading } : { label: id };
-          }
-        }
+        await Promise.all(jobs);
         if (!dead) setLabels(out);
       } catch {
         /* dataset failed to load — ids stay as-is (still clickable) */

@@ -23,8 +23,8 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { readingData } from "@/lib/data/reading";
-import { levelColor } from "@/lib/data/kanji";
+import { useProgressiveData, loadReadingAll } from "@/lib/data/loaders";
+import { levelColor } from "@/lib/data/kanji-utils";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
 import { useProgress } from "@/lib/stores/progress-store";
@@ -48,6 +48,9 @@ export function ReadingView() {
   const bookmarks = useMarks((s) => s.bookmarks);
 
   const [level, setLevel] = useState<LevelFilter>("all");
+  // Passages stream in per JLPT level (N5 first) — no 3.8MB blocking chunk.
+  const readingData = useProgressiveData(loadReadingAll);
+  const dataLoading = readingData.length === 0;
   const [query, setQuery] = useState("");
   const [savedOnly, setSavedOnly] = useState(false);
 
@@ -63,7 +66,7 @@ export function ReadingView() {
       }
       return true;
     });
-  }, [level, q, savedOnly, bookmarks]);
+  }, [readingData, level, q, savedOnly, bookmarks]);
 
   const selected = selectedId ? readingData.find((p) => p.id === selectedId) : null;
 
@@ -152,7 +155,12 @@ export function ReadingView() {
         <SavedFilterChip kind="reading" active={savedOnly} onToggle={() => setSavedOnly((v) => !v)} />
       </div>
 
-      {filtered.length === 0 ? (
+      {dataLoading ? (
+        <div className="flex min-h-[160px] items-center justify-center gap-2 text-sm text-muted-foreground">
+          <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+          Loading passages…
+        </div>
+      ) : filtered.length === 0 ? (
         <EmptyState icon={Search} title="No passages found" description="Try a different level or search term." />
       ) : (
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

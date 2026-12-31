@@ -25,8 +25,8 @@ import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { vocabData } from "@/lib/data/vocab";
-import { levelColor } from "@/lib/data/kanji";
+import { useProgressiveData, loadVocabAll } from "@/lib/data/loaders";
+import { levelColor } from "@/lib/data/kanji-utils";
 import { minnaLessons, lessonsForLevel } from "@/lib/data/lessons";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
@@ -79,6 +79,11 @@ export function VocabView() {
   const [flashOpen, setFlashOpen] = useState(false);
   const [detailId, setDetailId] = useState<string | null>(null);
 
+  // Data streams in per JLPT level (N5 first) — same array as the old
+  // barrel, just without downloading every level before painting.
+  const vocabData = useProgressiveData(loadVocabAll);
+  const dataLoading = vocabData.length === 0;
+
   const q = (query || globalSearch).trim().toLowerCase();
   const lessonNum = lesson === "all" ? null : Number(lesson);
   const lessonOptions = lessonsForLevel(level);
@@ -95,7 +100,7 @@ export function VocabView() {
       }
       return true;
     });
-  }, [level, lessonNum, q, savedOnly, bookmarks]);
+  }, [vocabData, level, lessonNum, q, savedOnly, bookmarks]);
 
   function changeLevel(v: string) {
     const lv = (v as LevelFilter) || "all";
@@ -136,7 +141,7 @@ export function VocabView() {
     return vocabData
       .filter((v) => v.id !== detailWord.id && v.lesson === detailWord.lesson && v.level === detailWord.level)
       .slice(0, 6);
-  }, [detailWord]);
+  }, [detailWord, vocabData]);
 
   // Reset the dialog scroll when another word is loaded.
   const dialogScrollRef = useRef<HTMLDivElement>(null);
@@ -233,7 +238,12 @@ export function VocabView() {
         </div>
       )}
 
-      {filtered.length === 0 ? (
+      {dataLoading ? (
+        <div className="flex min-h-[160px] items-center justify-center gap-2 text-sm text-muted-foreground">
+          <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+          Loading vocabulary…
+        </div>
+      ) : filtered.length === 0 ? (
         <EmptyState
           icon={Search}
           title="No words found"

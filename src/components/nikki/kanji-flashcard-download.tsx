@@ -16,7 +16,7 @@ import {
   JP_FONT_STACKS,
   type JpFont,
 } from "@/lib/stores/settings-store";
-import { levelColor, cleanKun } from "@/lib/data/kanji";
+import { levelColor, cleanKun } from "@/lib/data/kanji-utils";
 import type { KanjiData } from "@/lib/types";
 
 export function KanjiFlashcardDownload({ kanji }: { kanji: KanjiData }) {

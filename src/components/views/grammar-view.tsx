@@ -16,8 +16,8 @@ import {
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { grammarData, grammarCategories } from "@/lib/data/grammar";
-import { levelColor } from "@/lib/data/kanji";
+import { useProgressiveData, loadGrammarAll } from "@/lib/data/loaders";
+import { levelColor } from "@/lib/data/kanji-utils";
 import { lessonsForLevel } from "@/lib/data/lessons";
 import { useSettings } from "@/lib/stores/settings-store";
 import { useNav } from "@/lib/stores/nav-store";
@@ -46,6 +46,19 @@ export function GrammarView() {
   const [category, setCategory] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [savedOnly, setSavedOnly] = useState(false);
+
+  // Data streams in per JLPT level (N5 first) instead of one multi-MB chunk.
+  const grammarData = useProgressiveData(loadGrammarAll);
+  const dataLoading = grammarData.length === 0;
+  // Derived from the loaded data (same result as the legacy barrel's
+  // grammarCategories once every level has arrived).
+  const grammarCategories = useMemo(
+    () =>
+      Array.from(new Set(grammarData.map((g) => g.category)))
+        .sort()
+        .map((name) => ({ name, jp: "" })),
+    [grammarData]
+  );
   const [flashOpen, setFlashOpen] = useState(false);
 
   const q = (query || globalSearch).trim().toLowerCase();
@@ -64,7 +77,7 @@ export function GrammarView() {
       }
       return true;
     });
-  }, [level, lessonNum, category, q, savedOnly, bookmarks]);
+  }, [grammarData, level, lessonNum, category, q, savedOnly, bookmarks]);
 
   function changeLevel(v: string) {
     const lv = (v as LevelFilter) || "all";
@@ -208,7 +221,12 @@ export function GrammarView() {
         ))}
       </div>
 
-      {filtered.length === 0 ? (
+      {dataLoading ? (
+        <div className="flex min-h-[160px] items-center justify-center gap-2 text-sm text-muted-foreground">
+          <span className="h-4 w-4 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+          Loading grammar…
+        </div>
+      ) : filtered.length === 0 ? (
         <EmptyState icon={Search} title="No grammar points found" description="Try another category or level." />
       ) : (
         <div className="grid gap-2.5">
@@ -277,7 +295,7 @@ export function GrammarView() {
 }
 
 /** Generate a downloadable image of grammar flashcards */
-function downloadGrammarFlashcards(items: typeof grammarData) {
+function downloadGrammarFlashcards(items: import("@/lib/types").GrammarData[]) {
   if (items.length === 0) return;
   const canvas = document.createElement("canvas");
   const cols = 2;
