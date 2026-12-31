@@ -454,7 +454,7 @@ export function AIChatbot() {
   );
 
   return (
-    <div className="fixed bottom-[4.75rem] right-3 z-50 flex flex-col items-end gap-3 sm:right-4 lg:bottom-6 lg:right-6">
+    <div className="fixed bottom-[9.5rem] right-3 z-50 flex flex-col items-end gap-3 sm:right-4 lg:right-6">
       <AnimatePresence>
         {open && (
           <motion.section
@@ -462,7 +462,7 @@ export function AIChatbot() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 24, scale: 0.96 }}
             transition={{ duration: 0.22, ease: "easeOut" }}
-            className="flex h-[min(72vh,560px)] w-[min(92vw,400px)] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
+            className="flex h-[min(calc(100dvh-14.5rem),560px)] w-[min(92vw,400px)] flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
             aria-label="Ask Nikki AI chat"
           >
             {/* Header */}
