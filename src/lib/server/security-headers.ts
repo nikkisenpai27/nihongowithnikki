@@ -42,6 +42,9 @@ export function secureJson(data: unknown, init?: ResponseInit): NextResponse {
   h.set("X-DNS-Prefetch-Control", "off");
   h.set("Cross-Origin-Opener-Policy", "same-origin");
   h.set("X-Permitted-Cross-Domain-Policies", "none");
+  // Force HTTPS for the next 2 years once a browser has seen it over TLS
+  // (ignored on plain-http local dev, exactly as the spec says).
+  h.set("Strict-Transport-Security", "max-age=63072000; includeSubDomains");
   h.set("Cache-Control", "no-store");
   return res;
 }

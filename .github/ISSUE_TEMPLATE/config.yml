@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Nikki's Discord server
+    url: https://discord.gg/S8ghkzPErv
+    about: Questions, ideas and quick help — the community lives here.
+  - name: Security vulnerabilities
+    url: https://github.com/nikkisenpai27/nihongowithnikki/security/advisories/new
+    about: Please report security problems privately (see SECURITY.md) — never in public issues.

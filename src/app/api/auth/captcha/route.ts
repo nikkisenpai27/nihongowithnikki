@@ -1,6 +1,6 @@
 import { createCaptcha } from "@/lib/server/captcha";
 import { clientIp, rateLimit } from "@/lib/server/rate-limit";
-import { jsonError, jsonOk } from "@/lib/server/validate";
+import { jsonError, jsonOk, sameOrigin } from "@/lib/server/validate";
 
 export const runtime = "nodejs";
 
@@ -15,6 +15,8 @@ export const runtime = "nodejs";
  * Rate limited: 20 challenges / minute / IP.
  */
 export async function POST(req: Request) {
+  if (!sameOrigin(req)) return jsonError(403, "bad_origin", "Request origin not allowed");
+
   const ip = clientIp(req);
   const rl = rateLimit(`captcha:${ip}`, 20, 60_000);
   if (!rl.allowed) {

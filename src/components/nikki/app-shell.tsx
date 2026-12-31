@@ -189,12 +189,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Menu className="h-5 w-5" />
             </Button>
           </SheetTrigger>
-          <SheetContent side="left" className="w-72 p-0">
+          <SheetContent side="left" className="flex w-72 flex-col p-0">
             <SheetTitle className="sr-only">Navigation</SheetTitle>
             <div className="px-4 pt-5 pb-2">
               <BrandHeader compact />
             </div>
-            <NavList onNavigate={() => setMobileOpen(false)} />
+            {/* Scrollable body — with 16 nav items the list is taller than
+                a phone screen, so Drive / Saved / Account / Settings MUST
+                stay reachable by scrolling. safe-area pad for iOS home bar. */}
+            <div className="flex-1 overflow-y-auto scroll-pretty pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+              <NavList onNavigate={() => setMobileOpen(false)} />
+            </div>
           </SheetContent>
         </Sheet>
         <button onClick={() => setView("dashboard")} className="flex-1 text-left">
@@ -244,7 +249,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Mobile navigation"
       >
         {NAV.filter((n) =>
-          ["dashboard", "kanji", "vocab", "grammar", "quiz"].includes(n.view)
+          ["dashboard", "kanji", "vocab", "grammar", "quiz", "saved"].includes(n.view)
         ).map((item) => {
           const Icon = item.icon;
           const isActive = view === item.view;

@@ -38,6 +38,14 @@ with all 47 prefectures on a live map ・ an AI sensei on every page ・ all wra
 
 <br />
 
+[![Deploy](https://img.shields.io/badge/Deploy-passing-9ece6a?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/nikkisenpai27/nihongowithnikki/actions/workflows/deploy.yml)
+[![Security Policy](https://img.shields.io/badge/Security-policy_up_to_date-c9a0dc?style=flat-square&logo=shield&logoColor=white)](SECURITY.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff8fab?style=flat-square&logo=git&logoColor=white)](CONTRIBUTING.md)
+[![Code of Conduct](https://img.shields.io/badge/Code_of_Conduct-✿-f6c453?style=flat-square)](CODE_OF_CONDUCT.md)
+[![Made With Bun](https://img.shields.io/badge/Built_with-Bun-f472b6?style=flat-square&logo=bun&logoColor=white)](https://bun.sh/)
+
+<br />
+
 [✿ About](#-about) · [✿ Features](#-whats-inside) · [✿ Screenshots](#-take-a-peek) · [✿ Make it Yours](#-make-it-yours) · [✿ Setup](#-set-up-your-own) · [✿ FAQ](#-faq) · [✿ Connect](#-come-say-hi) · [✿ Site PDF](docs/nihongo-with-nikki-overview.pdf)
 
 </div>
@@ -471,6 +479,43 @@ _Built with care, deployed with love_ ✿
 | **Fonts** | next/font/google | 3 self-hosted, 5 on-demand |
 | **Hosting** | GitHub Pages | Free, fast, forever |
 | **CI/CD** | GitHub Actions | Auto-deploys on every push |
+
+<br />
+
+<div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
+
+<br />
+
+## ✿ Backend & Security
+
+<div align="center">
+
+_Cozy on the outside, serious on the inside_ ✿
+
+</div>
+
+<br />
+
+The public site is a **fully static export** — no cookies, no trackers, no
+analytics, and learning data never leaves the visitor's browser unless they
+self-host the optional sync backend. For people who run the Node server
+(`src/app/api/`) for cloud sync and the AI sensei, the backend ships with a
+layered security model:
+
+| Defense | How it works |
+|:---:|---|
+| 🔐 **Passwords** | scrypt (memory-hard) with per-user salts — never plaintext, never reversible |
+| 🍪 **Sessions** | HMAC-signed tokens in `httpOnly` + `SameSite=Lax` + `Secure` cookies with server-side expiry |
+| 🛡️ **CSRF** | Origin/Host check on every state-changing endpoint, on top of the cookie policy |
+| 🤖 **CAPTCHA** | Stateless HMAC-signed challenges, single-use, 5-minute expiry — blocks scripted credential stuffing |
+| ⏱️ **Rate limits** | Sliding-window per IP on every endpoint + account lockout after 5 failed passwords |
+| 🧼 **Input hygiene** | Size-capped JSON parsing, strict username/password rules, control-char rejection |
+| 🧠 **AI route** | Role sanitizing (no `system` message injection), body size caps, image uploads verified by magic bytes |
+| 📡 **Headers** | CSP, HSTS (2y), `X-Frame-Options: DENY`, `nosniff`, Referrer-Policy, Permissions-Policy on all API responses |
+
+Security issues? Please report them privately — see
+[**SECURITY.md**](SECURITY.md). Contributions welcome — see
+[**CONTRIBUTING.md**](CONTRIBUTING.md).
 
 <br />
 

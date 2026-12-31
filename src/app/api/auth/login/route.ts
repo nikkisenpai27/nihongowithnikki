@@ -2,7 +2,7 @@ import { clientIp, rateLimit, resetRateLimit } from "@/lib/server/rate-limit";
 import { verifyCaptcha } from "@/lib/server/captcha";
 import { createSessionToken, sessionCookie } from "@/lib/server/session";
 import { verifyLogin } from "@/lib/server/users";
-import { jsonError, jsonOk, readJson, vCaptchaFields, vPassword, vUsername } from "@/lib/server/validate";
+import { jsonError, jsonOk, readJson, sameOrigin, vCaptchaFields, vPassword, vUsername } from "@/lib/server/validate";
 
 export const runtime = "nodejs";
 
@@ -17,6 +17,9 @@ export const runtime = "nodejs";
  *  5. httpOnly session cookie on success
  */
 export async function POST(req: Request) {
+  // ---- 0. CSRF guard: cross-site requests are rejected ----
+  if (!sameOrigin(req)) return jsonError(403, "bad_origin", "Request origin not allowed");
+
   const ip = clientIp(req);
 
   // ---- 1. rate limit (per IP) ----

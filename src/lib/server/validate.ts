@@ -81,3 +81,31 @@ export async function readJson(req: Request, maxBytes = 64 * 1024): Promise<Reco
     return null;
   }
 }
+
+/* ---------------- CSRF / origin guard ---------------- */
+
+/**
+ * Defense-in-depth CSRF check for state-changing endpoints.
+ *
+ * Browsers always attach an Origin header to cross-site POSTs, so a
+ * forged form or fetch from another site can never pass this guard.
+ * Same-site requests keep Origin on POST too — it then simply matches
+ * the Host. Non-browser clients (curl, health checks) send no Origin at
+ * all and fall through to the rate limits + validation that follow.
+ *
+ * `x-forwarded-host` is honored (first hop) so this also works behind a
+ * reverse proxy that rewrites the Host header.
+ */
+export function sameOrigin(req: Request): boolean {
+  const origin = req.headers.get("origin");
+  if (!origin) return true; // no Origin header → not a browser CSRF attempt
+  try {
+    const o = new URL(origin);
+    const forwarded = req.headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+    const target = forwarded || req.headers.get("host") || "";
+    if (!target) return false;
+    return o.host === target; // includes port on both sides
+  } catch {
+    return false; // malformed Origin → reject
+  }
+}

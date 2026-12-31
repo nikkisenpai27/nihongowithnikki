@@ -1,7 +1,7 @@
 import { clientIp, rateLimit } from "@/lib/server/rate-limit";
 import { sessionFromRequest } from "@/lib/server/session";
 import { getUserData, setUserData } from "@/lib/server/users";
-import { jsonError, jsonOk, readJson } from "@/lib/server/validate";
+import { jsonError, jsonOk, readJson, sameOrigin } from "@/lib/server/validate";
 
 export const runtime = "nodejs";
 
@@ -16,11 +16,16 @@ export const runtime = "nodejs";
  *       { op: "save", data: <blob string> }  → { saved: true }
  */
 export async function POST(req: Request) {
+  // ---- CSRF guard ----
+  if (!sameOrigin(req)) return jsonError(403, "bad_origin", "Request origin not allowed");
+
   const session = sessionFromRequest(req);
   if (!session) return jsonError(401, "no_session", "Not signed in");
 
-  const rl = rateLimit(`udata:${clientIp(req)}`, 40, 60_000);
-  if (!rl.allowed) return jsonError(429, "rate_limited", "Too many requests");
+  // ---- rate limits: per IP (shared networks) AND per account ----
+  const rlIp = rateLimit(`udata-ip:${clientIp(req)}`, 40, 60_000);
+  const rlUser = rateLimit(`udata-user:${session.userId}`, 30, 60_000);
+  if (!rlIp.allowed || !rlUser.allowed) return jsonError(429, "rate_limited", "Too many requests");
 
   const body = await readJson(req, 2 * 1024 * 1024 + 4096);
   if (!body) return jsonError(400, "bad_request", "Invalid request body");
