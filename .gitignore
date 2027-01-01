@@ -50,3 +50,5 @@ scripts/
 
 # Auth HMAC secret (never commit)
 db/.auth-secret
+docs/src/body.pdf
+docs/src/cover.pdf

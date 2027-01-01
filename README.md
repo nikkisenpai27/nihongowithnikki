@@ -292,6 +292,73 @@ _Screenshots from the live site_ ✿
 
 <br />
 
+<div align="center">
+
+### ✿ Deeper Dives
+
+_Inside the study sheets, readers and quizzes_ ✿
+
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>漢 Kanji Study Sheet</b><br />
+      <sub>Stroke order, writing practice, sample words & structure</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>文 Grammar Detail</b>
+      <br />
+      <sub>Formation, three examples, notes & related points</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/kanji-detail.png" alt="Kanji study sheet — 人 with readings, example compounds, stroke order and writing practice sections" /></td>
+    <td><img src="./.github/screenshots/grammar-detail.png" alt="Grammar detail — examples with furigana, usage notes, related grammar and prev/next pager" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>📖 Story Reader</b><br />
+      <sub>Full furigana, narration & side-by-side translation</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>🎯 Quiz In Progress</b><br />
+      <sub>Timed questions with instant check & next flow</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/story-reader.png" alt="Story reader — 朝の生活 with play narration, furigana toggle and Japanese/English/Both views" /></td>
+    <td><img src="./.github/screenshots/quiz-session.png" alt="Quiz in progress — multiple-choice grammar question with audio and next question button" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>読 Reading Passage</b><br />
+      <sub>Furigana, translation & comprehension questions</sub>
+    </td>
+    <td width="50%" align="center">
+      <b>🔍 Global Search</b><br />
+      <sub>One box across kanji, vocabulary, grammar & stories</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="./.github/screenshots/reading-passage.png" alt="Reading passage detail — graded passage with metadata pager" /></td>
+    <td><img src="./.github/screenshots/search.png" alt="Global search results for さくら — grouped matches across vocabulary and reading" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>👤 Account</b><br />
+      <sub>Profile, level, streak, XP and progress — all local, exportable anytime</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="./.github/screenshots/account.png" alt="Account view — guest profile, level progress, streak and learning stats" /></td>
+  </tr>
+</table>
+
+<br />
+
 <div align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="soft divider" /></div>
 
 <br />
@@ -416,7 +483,7 @@ _Every number is a step on your journey_ ✿
 | 🖼️ | **Wallpapers** | 100+ | presets |
 | 🎨 | **Themes** | 8 | incl. animated Rainbow |
 | 🔤 | **Fonts** | 8 | Japanese typefaces |
-| 💻 | **Codebase** | ~340,000 lines | ~31,900 lines of app code + ~307,000 lines of bundled study data — full breakdown in the [Site Overview PDF](docs/nihongo-with-nikki-overview.pdf) |
+| 💻 | **Codebase** | ~346,000 lines | ~39,800 lines of app code + ~304,000 lines of bundled study data — full breakdown in the [Site Overview PDF](docs/nihongo-with-nikki-overview.pdf) |
 
 <br />
 
@@ -472,9 +539,10 @@ _Built with care, deployed with love_ ✿
 | Layer | Technology | Why |
 |:---:|---|---|
 | **Framework** | Next.js 16 (App Router) | Static export, no server needed |
-| **Language** | TypeScript 5 | Type safety for 12MB of study data |
+| **Language** | TypeScript 5 | Type safety for the whole curriculum, streamed level by level |
 | **Styling** | Tailwind CSS 4 + shadcn/ui | Cozy glassmorphism components |
 | **State** | Zustand + Persist | Your progress saved locally, never lost |
+| **Data streaming** | Per-level loaders | N5-first progressive chunks — no multi-MB downloads |
 | **Icons** | Lucide React | Soft, friendly icon set |
 | **Fonts** | next/font/google | 3 self-hosted, 5 on-demand |
 | **Hosting** | GitHub Pages | Free, fast, forever |
@@ -596,7 +664,7 @@ flowchart TD
     Auth -->|"sign in"| Shell
 
     subgraph ShellExtras["Global Shell & Ambient Layer"]
-        Search["GlobalSearch (Lazy-loaded ~13MB Data)"]
+        Search["GlobalSearch (progressive data loaders)"]
         AI["Nikki AI Chatbot"]
         FX["ThemeProvider + Wallpapers + ParticleEffects"]
     end
@@ -636,7 +704,7 @@ flowchart TD
 
     subgraph StateData["Client State, Engines & Data"]
         Stores["Zustand Persist (nav, progress, settings, jlpt-history)"]
-        Data["Bundled Data (src/lib/data + src/data/jlpt + kanji-web.json)"]
+        Data["Per-level data modules + loaders.ts (progressive N5-first streaming)"]
         Exam["JLPT Engine (config, paper composer, grader)"]
         Audio["Web Speech API (ja-JP) & KanjiVG SVG"]
     end
@@ -690,6 +758,8 @@ nihongowithnikki/
 │       │   ├── reading-*.ts  # 500 reading passages
 │       │   ├── listening-*.ts# 500 listening exercises
 │       │   ├── stories-*.ts  # 400 original graded stories
+│       │   ├── loaders.ts    # ✿ progressive N5-first streaming (per-level chunks)
+│       │   ├── levels/       # ✿ 26 per-level lazy-load modules (+ shared dedupe)
 │       │   ├── culture-data.ts    # 20 culture topics: long reads, festivals, facts
 │       │   └── prefectures-data.ts # all 47 prefectures — food, festivals, landmarks
 │       ├── jlpt/             # ✿ Exam engine: official config, paper composer, grader

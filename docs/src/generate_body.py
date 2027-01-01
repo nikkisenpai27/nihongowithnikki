@@ -263,10 +263,13 @@ story += h1(2, "Feature Tour")
 
 story.append(Paragraph(
     "The application is organized into fourteen feature views behind a persistent "
-    "app shell. Each view is lazy-loaded, so the roughly twelve megabytes of "
-    "bundled study data only downloads when a learner actually opens the matching "
-    "section - the initial page load stays light. The table below summarizes what "
-    "each view offers and the content it carries.", body_style))
+    "app shell. Every view is lazy-loaded, and inside each study view the "
+    "curriculum now streams in level by level: five parallel per-level chunks "
+    "(N5 through N1) download at once but render progressively, so N5 content is "
+    "on screen in a fraction of the time the old multi-megabyte data barrels "
+    "needed - and each chunk is fetched exactly once, then cached for the rest of "
+    "the session. The table below summarizes what each view offers and the "
+    "content it carries.", body_style))
 
 story.append(Spacer(1, 8))
 story.append(make_table(
@@ -319,8 +322,8 @@ story.append(make_table(
         ["App shell", "Persistent sidebar, mobile drawer, global search across 13 MB of data, Nikki AI panel, themes and particle effects"],
         ["Feature views", "Fourteen lazy-loaded views covering study, practice, culture and personalization"],
         ["Engines", "JLPT paper composer and grader on the official blueprint; WebGPU offline AI brain; mastery updates"],
-        ["State & data", "Zustand persist stores (settings, progress, nav, JLPT history) plus the bundled curriculum datasets"],
-        ["Delivery", "Static export compiled with basePath, deployed by GitHub Actions to GitHub Pages"],
+        ["State & data", "Zustand persist stores (settings, progress, nav, JLPT history) plus per-level curriculum datasets streamed through src/lib/data/loaders.ts"],
+        ["Delivery", "Static export built with no basePath (the custom domain serves from the root), deployed by GitHub Actions to GitHub Pages"],
     ],
     [0.22, 0.78],
 ))
@@ -334,24 +337,40 @@ story.append(Paragraph(
     "endpoint, and even that has a fully keyless offline fallback for static "
     "hosting, so the tutor keeps working without any infrastructure at all.", body_style))
 
+story.append(Paragraph(
+    "A late-December performance pass rebuilt how the curriculum reaches the "
+    "browser. The multi-megabyte barrel modules were split into twenty-six "
+    "per-level modules behind a small loader layer (src/lib/data/loaders.ts). "
+    "Each study view kicks off all five level chunks in parallel but accumulates "
+    "them in N5-to-N1 order, rendering every level the moment its chunk lands: "
+    "an N5 learner sees real content almost immediately while N1 arrives in the "
+    "background. A promise cache guarantees each chunk downloads exactly once "
+    "even when several views mount at once, and a parity checker "
+    "(scripts/check_parity.ts) asserts that the streamed datasets remain "
+    "item-for-item identical with the old barrels - ids, ordering and dedupe "
+    "caps all equal. The quiz view gates its Start button until the selected "
+    "level has arrived, global search accumulates results progressively, and the "
+    "whole mechanism is invisible to the learner beyond the faster first paint.", body_style))
+
 # ================================================================ CH 4
 story += h1(4, "Codebase by the Numbers")
 
 story.append(Paragraph(
-    "The repository holds 465 tracked text files totalling roughly 340,000 lines. "
+    "The repository holds 530 tracked text files totalling roughly 346,000 lines. "
     "That headline number deserves an immediate caveat: about ninety percent of it "
     "is curriculum data rather than program logic. The application itself - every "
-    "component, view, store, engine and API route - is about 31,900 lines of "
-    "TypeScript, TSX and CSS. The remaining ~307,000 lines are the study content "
+    "component, view, store, engine and API route - is about 39,800 lines of "
+    "TypeScript, TSX and CSS. The remaining ~304,000 lines are the study content "
     "that makes the site worth visiting: kanji cards, vocabulary entries, grammar "
     "explanations, passages, stories and exam banks, hand-structured as typed "
-    "TypeScript modules and JSON datasets.", body_style))
+    "TypeScript modules and JSON datasets. (The last ~2,300 lines are project "
+    "documentation, CI workflows and helper scripts.)", body_style))
 
 story.append(Spacer(1, 6))
 story.append(stat_row([
-    ("31,878", "lines of application code"),
-    ("307,007", "lines of curated study data"),
-    ("340,157", "total tracked lines"),
+    ("39,783", "lines of application code"),
+    ("304,245", "lines of curated study data"),
+    ("346,353", "total tracked lines"),
 ]))
 story.append(Spacer(1, 6))
 
@@ -359,11 +378,11 @@ story.append(Spacer(1, 8))
 story.append(make_table(
     ["Type", "Files", "Lines"],
     [
-        [".ts (TypeScript modules, mostly data)", "314", "294,421"],
-        [".tsx (React components)", "100", "21,629"],
-        [".json (heatmap dataset, exam banks, manifest)", "41", "21,944"],
+        [".ts (TypeScript modules, mostly data)", "361", "296,951"],
+        [".tsx (React components)", "105", "24,051"],
+        [".json (heatmap dataset, exam banks, manifest)", "41", "21,946"],
         [".css (global stylesheet)", "1", "1,092"],
-        ["Docs, workflows and scripts (md, yml, mjs, sh)", "9", "1,071"],
+        ["Docs, workflows and scripts (md, yml, mjs, sh, py)", "22", "2,313"],
     ],
     [0.56, 0.18, 0.26],
     aligns=["l", "c", "c"],
@@ -374,8 +393,11 @@ story.append(Paragraph(
     "The data inventory reads like a small publishing house. Thirty-seven kanji "
     "modules carry 2,142 study cards; sixty-six vocabulary modules hold the "
     "10,000-word bank; and the JLPT exam banks for five levels feed the 155-paper "
-    "mock-exam engine. The 2,426-kanji heatmap dataset ships separately as JSON so "
-    "the heatmap view can render without touching the study-card modules.", body_style))
+    "mock-exam engine. Since the performance pass, every dataset is additionally "
+    "grouped into twenty-six per-level modules - five levels times five datasets, "
+    "plus shared dedupe helpers - that stream to the browser independently. The "
+    "2,426-kanji heatmap dataset ships separately as JSON so the heatmap view can "
+    "render without touching the study-card modules.", body_style))
 
 story.append(Spacer(1, 8))
 story.append(make_table(
@@ -402,23 +424,24 @@ story.append(Paragraph(
     "1,841 lines, the culture view at 1,308, and the ambient particle-effects layer "
     "at 1,115 - together they paint the site's signature cozy backdrop. The exam "
     "engine, stores and AI chat panel follow close behind. Roughly one line in "
-    "eleven across the repository is application logic; the rest is the curriculum "
+    "nine across the repository is application logic; the rest is the curriculum "
     "itself, which is exactly the ratio a content product should have.", body_style))
 
 story.append(Spacer(1, 8))
 story.append(make_table(
     ["Application area", "Lines", "Contains"],
     [
-        ["Components (views, Nikki UI, shadcn/ui)", "24,146", "17 views, 21 Nikki components, 51 UI primitives"],
-        ["App entry, layout and chat API", "1,806", "Root layout, page entry, vision chat endpoint"],
-        ["Client libraries", "3,917", "Fluid engine, offline brain, helpers, dataset loaders"],
+        ["Components (views, Nikki UI, shadcn/ui)", "23,896", "14 feature views plus detail sheets, 27 Nikki components, 51 UI primitives"],
+        ["Ambient background engine (src/lib/bb)", "7,336", "Wallpaper and particle background engine"],
+        ["Client libraries", "4,313", "Fluid engine, offline brain, streaming data loaders, helpers"],
+        ["App entry, layout and chat API", "1,850", "Root layout, page entry, vision chat endpoint"],
         ["JLPT exam engine", "1,323", "Official config, paper composer, grader"],
-        ["Zustand stores", "686", "Settings, progress, navigation, exam history"],
+        ["Zustand stores", "848", "Settings, progress, navigation, exam history, activity"],
     ],
     [0.40, 0.14, 0.46],
     aligns=["l", "c", "l"],
 ))
-story.append(Paragraph("Table 5. Where the 31,878 lines of application code live.", caption_style))
+story.append(Paragraph("Table 5. Where the 39,783 lines of application code live.", caption_style))
 
 # ================================================================ CH 5
 story += h1(5, "Technology Stack")
@@ -436,13 +459,14 @@ story.append(make_table(
     ["Layer", "Technology", "Role"],
     [
         ["Framework", "Next.js 16 (App Router)", "Static export build, file-based structure, image handling"],
-        ["Language", "TypeScript 5 (strict)", "Type safety across all 465 tracked files"],
+        ["Language", "TypeScript 5 (strict)", "Type safety across all 530 tracked text files"],
         ["Styling", "Tailwind CSS 4 + shadcn/ui", "Cozy glassmorphism design system, 51 UI primitives"],
         ["State", "Zustand with persist", "Settings, progress and exam history saved to localStorage"],
+        ["Data streaming", "Per-level loaders (src/lib/data/loaders.ts)", "Progressive N5-first delivery of every study dataset"],
         ["3D & effects", "Three.js, canvas layers", "Login-page kana galaxy, fluid and particle wallpapers"],
         ["AI", "z-ai web SDK + WebGPU", "Vision-capable chat endpoint; keyless offline fallback brain"],
         ["Audio", "Web Speech API (ja-JP)", "Kana, vocabulary and listening pronunciation"],
-        ["Hosting", "GitHub Pages", "Free static hosting behind the project basePath"],
+        ["Hosting", "GitHub Pages", "Free static hosting at www.jlptnikki.com"],
         ["CI/CD", "GitHub Actions", "Builds and deploys the export on every push to main"],
     ],
     [0.16, 0.28, 0.56],
@@ -456,12 +480,12 @@ story += h1(6, "Build & Deployment")
 story.append(Paragraph(
     "Deployment is fully automated. Every push to the main branch triggers a GitHub "
     "Actions workflow that installs dependencies with Bun, builds the static export "
-    "with the production basePath (/nihongowithnikki), drops a .nojekyll marker so "
-    "GitHub Pages serves underscored asset folders, and publishes the out/ directory "
-    "through the official Pages deployment action. The site is therefore always "
-    "deployable from a clean checkout with two commands: bun install and bun run "
-    "build. The same export runs unchanged on Netlify, Vercel or Cloudflare Pages "
-    "if hosting ever needs to move.", body_style))
+    "with no basePath (the www.jlptnikki.com custom domain serves from the root), "
+    "drops a .nojekyll marker so GitHub Pages serves underscored asset folders, and "
+    "publishes the out/ directory through the official Pages deployment action. The "
+    "site is therefore always deployable from a clean checkout with two commands: "
+    "bun install and bun run build. The same export runs unchanged on Netlify, "
+    "Vercel or Cloudflare Pages if hosting ever needs to move.", body_style))
 
 story.append(Paragraph(
     "The AI chat is the only stateful feature and is designed to degrade gracefully. "
@@ -481,6 +505,19 @@ story.append(Paragraph(
     "bug found during that pass. Mobile layouts were verified free of horizontal "
     "overflow at 390 pixels, and the PWA manifest, robots.txt and Open Graph "
     "metadata are all in place for a clean first impression.", body_style))
+
+story.append(Paragraph(
+    "A late-December update pass then tackled the site's main growing pain - data "
+    "weight. The per-level streaming described in Site Architecture went live, a "
+    "parity checker now proves the streamed datasets byte-for-byte equal to the "
+    "old barrels, and the floating AI-chat launcher was raised so it no longer "
+    "covers the previous/next pager at the bottom of detail pages. A fresh "
+    "security review re-verified every API route in the same pass: CSRF origin "
+    "guards, sliding-window per-IP rate limits with account lockout, signed "
+    "single-use captcha challenges, scrypt password hashing, HMAC-signed httpOnly "
+    "session cookies, strict input validation, magic-byte checks on uploaded "
+    "images and the full security-header set (CSP, HSTS, nosniff, frame-deny) are "
+    "all in place - and no secret is tracked in the repository.", body_style))
 
 story.append(Paragraph(
     "What remains after launch is a short, honest roadmap: a spaced-repetition "
