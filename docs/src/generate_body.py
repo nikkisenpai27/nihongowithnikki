@@ -356,11 +356,11 @@ story.append(Paragraph(
 story += h1(4, "Codebase by the Numbers")
 
 story.append(Paragraph(
-    "The repository holds 530 tracked text files totalling roughly 346,000 lines. "
-    "That headline number deserves an immediate caveat: about ninety percent of it "
+    "The repository holds 544 tracked text files totalling roughly 350,000 lines. "
+    "That headline number deserves an immediate caveat: about eighty-eight percent of it "
     "is curriculum data rather than program logic. The application itself - every "
-    "component, view, store, engine and API route - is about 39,800 lines of "
-    "TypeScript, TSX and CSS. The remaining ~304,000 lines are the study content "
+    "component, view, store, engine and API route - is about 40,300 lines of "
+    "TypeScript, TSX and CSS. The remaining ~307,700 lines are the study content "
     "that makes the site worth visiting: kanji cards, vocabulary entries, grammar "
     "explanations, passages, stories and exam banks, hand-structured as typed "
     "TypeScript modules and JSON datasets. (The last ~2,300 lines are project "
@@ -368,9 +368,9 @@ story.append(Paragraph(
 
 story.append(Spacer(1, 6))
 story.append(stat_row([
-    ("39,783", "lines of application code"),
-    ("304,245", "lines of curated study data"),
-    ("346,353", "total tracked lines"),
+    ("40,313", "lines of application code"),
+    ("307,737", "lines of curated study data"),
+    ("350,301", "total tracked text lines"),
 ]))
 story.append(Spacer(1, 6))
 
@@ -379,10 +379,11 @@ story.append(make_table(
     ["Type", "Files", "Lines"],
     [
         [".ts (TypeScript modules, mostly data)", "361", "296,951"],
-        [".tsx (React components)", "105", "24,051"],
+        [".tsx (React components)", "105", "24,052"],
         [".json (heatmap dataset, exam banks, manifest)", "41", "21,946"],
+        [".js (vendored AI-brain bundle)", "1", "3,416"],
         [".css (global stylesheet)", "1", "1,092"],
-        ["Docs, workflows and scripts (md, yml, mjs, sh, py)", "22", "2,313"],
+        ["Docs, workflows and scripts (md, yml, html, py, sh)", "35", "2,844"],
     ],
     [0.56, 0.18, 0.26],
     aligns=["l", "c", "c"],
@@ -421,7 +422,7 @@ story.append(Paragraph("Table 4. The bundled curriculum inventory.", caption_sty
 
 story.append(Paragraph(
     "On the logic side, the heaviest single files are the fluid wallpaper engine at "
-    "1,841 lines, the culture view at 1,308, and the ambient particle-effects layer "
+    "1,841 lines, the culture view at 1,425, and the ambient particle-effects layer "
     "at 1,115 - together they paint the site's signature cozy backdrop. The exam "
     "engine, stores and AI chat panel follow close behind. Roughly one line in "
     "nine across the repository is application logic; the rest is the curriculum "
@@ -431,17 +432,18 @@ story.append(Spacer(1, 8))
 story.append(make_table(
     ["Application area", "Lines", "Contains"],
     [
-        ["Components (views, Nikki UI, shadcn/ui)", "23,896", "14 feature views plus detail sheets, 27 Nikki components, 51 UI primitives"],
-        ["Ambient background engine (src/lib/bb)", "7,336", "Wallpaper and particle background engine"],
-        ["Client libraries", "4,313", "Fluid engine, offline brain, streaming data loaders, helpers"],
+        ["Components (views, Nikki UI, shadcn/ui)", "22,574", "14 feature views plus detail sheets, 27 Nikki components, 51 UI primitives"],
+        ["Ambient background engine (src/lib/bb)", "7,336", "Wallpaper and particle background engine, incl. vendored bundle"],
+        ["Client libraries", "5,423", "Fluid engine, offline brain, kanji tools, streaming data loaders, helpers"],
         ["App entry, layout and chat API", "1,850", "Root layout, page entry, vision chat endpoint"],
         ["JLPT exam engine", "1,323", "Official config, paper composer, grader"],
         ["Zustand stores", "848", "Settings, progress, navigation, exam history, activity"],
+        ["Hooks, helper scripts, Prisma and build config", "959", "Shared hooks, data-tooling scripts, schema and tool configs"],
     ],
     [0.40, 0.14, 0.46],
     aligns=["l", "c", "l"],
 ))
-story.append(Paragraph("Table 5. Where the 39,783 lines of application code live.", caption_style))
+story.append(Paragraph("Table 5. Where the 40,313 lines of application code live.", caption_style))
 
 # ================================================================ CH 5
 story += h1(5, "Technology Stack")

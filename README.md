@@ -483,7 +483,7 @@ _Every number is a step on your journey_ ✿
 | 🖼️ | **Wallpapers** | 100+ | presets |
 | 🎨 | **Themes** | 8 | incl. animated Rainbow |
 | 🔤 | **Fonts** | 8 | Japanese typefaces |
-| 💻 | **Codebase** | ~346,000 lines | ~39,800 lines of app code + ~304,000 lines of bundled study data — full breakdown in the [Site Overview PDF](docs/nihongo-with-nikki-overview.pdf) |
+| 💻 | **Codebase** | ~350,000 lines | ~40,300 lines of app code + ~307,700 lines of bundled study data — full breakdown in the [Site Overview PDF](docs/nihongo-with-nikki-overview.pdf) |
 
 <br />
 
