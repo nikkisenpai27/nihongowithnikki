@@ -1,0 +1,17 @@
+{
+  "name": "Nihongo with Nikki",
+  "short_name": "Nikki",
+  "description": "Learn JLPT N5 to N1 Japanese with Nikki — kanji heatmap, 10,000 vocabulary, 720 grammar, reading, listening, stories, quizzes, 155 full mock exams, a 20-chapter culture guide with all 47 prefectures, and an AI tutor on every page.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff9f0",
+  "theme_color": "#ff8fab",
+  "icons": [
+    {
+      "src": "/nikki-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
