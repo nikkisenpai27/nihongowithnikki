@@ -721,7 +721,7 @@ export function KanjiDetailSheet({
 
               <Separator className="my-3" />
               <p className="text-center text-[10px] text-muted-foreground">
-                Heatmap &amp; frequency data from the open-source kanji-heatmap project (MIT)
+                Kanji heatmap by Nikki Senpai
               </p>
             </div>
           </div>

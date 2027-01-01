@@ -17,6 +17,8 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+// Heatmap & frequency dataset originally derived from the open-source
+// kanji-heatmap project (MIT) — source attribution retained here in code.
 import { kanjiData } from "@/lib/data/kanji";
 import { useProgress } from "@/lib/stores/progress-store";
 import { useSettings } from "@/lib/stores/settings-store";
@@ -499,8 +501,7 @@ export function KanjiView() {
 
       <p className="mt-4 text-center text-xs text-muted-foreground">
         Showing {sorted.length.toLocaleString()} of {entries.length.toLocaleString()} kanji ・
-        Heatmap data from the open-source kanji-heatmap project (MIT) ・ Click any tile to
-        study it.
+        Kanji heatmap by Nikki Senpai ・ Click any tile to study it.
       </p>
 
       {/* Hover popup */}
